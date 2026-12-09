@@ -9,3 +9,9 @@
 - Lời bộ đàm: ngắn, rõ, nhất quán. Mệnh lệnh tại hiện trường: tự nhiên; giữ mức độ gay gắt của câu gốc. Không suy quan hệ hoặc tuổi từ tên hay mã giọng. Ưu tiên lược đại từ khi vẫn rõ nghĩa.
 - Ghi riêng mục có xung đột hoặc thật sự thiếu ngữ cảnh; không chèn nhãn QA vào nội dung game. Có thể bàn giao phương án trung tính với ghi chú, nhưng không tuyên bố đã kiểm trong game.
 - Trước khi commit: đối chiếu dòng/ID, bốn cột nguồn, mã điều khiển, giá trị số và câu trống; rà nghĩa, xưng hô và thuật ngữ theo ngữ cảnh. Sau commit, đọc lại đúng file đã ghi.
+
+## Đọc ngữ cảnh lũy tiến và sửa lại bản đã commit
+- Đọc các câu trước/sau trong nguồn, kể cả qua ranh giới patch, và tìm lại theo Key, Actor, context, group, variant. Ưu tiên game/cảnh/nhánh hoặc chuỗi trao đáp có bằng chứng. Một Actor giống nhau, hai dòng đứng cạnh nhau, hoặc cùng group chưa đủ để kết luận là cùng một lượt đối thoại.
+- Tách đoạn trao đáp khỏi các phương án thay thế. Ví dụ: 001 `0xD5078774` và 002 `0xE1F12147` cùng `context=0xA5C3DF1F`, `group=final_0_c0023`, nhưng variant 1 và 2. Dùng để đối chiếu giọng hoặc phạm vi; không dựng một cuộc đối thoại nối tiếp từ chúng.
+- Khi câu mới xác nhận người nghe, vai vế, nghĩa của thuật ngữ hoặc tình tiết, tìm theo các khóa đã dùng và xem lại đúng bản Việt chịu tác động ở các patch trước. Nếu chỉ có suy luận, giữ trung tính hoặc ghi cần kiểm tra, không tự đổi hàng loạt.
+- Nếu bằng chứng cho thấy bản Việt cũ không phù hợp, sửa đúng cột Vietnamese của đúng dòng trong patch cũ; lấy SHA mới nhất trước khi sửa, giữ nguyên mọi dòng khác. Ghi key, bản trước/sau, lý do và nguồn bằng chứng trong commit hoặc ghi chú, chạy lại cả QA nghĩa và kỹ thuật rồi đọc lại file đã commit. Không dịch lại toàn bộ patch.
