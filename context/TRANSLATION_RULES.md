@@ -15,3 +15,7 @@
 - Tách đoạn trao đáp khỏi các phương án thay thế. Ví dụ: 001 `0xD5078774` và 002 `0xE1F12147` cùng `context=0xA5C3DF1F`, `group=final_0_c0023`, nhưng variant 1 và 2. Dùng để đối chiếu giọng hoặc phạm vi; không dựng một cuộc đối thoại nối tiếp từ chúng.
 - Khi câu mới xác nhận người nghe, vai vế, nghĩa của thuật ngữ hoặc tình tiết, tìm theo các khóa đã dùng và xem lại đúng bản Việt chịu tác động ở các patch trước. Nếu chỉ có suy luận, giữ trung tính hoặc ghi cần kiểm tra, không tự đổi hàng loạt.
 - Nếu bằng chứng cho thấy bản Việt cũ không phù hợp, sửa đúng cột Vietnamese của đúng dòng trong patch cũ; lấy SHA mới nhất trước khi sửa, giữ nguyên mọi dòng khác. Ghi key, bản trước/sau, lý do và nguồn bằng chứng trong commit hoặc ghi chú, chạy lại cả QA nghĩa và kỹ thuật rồi đọc lại file đã commit. Không dịch lại toàn bộ patch.
+
+## Chửi thề và tiếng lóng Việt Nam
+- Đọc thêm `context/VI_PROFANITY.tsv`, bộ ví dụ do Tung cung cấp trực tiếp. Dùng để chọn câu tự nhiên khi phù hợp giọng, vùng, đối tượng và lực câu gốc; không thay theo bảng máy móc hoặc cố dùng hết danh sách.
+- Tách chửi bộc phát với chửi thẳng người nghe; không thêm xúc phạm gia đình, hạ nhục, kích động hay đe dọa nếu câu gốc không có. Lời thoại dân thường, bộ đàm và giang hồ không mặc định cùng mức tục. Không sửa hàng loạt những câu đã đạt chỉ vì có từ mới.
