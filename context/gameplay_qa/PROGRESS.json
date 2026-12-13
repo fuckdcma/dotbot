@@ -2,33 +2,36 @@
   "schema": 1,
   "phase": "first_pass",
   "total_short_clips": 6111,
-  "first_pass_reviewed_through": 31,
-  "next_clip_index": 32,
+  "first_pass_reviewed_through": 47,
+  "next_clip_index": 48,
   "unresolved": [
     "clip 00000: xác minh người nói cue 0xE75AFFD2; bản nhận dạng có lặp giả",
     "Clip 00008–00009: lời tiếng Tây Ban Nha (ASR English không đủ); kiểm lại câu không rõ/addressee.",
     "Clip 00013–00014: người nói ngoài khung và tên riêng không chắc; hai cue thách đánh nhau đã sửa theo phụ đề.",
     "Clip 00018–00023: thoại nền, cue ngắn/variant lặp không tự gán; một số đoạn chưa kiểm từng câu.",
-    "Clip 00025–00031: cue ngắn lặp và người nói ngoài hình trong cảnh bắt giữ/chuyển cảnh; ở clip 00030–31 phân biệt lời phỏng đoán với sự kiện."
+    "Clip 00025–00031: cue ngắn lặp và người nói ngoài hình trong cảnh bắt giữ/chuyển cảnh; ở clip 00030–31 phân biệt lời phỏng đoán với sự kiện.",
+    "Clip 00032–00039: hô hiệu radio, câu đùa và thoại chồng; không gán bừa người nói, giữ mục rà lại ẩn dụ.",
+    "Clip 00040–00047: xa qua ống nhòm, nhiều giọng và thoại trên thuyền; kiểm lại người nói/người nghe."
   ],
   "reports": [
     "context/gameplay_qa/short_00000.tsv",
     "context/gameplay_qa/short_00000-00023_pass01.tsv",
     "context/gameplay_qa/patch_975_00013.tsv",
     "context/gameplay_qa/short_00024-00031_pass01.tsv",
-    "context/gameplay_qa/patch_975_00027.tsv"
+    "context/gameplay_qa/patch_975_00027.tsv",
+    "context/gameplay_qa/short_00032-00047_pass01.tsv"
   ],
   "last_scheduled_for": "2026-12-13T21:21:20Z",
-  "updated": "2026-12-13T21:28:14.587Z",
+  "updated": "2026-12-13T21:32:53.755Z",
   "last_batch": {
     "scheduled_for": "2026-12-13T21:21:20Z",
-    "first_clip": 24,
-    "last_clip": 31,
-    "count": 8,
-    "source_seconds": 240.00599999999997,
-    "corrections": 1,
-    "correction_patch": 975,
-    "fix_commit": "53ddf79ca765ba1509221352fa600b55412a17f9",
+    "first_clip": 32,
+    "last_clip": 47,
+    "count": 16,
+    "source_seconds": 478.619,
+    "corrections": 0,
+    "correction_patch": null,
+    "fix_commit": null,
     "status": "first_pass_saved_with_open_evidence"
   }
 }
