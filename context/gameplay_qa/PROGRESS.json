@@ -19,19 +19,32 @@
     "context/gameplay_qa/patch_975_00013.tsv",
     "context/gameplay_qa/short_00024-00031_pass01.tsv",
     "context/gameplay_qa/patch_975_00027.tsv",
-    "context/gameplay_qa/short_00032-00047_pass01.tsv"
+    "context/gameplay_qa/short_00032-00047_pass01.tsv",
+    "context/gameplay_qa/patch_967_00046.tsv"
   ],
   "last_scheduled_for": "2026-12-13T21:21:20Z",
-  "updated": "2026-12-13T21:32:53.755Z",
+  "updated": "2026-12-13T21:32:55.665Z",
   "last_batch": {
     "scheduled_for": "2026-12-13T21:21:20Z",
-    "first_clip": 32,
+    "first_clip": 24,
     "last_clip": 47,
-    "count": 16,
-    "source_seconds": 478.619,
-    "corrections": 0,
-    "correction_patch": null,
-    "fix_commit": null,
+    "count": 24,
+    "source_seconds": 718.625,
+    "corrections": 2,
+    "fixes": [
+      {
+        "patch": 975,
+        "key": "0x8EA3CFE2",
+        "clip": 27,
+        "commit": "53ddf79ca765ba1509221352fa600b55412a17f9"
+      },
+      {
+        "patch": 967,
+        "key": "0xCC387F9E",
+        "clip": 46,
+        "commit": "47ff06219bda49df6604f18fa212c8e151702ace"
+      }
+    ],
     "status": "first_pass_saved_with_open_evidence"
   }
 }
