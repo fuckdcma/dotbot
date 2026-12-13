@@ -49,3 +49,14 @@ Nguồn mốc: [cảnh 00005-00006](v2_00005-00006_scene_anchors.tsv).
 | 00008 · 12:20–14:16 | Nhóm gặp Arnold. Một lời đe dọa hướng vào Brian được nói từ người ở cửa xe; mạch chuyển sang đuổi theo Arnold. | “Bri” là tên gọi Brian trong câu 0x7767B51B. Ngữ cảnh là đe dọa báo khắp giới, không phải lời Jason hay lời trung lập. |
 
 Nguồn mốc: [cảnh 00007-00008](v2_00007-00008_scene_anchors.tsv).
+
+## File 00009–00010
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00009 · 02:48–04:45 | Brian xin Lori chờ để nói với Jason rồi giới thiệu Kenton Rees, còn gọi Kenny. Brian kể hai người từng làm cùng; Jason làm cho Brian vài tháng. | “Cưng” ở 0x0622C2E3 là Brian gọi Lori trong chính cảnh này. Tên Kenton lấy từ thoại nguồn/đối chiếu hình, không dùng cách ASR đoán. Mốc quá khứ là lời Brian kể. |
+| 00009 · 12:40–13:30 | Shirley và Peggy nói qua lại về con chó và chiếc xe điện của Peggy. Sau đó Shirley quay sang Jason, nói Peggy là bạn thân kiêm oan gia. | Chữ “she” về tính hay sủa chỉ con chó; “scooter” chỉ xe hỗ trợ Peggy đang ngồi (0x2BF7FBF7). Không dùng xưng hô của Shirley với Peggy cho lúc Shirley nói với Jason. |
+| 00010 · 01:40–06:40 | Jason gặp Kenton trước khi đi tàu với một nhóm khách lặn. Trên boong Kenton dặn nhóm nghe Jason và ở cạnh người được ghép cặp. | Buddy là bạn lặn (0xEACBF2C1), không hàm ý quan hệ thân thiết. Tách lời hướng dẫn trong cảnh khỏi HUD. |
+| 00010 · 11:20–16:56 | Dobbs được gọi tên trong đoạn lặn; sau đó nhóm quay lên boong, về bến. Cuối file có tin của Cal và cuộc gọi của Kenton vừa bắt đầu. | Cảnh 13:00 có hai lời riêng về giữ cặp và mắc kẹt (0x073B633B). Không gộp thành một người nói; giữ luồng cuộc gọi nối file 00011. |
+
+Nguồn mốc: [cảnh 00009-00010](v2_00009-00010_scene_anchors.tsv).
