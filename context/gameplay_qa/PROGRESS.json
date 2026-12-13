@@ -2,8 +2,8 @@
   "schema": 1,
   "phase": "first_pass",
   "total_short_clips": 6111,
-  "first_pass_reviewed_through": 47,
-  "next_clip_index": 48,
+  "first_pass_reviewed_through": 71,
+  "next_clip_index": 72,
   "unresolved": [
     "clip 00000: xác minh người nói cue 0xE75AFFD2; bản nhận dạng có lặp giả",
     "Clip 00008–00009: lời tiếng Tây Ban Nha (ASR English không đủ); kiểm lại câu không rõ/addressee.",
@@ -11,7 +11,10 @@
     "Clip 00018–00023: thoại nền, cue ngắn/variant lặp không tự gán; một số đoạn chưa kiểm từng câu.",
     "Clip 00025–00031: cue ngắn lặp và người nói ngoài hình trong cảnh bắt giữ/chuyển cảnh; ở clip 00030–31 phân biệt lời phỏng đoán với sự kiện.",
     "Clip 00032–00039: hô hiệu radio, câu đùa và thoại chồng; không gán bừa người nói, giữ mục rà lại ẩn dụ.",
-    "Clip 00040–00047: xa qua ống nhòm, nhiều giọng và thoại trên thuyền; kiểm lại người nói/người nghe."
+    "Clip 00040–00047: xa qua ống nhòm, nhiều giọng và thoại trên thuyền; kiểm lại người nói/người nghe.",
+    "Clip 00032–00039: hô hiệu radio, câu đùa và thoại chồng; không gán bừa người nói, giữ mục rà lại ẩn dụ.",
+    "Clip 00040–00047: xa qua ống nhòm, nhiều giọng và thoại trên thuyền; kiểm lại người nói/người nghe.",
+    "Clip 00048–00071: ghi nhận đoạn chơi lại 00051–00055; nguồn lời ngoài khung ở trại, và cue trùng/thoại chồng tại bến 00068–00071 chưa gán dứt khoát."
   ],
   "reports": [
     "context/gameplay_qa/short_00000.tsv",
@@ -20,31 +23,21 @@
     "context/gameplay_qa/short_00024-00031_pass01.tsv",
     "context/gameplay_qa/patch_975_00027.tsv",
     "context/gameplay_qa/short_00032-00047_pass01.tsv",
-    "context/gameplay_qa/patch_967_00046.tsv"
+    "context/gameplay_qa/patch_967_00046.tsv",
+    "context/gameplay_qa/short_00048-00071_pass01.tsv",
+    "context/gameplay_qa/patch_966_00064.tsv"
   ],
-  "last_scheduled_for": "2026-12-13T21:21:20Z",
-  "updated": "2026-12-13T21:32:55.665Z",
+  "last_scheduled_for": "2026-12-13T21:51:20Z",
+  "updated": "2026-12-13T21:55:34.950Z",
   "last_batch": {
-    "scheduled_for": "2026-12-13T21:21:20Z",
-    "first_clip": 24,
-    "last_clip": 47,
+    "scheduled_for": "2026-12-13T21:51:20Z",
+    "first_clip": 48,
+    "last_clip": 71,
     "count": 24,
-    "source_seconds": 718.625,
-    "corrections": 2,
-    "fixes": [
-      {
-        "patch": 975,
-        "key": "0x8EA3CFE2",
-        "clip": 27,
-        "commit": "53ddf79ca765ba1509221352fa600b55412a17f9"
-      },
-      {
-        "patch": 967,
-        "key": "0xCC387F9E",
-        "clip": 46,
-        "commit": "47ff06219bda49df6604f18fa212c8e151702ace"
-      }
-    ],
+    "source_seconds": 720.502,
+    "corrections": 1,
+    "correction_patch": 966,
+    "fix_commit": "396319c462bfc9a4f38600c28b8284b66af902f9",
     "status": "first_pass_saved_with_open_evidence"
   }
 }
