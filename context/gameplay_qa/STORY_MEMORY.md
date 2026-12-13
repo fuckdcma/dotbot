@@ -15,3 +15,15 @@ Nhật ký ngữ cảnh cho bản Việt hóa dotbot. Nguồn: video Gameplay v2
 | 00002 · 02:00–10:42 | Jason đi vào khu trại tìm Donnie; một phần hiện dấu hiệu chơi lại. Jason và người áo tím ra tới chỗ thủy phi cơ; đoạn máy bay còn nối. | Phân tách lời ngoài hình, radio và mục tiêu giao diện; 0x3597C67F là mục tiêu lấy Zombix, không dùng như tên người trong cảnh. |
 
 Nguồn mốc: [cảnh 00001–00002](v2_00001-00002_scene_anchors.tsv), [hai câu đã hiệu đính](v2_00001_verified_fixes.tsv).
+
+## File 00003–00004
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00003 · 00:00–05:20 | Jason và Donnie về bến của Brian bằng thủy phi cơ. Brian hỏi về lô hàng, gọi cả Donnie lẫn Jason. | “She” ở 01:00 là chiếc máy bay (0xD44F3E91). Không lấy lời của người báo cáo làm sự thật toàn bộ; không gán Jason nói vì camera đang theo Jason. |
+| 00003 · 09:40–11:53 | Jason nói điện thoại từ nhà, Lucia nghe tại trại. Họ bàn chuyện Lucia có chỗ ở khi ra ngoài và lo người kia đổi ý. | “Let you go” ở 11:37 là cúp máy (0xB947A66A), không phải cho ra trại. Đoạn này là bằng chứng mạch quan hệ, không ấn định đại từ toàn game. |
+| 00003 · 12:40–13:06 | Brian nhờ Jason đi thu tiền. Jason chào Brian rồi quay vào nhà; câu đáp gọi Jason vang lên ngoài khung sau lời chào. | 0x522D512F không thuộc cuộc gọi của Lucia ngay trước đó. Sửa sắc thái thân tình không lãng mạn; chưa có hình khẩu hình người đáp ở đúng câu. |
+| 00003 · 16:20 → 00004 · 00:20 | Jason gọi Andrew, tự giới thiệu tên Duval, rồi gặp người bán tại quầy ở file sau. | Nhận dạng Andrew có căn cứ từ lời gọi và giao diện; không lấy tên để gán tiếng khách nền. |
+| 00004 · 04:00–10:20 | Donnie gọi khi Jason đang lái xe. Sau đó Jason gọi Brian và tới chỗ thu tiền thuê; tin Jason gửi sau khi cất đồ vào kho. | Người nhận tiền thuê là Brian, người đi thu là Jason (0xA508642A). Tin sau đó nói đồ lấy từ cửa hàng đã được gửi, không phải mua rồi bỏ lại (0xB38565FC). |
+
+Nguồn mốc: [cảnh 00003–00004](v2_00003-00004_scene_anchors.tsv).
