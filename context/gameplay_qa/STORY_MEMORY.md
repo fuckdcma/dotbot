@@ -38,3 +38,14 @@ Nguồn mốc: [cảnh 00003–00004](v2_00003-00004_scene_anchors.tsv).
 | 00006 · 02:00–11:06 | Jason tìm Phoenix; sau cuộc gọi có HUD ghi Brian, xe được đưa tới xưởng trong mạch nhiệm vụ. Cuối đoạn có tin Cal rồi cuộc gọi Paradise Taxi. | Phân biệt mục tiêu/hướng dẫn giao diện, tin nhắn, lời radio và tổng đài. Lời chào của tổng đài có nhiều key giống nhau, chưa chốt biến thể. |
 
 Nguồn mốc: [cảnh 00005-00006](v2_00005-00006_scene_anchors.tsv).
+
+## File 00007–00008
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00007 · 03:40–07:20 | Shirley nhờ Jason lấy một chai Salty Squid ở Three Sheets rồi kể chuyện con chó. Jason tới nói với người bán thay Shirley. | Bản Việt dùng “cháu” khi Shirley gọi Jason ở cảnh này; không áp sang nhân vật khác. Chai đồ uống và khoản ghi nợ đều thuộc lời nhờ của Shirley. Hình ví dây chun đứt nối vào câu đáp của Jason, không phải tên đồ vật HUD. |
+| 00007 · 11:40–16:44 → 00008 đầu file | Jason về nhà. HUD nói hành động có thể vun đắp quan hệ với Lucia; sau đó xen TV, điện thoại và sinh hoạt ở nhà. | Đây là chỉ dẫn cơ chế, không xác nhận giai đoạn tình cảm hay cách xưng hô. Không gán lời TV/bài đăng mạng cho người đang đứng trong khung. |
+| 00008 · 08:00–11:40 | Brian kể chuyện cuộc hẹn bị lỡ tại bàn ngoài trời; sau đó Jason đi cùng Brian, tìm Arnold. Brian gọi Cal trong xe. | Tách điều Brian suy đoán, lời Cal và mục tiêu HUD. So sánh với chuyện hẹn hò ở 11:20 chỉ là phép ví. |
+| 00008 · 12:20–14:16 | Nhóm gặp Arnold. Một lời đe dọa hướng vào Brian được nói từ người ở cửa xe; mạch chuyển sang đuổi theo Arnold. | “Bri” là tên gọi Brian trong câu 0x7767B51B. Ngữ cảnh là đe dọa báo khắp giới, không phải lời Jason hay lời trung lập. |
+
+Nguồn mốc: [cảnh 00007-00008](v2_00007-00008_scene_anchors.tsv).
