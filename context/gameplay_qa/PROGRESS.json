@@ -2,14 +2,30 @@
   "schema": 1,
   "phase": "first_pass",
   "total_short_clips": 6111,
-  "first_pass_reviewed_through": 0,
-  "next_clip_index": 1,
+  "first_pass_reviewed_through": 23,
+  "next_clip_index": 24,
   "unresolved": [
-    "clip 00000: xác minh người nói cue 0xE75AFFD2; bản nhận dạng có lặp giả"
+    "clip 00000: xác minh người nói cue 0xE75AFFD2; bản nhận dạng có lặp giả",
+    "Clip 00008–00009: lời tiếng Tây Ban Nha (ASR English không đủ); kiểm lại câu không rõ/addressee.",
+    "Clip 00013–00014: người nói ngoài khung và tên riêng không chắc; hai cue thách đánh nhau đã sửa theo phụ đề.",
+    "Clip 00018–00023: thoại nền, cue ngắn/variant lặp không tự gán; một số đoạn chưa kiểm từng câu."
   ],
   "reports": [
-    "context/gameplay_qa/short_00000.tsv"
+    "context/gameplay_qa/short_00000.tsv",
+    "context/gameplay_qa/short_00000-00023_pass01.tsv",
+    "context/gameplay_qa/patch_975_00013.tsv"
   ],
   "last_scheduled_for": "2026-12-13T20:51:20Z",
-  "updated": "2026-12-13T20:56:06.312Z"
+  "updated": "2026-12-13T20:59:17.951Z",
+  "last_batch": {
+    "scheduled_for": "2026-12-13T20:51:20Z",
+    "first_clip": 0,
+    "last_clip": 23,
+    "count": 24,
+    "source_seconds": 722.7059999999999,
+    "corrections": 2,
+    "correction_patch": 975,
+    "fix_commit": "01c24be79bfdc325246b7231d7d2dba8f7f66a11",
+    "status": "first_pass_saved_with_open_evidence"
+  }
 }
