@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 83,
+  "completed_sample_pass_count": 85,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 84,
+  "next_file_index": 86,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -164,7 +164,10 @@
     "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv",
     "context/gameplay_qa/v2_00082-00083_pass01.tsv",
     "context/gameplay_qa/v2_00082-00083_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00084-00085_pass01.tsv",
+    "context/gameplay_qa/v2_00084-00085_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00084-00085_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -251,84 +254,72 @@
     "00080: thoại nền và câu tiếng Tây Ban Nha sau cuộc đua Yago còn trùng biến thể; không áp một nhánh cho cả Jason và Lucia.",
     "00081: câu cảm ơn đầu clip và các câu Shadow có key trùng; lời radio, thoại chồng và NPC xưởng xe chưa xác định hết người nói. Nối 00082 từ Lucia ở xưởng.",
     "00082: lời Nga, tiếng nền và nhân vật ngoài khung còn thiếu chứng cứ; ở xưởng đã xác minh Randy nói với Lucia, không mở rộng sang tình huống khác.",
-    "00083: câu nhân viên quầy chỉ phòng thay đồ có hai key giống nhau, chưa đổi. Lời rap/nhạc, nhiều giọng ở hậu trường, xe và tiệc chưa gán hết. Nối 00084 từ Lucia ở sân tiệc."
+    "00083: câu nhân viên quầy chỉ phòng thay đồ có hai key giống nhau, chưa đổi. Lời rap/nhạc, nhiều giọng ở hậu trường, xe và tiệc chưa gán hết. Nối 00084 từ Lucia ở sân tiệc.",
+    "00084: thoại TV/nhạc/khách ở bữa tiệc và câu ngoài hình chưa gán hết; giữ câu hỏi về Boobie là suy đoán, tách SMS Andy.",
+    "00085: các biến thể hội thoại chuẩn bị gặp Raul còn trùng; còi, radio và tiếng chồng trong cảnh hành động chưa quy hết người nói. Nối 00086 từ xe van đỏ đang chở Raul."
   ],
-  "updated": "2026-12-14T20:55:03Z",
+  "updated": "2026-12-14T21:25:37Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T20:51:20Z",
-    "first_file": 82,
-    "last_file": 83,
+    "scheduled_for": "2026-12-14T21:21:20Z",
+    "first_file": 84,
+    "last_file": 85,
     "clip_count": 2,
-    "source_seconds": 1976.086,
-    "elapsed_seconds_to_checkpoint_write": 223,
-    "batch_size_decision": "82–83 dài 32:56; thêm 84 thành 51:22. Giữ hai clip để kiểm thoại Randy, cuộc gọi Dook và lời chồng ở Jack of Hearts.",
+    "source_seconds": 1784.059,
+    "elapsed_seconds_to_checkpoint_write": 257,
+    "batch_size_decision": "84–85 dài 29:44; thêm 86 thành 40:45. Giữ hai clip để xác minh thoại chồng ở tiệc và xưng hô trong cuộc gọi Randy.",
     "open_cue_categories": [
-      "00082: lời Nga, tiếng nền và nhân vật ngoài khung còn thiếu chứng cứ; ở xưởng đã xác minh Randy nói với Lucia, không mở rộng sang tình huống khác.",
-      "00083: câu nhân viên quầy chỉ phòng thay đồ có hai key giống nhau, chưa đổi. Lời rap/nhạc, nhiều giọng ở hậu trường, xe và tiệc chưa gán hết. Nối 00084 từ Lucia ở sân tiệc."
+      "00084: thoại TV/nhạc/khách ở bữa tiệc và câu ngoài hình chưa gán hết; giữ câu hỏi về Boobie là suy đoán, tách SMS Andy.",
+      "00085: các biến thể hội thoại chuẩn bị gặp Raul còn trùng; còi, radio và tiếng chồng trong cảnh hành động chưa quy hết người nói. Nối 00086 từ xe van đỏ đang chở Raul."
     ],
     "corrections": [
       {
-        "file": 82,
-        "patch": 836,
-        "key": "0x12338A32",
-        "commit": "2a14efceee23197287120a52ec11970c03204a1f",
-        "report": "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv"
+        "file": 84,
+        "patch": 753,
+        "key": "0x9E08480A",
+        "commit": "6ca888e2564d455f6159acd5251d24fa994f1bd7",
+        "report": "context/gameplay_qa/v2_00084-00085_verified_fixes.tsv"
       },
       {
-        "file": 82,
-        "patch": 836,
-        "key": "0x6B2B3C20",
-        "commit": "2a14efceee23197287120a52ec11970c03204a1f",
-        "report": "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv"
+        "file": 84,
+        "patch": 753,
+        "key": "0x92769772",
+        "commit": "6ca888e2564d455f6159acd5251d24fa994f1bd7",
+        "report": "context/gameplay_qa/v2_00084-00085_verified_fixes.tsv"
       },
       {
-        "file": 82,
-        "patch": 836,
-        "key": "0xFABDDEC3",
-        "commit": "2a14efceee23197287120a52ec11970c03204a1f",
-        "report": "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv"
-      },
-      {
-        "file": 82,
-        "patch": 836,
-        "key": "0xD90897DD",
-        "commit": "2a14efceee23197287120a52ec11970c03204a1f",
-        "report": "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv"
-      },
-      {
-        "file": 83,
+        "file": 85,
         "patch": 866,
-        "key": "0x2ED835FD",
-        "commit": "569c207476ac1a5e7102ff941f7e696ff7a2daa8",
-        "report": "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv"
+        "key": "0x4CA83709",
+        "commit": "c9bd647f8e3b9ab2b8fa178497b317075d089f2c",
+        "report": "context/gameplay_qa/v2_00084-00085_verified_fixes.tsv"
       },
       {
-        "file": 83,
-        "patch": 866,
-        "key": "0x757D433E",
-        "commit": "569c207476ac1a5e7102ff941f7e696ff7a2daa8",
-        "report": "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv"
-      },
-      {
-        "file": 83,
-        "patch": 870,
-        "key": "0xB013B872",
-        "commit": "2eb2bb6205eac7a86dff5f482825c98413691403",
-        "report": "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv"
-      },
-      {
-        "file": 83,
+        "file": 85,
         "patch": 872,
-        "key": "0x51DCFC06",
-        "commit": "e45ae261b36409f72d171d5761b8106962447e71",
-        "report": "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv"
+        "key": "0x6F2EFC16",
+        "commit": "89e80cb981b7464c82d18b5e3a12cd039cdfd5a8",
+        "report": "context/gameplay_qa/v2_00084-00085_verified_fixes.tsv"
       },
       {
-        "file": 82,
-        "patch": 956,
-        "key": "0x952CD9E0",
-        "commit": "08757446202bb599106790d9d6d8a94571f7780c",
-        "report": "context/gameplay_qa/v2_00082-00083_verified_fixes.tsv"
+        "file": 85,
+        "patch": 868,
+        "key": "0x7283829B",
+        "commit": "fd3b955309feeaf57651cbafa7d296fb8d09562e",
+        "report": "context/gameplay_qa/v2_00084-00085_verified_fixes.tsv"
+      },
+      {
+        "file": 85,
+        "patch": 869,
+        "key": "0x5A749ED9",
+        "commit": "ef4629a3a0b638bcf3dfd415895de6853601e710",
+        "report": "context/gameplay_qa/v2_00084-00085_verified_fixes.tsv"
+      },
+      {
+        "file": 85,
+        "patch": 1106,
+        "key": "0x5BF0C101",
+        "commit": "65cac16caadc4d95b674d3e0b3b50c7e3f938106",
+        "report": "context/gameplay_qa/v2_00084-00085_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
