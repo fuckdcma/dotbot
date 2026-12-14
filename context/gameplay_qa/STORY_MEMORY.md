@@ -397,3 +397,14 @@ Nguồn mốc: [cảnh](v2_00059-00060_scene_anchors.tsv), [câu đã hiệu đ�
 | 00062 · 08:35–14:18 | Mở bản đồ ở Emerald Springs, tới cây xăng 247 rồi đi tiếp. Cuối clip, SUV tối chạy ban ngày. | Thẻ tin của Dunk phải giữ mức nghe đồn. Câu That's everything xác nhận đã lấy đủ, không phải chỗ đó trống. |
 
 Nguồn mốc: [cảnh](v2_00061-00062_scene_anchors.tsv), [câu đã hiệu đính](v2_00061-00062_verified_fixes.tsv).
+
+### 00063–00064 · Ổ cứng, Billy và cảnh trả phòng
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00063 · 00:00–04:12 | Từ SUV tối qua xe nhà di động của Dunk; sau đó Jason và Lucia nói bên xe về ổ cứng. Jason xin tự xử lý việc tiếp theo và Lucia đồng ý. | Thông báo BuckMe là UI. “Kế hoạch về hưu” là nói đùa; cặp cue `0x55F07A1C` / `0xE1C103E6` xác nhận anh–em trong riêng cảnh này. |
+| 00063 · 04:27–09:52 → 00064 · 00:00–03:16 | Jason gặp Billy, có cảnh mô tô và nhóm nhắc EJ chưa tới. | Câu chấm điểm `0x437EAE80` đùa về tay lái. Chưa xác nhận danh tính một số người nói ngoài khung, không kết luận chuyện của EJ. |
+| 00064 · 03:16–07:00 | Chuyển sang Lucia tại nhà nghỉ; có TV, đổi đồ, rồi đối thoại ở cửa về trả phòng. | Tách quảng cáo TV khỏi thoại phòng. Lời mời khách ghé lại `0x97A6A9B8` không dùng “cậu”. Hai key hỏi trả phòng còn trùng. |
+| 00064 · 07:00–14:03 | Cảnh ở nhà nghỉ trở nên hỗn loạn; clip kết trên xe mui trần với Lucia và Jason. | Nối 00065 từ câu hỏi tiếp theo làm gì trong xe `0x21912A82`. Câu ngắn chồng tiếng và các biến thể ngoài khung chưa khóa. |
+
+Nguồn mốc: [cảnh](v2_00063-00064_scene_anchors.tsv), [câu đã hiệu đính](v2_00063-00064_verified_fixes.tsv).
