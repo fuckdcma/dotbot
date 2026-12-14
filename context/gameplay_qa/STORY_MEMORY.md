@@ -328,3 +328,14 @@ Nguồn mốc: [cảnh](v2_00049_scene_anchors.tsv), [câu đã hiệu đính](v
 | 00051 · 07:05–09:36 | Dunk gọi; Lucia cho biết Jason đã đỡ hơn. Dunk nói về số thuốc và phần tiền. Kết clip Lucia lại chạy Penumbra đỏ. | HUD xác nhận ai đang gọi. Không lẫn tên người được nhắc đến trong cuộc gọi với người đang nói. |
 
 Nguồn mốc: [cảnh](v2_00050-00051_scene_anchors.tsv), [câu đã hiệu đính](v2_00050-00051_verified_fixes.tsv).
+
+### 00052–00053 · Kyle McKittrick, tiền để dành và Lost Vista
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00052 · 00:40–05:20 | Kyle McKittrick bó tay, thuê Lucia lái máy bay phun phần ruộng còn lại. Ông nói về dâu, xin số và chuyển tiền. | Kyle đang nói với Lucia, không gọi “anh/ông bạn”. Người làm trước bỏ ngang; không phải anh ta làm Kyle gãy tay. |
+| 00052 · 06:20–08:45 | Lucia xem khoản chuyển và tin nhắn; HUD xác nhận cuộc gọi cho Jason. Cô muốn anh khỏi hẳn rồi giúp lo việc. | Câu 0x13CD345A dùng anh–em tại đây; không gán xưng hô này cho NPC hoặc tin còn thiếu người gửi. |
+| 00052 · 09:20–12:05 → 00053 · 00:00–04:20 | Lucia đi vào khu kho sau siêu thị rồi chạy về điểm nhận đồ của Dunk. | Các mô tả về tiền, đồ và điểm nhận là UI. Không gán cho Dunk những đoạn tiếng ngoài khung. |
+| 00053 · 04:20–10:32 | Gợi ý trên bản đồ dẫn đến khu nhà lưu động Lost Vista. Lucia lấy vật phẩm Pills rồi về gần nhà Dunk; cuối đoạn xuất hiện tin nhắn gửi Dunk. | Khu nhà lưu động không phải bãi đỗ xe. Không kết luận vật phẩm giống thuốc đã đưa Jason. Biến thể The Lost Vista và lời NPC nền chưa khóa. |
+
+Nguồn mốc: [cảnh](v2_00052-00053_scene_anchors.tsv), [câu đã hiệu đính](v2_00052-00053_verified_fixes.tsv).
