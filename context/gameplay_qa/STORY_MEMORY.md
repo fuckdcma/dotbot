@@ -351,3 +351,15 @@ Nguồn mốc: [cảnh](v2_00052-00053_scene_anchors.tsv), [câu đã hiệu đ�
 | 00055 · 06:25–15:35 | Dre’Quan gọi Jason; hai người tới Thrillbilly Mud Club, mua đồ, gặp nhóm lái xe địa hình và thuê xe. Kết lúc đang chạy xe máy đường đất. | Trêu về chuyện chia tay là lời Dre’Quan, không phải xác nhận sự kiện. Tên trên bảng là Thrillbilly Mud Club. Biến thể thoại nhóm đầu đường đua chưa khóa. |
 
 Nguồn mốc: [cảnh](v2_00054-00055_scene_anchors.tsv), [câu đã hiệu đính](v2_00054-00055_verified_fixes.tsv).
+
+### 00056–00057 · Sau cuộc đua Thrillbilly và lời hỏi thăm vết thương
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00056 · 00:00–04:30 | Lucia và Jason đăng ký tại Thrillbilly, đua hai vòng và gặp lại Billy sau đó. | Đùa xem hai người có về đích nguyên vẹn không; không gán gãy xe hay gãy xương. Lời khen đua có các key trùng chưa khóa. |
+| 00056 · 08:15–10:15 | Linda từ Starlet gọi khi hai người đang đi xe. Sau đó Jason và Lucia theo mạch đám buôn thuốc tới một tòa nhà cũ. | Lời Linda nói với Lucia về Jason khác với lời hai người đùa Pilates/yoga. Đó không phải nơi họ đi tới. |
+| 00056 · 10:20–11:19 | Bên cốp, Lucia hỏi vết thương; Jason nói mình còn may, Lucia trêu rồi động viên anh. Tin nhắn Kyle xuất hiện riêng trước lúc vào cầu thang. | Anh–em ở đoạn này; không đọc thông báo Kyle như lời đối thoại. |
+| 00057 · 00:00–11:42 | Nối đúng cầu thang. Hai người qua các phòng tòa nhà; về sau xuất hiện lại cạnh xe đỏ và một căn khác. | Hướng dẫn chuyển túi là UI. Radio và nhiều lời ngoài hình còn mơ hồ, không gán người nói theo ASR lặp. |
+| 00057 · 11:42–14:19 | Lucia đọc trang sổ Brooks. Cuối clip cắt lúc xe bán tải cam đang chạy khi trời chạng vạng. | Ghi chú viết tay là văn bản nhặt được, không phải lời NPC. Giữ dấu gạch sửa, định dạng xuống dòng và ký hiệu; tiếp clip 00058 từ cảnh xe. |
+
+Nguồn mốc: [cảnh](v2_00056-00057_scene_anchors.tsv), [câu đã hiệu đính](v2_00056-00057_verified_fixes.tsv).
