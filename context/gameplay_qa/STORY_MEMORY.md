@@ -133,3 +133,13 @@ Nguồn mốc: [cảnh 00018](v2_00018-00018_scene_anchors.tsv).
 | 14:20–22:53 | Brian giao việc tại bến; Lucia tới và đi cùng Jason. Tại 18:13–18:23, Jason dặn Lucia nghe lời anh, cô đùa đáp lại. Hai người lên thủy phi cơ, cảnh tiếp sang 00020. | Áp dụng anh–em cho ba cue đã đối chiếu trong đoạn dặn dò, không suy cho mọi nhánh. Giữ radio và lời trên tàu riêng. |
 
 Nguồn mốc: [cảnh 00019](v2_00019-00019_scene_anchors.tsv), [bốn câu đã hiệu đính](v2_00019-00019_verified_fixes.tsv).
+
+## File 00020
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00:00–05:08 | Nối chuyến thủy phi cơ 00019. Jason và Lucia nói trực tiếp, xen radio và tin Jason nhắn Brian. Vòng giám sát của Lucia báo động khi hai người trên đường về. | Chỉ gán người nghe khi có bằng chứng như tiếng gọi “Lu”; không gộp lời radio và tin nhắn vào hội thoại trong khoang. |
+| 05:08–08:28 | Joe kiểm tra Lucia, hỏi về lần báo vị trí và nhắc hồ sơ xin quyền nuôi Tomás. Anh ta nói lần này sẽ bỏ qua; không có phán quyết về quyền nuôi. | Joe gọi Lucia là “cô”; phân biệt còng tay với vòng giám sát. Việc Jason/Lucia kể cho Joe không phải diễn biến đã xác nhận. |
+| 09:55–14:25 | Trong bếp, Lucia nhắc dì Lorena và muốn đợi khi lo được cho Tommy mới liên lạc. Sau đó Lucia gợi ý Jason thử thiền. | Giữ anh–em trong đối thoại riêng đã khớp; tách lời rủ thiền khỏi suy nghĩ và giao diện. |
+
+Nguồn mốc: [cảnh 00020](v2_00020-00020_scene_anchors.tsv), [bốn câu đã hiệu đính](v2_00020-00020_verified_fixes.tsv).
