@@ -467,3 +467,15 @@ Nguồn mốc: [cảnh](v2_00070-00071_scene_anchors.tsv), [câu đã hiệu đ�
 | 00073 · 09:40–16:28 | Xem nhà ở Hamlet, Lucia phụ mẹ dọn chỗ bừa bộn. Khẩu hiệu từ lời quảng bá trên xe được Lucia nhắc lại để động viên Mia. Jason gọi Lucia ở sân. | “Bão Mia” là cách nói đùa về Mia, không phải bão thời tiết. Nối 00074 từ Lucia quanh căn nhà; không coi thứ tự clip là lịch chung của thế giới mở. |
 
 Nguồn mốc: [cảnh](v2_00072-00073_scene_anchors.tsv), [câu đã hiệu đính](v2_00072-00073_verified_fixes.tsv).
+
+### 00074–00075: Căn nhà ở Hamlet, cuộc gọi Lorena và chuẩn bị gặp Brian
+
+| Mốc trong clip | Cảnh và người đối thoại | Lưu ý cho bản dịch |
+|---|---|---|
+| 00074 · 00:01–02:42 | Lucia báo dọn xong sân trước; Mia đưa con xem hồ bơi và nói thử lời quảng cáo. Hai mẹ con dọn nệm. Mia sau đó mở lời nhắn từ trại giam rồi hỏi Lucia. | Xưng mẹ–con lúc Mia trò chuyện với con; phân biệt lời rao và giọng phát từ điện thoại. “Tree trunks” là cách Mia trêu chân Lucia. |
+| 00074 · 02:50–08:36 | Mia tự giới thiệu mình đang rao căn nhà với nhóm người ngoài, sau đó trở lại nói với Lucia ở xe xanh. | Bỏ cách gọi “con” khi Mia nói về buổi dẫn khách với nhóm người ngoài. Nhắc M7 trong đoạn hai mẹ con, không gán tên cho người chỉ xuất hiện trong hình. |
+| 00074 · 08:48–09:43 | Lucia nói qua điện thoại với dì Lorena, kể về nghề của Mia, hỏi thăm Tommy và đề nghị gửi tiền. | Lucia xưng cháu với Lorena. Không gộp cuộc gọi này với lời nhắn skunk ape nghe ở đoạn sau. |
+| 00075 · 00:10–10:50 | Lucia chọn kiểu tóc, tông trang điểm, sơn móng và hình xăm; đoạn sau chuyển sang Jason, cuộc gọi nhóm Yasmani và Rideout Customs. | Nhãn UI khác lời NPC; tên tông và sơn phải phù hợp danh mục. Các câu Yasmani có bản lặp, không suy variant chỉ từ chữ. |
+| 00075 · 11:42–16:33 | Jason–Lucia chuẩn bị đi gặp Brian và Lori trong mạch Meet the Heders. Lucia khoe góc nhìn thành phố và bộ váy hồng. Cuối clip, hai người đang nói chuyện trong xe cam. | Xưng anh–em theo các lượt đã chứng minh ở căn hộ. Ý về tình báo Cộng hòa Dominica là suy đoán theo lời Cal; 00076 nối từ cuộc trò chuyện còn dang dở. |
+
+Nguồn mốc: [cảnh](v2_00074-00075_scene_anchors.tsv), [câu đã hiệu đính](v2_00074-00075_verified_fixes.tsv).
