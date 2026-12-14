@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 42,
+  "completed_sample_pass_count": 44,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 43,
+  "next_file_index": 45,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -98,7 +98,10 @@
     "context/gameplay_qa/v2_00040-00040_verified_fixes.tsv",
     "context/gameplay_qa/v2_00041-00042_pass01.tsv",
     "context/gameplay_qa/v2_00041-00042_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00041-00042_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00041-00042_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00043-00044_pass01.tsv",
+    "context/gameplay_qa/v2_00043-00044_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00043-00044_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -144,42 +147,44 @@
     "00039: hai biến thể lời nhờ đưa đến Cal và lời trấn an trên thuyền chưa khóa đúng key; lời chen/radio và tiếng ngoài hình ở nhà chưa gán hết. HUD kết thúc đang gọi Andy, tiếp 00040.",
     "00040: lời ngoài khung, radio và biến thể lời gọi/tiếng chen ở bệnh viện chưa khóa hết; chủ tài khoản BuckMe chưa xác định riêng, không gán cho Jason hoặc Lucia. Tiếp 00041.",
     "00041: biến thể lời Lucia quay lại hỏi Vicki và giọng tại Delights chưa khóa hết key.",
-    "00042: câu trả lời về Jason trong cuộc trò chuyện về con cái không đủ để xác định huyết thống; tiếng tại xưởng/tiệm và ngoài cửa salon chưa gán hết. Tiếp 00043."
+    "00042: câu trả lời về Jason trong cuộc trò chuyện về con cái không đủ để xác định huyết thống; tiếng tại xưởng/tiệm và ngoài cửa salon chưa gán hết. Tiếp 00043.",
+    "00043: lời nhân viên/tiếng nền ở cửa hàng và biến thể ngắn tại gara chưa khóa hết. Tin nhắn Linda tách khỏi giọng giao diện.",
+    "00044: lời chồng tiếng quanh xe cứu thương còn chưa gán hết cho từng người; không dùng kết quả nhận dạng lặp để xác nhận. Tiếp 00045 từ bãi đỗ."
   ],
-  "updated": "2026-12-14T09:54:12.370Z",
+  "updated": "2026-12-14T10:25:32.900Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T09:51:20Z",
-    "first_file": 41,
-    "last_file": 42,
-    "source_seconds": 1753.873,
+    "scheduled_for": "2026-12-14T10:21:20Z",
+    "first_file": 43,
+    "last_file": 44,
+    "source_seconds": 1549.614,
     "corrections": [
       {
-        "file": 41,
-        "patch": 877,
-        "key": "0xAB269D77",
-        "commit": "caeaad260837e63c478a5aee55609840d3592e10",
-        "report": "context/gameplay_qa/v2_00041-00042_verified_fixes.tsv"
+        "file": 43,
+        "patch": 535,
+        "key": "0xAB6B87B9",
+        "commit": "7ce63803b26876f64d3f6dbddd61dae9b6a87f26",
+        "report": "context/gameplay_qa/v2_00043-00044_verified_fixes.tsv"
       },
       {
-        "file": 41,
-        "patch": 1065,
-        "key": "0xA478689D",
-        "commit": "03bea69784ce8abd1cd9d8090724e17ba9a1b74d",
-        "report": "context/gameplay_qa/v2_00041-00042_verified_fixes.tsv"
+        "file": 43,
+        "patch": 778,
+        "key": "0xB06B758B",
+        "commit": "652c9fcf488e72fd36a5835482f83c87a8a8c625",
+        "report": "context/gameplay_qa/v2_00043-00044_verified_fixes.tsv"
       },
       {
-        "file": 42,
-        "patch": 1065,
-        "key": "0x0C0487F5",
-        "commit": "fdbdbc07bd869a007d3337a4bbf8928c0c11ea80",
-        "report": "context/gameplay_qa/v2_00041-00042_verified_fixes.tsv"
+        "file": 43,
+        "patch": 869,
+        "key": "0x09FD915F",
+        "commit": "74b9060403de25ca5aea60b370df5b7f15d9b300",
+        "report": "context/gameplay_qa/v2_00043-00044_verified_fixes.tsv"
       },
       {
-        "file": 42,
-        "patch": 1065,
-        "key": "0xEDAA7302",
-        "commit": "03bea69784ce8abd1cd9d8090724e17ba9a1b74d",
-        "report": "context/gameplay_qa/v2_00041-00042_verified_fixes.tsv"
+        "file": 43,
+        "patch": 868,
+        "key": "0x3A687234",
+        "commit": "9e6a94d914b599b8edb583315cee0fbd4c22a58a",
+        "report": "context/gameplay_qa/v2_00043-00044_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
