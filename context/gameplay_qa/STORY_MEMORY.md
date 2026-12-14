@@ -363,3 +363,14 @@ Nguồn mốc: [cảnh](v2_00054-00055_scene_anchors.tsv), [câu đã hiệu đ�
 | 00057 · 11:42–14:19 | Lucia đọc trang sổ Brooks. Cuối clip cắt lúc xe bán tải cam đang chạy khi trời chạng vạng. | Ghi chú viết tay là văn bản nhặt được, không phải lời NPC. Giữ dấu gạch sửa, định dạng xuống dòng và ký hiệu; tiếp clip 00058 từ cảnh xe. |
 
 Nguồn mốc: [cảnh](v2_00056-00057_scene_anchors.tsv), [câu đã hiệu đính](v2_00056-00057_verified_fixes.tsv).
+
+### 00058 · Avery Pawn, cuộc gọi của Vicki và Dunk’s Trailer
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00058 · 00:00–08:20 | Tiếp cảnh xe bán tải cam; về sau Dunk gọi đến và mục gặp Billy xuất hiện. | Không gán lời nói ngoài hình cho Dunk chỉ vì HUD báo cuộc gọi; tin nhắn và mục nhiệm vụ là hai loại thông tin riêng. |
+| 00058 · 08:53–12:18 | Jason và Lucia ghé Avery Pawn. Lucia nhờ Jason lái; sau đó hai người bàn về Buck’s. | Anh–em đã xác minh ở câu nhờ lái; Buck’s mới là điểm dự định. |
+| 00058 · 14:10–15:47 | Vicki gọi chung; sau đó Lucia nói với Jason Jordy là con gái Vicki và ít nhất nghiêm túc về chuyện tiền. | Chưa khóa các biến thể giống nhau trong cuộc gọi, cũng chưa kết luận hai người đồng ý. |
+| 00058 · 17:00–17:42 | UI chuyển đồ gần Dunk’s Trailer; kết trên xe xám ban đêm. | Tiếp 00059 từ điểm này; không mặc định là mốc cốt truyện toàn game. |
+
+Nguồn mốc: [cảnh](v2_00058_scene_anchors.tsv), [câu đã hiệu đính](v2_00058_verified_fixes.tsv).
