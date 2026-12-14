@@ -444,3 +444,15 @@ Nguồn mốc: [cảnh](v2_00066-00067_scene_anchors.tsv), [câu đã hiệu đ�
 | 00069 · 12:45–15:24 | Từ cửa 209, Jason được chỉ xuống hỏi người làm ở tiệm. Cô ấy nói Charles có thể ở trại ven sông La Perle. Clip kết trên đường, Jason lái xe trắng. | Câu `0x2D3846A4` là đùa về nhiều người bị Charles nợ. Nối 00070 theo footage, không xếp vào một lịch chung cho mọi nhánh. |
 
 Nguồn mốc: [cảnh](v2_00068-00069_scene_anchors.tsv), [câu đã hiệu đính](v2_00068-00069_verified_fixes.tsv).
+
+### 00070–00071 · Tìm Charles, ghé chỗ Big Mike và hai cuộc gọi
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00070 · 00:00–04:26 | Từ lối có xe buýt, Jason tìm Charles tại tòa nhà dang dở. Anh cố trấn an Charles, rồi báo tình hình và manh mối mèo hồng qua điện thoại. | HUD xác nhận Tyrone. Túi và lọ là hai biến thể khác nhau; dù xác định được câu trong clip là túi, chưa khóa được key trong các bản trùng. |
+| 00070 · 06:10–12:30 → 00071 · 00:00–01:36 | Sau cảnh bãi đỗ và club, Jason lái xe đỏ đi cùng Boobie. Boobie nói ghé Big Mike, chỉ Venture Apartments trên đường và trêu Jason về Lucia. | Là thoại giữa Jason và Boobie, không phải Jason–Lucia. Lời Boobie về người khác ghi như lời nhân vật, không dùng làm hồ sơ chung. |
+| 00071 · 01:36–06:31 | Big Mike đưa nhóm xem chỗ ven nước còn đang làm. Sau đoạn trên nước, Jason trở lại cạnh xe đỏ. | “Có sân khấu, bàn DJ, cột múa” là mô tả bố trí dự tính. Phụ đề xác nhận hookahs là shisha, khác kết quả nhận dạng âm thanh. |
+| 00071 · 06:31–10:18 | Boobie dẫn Jason tới một đầu mối trong cửa hàng. Người này nói có thể mua lại hàng với giá hợp lý. | `0x2B0807A4`: giữ đúng chiều mua bán. Không trộn lời qua lại của Boobie với đề nghị riêng hướng tới Jason. |
+| 00071 · 11:09–13:40 | Cal gọi khi Jason ở We Have Shoes. Sau đó Dook gọi lúc Jason vào Little Cuba Souvenirs. | Hai cuộc gọi có HUD và bối cảnh khác nhau. Kết khi Jason còn nghe Dook cạnh giá bưu thiếp; nối 00072 từ đó. |
+
+Nguồn mốc: [cảnh](v2_00070-00071_scene_anchors.tsv), [câu đã hiệu đính](v2_00070-00071_verified_fixes.tsv).
