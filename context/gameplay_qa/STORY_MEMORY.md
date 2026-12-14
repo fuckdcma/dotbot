@@ -516,3 +516,12 @@ Nguồn mốc: [cảnh](v2_00078-00079_scene_anchors.tsv), [câu đã hiệu đ�
 | 00081 · 13:20–16:58 | Mạch riêng sang tin nhắn số ẩn và Lucia ở xưởng xe. Kết clip trong xưởng cạnh cửa phòng sáng và tủ trên tường. | Nối 00082 từ cảnh này; giữ lời NPC ngoài hình và bộ đàm ở trạng thái chưa gán khi thiếu căn cứ. |
 
 Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đính](v2_00080-00081_verified_fixes.tsv).
+
+## File 00082–00083
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00082 · 03:30–05:08 | Lucia giao xe và gặp Randy lần đầu. Randy mời đồ uống và nói đã quen Raul từ lâu. | Randy gọi Lucia là cô trong cảnh này (836). Không đồng nhất Randy, Raul và các tin nhắn nặc danh khác. |
+| 00082 · 08:50–10:30 | Đã đổi sang Jason; NPC cạnh xe cháy phàn nàn về Sahara, xin Jason ủng hộ. | Giữ giọng biện bạch, không nhảy từ tôi sang tao; đó là lời NPC, không phải sự kiện xác nhận (956). |
+| 00083 · 00:20–00:48 | HUD Dook gọi Jason; Dook đang ở cùng Ty, hỏi về cơ sở vừa ngừng hoạt động. Jason nhắc Spin On This. | Tiệm giặt chỉ **bị nghi** là bình phong. Chỉ đối chiếu cụm khớp c0218; không đổi các nhánh khác. |
+| 00083 · 02:37–17:16 | Jack of Hearts: Jason/Lucia đi tìm Dre; tách lời trong hậu trường khỏi nhạc. Sau đó Lucia gọi món, cả nhóm ăn rồi tới tiệc tối. | Câu phòng thay đồ trùng key; tiếng chồng chưa gán. Nối 00084 ở sân tiệc, Lucia áo xanh và Jason áo trắng. |
