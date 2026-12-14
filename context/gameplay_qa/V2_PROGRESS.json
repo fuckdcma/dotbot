@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 58,
+  "completed_sample_pass_count": 60,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 59,
+  "next_file_index": 61,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -125,7 +125,10 @@
     "context/gameplay_qa/v2_00056-00057_verified_fixes.tsv",
     "context/gameplay_qa/v2_00058_pass01.tsv",
     "context/gameplay_qa/v2_00058_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00058_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00058_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00059-00060_pass01.tsv",
+    "context/gameplay_qa/v2_00059-00060_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00059-00060_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -187,28 +190,44 @@
     "00055: các biến thể lời chào và thoại nhóm lái xe giống nhau chưa khóa đủ key; tin BuckMe, lời Dre’Quan và HUD thuê xe là ba nguồn riêng. Tiếp 00056 từ xe máy ở Thrillbilly.",
     "00056: lời hô và lời khen sau đua có biến thể trùng ở patch 800/1068; không đổi các key chưa khóa. Vài lời ngoài hình khi tới tòa nhà chưa rõ.",
     "00057: mục UI chuyển túi đã khớp nhưng thoại ngoài khung và radio nhiễu, chưa khóa đủ speaker/variant. Tiếp 00058 từ xe bán tải cam lúc chạng vạng.",
-    "00058: Dunk gọi đến nhưng chưa xác minh đã nghe máy; radio và lời ngoài hình chưa khóa. Cuộc gọi Vicki có các key gần trùng về Frankie, Delights và số tiền; không áp một nhánh cho toàn bộ biến thể."
+    "00058: Dunk gọi đến nhưng chưa xác minh đã nghe máy; radio và lời ngoài hình chưa khóa. Cuộc gọi Vicki có các key gần trùng về Frankie, Delights và số tiền; không áp một nhánh cho toàn bộ biến thể.",
+    "00059: nhạc/khán giả/thoại xen ở Delights và radio lúc rời quán; câu Đêm Quý cô, lời gọi hậu trường, lời hô trên sân khấu và trong xe có nhiều bản giống nhau, chưa khóa hết key.",
+    "00060: tên người giao tiền tại bến chưa khóa từ cảnh này; chưa gán giọng nền ở Burnout Scooters và trong khu nhà cuối clip. Tiếp 00061 từ cửa căn bếp hồng."
   ],
-  "updated": "2026-12-14T14:26:58Z",
+  "updated": "2026-12-14T14:56:30Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T14:21:20Z",
-    "first_file": 58,
-    "last_file": 58,
-    "source_seconds": 1061.915,
+    "scheduled_for": "2026-12-14T14:51:20Z",
+    "first_file": 59,
+    "last_file": 60,
+    "source_seconds": 1893.285,
     "corrections": [
       {
-        "file": 58,
-        "patch": 1027,
-        "key": "0xB7B96FD5",
-        "commit": "81c4f3d2d6a6cafe77e8825cc3a9fb86ce901b3d",
-        "report": "context/gameplay_qa/v2_00058_verified_fixes.tsv"
+        "file": 59,
+        "patch": 530,
+        "key": "0x88DB0FAF",
+        "commit": "126f36a5a9ade8e3e8a3db4ce055182277f8d664",
+        "report": "context/gameplay_qa/v2_00059-00060_verified_fixes.tsv"
       },
       {
-        "file": 58,
-        "patch": 866,
-        "key": "0xC49832FF",
-        "commit": "dd1ece62257134231826044af95b1f9e8a1d10a4",
-        "report": "context/gameplay_qa/v2_00058_verified_fixes.tsv"
+        "file": 59,
+        "patch": 1063,
+        "key": "0x7247C884",
+        "commit": "ef0f82e72f0f21f0146082960ecefae1511c8715",
+        "report": "context/gameplay_qa/v2_00059-00060_verified_fixes.tsv"
+      },
+      {
+        "file": 60,
+        "patch": 1092,
+        "key": "0xFD6A9382",
+        "commit": "a15729c6b634943101df854cde998db981765996",
+        "report": "context/gameplay_qa/v2_00059-00060_verified_fixes.tsv"
+      },
+      {
+        "file": 60,
+        "patch": 962,
+        "key": "0x69679CB9",
+        "commit": "3fc9d9514207e55fe2d8c61eacb0033d12773e07",
+        "report": "context/gameplay_qa/v2_00059-00060_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
