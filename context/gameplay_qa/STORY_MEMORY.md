@@ -282,3 +282,15 @@ Nguồn mốc: [cảnh](v2_00041-00042_scene_anchors.tsv), [câu đã hiệu đ�
 | 00044 · 03:38–10:14 | Lucia tới nhà kho có xe cứu thương, sau đó là cảnh rượt đuổi. Cuối đoạn Lucia rời khu vực, mở bản đồ và quét xe ở bãi đỗ. | Chưa xác định hết ai nói câu nào khi xe di chuyển; tách gợi ý giao diện, lời hô và tiếng nền. |
 
 Nguồn mốc: [cảnh](v2_00043-00044_scene_anchors.tsv), [câu đã hiệu đính](v2_00043-00044_verified_fixes.tsv).
+
+## File 00045–00046
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00045 · 03:45–08:42 | Lucia tìm Tootsie trong vườn. Chủ bò gọi Tootsie là bò thi sắc đẹp, nói sẽ đăng chuyện và nhắc tới fan của nó. | Chủ đang khoe với Lucia về mình và con bò, không phải nói lời kính ngữ. Chỉ ghi lựa chọn đã thấy, không khái quát nhánh khác. |
+| 00045 · 10:20–12:41 | Lucia về Starlet Motel trả tiền, đòi lại sợi dây chuyền Linda giữ làm tin từ 00040, rồi trở vào chăm Jason. | Dây chuyền là đồ phải trả lại. Đổi register từ Lucia–Linda ở quầy sang anh–em trong phòng. |
+| 00045 · 12:41–15:03 | Lucia hỏi dì về Tommy và nhờ đừng cho người khác biết cô ở đâu. Sau đó cô gọi Dunk, hỏi ông đã kiếm được thuốc cho Jason chưa. | Dì–con chỉ áp dụng cuộc gọi gia đình đã khớp; Dunk dùng sis thân mật chứ không nói cùng huyết thống. |
+| 00046 · 00:00–04:55 | Lucia ra bãi trọ, gặp Wyman và giúp thử chiếc xe đời 1967. Wyman gọi chiếc xe là cục cưng. Sau khi nhắc Linda là quản lý, Wyman bảo Lucia có thể nói rằng ông đứng về phía cô. | Câu về tới ngưỡng là thử vòng tua; không gán girlie cho Lucia. Tách phép gọi xe như người khỏi đại từ nói với Lucia. Cô ấy trong lời mỉa kế tiếp là Linda, không phải chiếc xe. |
+| 00046 · 04:55–12:38 | Vicki nhắn hỏi về Dunk; Lucia đổi tóc ở Pearl Hair Salon, có thông báo BuckMe tên Wyman, rồi tiếp tục bằng Penumbra đỏ. | Tin hỏi không xác nhận đã có thuốc; tách tin nhắn, giao dịch, giọng NPC và menu. |
+
+Nguồn mốc: [cảnh](v2_00045-00046_scene_anchors.tsv), [câu đã hiệu đính](v2_00045-00046_verified_fixes.tsv).
