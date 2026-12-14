@@ -227,3 +227,14 @@ Nguồn mốc: [cảnh](v2_00033-00034_scene_anchors.tsv), [câu đã hiệu đ�
 | 00036 · 02:45–11:24 | Jason ghé nhà sàn rồi tiếp tục lặn và trở lại bến gần cửa hàng đồ lặn. | Giữ lời nền, giọng ngoài hình và tiếng qua radio chưa khóa trong nhật ký QA. |
 
 Nguồn mốc: [cảnh](v2_00035-00036_scene_anchors.tsv), [câu đã hiệu đính](v2_00035-00036_verified_fixes.tsv).
+
+## File 00037–00038
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00037 · 00:00–05:00 | Jason trở lại Island Dreams mang đồ cho Kenton. Kenton định tìm khách mua, nói về giá ước tính. Todd và người đi cùng ghé tiệm. | Tách giá ước tính, tiền công tìm đồ và tiền thưởng; không ghép lời của cả nhóm thành lời Kenton. |
+| 00037 · 06:44 → 00038 · 01:20 | Alan Coleman nhờ Jason chở đi tìm vợ là Janet. Họ hỏi ở Cheeky Mutineer và La Medusa; Alan kể chuyện Las Venturas rồi gọi điện lần nữa. | Tách chuyện kể và lời Alan lo có đòi tiền chuộc khỏi sự kiện đã xác nhận. Lời trả công ở ranh 2 file thuộc cùng một cue. |
+| 00038 · 01:20–04:20 | Gặp Janet ở hồ bơi cạnh biển giữa nhiều người nói xen. Alan gọi Jason là người giúp cả hai rồi giục Janet rời đi. | Alan nói với vợ; freakin' nhấn lòng biết ơn Jason chứ không phải lời mắng. Không gán những câu chen ngang chưa rõ. |
+| 00038 · 05:20–15:17 | Jason thao tác mục tiền gia đình, nhận cuộc gọi của Kenton và quay về nhà; cuối đoạn đứng cùng Lucia ở lan can. | Tách HUD, tin kho hàng, radio và thoại trực tiếp. Stick together là nhắc sát cánh trong chuyện khó; giữ cảnh mở sang 00039. |
+
+Nguồn mốc: [cảnh](v2_00037-00038_scene_anchors.tsv), [câu đã hiệu đính](v2_00037-00038_verified_fixes.tsv).
