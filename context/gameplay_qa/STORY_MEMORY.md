@@ -238,3 +238,14 @@ Nguồn mốc: [cảnh](v2_00035-00036_scene_anchors.tsv), [câu đã hiệu đ�
 | 00038 · 05:20–15:17 | Jason thao tác mục tiền gia đình, nhận cuộc gọi của Kenton và quay về nhà; cuối đoạn đứng cùng Lucia ở lan can. | Tách HUD, tin kho hàng, radio và thoại trực tiếp. Stick together là nhắc sát cánh trong chuyện khó; giữ cảnh mở sang 00039. |
 
 Nguồn mốc: [cảnh](v2_00037-00038_scene_anchors.tsv), [câu đã hiệu đính](v2_00037-00038_verified_fixes.tsv).
+
+## File 00039
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00039 · 00:00–01:25 | Câu Jason nhắc Lucia sát cánh nối nguyên từ lan can cuối 00038; sau chuyển cảnh hai người thức dậy ở nhà, nhắc Tommy, chuẩn bị việc và tháo vòng giám sát của Lucia. | Xác nhận cùng một cue ở ranh clip. Giữ anh–em cho thoại riêng đã khớp; tách giọng khách tới nhà và lời từ TV. |
+| 00039 · 01:25–08:58 | Jason và Lucia đổi diện mạo, lấy túi ở trung tâm khách Grassrivers rồi bị giữ và hỏi cung. Có mã đổi tiếng Ý; phụ đề gọi Sergeant Galecki. | Tách chỉ dẫn giao diện, lời cặp đôi, người thẩm vấn và đồng nghiệp nói với nhau. Lời đe dọa nhắm cả Jason và Lucia. |
+| 00039 · 08:58–16:40 | Góc chơi sang Lucia; Jason bị thương, gọi Lu đỡ dậy. Lucia lái thuyền và gọi Cal sau khi Jason nhờ đưa tới chỗ Cal. | Giữ đúng người gọi/người được nhắc; chưa truyền xưng hô sang các key lời thoại trùng mà chưa xác định biến thể. |
+| 00039 · 16:40–21:14 | Cal giúp đưa Jason đi; Lucia quay về lấy đồ. Sau cảnh nhà cháy, cô thoát ra và gọi Andy ở cuối clip. | Phân biệt cuộc gọi Cal, lời Lucia xin người khác tới đón, tiếng ngoài hình và lần gọi Andy có tên xác nhận trên HUD. Nối clip 00040 ở lượt sau. |
+
+Nguồn mốc: [cảnh](v2_00039-00039_scene_anchors.tsv), [câu đã hiệu đính](v2_00039-00039_verified_fixes.tsv).
