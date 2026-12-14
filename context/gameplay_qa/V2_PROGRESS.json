@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 62,
+  "completed_sample_pass_count": 64,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 63,
+  "next_file_index": 65,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -131,7 +131,10 @@
     "context/gameplay_qa/v2_00059-00060_verified_fixes.tsv",
     "context/gameplay_qa/v2_00061-00062_pass01.tsv",
     "context/gameplay_qa/v2_00061-00062_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00061-00062_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00061-00062_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00063-00064_pass01.tsv",
+    "context/gameplay_qa/v2_00063-00064_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -197,63 +200,48 @@
     "00059: nhạc/khán giả/thoại xen ở Delights và radio lúc rời quán; câu Đêm Quý cô, lời gọi hậu trường, lời hô trên sân khấu và trong xe có nhiều bản giống nhau, chưa khóa hết key.",
     "00060: tên người giao tiền tại bến chưa khóa từ cảnh này; chưa gán giọng nền ở Burnout Scooters và trong khu nhà cuối clip. Tiếp 00061 từ cửa căn bếp hồng.",
     "00061: bản trùng cue bài báo Cal và câu hỏi về Mattia chưa khóa; mạch kể hàng xóm chưa dùng để suy diễn vai xưng hô cho toàn nhóm. Tiếng ngoài khung tại Brooks chưa gán.",
-    "00062: tiếng chồng tại xưởng, trong xe và cây xăng chưa gán biến thể; tiêu đề Gas Station Meth Front có nhiều key trùng. Nối 00063 từ SUV tối trên đường ban ngày."
+    "00062: tiếng chồng tại xưởng, trong xe và cây xăng chưa gán biến thể; tiêu đề Gas Station Meth Front có nhiều key trùng. Nối 00063 từ SUV tối trên đường ban ngày.",
+    "00063: giọng ngoài khung bên nhóm Billy và câu ngắn giữa nhiều người chưa khóa đủ người nói hoặc key.",
+    "00064: hai key hỏi trả phòng trùng phụ đề, quảng cáo TV xen tiếng nền, và một số lời trong cảnh hỗn loạn chưa gán nhánh. Tiếp 00065 từ xe mui trần lúc nhá nhem."
   ],
-  "updated": "2026-12-14T15:24:43Z",
+  "updated": "2026-12-14T15:56:39.726Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T15:21:20Z",
-    "first_file": 61,
-    "last_file": 62,
-    "source_seconds": 1530.908,
+    "scheduled_for": "2026-12-14T15:51:20Z",
+    "first_file": 63,
+    "last_file": 64,
+    "clip_count": 2,
+    "source_seconds": 1435.777,
+    "elapsed_seconds_to_checkpoint_write": 320,
+    "batch_size_decision": "00065 dài 1276.907 s; thêm sẽ thành 2712.684 s (45:13), quá ngưỡng thử 35 phút. Giữ hai clip dù lượt còn thời gian.",
+    "open_cue_categories": 4,
     "corrections": [
       {
-        "file": 61,
-        "patch": 574,
-        "key": "0x9ACFCE06",
-        "commit": "52d2f068c5a784c6ecb10e6dfd0910244e8a2561",
-        "report": "context/gameplay_qa/v2_00061-00062_verified_fixes.tsv"
+        "file": 63,
+        "patch": 980,
+        "key": "0x55F07A1C",
+        "commit": "dcbbe0b1c8b8b01c1b5a40816a25264f0d7265d0",
+        "report": "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv"
       },
       {
-        "file": 61,
-        "patch": 1092,
-        "key": "0x99D31EAC",
-        "commit": "6bb729b9bfc98efaf9ec2a942261959eb2e4606c",
-        "report": "context/gameplay_qa/v2_00061-00062_verified_fixes.tsv"
+        "file": 63,
+        "patch": 1024,
+        "key": "0xE1C103E6",
+        "commit": "f06a5de90b4c067879145f189e4928588f7cfef7",
+        "report": "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv"
       },
       {
-        "file": 61,
-        "patch": 1092,
-        "key": "0x45268D24",
-        "commit": "9918d668a8a31c190515df1066bcbe7bab6ed5de",
-        "report": "context/gameplay_qa/v2_00061-00062_verified_fixes.tsv"
+        "file": 63,
+        "patch": 798,
+        "key": "0x437EAE80",
+        "commit": "a382277ce14aaaf6fce05a532a15e1452071d369",
+        "report": "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv"
       },
       {
-        "file": 61,
-        "patch": 866,
-        "key": "0x9C103858",
-        "commit": "56cf9125f4f01f6090a1052f2d8c11b4bee2b8d0",
-        "report": "context/gameplay_qa/v2_00061-00062_verified_fixes.tsv"
-      },
-      {
-        "file": 62,
-        "patch": 538,
-        "key": "0xC8DBD83B",
-        "commit": "22248b0927e5a4547b02d9aab78b0aba1a82bbf4",
-        "report": "context/gameplay_qa/v2_00061-00062_verified_fixes.tsv"
-      },
-      {
-        "file": 62,
-        "patch": 544,
-        "key": "0xD6CC7B01",
-        "commit": "461a1b75fe3a3fc4c723faa65ad07271b79463e1",
-        "report": "context/gameplay_qa/v2_00061-00062_verified_fixes.tsv"
-      },
-      {
-        "file": 62,
-        "patch": 836,
-        "key": "0xE5D47B94",
-        "commit": "8aad3199e96d280d9e32090d0869f14f6aac879d",
-        "report": "context/gameplay_qa/v2_00061-00062_verified_fixes.tsv"
+        "file": 64,
+        "patch": 705,
+        "key": "0x97A6A9B8",
+        "commit": "47453aa34307700e8c5642d4ecb1bda700cd761d",
+        "report": "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
