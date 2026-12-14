@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 93,
+  "completed_sample_pass_count": 95,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 94,
+  "next_file_index": 96,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -179,7 +179,10 @@
     "context/gameplay_qa/v2_00090-00091_verified_fixes.tsv",
     "context/gameplay_qa/v2_00092-00093_pass01.tsv",
     "context/gameplay_qa/v2_00092-00093_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00094-00095_pass01.tsv",
+    "context/gameplay_qa/v2_00094-00095_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -276,77 +279,65 @@
     "00090: đối chiếu người gọi/người nghe; nhiều bản trùng trong cuộc gọi rô-bốt và tiếng ngoài hình ở kho, hiệu cầm đồ chưa gán.",
     "00091: c0042/c0043 trùng hội thoại về nhà thuyền, chưa chọn nhánh; tách lời Raul, Andrea, Karim trong phòng. Nối 00092 từ Jason/Lucia ở sân cạnh hai xe.",
     "00092: tách giọng qua máy, lời của Jason/Lucia, nhân viên Fleeca và tiếng nền; chưa chốt biến thể trùng bằng ASR.",
-    "00093: lời trên TV/ngoài khung và lời ngắn ở căn hộ còn mở; hội thoại về Tommy đã đối chiếu c0451 nhưng không áp sang c0104. Nối 00094 từ xe vàng ngoài phố."
+    "00093: lời trên TV/ngoài khung và lời ngắn ở căn hộ còn mở; hội thoại về Tommy đã đối chiếu c0451 nhưng không áp sang c0104. Nối 00094 từ xe vàng ngoài phố.",
+    "00094: tiếng nền ngoài khung ở xưởng và câu ngắn nhận dạng sai; không gán theo ASR. Nhóm lời Randy trùng nhau ở ranh giới 94–95 chưa xác nhận biến thể.",
+    "00095: tách hộp thư thoại lặp, chữ trên màn hình, thoại trên xe và ngoài đường; cuối clip qua các quầy và mở bản đồ, nối 00096."
   ],
-  "updated": "2026-12-14T23:25:01Z",
+  "updated": "2026-12-14T23:55:09Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T23:21:20Z",
-    "first_file": 92,
-    "last_file": 93,
+    "scheduled_for": "2026-12-14T23:51:20Z",
+    "first_file": 94,
+    "last_file": 95,
     "clip_count": 2,
-    "source_seconds": 1598.781,
-    "elapsed_seconds_to_checkpoint_write": 221,
-    "batch_size_decision": "92–93 dài 26:39; thêm 94 thành 38:45. Giữ hai clip để xác minh cảnh Valentina và đoạn nói về Tommy ở hai patch.",
+    "source_seconds": 1554.859,
+    "elapsed_seconds_to_checkpoint_write": 229,
+    "batch_size_decision": "94–95 dài 25:55; thêm 96 thành 42:23. Giữ hai clip để đối chiếu giọng qua máy và câu đùa trước khi lưu.",
     "open_cue_categories": [
-      "00092: tách giọng qua máy, lời của Jason/Lucia, nhân viên Fleeca và tiếng nền; chưa chốt biến thể trùng bằng ASR.",
-      "00093: lời trên TV/ngoài khung và lời ngắn ở căn hộ còn mở; hội thoại về Tommy đã đối chiếu c0451 nhưng không áp sang c0104. Nối 00094 từ xe vàng ngoài phố."
+      "00094: tiếng nền ngoài khung ở xưởng và câu ngắn nhận dạng sai; không gán theo ASR. Nhóm lời Randy trùng nhau ở ranh giới 94–95 chưa xác nhận biến thể.",
+      "00095: tách hộp thư thoại lặp, chữ trên màn hình, thoại trên xe và ngoài đường; cuối clip qua các quầy và mở bản đồ, nối 00096."
     ],
     "corrections": [
       {
-        "file": 93,
-        "patch": 573,
-        "key": "0x975FB81F",
-        "commit": "729e909e8829c0bc316f01b76715ead0eab5665f",
-        "report": "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv"
+        "file": 95,
+        "patch": 864,
+        "key": "0x27B701E4",
+        "commit": "81e0a52d12daef07358d864b7ac01a2883ad1b0f",
+        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
       },
       {
-        "file": 93,
-        "patch": 1102,
-        "key": "0x38D081E8",
-        "commit": "0a4340982dbca4e696140d29b3c96e903e73a3a6",
-        "report": "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv"
+        "file": 95,
+        "patch": 871,
+        "key": "0x57EDE251",
+        "commit": "c2b35f8404d769cf678ac081e6a2ba2c5c5ef4d7",
+        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
       },
       {
-        "file": 93,
-        "patch": 1102,
-        "key": "0xCC772847",
-        "commit": "0a4340982dbca4e696140d29b3c96e903e73a3a6",
-        "report": "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv"
+        "file": 95,
+        "patch": 1094,
+        "key": "0x59B14C5F",
+        "commit": "1cba4c91faf37f9f5ba4be1825b56aadcfa122f2",
+        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
       },
       {
-        "file": 93,
-        "patch": 1103,
-        "key": "0xB10CF02B",
-        "commit": "b597773f009285adf7c444fa19c86ef2054bca77",
-        "report": "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv"
+        "file": 95,
+        "patch": 1095,
+        "key": "0x3BB31063",
+        "commit": "7a1bb8879e7c1c69d764a9c8b21641d4bb8ffe69",
+        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
       },
       {
-        "file": 93,
-        "patch": 866,
-        "key": "0xBAB62EA4",
-        "commit": "c35dc905f49b5686bc847c865e985eb47634f173",
-        "report": "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv"
+        "file": 95,
+        "patch": 794,
+        "key": "0xCF999F0A",
+        "commit": "f2c701be402a4349add84c852809665406719767",
+        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
       },
       {
-        "file": 93,
-        "patch": 866,
-        "key": "0x847B422B",
-        "commit": "c35dc905f49b5686bc847c865e985eb47634f173",
-        "report": "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv"
-      },
-      {
-        "file": 93,
-        "patch": 868,
-        "key": "0xDD077346",
-        "commit": "1d2c7f7781776f8a7a2d3e2fd380041e83e53a1f",
-        "report": "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv"
-      },
-      {
-        "file": 93,
-        "patch": 1103,
-        "key": "0x7209F45A",
-        "commit": "6cb4a032cb2326363d9add176d7f33260462d470",
-        "report": "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv"
+        "file": 95,
+        "patch": 795,
+        "key": "0x37327B32",
+        "commit": "b2e5b705701a5ef580c7dca080a25734a8f24989",
+        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
