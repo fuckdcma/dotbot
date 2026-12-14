@@ -535,3 +535,12 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00084 · 17:38–18:25 | Lucia gọi Jay trong câu về gấu bông và hỏi chuyện Boobie. Andy nhắn báo có nhà. | Không biến câu hỏi về Boobie thành sự kiện đã biết; không nhập tin Andy vào lời trong xe. |
 | 00085 · 00:13–01:00 | Randy gọi Lucia, nhắc Jason ở ngôi ba. Họ nói đùa về CV; Randy khoe “mở cửa” theo nghĩa có quan hệ. | Dùng tôi–cô cho lời Randy với Lucia ở cảnh này; “hai người” trong lời nhận cả hai về phía mình. |
 | 00085 · 01:48–11:19 | Lucia chọn lái xe, bàn riêng với Jason về ổ cứng, sau đó gặp Raul. Kết clip đang chở Raul trên xe van đỏ. | Lời thân mật Jason/Lucia khác lời với Randy/Raul. Tách biến thể cùng câu hỏi ở đầu cảnh; nối 86 từ xe van. |
+
+## File 00086–00087
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00086 · 00:00–02:30 | Raul ở cùng Lucia và Jason trên xe van từ clip 85, sau đó cả ba nói chuyện ở điểm dừng. | Raul nói với hai người, không mặc định chỉ một người (1106). Tách lời Team Decoy và lời đáp của Jason/Lucia. |
+| 00086 · 03:28–04:35 | Hai người bàn chuyện tin Raul tới đâu và chưa nên tiết lộ ổ cứng. Sau đó chuyển sang cảnh đua. | “Put the brakes on” là ẩn dụ, không phải thao tác lái xe (1093). Tách câu đời thường khỏi UI đua. |
+| 00087 · 00:31–02:24 | Dre’Quan gọi về bài nhạc và chuyện Snapmatic; cuộc gọi Raul sau đó nêu Courtyard Bar, Stockyard. | Phụ đề đối chứng c0271, không đổi c0098. Không gộp tên và lời hai cuộc gọi. |
+| 00087 · 07:10–11:31 | Jason đưa dây chuyền ở quầy, nghe giới thiệu Nico; sau đó cắt qua Raul–Lucia ở quán và Jason–Karim ở bãi thuyền. | Nico được nhắc tới, không phải người nói tại quầy. Tách các cảnh song song; tiếp clip 88 tại tuyến Jason–Karim, đối chiếu lại khi cắt sang quán. |
