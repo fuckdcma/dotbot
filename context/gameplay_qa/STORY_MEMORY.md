@@ -260,3 +260,14 @@ Nguồn mốc: [cảnh](v2_00039-00039_scene_anchors.tsv), [câu đã hiệu đ�
 | 00040 · 21:45–26:49 | Linda đổi người đối thoại từ Chester sang Lucia, đòi tiền thuê cộng 10% và giữ dây chuyền. Lucia ghé cửa hàng ALPHA rồi đi bộ ở Gellhorn. | Thêm 10% vì phiền phức là khoản thu thêm, không phải tiền công. Dây chuyền là đồ giữ làm tin. Nối 00041 theo Lucia. |
 
 Nguồn mốc: [cảnh](v2_00040-00040_scene_anchors.tsv), [câu đã hiệu đính](v2_00040-00040_verified_fixes.tsv).
+
+## File 00041–00042
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00041 · 00:00–06:12 | Lucia về phòng, thấy Jason vẫn đau và hỏi người ở trọ tìm thuốc mạnh hơn. Vicki lúc đầu nói mỉa vì tưởng cô là cảnh sát; sau đó Lucia nói rõ bạn trai bị thương. | Anh–em trong phòng; tách đối thoại hai người mới gặp ngoài cửa. Officer không phải cấp bậc. |
+| 00041 · 06:12–15:46 | Vicki dẫn Lucia tới Delights, nói chuyện với Frankie, rồi giữ lời dẫn đi tìm Dunk. Lucia nhắc mình cũng có con và gọi Tommy. | Phân biệt lời trên sân khấu, lời quầy và vai người nói trong tranh cãi. Không suy nguyên nhân hay quan hệ từ câu nghe loáng thoáng. |
+| 00042 · 00:00–01:39 | Hai người đi từ xưởng tàu tới tiệm rửa xe. Vicki kể muốn đón Jordy về ở hẳn. Lucia nói Tómas không ở cùng họ và đang được dì chăm. | Không dịch đại từ của Tómas thành người trưởng thành. Giữ đoạn Vicki hiểu lầm rồi Lucia giải thích. Câu về vai trò của Jason có lời dè dặt, không tự kết luận huyết thống. |
+| 00042 · 01:39–13:27 | Sau các cuộc gặp ở tiệm rửa xe và xe kéo, Dunk hứa sẽ giúp. Vicki giới thiệu đầu mối Mo Watkins, Lucia nhờ cho xuống thị trấn rồi ghé Pearl Hair Salon. | Chưa coi lời hứa là giao thuốc. Tách thoại Vicki–Lucia, gợi ý bản đồ, nhãn chọn tóc và giọng người qua đường. |
+
+Nguồn mốc: [cảnh](v2_00041-00042_scene_anchors.tsv), [câu đã hiệu đính](v2_00041-00042_verified_fixes.tsv).
