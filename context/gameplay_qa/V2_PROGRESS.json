@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 49,
+  "completed_sample_pass_count": 51,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 50,
+  "next_file_index": 52,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -110,7 +110,10 @@
     "context/gameplay_qa/v2_00047-00048_verified_fixes.tsv",
     "context/gameplay_qa/v2_00049_pass01.tsv",
     "context/gameplay_qa/v2_00049_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00049_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00049_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00050-00051_pass01.tsv",
+    "context/gameplay_qa/v2_00050-00051_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00050-00051_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -163,56 +166,37 @@
     "00046: lời ngoài cửa tiệm, lời chồng trên đường và mục đích khoản BuckMe từ Wyman chưa xác nhận. Nối 00047 khi Lucia đang lái Penumbra.",
     "00047: tiếng ngoài cửa Gellhorn Outfitters, thoại nền ở quán và hai key menu món sáng chưa khóa hết; không gán các câu ngắn trùng cho nhóm ATV.",
     "00048: lời về Ron ngoài bãi chưa xác minh người nghe; tại xưởng Moses có hai biến thể lời dặn giữ điện thoại. Nối 00049 từ xe trắng khi trời chạng vạng.",
-    "00049: còn lời NPC ở bãi và radio chưa gán hết; chưa xác định mọi nhánh giữa Zach và Lucia. Nối 00050 từ đoạn theo Dunk và hỏi nơi gặp Bill."
+    "00049: còn lời NPC ở bãi và radio chưa gán hết; chưa xác định mọi nhánh giữa Zach và Lucia. Nối 00050 từ đoạn theo Dunk và hỏi nơi gặp Bill.",
+    "00050: lời chồng ngoài hình khi gặp Bill và vài biến thể trong phòng Starlet chưa khóa hết key/speaker; tin Grassrivers là tiếng TV.",
+    "00051: hai biến thể Smells like justice và tiếng radio cuối đoạn chưa khóa; nối 00052 với Penumbra đỏ."
   ],
-  "updated": "2026-12-14T11:55:48.365Z",
+  "updated": "2026-12-14T12:25:30.352Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T11:51:20Z",
-    "first_file": 49,
-    "last_file": 49,
-    "source_seconds": 1323.404,
+    "scheduled_for": "2026-12-14T12:21:20Z",
+    "first_file": 50,
+    "last_file": 51,
+    "source_seconds": 1792.637,
     "corrections": [
       {
-        "file": 49,
-        "patch": 835,
-        "key": "0x7D988E76",
-        "commit": "b8c02954babeafe0dba0e03c78eeb4b8d8d2512c",
-        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
+        "file": 50,
+        "patch": 1069,
+        "key": "0x73773CB8",
+        "commit": "c2b3d4536b510c91178b8dc4f1f4c6293005a4f6",
+        "report": "context/gameplay_qa/v2_00050-00051_verified_fixes.tsv"
       },
       {
-        "file": 49,
-        "patch": 835,
-        "key": "0x8F303CB2",
-        "commit": "b8c02954babeafe0dba0e03c78eeb4b8d8d2512c",
-        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
+        "file": 50,
+        "patch": 1069,
+        "key": "0x6408CD8E",
+        "commit": "c2b3d4536b510c91178b8dc4f1f4c6293005a4f6",
+        "report": "context/gameplay_qa/v2_00050-00051_verified_fixes.tsv"
       },
       {
-        "file": 49,
-        "patch": 835,
-        "key": "0x36CE0214",
-        "commit": "b8c02954babeafe0dba0e03c78eeb4b8d8d2512c",
-        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
-      },
-      {
-        "file": 49,
-        "patch": 871,
-        "key": "0x436FCE4E",
-        "commit": "57421d8c4ea132a17ef17ec370b49d83f9aa3516",
-        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
-      },
-      {
-        "file": 49,
-        "patch": 1116,
-        "key": "0x3185CEF8",
-        "commit": "f0eb186509d734f31fae352a64d0dff07e54eb98",
-        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
-      },
-      {
-        "file": 49,
-        "patch": 738,
-        "key": "0x52A891A0",
-        "commit": "507db8a7f4a5d67059721f85c183b92a6ded7d63",
-        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
+        "file": 51,
+        "patch": 918,
+        "key": "0x91783924",
+        "commit": "d50329c8b3fed9af67a3223f551546a063825da3",
+        "report": "context/gameplay_qa/v2_00050-00051_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
