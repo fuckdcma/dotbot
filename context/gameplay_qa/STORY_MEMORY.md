@@ -143,3 +143,14 @@ Nguồn mốc: [cảnh 00019](v2_00019-00019_scene_anchors.tsv), [bốn câu đ�
 | 09:55–14:25 | Trong bếp, Lucia nhắc dì Lorena và muốn đợi khi lo được cho Tommy mới liên lạc. Sau đó Lucia gợi ý Jason thử thiền. | Giữ anh–em trong đối thoại riêng đã khớp; tách lời rủ thiền khỏi suy nghĩ và giao diện. |
 
 Nguồn mốc: [cảnh 00020](v2_00020-00020_scene_anchors.tsv), [bốn câu đã hiệu đính](v2_00020-00020_verified_fixes.tsv).
+
+## File 00021–00022
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00021 · 04:22–08:18 | Brian gặp Jason ở Tiki Bar, sau đó nói với Donnie về lời phàn nàn hàng giao không đủ; Donnie phản bác. | Giữ giọng Brian với cấp dưới và ghi đây là lời báo, không phải kết luận về Donnie. |
+| 00021 · 08:18–15:43 → 00022 · 00:00–05:21 | Jason và Donnie đi thủy phi cơ, có phi công Pete và radio xen lời. Sau cuộc gặp tại nhà chứa máy bay, Donnie hứa sẽ xử lý sự việc. | Phân biệt lời radio, lời trực tiếp và giao diện. Company vehicle chỉ chiếc thủy phi cơ ở cảnh này. |
+| 00022 · 05:21–10:52 | Jason và Lucia cùng lắp bàn ở nhà. Jason nói đây cũng là nhà của Lucia; sau đó là chuỗi cảnh sinh hoạt. | Hai cue đã khớp dùng giọng thân mật; lời về nhà chung không phải xác nhận quyền sở hữu. |
+| 00022 · 12:20–17:57 | Lucia nhận cuộc gọi của cán bộ giám sát, rồi Jason chở cô đi làm ở trung tâm cộng đồng. Lucia bàn về một việc làm có giấy tờ và muốn hỏi trước để tránh ảnh hưởng chuyện Tommy. | Không lẫn lời điện thoại với lời nói riêng giữa hai người; chưa có việc làm hay thay đổi quyền nuôi con được xác nhận. |
+
+Nguồn mốc: [cảnh](v2_00021-00022_scene_anchors.tsv), [câu đã hiệu đính](v2_00021-00022_verified_fixes.tsv).
