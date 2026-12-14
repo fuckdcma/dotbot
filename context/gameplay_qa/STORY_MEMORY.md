@@ -305,3 +305,14 @@ Nguồn mốc: [cảnh](v2_00045-00046_scene_anchors.tsv), [câu đã hiệu đ�
 | 00048 · 09:45–14:09 | Lucia ghé Freedom Tattoo; cuối clip đang đi xe trắng lúc chạng vạng. | Cảnh nối 00049 theo hình và thời điểm, không suy diễn nhiệm vụ từ dấu bản đồ. |
 
 Nguồn mốc: [cảnh](v2_00047-00048_scene_anchors.tsv), [câu đã hiệu đính](v2_00047-00048_verified_fixes.tsv).
+
+### 00049 · Yosemite, Starlet Motel và cuộc hẹn của Dunk
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00049 · 00:40–03:20 | Lucia đối đáp với người lái xe kéo trước chiếc Yosemite vàng, sau đó tới Watkins. HUD có cuộc gọi Dunk. | Lời mất tiền là của người lái xe kéo nói với Lucia; không gọi cô là “anh”. Không gộp với biến thể khác. |
+| 00049 · 06:02–13:20 | Lucia nghe lời chào thu sẵn của Dunk, đổi đồ ở Bargain World, rồi đi RydeMe về Starlet Motel. | Không dịch man trong lời chào thành cách Dunk xưng hô trực tiếp với Lucia. Thoại tài xế tách khỏi UI RydeMe. |
+| 00049 · 13:40–15:45 | Jason khen diện mạo Lucia trong phòng 06. Ra hành lang, Lucia gặp Zach; hắn biết tên hai người nhờ nghe qua vách. | Giữ anh–em trong phòng, không kéo sang cuộc đối đáp với Zach. Câu đuổi Zach phản ứng hành vi rình nghe, không quy động cơ xa hơn. |
+| 00049 · 20:55–22:03 | Hôm sau Lucia gặp Dunk, nhắc ông giúp và đi theo ông; hỏi nơi gặp “Bill with the Pill”. | Tiếp 00050 ở giữa cuộc trò chuyện; chưa ghi việc gặp Bill hay nhận thuốc trong 00049. |
+
+Nguồn mốc: [cảnh](v2_00049_scene_anchors.tsv), [câu đã hiệu đính](v2_00049_verified_fixes.tsv).
