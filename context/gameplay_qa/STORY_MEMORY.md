@@ -432,3 +432,15 @@ Nguồn mốc: [cảnh](v2_00065_scene_anchors.tsv), [câu đã hiệu đính](v
 | 00067 · 10:20–13:56 | Nói chuyện ở hành lang rồi ra xe tới Stockyard. Clip kết với Jason đeo túi trên đường có tường vẽ. | Câu hỏi về Boobie là hỏi tính người, không phải có nhìn rõ mặt không. Nối từ đúng hình cuối sang 00068. |
 
 Nguồn mốc: [cảnh](v2_00066-00067_scene_anchors.tsv), [câu đã hiệu đính](v2_00066-00067_verified_fixes.tsv).
+
+### 00068–00069 · Phòng tập, Stock 305 và đi tìm Charles
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00068 · 00:00–10:14 | Từ Stockyard, Jason tới phòng tập và thay đồ; sau đó Lucia dùng tạ và xe tập. | Tách lời NPC, tiếng gắng sức, tiếng bộ đàm và UI. Không gán mọi lời nền cho nhân vật điều khiển. |
+| 00068 · 10:14–11:48 | Lucia ở cạnh xe trắng khi Jason nghe điện thoại. Trong xe, anh kể Boobie muốn anh lái xe; Lucia chọc về tay lái và Jason đùa đáp lại. | Các mốc `0x2DCA14B4`, `0x9B947047`, `0x7B4B2FB5` dùng anh–em trong cảnh này. Lời trước đó trên điện thoại là một cuộc trao đổi khác. |
+| 00068 · 12:06–17:34 → 00069 · 00:00–01:32 | Đi qua khu tranh tường, chọn quần áo và kính ở Stock 305. Ra phố, Jason khen Lucia; cô kể hồi nhỏ mẹ mặc chung đồ và nhại lời mẹ chối. | Giữ ba vai tách biệt: Jason là người nghe, mẹ là người Lucia nhắc đến và là người xưng “mẹ” trong câu được nhại. Chỉ dùng căn cứ này cho các key của cuộc kể. |
+| 00069 · 04:41–10:18 | Sau cảnh trong quán và màn hình nộp tiền, Jason gặp một nhóm trong căn hộ. Họ nhắc Charles và muốn Jason hỏi tin. | Không nhập tiếng nền của quán vào cuộc đối thoại. Lời kể về Charles là lời nhân vật; chưa xác minh hai key mời Jason lại gần. |
+| 00069 · 12:45–15:24 | Từ cửa 209, Jason được chỉ xuống hỏi người làm ở tiệm. Cô ấy nói Charles có thể ở trại ven sông La Perle. Clip kết trên đường, Jason lái xe trắng. | Câu `0x2D3846A4` là đùa về nhiều người bị Charles nợ. Nối 00070 theo footage, không xếp vào một lịch chung cho mọi nhánh. |
+
+Nguồn mốc: [cảnh](v2_00068-00069_scene_anchors.tsv), [câu đã hiệu đính](v2_00068-00069_verified_fixes.tsv).
