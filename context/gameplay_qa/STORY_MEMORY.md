@@ -573,3 +573,14 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00093 · 04:30–13:25 | Căn hộ có tiếng TV và thông báo điện thoại. Sau đó hai người ra ngoài, lên xe vàng, ghé cửa hàng; có giao diện chuyển tiền. | Tách âm TV, hội thoại trực tiếp, tin nhắn và UI. |
 | 00093 · 13:48–14:00 | Trên xe vàng, cặp đôi nói về việc Tommy ở nơi an toàn, có người thương; một người bày tỏ đồng tình và sẵn sàng giúp. | Nối câu điều kiện giữa patch 866 và 868 theo c0451. Không áp sang biến thể c0104. |
 | 00093 · 14:10–14:54 | Kết ở cảnh xe vàng ngoài phố; điểm nối kiểm lại ngay đầu 00094. | Không coi số thứ tự file là mốc thời gian của thế giới mở. |
+
+## File 00094–00095
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00094 · 00:00–05:25 | Nối từ xe vàng cuối 00093, rồi theo Lucia ở xưởng ven nước. | Phân biệt tiếng NPC, HUD và âm thanh nền; không dùng nhận dạng tự động để gán tên. |
+| 00094 · 10:25–12:06 → 00095 · 00:00–00:48 | Hai người ghé cửa hàng trước khi Randy gọi. Đầu 95, Lucia cầm máy, Jason đứng trước mặt nhưng không phải giọng đầu dây. | Duy trì danh tính Randy qua đoạn cắt; các nhóm có câu giống nhau vẫn chưa chốt biến thể. |
+| 00095 · 01:44–01:53 và 12:47–12:58 | Benedict Halifax chào qua hộp thư thoại; lời chào lặp lại. | Giữ nhịp bông đùa của cách đánh vần, không tách thành nhân vật khác hay cuộc nói chuyện trực tiếp. |
+| 00095 · 02:48–02:58 | Jason và Lucia nói đùa trong xe vàng; hai lượt “chút” dẫn đến một túi. | Giữ nhịp đối đáp và hình ảnh cái túi, không tự đổi sang cặp xưng hô xa cách. |
+| 00095 · 09:55–10:25 | Tại ga-ra, câu về cột đèn là lời chọc; sau đó nhóm xem bảng WANTED ghi tên xe. | Diễn đạt thành đâm xe vào cột đèn và xác định “board” là bảng danh sách xe. |
+| 00095 · 13:10–13:48 | Hai người qua dãy quầy; có giao diện bản đồ cuối clip. | Đối chiếu đầu 00096 trước khi nối thêm thoại; không suy thành mốc cốt truyện cố định. |
