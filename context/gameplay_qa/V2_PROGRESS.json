@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 20,
+  "completed_sample_pass_count": 22,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 21,
+  "next_file_index": 23,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -62,7 +62,10 @@
     "context/gameplay_qa/v2_00019-00019_verified_fixes.tsv",
     "context/gameplay_qa/v2_00020-00020_pass01.tsv",
     "context/gameplay_qa/v2_00020-00020_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00021-00022_pass01.tsv",
+    "context/gameplay_qa/v2_00021-00022_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -86,42 +89,44 @@
     "00017 02:50–06:55 và 08:40–11:18: kiểm người nói ngoài khung, hô hiệu radio và lời nền ở bến. Còn câu khác trong nhóm c0286 chưa đối chiếu hết.",
     "00018 00:30–08:20: lời nền, cuộc gọi và biến thể cần rà thêm; 08:40–11:45: đối chiếu riêng một số lời quản lý với Jason/Lucia; cuối file còn đối thoại gia đình nối 00019.",
     "00019 01:25–04:55: thoại TV chồng hội thoại tại nhà; 19:30–22:53: radio, lời trên tàu và cue ngoài khung chưa rà từng câu; cảnh nối sang 00020.",
-    "00020 đầu file: thoại khoang/radio và câu ngắn có key trùng; 06:48–08:28 còn cue lặp về còng/xe chưa xác nhận biến thể; 11:50–14:25 còn câu trùng nhóm 314/315 và tiếng vọng khi thiền; 17:23–17:45 còn phần gọi Donnie cần đối chiếu."
+    "00020 đầu file: thoại khoang/radio và câu ngắn có key trùng; 06:48–08:28 còn cue lặp về còng/xe chưa xác nhận biến thể; 11:50–14:25 còn câu trùng nhóm 314/315 và tiếng vọng khi thiền; 17:23–17:45 còn phần gọi Donnie cần đối chiếu.",
+    "00021: lời NPC/radio ngoài khung khi di chuyển và trên chuyến bay; chưa gán hết lời ở nhà chứa máy bay.",
+    "00022: lời chồng trước 05:21, đầu kia cuộc gọi cán bộ giám sát và biến thể trên đường đi cần rà thêm; chỉ có một lượt chơi."
   ],
-  "updated": "2026-12-14T03:55:15.902Z",
+  "updated": "2026-12-14T04:26:15.899Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T03:51:20Z",
-    "first_file": 20,
-    "last_file": 20,
-    "source_seconds": 1189.847,
+    "scheduled_for": "2026-12-14T04:21:20Z",
+    "first_file": 21,
+    "last_file": 22,
+    "source_seconds": 2020.815,
     "corrections": [
       {
-        "file": 20,
-        "patch": 776,
-        "key": "0xA9EEF2A3",
-        "commit": "0d7f262cb5d38f8b4c9fa215e32f95d7a217b4ba",
-        "report": "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv"
+        "file": 21,
+        "patch": 967,
+        "key": "0x79B216AA",
+        "commit": "2122111fbc1b599bcd47d76fa56f436f29ce2e75",
+        "report": "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv"
       },
       {
-        "file": 20,
-        "patch": 776,
-        "key": "0x94C16B0D",
-        "commit": "0d7f262cb5d38f8b4c9fa215e32f95d7a217b4ba",
-        "report": "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv"
+        "file": 21,
+        "patch": 968,
+        "key": "0x79245A3B",
+        "commit": "a76e5a59c6ed50b1ae572816384bb8d327d42b41",
+        "report": "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv"
       },
       {
-        "file": 20,
-        "patch": 776,
-        "key": "0x6F25A4EE",
-        "commit": "0d7f262cb5d38f8b4c9fa215e32f95d7a217b4ba",
-        "report": "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv"
+        "file": 22,
+        "patch": 780,
+        "key": "0xBEAC0AF7",
+        "commit": "6336c8f5e777c514938a5580dc98a424b10b465e",
+        "report": "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv"
       },
       {
-        "file": 20,
-        "patch": 1116,
-        "key": "0xE351BA97",
-        "commit": "bf6264c07e9b2d2f19d75c7271ffc48f39ac2b5b",
-        "report": "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv"
+        "file": 22,
+        "patch": 780,
+        "key": "0x39794CC4",
+        "commit": "6336c8f5e777c514938a5580dc98a424b10b465e",
+        "report": "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
