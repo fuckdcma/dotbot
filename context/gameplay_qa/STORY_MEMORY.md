@@ -553,3 +553,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00088 · 02:10–14:45 | Cắt giữa Jason và Lucia, đoạn tàu và nước; sau đó Lucia cầm điện thoại khi HUD hiện Andy. | Giữ nhãn chuyển tiếng và phân biệt HUD, lời ngoài hình, người nghe tại chỗ và người nói trên điện thoại. |
 | 00088 · 17:25 → 00089 · 00:29 | Jason và Lucia nói đùa về dơi và gián, xen ký ức lớn lên ở nơi đầy gián. | Bám hai con vật, không lẫn “rat” nghĩa kẻ chỉ điểm ở đoạn khác; tránh tự gán đại từ khi khung hình đã rời người nói. |
 | 00089 · 01:28–14:36 | Tiệm tóc Au Courant, thử đồ Slinger, quầy kem Milk King, rồi sang khu công nghiệp. | Tách tiêu đề UI khỏi câu thoại. Giữ “Muy bien” trong câu đổi tiếng. Nối 90 từ Jason đeo túi đỏ trong kho có đèn tím. |
+
+## File 00090–00091
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00090 · 00:00–04:45 | Nối Jason trong kho ánh tím, rồi Jason và Lucia đến ga-ra bằng xe máy. | Mục đăng ký xe và thông báo đồ là UI. |
+| 00090 · 05:55–06:57 | Cuộc gọi lại trong lúc hai người đi xe máy; câu về góp ý là châm biếm bên kia đầu dây. | Giọng chửi nhắm vào người gọi, không áp sang hội thoại của cặp đôi. Một số key giống nhau chưa phân nhánh. |
+| 00091 · 02:58–03:21 | Hai người nói về nhà thuyền của Raul và đùa về dân ở thuyền tại Key Lento. | Tách câu châm chọc/suy đoán khỏi dữ kiện nhân vật; c0042 và c0043 còn trùng. |
+| 00091 · 08:10–10:50 | Raul giới thiệu Andrea và Karim với Jason/Lucia. Andrea phụ trách các vụ lừa; lời về Karim quen người mới sau vài năm là trêu. | “Operators” chỉ người trực tiếp làm việc, không phải vận hành máy. Giữ lượt chào riêng và không gán lời nhóm cho người chỉ hiện trong khung. |
+| 00091 · 11:32–12:58 | Jason và Lucia trao đổi, trêu nhau bằng “bro”, cạnh xe vàng và xe bạc ở sân. | Giữ nhịp nhại xưng hô, không coi đây là cách gọi phổ quát. Nối 92 từ sân xe. |
