@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 79,
+  "completed_sample_pass_count": 81,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 80,
+  "next_file_index": 82,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -158,7 +158,10 @@
     "context/gameplay_qa/v2_00076-00077_verified_fixes.tsv",
     "context/gameplay_qa/v2_00078-00079_pass01.tsv",
     "context/gameplay_qa/v2_00078-00079_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00078-00079_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00078-00079_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00080-00081_pass01.tsv",
+    "context/gameplay_qa/v2_00080-00081_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -241,77 +244,86 @@
     "00076: lời nền Effluvia, cue khi nhiều người lên tiếng và các câu nhánh ở cảng chưa so hết; HUD Unknown không dùng để chốt danh tính.",
     "00077: câu trả lời lặp trong cuộc gọi về Pegassi, tiếng TV/tiếng Tây Ban Nha, người ngoài khung và cue ngắn không phụ đề chưa khóa hết. Nối 00078 từ xe cam ngoài tiệm đồ cổ.",
     "00078: một số câu nền trong tiệm/quán, thoại ngoại cảnh và các biến thể trùng lúc Jason–Lucia bàn Halifax chưa xác định từng key. Tên đồ và lời rao chỉ kiểm theo mẫu hình.",
-    "00079: thoại nền Capri/tiệm nữ trang và cue ngắn chồng nhau chưa gán từng người; liên hệ số lạ với Raúl vẫn là phỏng đoán nhân vật. Nối 00080 ở xe cam cùng tin Yasmani."
+    "00079: thoại nền Capri/tiệm nữ trang và cue ngắn chồng nhau chưa gán từng người; liên hệ số lạ với Raúl vẫn là phỏng đoán nhân vật. Nối 00080 ở xe cam cùng tin Yasmani.",
+    "00080: thoại nền và câu tiếng Tây Ban Nha sau cuộc đua Yago còn trùng biến thể; không áp một nhánh cho cả Jason và Lucia.",
+    "00081: câu cảm ơn đầu clip và các câu Shadow có key trùng; lời radio, thoại chồng và NPC xưởng xe chưa xác định hết người nói. Nối 00082 từ Lucia ở xưởng."
   ],
-  "updated": "2026-12-14T19:53:56Z",
+  "updated": "2026-12-14T20:26:12Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T19:51:20Z",
-    "first_file": 78,
-    "last_file": 79,
+    "scheduled_for": "2026-12-14T20:21:20Z",
+    "first_file": 80,
+    "last_file": 81,
     "clip_count": 2,
-    "source_seconds": 1763.313,
-    "elapsed_seconds_to_checkpoint_write": 156,
-    "batch_size_decision": "78–79 dài 29:23; thêm 80 sẽ thành 43:06, quá ngân sách rà có đối chiếu (~35 phút video).",
+    "source_seconds": 1842.29,
+    "elapsed_seconds_to_checkpoint_write": 292,
+    "batch_size_decision": "80–81 dài 30:42, thêm 82 thành 46:22; giữ hai clip để đối chiếu nhánh Lucia/Jason.",
     "open_cue_categories": [
-      "00078: một số câu nền trong tiệm/quán, thoại ngoại cảnh và các biến thể trùng lúc Jason–Lucia bàn Halifax chưa xác định từng key. Tên đồ và lời rao chỉ kiểm theo mẫu hình.",
-      "00079: thoại nền Capri/tiệm nữ trang và cue ngắn chồng nhau chưa gán từng người; liên hệ số lạ với Raúl vẫn là phỏng đoán nhân vật. Nối 00080 ở xe cam cùng tin Yasmani."
+      "00080: thoại nền và câu tiếng Tây Ban Nha sau cuộc đua Yago còn trùng biến thể; không áp một nhánh cho cả Jason và Lucia.",
+      "00081: câu cảm ơn đầu clip và các câu Shadow có key trùng; lời radio, thoại chồng và NPC xưởng xe chưa xác định hết người nói. Nối 00082 từ Lucia ở xưởng."
     ],
     "corrections": [
       {
-        "file": 78,
-        "patch": 578,
-        "key": "0xA17A1A13",
-        "commit": "d1591b54208468d2a7448edb951aa19548ab82b6",
-        "report": "context/gameplay_qa/v2_00078-00079_verified_fixes.tsv"
+        "file": 80,
+        "patch": 1093,
+        "key": "0x79B7B352",
+        "commit": "e8b5302e4beb5a7cee0d99880b87787af6110e68",
+        "report": "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv"
       },
       {
-        "file": 78,
-        "patch": 579,
-        "key": "0xD015ABBA",
-        "commit": "c76c332eadd0df98ef31d5925b811201189b4063",
-        "report": "context/gameplay_qa/v2_00078-00079_verified_fixes.tsv"
+        "file": 80,
+        "patch": 1093,
+        "key": "0x0BD3D78C",
+        "commit": "e8b5302e4beb5a7cee0d99880b87787af6110e68",
+        "report": "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv"
       },
       {
-        "file": 79,
-        "patch": 871,
-        "key": "0x675AE1B9",
-        "commit": "699b8afdc6e1498fadf6820ee2c31343c6fd7e27",
-        "report": "context/gameplay_qa/v2_00078-00079_verified_fixes.tsv"
+        "file": 80,
+        "patch": 1093,
+        "key": "0x1D45FA70",
+        "commit": "e8b5302e4beb5a7cee0d99880b87787af6110e68",
+        "report": "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv"
       },
       {
-        "file": 79,
-        "patch": 1095,
-        "key": "0x92CE0CEA",
-        "commit": "a6619334ba3d7c0cbd7587ba8bb4d57fb670a8e4",
-        "report": "context/gameplay_qa/v2_00078-00079_verified_fixes.tsv"
+        "file": 80,
+        "patch": 1093,
+        "key": "0x1F3F7EAB",
+        "commit": "e8b5302e4beb5a7cee0d99880b87787af6110e68",
+        "report": "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv"
       },
       {
-        "file": 79,
-        "patch": 1095,
-        "key": "0xD72F95AC",
-        "commit": "a6619334ba3d7c0cbd7587ba8bb4d57fb670a8e4",
-        "report": "context/gameplay_qa/v2_00078-00079_verified_fixes.tsv"
+        "file": 81,
+        "patch": 939,
+        "key": "0x8A4500DD",
+        "commit": "c977a870c827d015803c22c852178951e232d0ec",
+        "report": "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv"
       },
       {
-        "file": 79,
-        "patch": 1094,
-        "key": "0xF24FCBEC",
-        "commit": "743944794d0442f09f36cee643bb04ba4d0be24c",
-        "report": "context/gameplay_qa/v2_00078-00079_verified_fixes.tsv"
+        "file": 81,
+        "patch": 939,
+        "key": "0xC3DFB512",
+        "commit": "c977a870c827d015803c22c852178951e232d0ec",
+        "report": "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv"
       },
       {
-        "file": 79,
-        "patch": 1096,
-        "key": "0x03926E71",
-        "commit": "f1c8f25de380dab038da6e59e93dadae7920e005",
-        "report": "context/gameplay_qa/v2_00078-00079_verified_fixes.tsv"
+        "file": 81,
+        "patch": 939,
+        "key": "0x198220DA",
+        "commit": "e1ceb72cd910f4ec75c2c3c5f70a81e4d0407c4b",
+        "report": "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv"
       },
       {
-        "file": 79,
-        "patch": 1096,
-        "key": "0x44CAF0E9",
-        "commit": "f1c8f25de380dab038da6e59e93dadae7920e005",
-        "report": "context/gameplay_qa/v2_00078-00079_verified_fixes.tsv"
+        "file": 81,
+        "patch": 939,
+        "key": "0x0B438459",
+        "commit": "e1ceb72cd910f4ec75c2c3c5f70a81e4d0407c4b",
+        "report": "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv"
+      },
+      {
+        "file": 81,
+        "patch": 939,
+        "key": "0x3E05E9E1",
+        "commit": "e1ceb72cd910f4ec75c2c3c5f70a81e4d0407c4b",
+        "report": "context/gameplay_qa/v2_00080-00081_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
