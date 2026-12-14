@@ -491,3 +491,15 @@ Nguồn mốc: [cảnh](v2_00074-00075_scene_anchors.tsv), [câu đã hiệu đ�
 | 00077 · 05:50–17:00 | HUD kết thúc cuộc gọi Cal xuất hiện ở căn hộ có TV; sau đó có UI laptop. Phần sau hai người đi Capri, cuối clip xe cam tới trước tiệm đồ cổ Evelyn Andrews. | Tách TV, cuộc gọi và đối thoại; nối 00078 ở xe cam sát vỉa hè. Các mốc là thứ tự trong bản quay, không phải trình tự chung của thế giới mở. |
 
 Nguồn mốc: [cảnh](v2_00076-00077_scene_anchors.tsv), [câu đã hiệu đính](v2_00076-00077_verified_fixes.tsv).
+
+### 00078–00079: Halifax giám định tượng, dạo Capri và lời hứa với mẹ Lucia
+
+| Mốc trong clip | Cảnh và người đối thoại | Lưu ý cho bản dịch |
+|---|---|---|
+| 00078 · 00:01–03:46 | Jason và Lucia mang tượng đến Evelyn Andrews Antiques. Sau khi bị từ chối trong tiệm, Benedict Halifax nói riêng với cả hai ở cầu thang, đề nghị xem tượng đồng và đưa đồng hồ làm bảo chứng. | Giọng lịch sự hướng tới cả hai. Chuyện thừa kế từ chú giàu và giá trị bức tượng chưa được chứng thực. |
+| 00078 · 05:10–17:48 | Cả hai thử đồ ở Nola rồi ở Hair by Clair. Ra phố, họ nói về Capri; sau đó Kenton gọi về các món đồ đã gom. Cuối clip hai người đi quanh khu quán. | Tên kiểu/biến thể của áo phân biệt với tên đá trang sức. Tách cuộc gọi Kenton và thoại NPC ngoài đường. |
+| 00079 · 00:01–00:13 | Lucia nhắc tin nhắn số lạ, rồi phàn nàn bị quay; Jason đang ăn cùng cô. | Nối lời Lucia về việc bị ghi hình ở 00077. Raúl là suy đoán trong lời họ, không phải danh tính đã xác nhận của số lạ. |
+| 00079 · 00:56–01:17 | Cạnh chiếc Schafter S cam trước Captain Bean, Jason nói với Lucia rằng anh muốn được mẹ cô chấp nhận, và hiểu vì sao mẹ lo cho con gái. | “She” và “your mom” trong lượt Jason là Mia. Xưng anh–em ở chuỗi trao đáp này; “hai đứa” chỉ Jason và Lucia. |
+| 00079 · 07:20–11:33 | Sau gara Downtown, đoạn quay qua tiệm nữ trang rồi trở lại xe cam. Cuối clip HUD hiện tin nhắn Yasmani. | Không gộp tin nhắn của Yasmani với số lạ lúc đầu. Nối 00080 từ chiếc xe và HUD này. |
+
+Nguồn mốc: [cảnh](v2_00078-00079_scene_anchors.tsv), [câu đã hiệu đính](v2_00078-00079_verified_fixes.tsv).
