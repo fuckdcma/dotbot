@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 32,
+  "completed_sample_pass_count": 34,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 33,
+  "next_file_index": 35,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -80,7 +80,10 @@
     "context/gameplay_qa/v2_00029-00030_verified_fixes.tsv",
     "context/gameplay_qa/v2_00031-00032_pass01.tsv",
     "context/gameplay_qa/v2_00031-00032_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00031-00032_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00031-00032_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00033-00034_pass01.tsv",
+    "context/gameplay_qa/v2_00033-00034_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00033-00034_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -116,35 +119,44 @@
     "00029: cảnh Rainbow Ripple còn lời nhạo nhanh và cuộc gọi Brian có nhiều key trùng; chỉ sửa cue khớp duy nhất.",
     "00030: chưa khóa người để lại lời nhắn hoặc mọi người ngoài nhà Donnie. Nhóm Lucia–Jason có ba câu đã khớp; chưa QA từng câu. Nối 00031.",
     "00031: lời giữa người trên thuyền Bancroft và các nhánh cảnh cáo trùng, chưa khóa toàn bộ speaker/key.",
-    "00032: lời nền ở tiệm lặn, lời khách ở quán và các lượt nói nhanh Jason–Lucia trên xe chưa QA từng câu. Tiếp 00033 ở khu gần nhà Cal."
+    "00032: lời nền ở tiệm lặn, lời khách ở quán và các lượt nói nhanh Jason–Lucia trên xe chưa QA từng câu. Tiếp 00033 ở khu gần nhà Cal.",
+    "00033: các nhánh Cal ở cảnh nướng cá và lượt ba người nói trên thuyền chưa khóa hết key/speaker.",
+    "00034: thoại ngoài hình lúc chuyển cảnh và tín hiệu lặp cuộc gọi chưa QA từng câu; nối 00035 lúc Jason còn trên thuyền."
   ],
-  "updated": "2026-12-14T06:55:40.562Z",
+  "updated": "2026-12-14T07:27:51.203Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T06:51:20Z",
-    "first_file": 31,
-    "last_file": 32,
-    "source_seconds": 1624.103,
+    "scheduled_for": "2026-12-14T07:21:20Z",
+    "first_file": 33,
+    "last_file": 34,
+    "source_seconds": 1611.464,
     "corrections": [
       {
-        "file": 31,
-        "patch": 872,
-        "key": "0x50EBFAA8",
-        "commit": "a18e96202ba208e45479f9f47806f0e412df4451",
-        "report": "context/gameplay_qa/v2_00031-00032_verified_fixes.tsv"
+        "file": 33,
+        "patch": 889,
+        "key": "0xB52B1EE5",
+        "commit": "9967f3cf42f8a05b4243183a8c8c4b674b538fd8",
+        "report": "context/gameplay_qa/v2_00033-00034_verified_fixes.tsv"
       },
       {
-        "file": 32,
-        "patch": 791,
-        "key": "0x7A810331",
-        "commit": "0f2c0000504386a9c724552e4115276cbb995639",
-        "report": "context/gameplay_qa/v2_00031-00032_verified_fixes.tsv"
+        "file": 33,
+        "patch": 888,
+        "key": "0xC95CDE4A",
+        "commit": "c253e5de55e9627e039b2074235fcea0f7ddcc4a",
+        "report": "context/gameplay_qa/v2_00033-00034_verified_fixes.tsv"
       },
       {
-        "file": 31,
-        "patch": 820,
-        "key": "0xB88EEA51",
-        "commit": "7c8c5181e435eea17fd791218d1dd21bc57e9d5e",
-        "report": "context/gameplay_qa/v2_00031-00032_verified_fixes.tsv"
+        "file": 34,
+        "patch": 889,
+        "key": "0x44FBBE3C",
+        "commit": "f3b97b6636ed733a437c722c557524badf85a597",
+        "report": "context/gameplay_qa/v2_00033-00034_verified_fixes.tsv"
+      },
+      {
+        "file": 34,
+        "patch": 888,
+        "key": "0x39DC8C7F",
+        "commit": "64b680bce9e91f6b6642859403102718608d9e5a",
+        "report": "context/gameplay_qa/v2_00033-00034_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
