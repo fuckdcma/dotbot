@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 36,
+  "completed_sample_pass_count": 38,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 37,
+  "next_file_index": 39,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -86,7 +86,10 @@
     "context/gameplay_qa/v2_00033-00034_verified_fixes.tsv",
     "context/gameplay_qa/v2_00035-00036_pass01.tsv",
     "context/gameplay_qa/v2_00035-00036_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00035-00036_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00035-00036_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00037-00038_pass01.tsv",
+    "context/gameplay_qa/v2_00037-00038_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00037-00038_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -126,35 +129,37 @@
     "00033: các nhánh Cal ở cảnh nướng cá và lượt ba người nói trên thuyền chưa khóa hết key/speaker.",
     "00034: thoại ngoài hình lúc chuyển cảnh và tín hiệu lặp cuộc gọi chưa QA từng câu; nối 00035 lúc Jason còn trên thuyền.",
     "00035: lời đọc chat, tên tài khoản và tiếng ngoài khung ở bến chưa khóa hết key; không gán mọi câu cho Jason.",
-    "00036: tiếng NPC quanh nhà sàn và radio/lời nền ở khu thuyền còn chưa gán; tiếp 00037 ở bến gần cửa hàng đồ lặn."
+    "00036: tiếng NPC quanh nhà sàn và radio/lời nền ở khu thuyền còn chưa gán; tiếp 00037 ở bến gần cửa hàng đồ lặn.",
+    "00037: tên và câu nói xen ở tiệm lặn, các cue mô tả Janet có nhiều bản trùng chưa khóa key.",
+    "00038: thoại chồng tiếng ở hồ bơi, lời trong nhà và radio chưa quy đủ người nói; tin gói hàng ở kho có hai key giống nhau; nối cảnh lan can sang 00039."
   ],
-  "updated": "2026-12-14T07:58:19.379Z",
+  "updated": "2026-12-14T08:26:02.038Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T07:51:20Z",
-    "first_file": 35,
-    "last_file": 36,
-    "source_seconds": 1332.282,
+    "scheduled_for": "2026-12-14T08:21:20Z",
+    "first_file": 37,
+    "last_file": 38,
+    "source_seconds": 1737.887,
     "corrections": [
       {
-        "file": 35,
-        "patch": 870,
-        "key": "0xF117AFDF",
-        "commit": "89320d266711f63d35a61ac001f345cc278a6936",
-        "report": "context/gameplay_qa/v2_00035-00036_verified_fixes.tsv"
+        "file": 37,
+        "patch": 948,
+        "key": "0x2B1AC8F1",
+        "commit": "8d0b958698bdd888a06ada054dec65277be31eaf",
+        "report": "context/gameplay_qa/v2_00037-00038_verified_fixes.tsv"
       },
       {
-        "file": 35,
-        "patch": 951,
-        "key": "0x9817823B",
-        "commit": "c588f0e5ce6dda5c252acc3dde957155f1958a96",
-        "report": "context/gameplay_qa/v2_00035-00036_verified_fixes.tsv"
+        "file": 38,
+        "patch": 949,
+        "key": "0x1340B7ED",
+        "commit": "d29cc3bd505ca23f9973f10966a661ebb87e672c",
+        "report": "context/gameplay_qa/v2_00037-00038_verified_fixes.tsv"
       },
       {
-        "file": 36,
-        "patch": 557,
-        "key": "0xB6E5ED42",
-        "commit": "7023e4355643416b1731ff32aae7566842565446",
-        "report": "context/gameplay_qa/v2_00035-00036_verified_fixes.tsv"
+        "file": 38,
+        "patch": 709,
+        "key": "0xDA49F05B",
+        "commit": "8dd42588d75df70de209e6465c416076e587ac58",
+        "report": "context/gameplay_qa/v2_00037-00038_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
