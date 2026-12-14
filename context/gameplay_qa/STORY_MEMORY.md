@@ -339,3 +339,15 @@ Nguồn mốc: [cảnh](v2_00050-00051_scene_anchors.tsv), [câu đã hiệu đ�
 | 00053 · 04:20–10:32 | Gợi ý trên bản đồ dẫn đến khu nhà lưu động Lost Vista. Lucia lấy vật phẩm Pills rồi về gần nhà Dunk; cuối đoạn xuất hiện tin nhắn gửi Dunk. | Khu nhà lưu động không phải bãi đỗ xe. Không kết luận vật phẩm giống thuốc đã đưa Jason. Biến thể The Lost Vista và lời NPC nền chưa khóa. |
 
 Nguồn mốc: [cảnh](v2_00052-00053_scene_anchors.tsv), [câu đã hiệu đính](v2_00052-00053_verified_fixes.tsv).
+
+### 00054–00055 · Jason hồi phục, Vicki và Thrillbilly Mud Club
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00054 · 02:37–05:00 | Tại Starlet, Lucia dìu Jason còn đau về giường. Sau một chuyển cảnh, hai người xem dữ liệu đã mã hóa và bàn giá trị của nó. | Anh–em trong phòng, câu chạy trốn/chạy thật là lời Lucia trêu Jason; dữ liệu có giá trị, không phải tiền sẵn trong thiết bị. |
+| 00054 · 05:00–15:09 | Hai người nói về các lựa chọn kiếm tiền; đoạn Hank’s Waffles nối các cảnh ở nhiều cửa hàng. Sau hành trình buổi tối, cắt về cảnh thân mật trong phòng. | Trong xe lúc 13:00 giữ giọng trêu thân mật nhưng chưa gán giới người nói từ khung quay ngoài xe. Tiếng NPC và radio còn nhiều câu không khớp chắc. |
+| 00055 · 00:00–01:45 | Hai người bàn chuyện đón con về. Vicki ghé phòng, nhắc Frankie và nói bóng gió về người bên trong. | Lucia nhìn Vicki và hỏi lại, không hỏi Jason đứng phía sau. Xưng hô chị ở riêng câu này; không suy vai trò huyết thống. |
+| 00055 · 01:45–06:25 | Đi tới nhà ăn cùng Lucia, gặp Wyman. Jason tự nói là bạn trai cô; hai người bàn ổ cứng, Vice City và các lựa chọn trên bản đồ. | Nhà ăn ở cùng mặt sân. Hướng dẫn nắm tay là UI; cách Jason tự giới thiệu chỉ là bằng chứng theo cảnh. |
+| 00055 · 06:25–15:35 | Dre’Quan gọi Jason; hai người tới Thrillbilly Mud Club, mua đồ, gặp nhóm lái xe địa hình và thuê xe. Kết lúc đang chạy xe máy đường đất. | Trêu về chuyện chia tay là lời Dre’Quan, không phải xác nhận sự kiện. Tên trên bảng là Thrillbilly Mud Club. Biến thể thoại nhóm đầu đường đua chưa khóa. |
+
+Nguồn mốc: [cảnh](v2_00054-00055_scene_anchors.tsv), [câu đã hiệu đính](v2_00054-00055_verified_fixes.tsv).
