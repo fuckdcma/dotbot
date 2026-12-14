@@ -456,3 +456,14 @@ Nguồn mốc: [cảnh](v2_00068-00069_scene_anchors.tsv), [câu đã hiệu đ�
 | 00071 · 11:09–13:40 | Cal gọi khi Jason ở We Have Shoes. Sau đó Dook gọi lúc Jason vào Little Cuba Souvenirs. | Hai cuộc gọi có HUD và bối cảnh khác nhau. Kết khi Jason còn nghe Dook cạnh giá bưu thiếp; nối 00072 từ đó. |
 
 Nguồn mốc: [cảnh](v2_00070-00071_scene_anchors.tsv), [câu đã hiệu đính](v2_00070-00071_verified_fixes.tsv).
+
+### 00072–00073: Little Cuba, lời hẹn của Brian, và Mia ở Hamlet
+
+| Mốc trong clip | Cảnh và người đối thoại | Lưu ý cho bản dịch |
+|---|---|---|
+| 00072 · 00:01, 06:32–07:25 | Jason còn nghe Dook ở Little Cuba Souvenirs; sau đó Yasmani gọi nhóm với Jason và Lucia. Boobie đã đưa số. | Lucia vào cuộc gọi, không bước vào tiệm. Yasmani đổi sang tiếng Tây Ban Nha khi chào Lucia; nhãn chuyển ngôn ngữ và biến thể tách riêng. |
+| 00073 · 02:51–04:27 | Brian hỏi Jason về Cal và hẹn ăn tối cùng Lori. Cạnh xe ở Furniture Liquidators, Jason kể lại cho Lucia; Lucia nhắc đồ mới của hai người và phòng ngủ chung. | Phân biệt Brian–Jason qua máy với Jason–Lucia trực tiếp. Dùng em và hai đứa mình ở lời Lucia có bằng chứng, không suy rộng sang cảnh khác. |
+| 00073 · 07:28–08:46 | Mia gặp con gái Lucia ở quán; Pedro phục vụ. Hai mẹ con nói về Tommy và tấm ảnh dì Lorena gửi. | Mẹ–con trong các câu giữa Mia/Lucia, không dùng vai đó cho Pedro. Khi Pedro mang eCola, Mia xin nói chuyện riêng, Pedro đáp xin lỗi. |
+| 00073 · 09:40–16:28 | Xem nhà ở Hamlet, Lucia phụ mẹ dọn chỗ bừa bộn. Khẩu hiệu từ lời quảng bá trên xe được Lucia nhắc lại để động viên Mia. Jason gọi Lucia ở sân. | “Bão Mia” là cách nói đùa về Mia, không phải bão thời tiết. Nối 00074 từ Lucia quanh căn nhà; không coi thứ tự clip là lịch chung của thế giới mở. |
+
+Nguồn mốc: [cảnh](v2_00072-00073_scene_anchors.tsv), [câu đã hiệu đính](v2_00072-00073_verified_fixes.tsv).
