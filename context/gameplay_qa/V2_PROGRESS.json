@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 87,
+  "completed_sample_pass_count": 89,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 88,
+  "next_file_index": 90,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -170,7 +170,10 @@
     "context/gameplay_qa/v2_00084-00085_verified_fixes.tsv",
     "context/gameplay_qa/v2_00086-00087_pass01.tsv",
     "context/gameplay_qa/v2_00086-00087_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00086-00087_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00086-00087_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00088-00089_pass01.tsv",
+    "context/gameplay_qa/v2_00088-00089_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00088-00089_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -261,63 +264,79 @@
     "00084: thoại TV/nhạc/khách ở bữa tiệc và câu ngoài hình chưa gán hết; giữ câu hỏi về Boobie là suy đoán, tách SMS Andy.",
     "00085: các biến thể hội thoại chuẩn bị gặp Raul còn trùng; còi, radio và tiếng chồng trong cảnh hành động chưa quy hết người nói. Nối 00086 từ xe van đỏ đang chở Raul.",
     "00086: chưa gán hết lời ngoài hình trong xe và tiếng nền cuộc đua; các dòng ASR lặp không dùng làm bằng chứng.",
-    "00087: lời gọi Raul và giới thiệu Nico còn key trùng; tiếng Tây Ban Nha/tuyến cắt qua lại ở bãi thuyền và quán chưa kiểm từng lượt. Nối 00088 từ Jason–Karim."
+    "00087: lời gọi Raul và giới thiệu Nico còn key trùng; tiếng Tây Ban Nha/tuyến cắt qua lại ở bãi thuyền và quán chưa kiểm từng lượt. Nối 00088 từ Jason–Karim.",
+    "00088: tàu/đường thuỷ cắt nhiều lần, câu tiếng Tây Ban Nha và người ngoài hình còn chưa gán đầy đủ. Mẹ và tiếng Tây Ban Nha là nội dung cuộc nói chuyện với Raul, không suy rộng.",
+    "00089: không gán hết người nói ở quầy Milk King và tiếng nền khu công nghiệp; chỉ giữ câu chuyển tiếng đã đối chiếu. Nối 00090 từ Jason đeo túi đỏ trong kho ánh tím."
   ],
-  "updated": "2026-12-14T21:55:22Z",
+  "updated": "2026-12-14T22:25:46Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T21:51:20Z",
-    "first_file": 86,
-    "last_file": 87,
+    "scheduled_for": "2026-12-14T22:21:20Z",
+    "first_file": 88,
+    "last_file": 89,
     "clip_count": 2,
-    "source_seconds": 1352.812,
-    "elapsed_seconds_to_checkpoint_write": 242,
-    "batch_size_decision": "86–87 dài 22:33; thêm 88 thành 40:16. Giữ hai clip để kiểm biến thể Dre’Quan, lời Raul và chuyển tuyến Jason/Lucia.",
+    "source_seconds": 1938.381,
+    "elapsed_seconds_to_checkpoint_write": 266,
+    "batch_size_decision": "88–89 dài 32:18; thêm 90 thành 44:57. Giữ hai clip để kiểm chuyển tiếng, đại từ và các đoạn cắt giữa Jason/Lucia.",
     "open_cue_categories": [
-      "00086: chưa gán hết lời ngoài hình trong xe và tiếng nền cuộc đua; các dòng ASR lặp không dùng làm bằng chứng.",
-      "00087: lời gọi Raul và giới thiệu Nico còn key trùng; tiếng Tây Ban Nha/tuyến cắt qua lại ở bãi thuyền và quán chưa kiểm từng lượt. Nối 00088 từ Jason–Karim."
+      "00088: tàu/đường thuỷ cắt nhiều lần, câu tiếng Tây Ban Nha và người ngoài hình còn chưa gán đầy đủ. Mẹ và tiếng Tây Ban Nha là nội dung cuộc nói chuyện với Raul, không suy rộng.",
+      "00089: không gán hết người nói ở quầy Milk King và tiếng nền khu công nghiệp; chỉ giữ câu chuyển tiếng đã đối chiếu. Nối 00090 từ Jason đeo túi đỏ trong kho ánh tím."
     ],
     "corrections": [
       {
-        "file": 86,
-        "patch": 1107,
-        "key": "0x3CBAF5F3",
-        "commit": "23948ba2c8737d58c11c4a34ca54cbf539f68763",
-        "report": "context/gameplay_qa/v2_00086-00087_verified_fixes.tsv"
+        "file": 88,
+        "patch": 1104,
+        "key": "0x0DA42A60",
+        "commit": "54fe851f730f35dc373129af82d950c6b030ce3b",
+        "report": "context/gameplay_qa/v2_00088-00089_verified_fixes.tsv"
       },
       {
-        "file": 86,
-        "patch": 1107,
-        "key": "0x7FB77BAF",
-        "commit": "23948ba2c8737d58c11c4a34ca54cbf539f68763",
-        "report": "context/gameplay_qa/v2_00086-00087_verified_fixes.tsv"
+        "file": 88,
+        "patch": 1104,
+        "key": "0x7F200D52",
+        "commit": "54fe851f730f35dc373129af82d950c6b030ce3b",
+        "report": "context/gameplay_qa/v2_00088-00089_verified_fixes.tsv"
       },
       {
-        "file": 86,
-        "patch": 1106,
-        "key": "0xD35BA336",
-        "commit": "68114cecb7b8798f850c3290d9cc09ca93113427",
-        "report": "context/gameplay_qa/v2_00086-00087_verified_fixes.tsv"
+        "file": 88,
+        "patch": 1104,
+        "key": "0xFFF28EFD",
+        "commit": "54fe851f730f35dc373129af82d950c6b030ce3b",
+        "report": "context/gameplay_qa/v2_00088-00089_verified_fixes.tsv"
       },
       {
-        "file": 86,
-        "patch": 1093,
-        "key": "0x138976EA",
-        "commit": "b94016098dffeb477531a9bc1164f2571cf9eff8",
-        "report": "context/gameplay_qa/v2_00086-00087_verified_fixes.tsv"
+        "file": 88,
+        "patch": 1104,
+        "key": "0x8FD5AEBD",
+        "commit": "54fe851f730f35dc373129af82d950c6b030ce3b",
+        "report": "context/gameplay_qa/v2_00088-00089_verified_fixes.tsv"
       },
       {
-        "file": 86,
-        "patch": 1093,
-        "key": "0x25DB9B8E",
-        "commit": "b94016098dffeb477531a9bc1164f2571cf9eff8",
-        "report": "context/gameplay_qa/v2_00086-00087_verified_fixes.tsv"
+        "file": 89,
+        "patch": 1097,
+        "key": "0x28CBF883",
+        "commit": "ed2b9719f2393e73cb495ed20f13fca064dd9a41",
+        "report": "context/gameplay_qa/v2_00088-00089_verified_fixes.tsv"
       },
       {
-        "file": 87,
-        "patch": 868,
-        "key": "0x41C17535",
-        "commit": "c7d564442fc0bbafd6c517185cfda0c907cdbf18",
-        "report": "context/gameplay_qa/v2_00086-00087_verified_fixes.tsv"
+        "file": 89,
+        "patch": 1095,
+        "key": "0x19F15ACE",
+        "commit": "365d94ab39c2debf334f18557887889b373fb207",
+        "report": "context/gameplay_qa/v2_00088-00089_verified_fixes.tsv"
+      },
+      {
+        "file": 89,
+        "patch": 1095,
+        "key": "0xFD871C1A",
+        "commit": "a35d2ead99b851a15b6668028363038a5176162f",
+        "report": "context/gameplay_qa/v2_00088-00089_verified_fixes.tsv"
+      },
+      {
+        "file": 89,
+        "patch": 1095,
+        "key": "0xD714DD91",
+        "commit": "365d94ab39c2debf334f18557887889b373fb207",
+        "report": "context/gameplay_qa/v2_00088-00089_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
