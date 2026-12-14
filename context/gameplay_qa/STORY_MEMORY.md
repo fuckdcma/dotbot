@@ -294,3 +294,14 @@ Nguồn mốc: [cảnh](v2_00043-00044_scene_anchors.tsv), [câu đã hiệu đ�
 | 00046 · 04:55–12:38 | Vicki nhắn hỏi về Dunk; Lucia đổi tóc ở Pearl Hair Salon, có thông báo BuckMe tên Wyman, rồi tiếp tục bằng Penumbra đỏ. | Tin hỏi không xác nhận đã có thuốc; tách tin nhắn, giao dịch, giọng NPC và menu. |
 
 Nguồn mốc: [cảnh](v2_00045-00046_scene_anchors.tsv), [câu đã hiệu đính](v2_00045-00046_verified_fixes.tsv).
+
+### 00047–00048 · Thử ATV, Rodgers Ranch và công việc của Moses
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00047 · 03:20–05:12 | Hai tay lái thách Lucia phóng ATV qua nhà bán đồ ăn; một người cho mượn xe của Sketch và định gỡ tiền bằng cách cược Sketch thua. | Lời thách và lời chịu thua mang giọng xóc, giữ cùng mức xưng hô trong cảnh này. Phân biệt lời của người ra kèo, Sketch và chữ hướng dẫn trên HUD. |
+| 00047 · 08:00 đến 00048 · 04:46 | Từ quán ăn tới Rodgers Ranch; Lucia xem giấy miễn trừ, dùng ATM rồi tập ở trường bắn. | Chữ món ăn, gửi tiền và thông báo trường bắn là UI. Đừng gán thoại nền cho Lucia. |
+| 00048 · 05:00–09:45 | Lucia tìm Crawler và giao Moses. Ông bảo giữ điện thoại để nhận tin khi có mối; về sau nhắn cho dùng gara ở phía bắc chỗ ông. | Tách thoại đối mặt ở xưởng và tin nhắn. Lời nói về Ron ngoài bãi chưa xác minh người nghe; hai biến thể câu giữ điện thoại chưa tách theo key. |
+| 00048 · 09:45–14:09 | Lucia ghé Freedom Tattoo; cuối clip đang đi xe trắng lúc chạng vạng. | Cảnh nối 00049 theo hình và thời điểm, không suy diễn nhiệm vụ từ dấu bản đồ. |
+
+Nguồn mốc: [cảnh](v2_00047-00048_scene_anchors.tsv), [câu đã hiệu đính](v2_00047-00048_verified_fixes.tsv).
