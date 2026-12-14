@@ -186,3 +186,13 @@ Nguồn mốc: [cảnh](v2_00025-00026_scene_anchors.tsv), [câu đã hiệu đ�
 | 00028 · 02:30–10:38 | Jason đi thuyền tới khu nhà đã cháy. Chủ yếu là tuyến đi, địa danh và mục tiêu trên màn hình; cuối cảnh còn nối. | Không biến chữ giao diện hay ứng viên nhận dạng mơ hồ thành lời thoại. |
 
 Nguồn mốc: [cảnh](v2_00027-00028_scene_anchors.tsv), [câu đã hiệu đính](v2_00027-00028_verified_fixes.tsv).
+
+## File 00029–00030
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00029 · 00:00–05:15 | Jason đi khỏi khu nhà cháy nối từ file 00028 và gặp Rainbow Ripple trên bãi. | Lời trêu hướng về Jason; giữ tên Snapmatic và không tự suy quan hệ. |
+| 00029 · 09:58 → 00030 · 07:15 | Brian gọi Jason về Donnie. Jason vào nhà di động; có lời chào hộp thư thoại, lời nhắn riêng, lịch bay và nhóm người bên ngoài. Sau nhiệm vụ, Brian kể đã quen Donnie hơn hai mươi năm. | Tách thoại điện thoại trực tiếp với bản ghi âm, chữ nhiệm vụ và lời bên ngoài. Không tự chọn giữa các key trùng ở 00029. |
+| 00030 · 10:39–11:20 | Lucia gọi Jason đang đi thuyền, hỏi về Cal và kể người nhà Cal đến tìm Jason. Jason trấn an Lucia và nhắc vụ Donnie. | Dùng anh–em cho đúng nhóm thoại đã khớp. Câu trấn an không xác nhận Cal đã ổn. |
+
+Nguồn mốc: [cảnh](v2_00029-00030_scene_anchors.tsv), [câu đã hiệu đính](v2_00029-00030_verified_fixes.tsv).
