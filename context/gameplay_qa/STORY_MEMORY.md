@@ -154,3 +154,13 @@ Nguồn mốc: [cảnh 00020](v2_00020-00020_scene_anchors.tsv), [bốn câu đ�
 | 00022 · 12:20–17:57 | Lucia nhận cuộc gọi của cán bộ giám sát, rồi Jason chở cô đi làm ở trung tâm cộng đồng. Lucia bàn về một việc làm có giấy tờ và muốn hỏi trước để tránh ảnh hưởng chuyện Tommy. | Không lẫn lời điện thoại với lời nói riêng giữa hai người; chưa có việc làm hay thay đổi quyền nuôi con được xác nhận. |
 
 Nguồn mốc: [cảnh](v2_00021-00022_scene_anchors.tsv), [câu đã hiệu đính](v2_00021-00022_verified_fixes.tsv).
+
+## File 00023–00024
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00023 · 03:30–08:45 | Jason ghé tiệm rượu theo manh mối Strange Noises. Có thoại lặp quanh lồng chim, rồi hiện giao dịch BuckMe. | Tách lời lặp, lời Jason hỏi và chữ giao diện; không suy người nói theo mỗi caption lân cận. |
+| 00023 · 11:48–13:07 → 00024 · 00:00–00:25 | Một người phụ nữ đứng cạnh xe hỏng đang gọi điện khi Jason tới; tương tác đi qua ranh giới file. | “I gotta go” là cúp máy, không phải bỏ đi. Đại từ ở cuộc gọi không tự áp cho lời nói với Jason. |
+| 00024 · 02:14–10:54 | Jason gặp Lucia ở quán sau ca làm, hai người đi cùng nhóm bạn ra du thuyền. Có lo lắng về việc giám sát; đoạn mô tô nước tiếp ở 00025. | Jason khen Lucia bằng xưng hô thân mật tại quán; giữ riêng giọng bạn bè, lời khoe về thuyền và các câu ngoài khung chưa rõ người nói. |
+
+Nguồn mốc: [cảnh](v2_00023-00024_scene_anchors.tsv), [câu đã hiệu đính](v2_00023-00024_verified_fixes.tsv).
