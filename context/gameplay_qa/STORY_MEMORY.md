@@ -271,3 +271,14 @@ Nguồn mốc: [cảnh](v2_00040-00040_scene_anchors.tsv), [câu đã hiệu đ�
 | 00042 · 01:39–13:27 | Sau các cuộc gặp ở tiệm rửa xe và xe kéo, Dunk hứa sẽ giúp. Vicki giới thiệu đầu mối Mo Watkins, Lucia nhờ cho xuống thị trấn rồi ghé Pearl Hair Salon. | Chưa coi lời hứa là giao thuốc. Tách thoại Vicki–Lucia, gợi ý bản đồ, nhãn chọn tóc và giọng người qua đường. |
 
 Nguồn mốc: [cảnh](v2_00041-00042_scene_anchors.tsv), [câu đã hiệu đính](v2_00041-00042_verified_fixes.tsv).
+
+## File 00043–00044
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00043 · 01:37–08:10 | Lucia tới Watkins Auto Parts theo lời Vicki. Người trong gara sửa cách gọi Moe thành Moses. Hai người bàn về xe; Moses cảnh báo không muốn bị để ý, rồi Lucia có xe cá nhân và ứng dụng Scooter Bros. | Giữ Moses khi ông sửa tên; heat trong cảnh là sự chú ý của cảnh sát. Tách lời nhân vật, thông báo, mô tả dịch vụ và tên app. |
+| 00043 · 09:40–15:35 | Lucia để lại lời nhắn cho Jason về tiền thuê, chiếc xe và dự định kiếm thêm tiền. Cô ghé Bargain World rồi đến Eager Beaver. | Tin nhắn thoại xác nhận người nhận là Jason; giữ anh–em và phần khoản nợ chung. Linda đính chính chữ MORE của tin gửi trước. |
+| 00044 · 00:00–03:38 | Cảnh Eager Beaver nối từ cuối 00043. Trên đường, Linda nhắn về chỗ cho vay ở Port Gellhorn. | Không gán tin nhắn Linda cho nhân viên Eager Beaver hay lời ngoài hình. |
+| 00044 · 03:38–10:14 | Lucia tới nhà kho có xe cứu thương, sau đó là cảnh rượt đuổi. Cuối đoạn Lucia rời khu vực, mở bản đồ và quét xe ở bãi đỗ. | Chưa xác định hết ai nói câu nào khi xe di chuyển; tách gợi ý giao diện, lời hô và tiếng nền. |
+
+Nguồn mốc: [cảnh](v2_00043-00044_scene_anchors.tsv), [câu đã hiệu đính](v2_00043-00044_verified_fixes.tsv).
