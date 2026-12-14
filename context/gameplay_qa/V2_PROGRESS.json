@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 26,
+  "completed_sample_pass_count": 28,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 27,
+  "next_file_index": 29,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -71,7 +71,10 @@
     "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv",
     "context/gameplay_qa/v2_00025-00026_pass01.tsv",
     "context/gameplay_qa/v2_00025-00026_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00027-00028_pass01.tsv",
+    "context/gameplay_qa/v2_00027-00028_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -101,42 +104,44 @@
     "00023: giọng ngoài khung và lời lặp vùng lồng chim, thoại nền trạm xăng, biến thể sau cuộc gọi cần đối chiếu lại.",
     "00024: thoại chồng nhiều người trên ca nô/du thuyền, lời chêm tiếng Ý và nhánh mô tô nước chưa rà từng câu; nối 00025.",
     "00025: chồng tiếng, lời Ý, nhạc và thoại từ nhiều xe/khách ở Nine1Nine cần rà sâu; Jay xác định được nhưng người gọi ở vài cue chưa rõ.",
-    "00026: lời ngoài hình và câu trùng trong hành lang; lời Brian/Lori nghe xen khi đi xe, chưa xác minh mọi người nghe/biến thể. Tiếp 00027."
+    "00026: lời ngoài hình và câu trùng trong hành lang; lời Brian/Lori nghe xen khi đi xe, chưa xác minh mọi người nghe/biến thể. Tiếp 00027.",
+    "00027: lời chồng trong lúc tìm Lori, biến thể ở khu trại và cuộc gọi Cal còn cần đối chiếu. Không trộn lời Brian với lời trong bếp.",
+    "00028: câu ngắn ngoài hiên và cặp Look at us trùng ở thoại/tin nhắn; lời nền ở khu nhà cháy chưa đối chiếu từng câu. Nối 00029."
   ],
-  "updated": "2026-12-14T05:26:27.384Z",
+  "updated": "2026-12-14T05:54:40.126Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T05:21:20Z",
-    "first_file": 25,
-    "last_file": 26,
-    "source_seconds": 1817.536,
+    "scheduled_for": "2026-12-14T05:51:20Z",
+    "first_file": 27,
+    "last_file": 28,
+    "source_seconds": 1457.627,
     "corrections": [
       {
-        "file": 25,
-        "patch": 702,
-        "key": "0xA4A554F8",
-        "commit": "ca584035873e2153631fba29866c71b9ca0d1984",
-        "report": "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv"
+        "file": 27,
+        "patch": 963,
+        "key": "0xB0578732",
+        "commit": "c649ae43f597705c7faec2db0d3bf0a96659bdb6",
+        "report": "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv"
       },
       {
-        "file": 25,
-        "patch": 703,
-        "key": "0xDAFA2869",
-        "commit": "1bef69822d6c5b4678b507013018172f8af81025",
-        "report": "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv"
+        "file": 27,
+        "patch": 964,
+        "key": "0xBE1ABB54",
+        "commit": "a9dc21f3e3317d7f4c8aaeb73750b0fadb0e7c30",
+        "report": "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv"
       },
       {
-        "file": 25,
-        "patch": 703,
-        "key": "0x8B23280A",
-        "commit": "1bef69822d6c5b4678b507013018172f8af81025",
-        "report": "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv"
+        "file": 27,
+        "patch": 962,
+        "key": "0xA0BC8098",
+        "commit": "f764f32af04952ababd054f8f9900be20e2a25b8",
+        "report": "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv"
       },
       {
-        "file": 26,
-        "patch": 872,
-        "key": "0xF073F52F",
-        "commit": "bcb7d898f5aa45f43e0a1e85544f2b2c9022545b",
-        "report": "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv"
+        "file": 27,
+        "patch": 1114,
+        "key": "0xC42522E4",
+        "commit": "88c5be9e928822fb0dc1a76b52b22ff3f25a630b",
+        "report": "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
