@@ -196,3 +196,13 @@ Nguồn mốc: [cảnh](v2_00027-00028_scene_anchors.tsv), [câu đã hiệu đ�
 | 00030 · 10:39–11:20 | Lucia gọi Jason đang đi thuyền, hỏi về Cal và kể người nhà Cal đến tìm Jason. Jason trấn an Lucia và nhắc vụ Donnie. | Dùng anh–em cho đúng nhóm thoại đã khớp. Câu trấn an không xác nhận Cal đã ổn. |
 
 Nguồn mốc: [cảnh](v2_00029-00030_scene_anchors.tsv), [câu đã hiệu đính](v2_00029-00030_verified_fixes.tsv).
+
+## File 00031–00032
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00031 · 00:00–12:00 | Jason ở ngoài khơi, xem BuckMe rồi lặn lấy đồ từ hai điểm xác tàu; Brian nhắn đã trả tiền cho số túi trước đó. | Tách giao diện chuyển tiền, tin nhắn và thông báo đồ tìm được. |
+| 00031 · 12:03 → 00032 · 01:15 | Thuyền gắn nhãn Sir Todd Bancroft gọi sang chỗ Jason đứng một mình; có nhắc Cameron. Jason gọi Kenton, sau đó mang đồ về cửa hàng cho Kenton xem. | Giữ lời gọi đầu không đánh dấu số người; không gán mọi biến thể cảnh cáo cho cùng một người. Cleared nói về đồ trục vớt. |
+| 00032 · 06:42–11:41 | Jason và Lucia bàn chuyện Cal, định rủ đi câu cho khuây khỏa; ghé mua bia rồi đến gần nhà Cal. Có nhắc lại lời kể đã nói cho Cal về Donnie. | Tách lời trấn an và câu chuyện kể cho Cal khỏi điều xác nhận trên hình; chưa biết Cal sẽ phản ứng ra sao. |
+
+Nguồn mốc: [cảnh](v2_00031-00032_scene_anchors.tsv), [câu đã hiệu đính](v2_00031-00032_verified_fixes.tsv).
