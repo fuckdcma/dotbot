@@ -71,3 +71,14 @@ Nguồn mốc: [cảnh 00009-00010](v2_00009-00010_scene_anchors.tsv).
 | 00011 · 21:20–22:20 | Lucia gọi từ Hamlet Correctional cho Jason. Cô nói có thể được thả ngày mai, nhờ nếu Jason rảnh lấy giúp đồ Andy cho mượn. Jason đồng ý đón khi biết giờ. | Tách lời tổng đài khỏi Lucia; 'ngày mai' là dự kiến của Lucia. Người nói/người nghe có căn cứ, nhưng xưng hô đang lẫn trong bản dịch và cần rà cả cuộc gọi, không suy sang cảnh sau. |
 
 Nguồn mốc: [cảnh 00011](v2_00011-00011_scene_anchors.tsv).
+
+## File 00012–00013
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00012 · 04:00–05:20 | Jason nói với người bán ở khu Wonder Whale rằng đang chọn quà cho bạn gái sắp ra tù, rồi chọn hoa hồng. | Khi nối với lời Lucia ở 00011, đây là bằng chứng về cách Jason giới thiệu mối quan hệ ở thời điểm đó. Chưa xác nhận đại từ hai người dùng khi gặp trực tiếp. |
+| 00012 · 06:34–08:20 → 00013 · 00:20–02:40 | Andy gọi Jason rồi hẹn gặp tại Manatee's Rest, giao quần áo cho Lucia. Andy nói mình và Lucia là bạn thân lâu năm và có thể giới thiệu Lucia xin việc nếu đầu việc mới tiến triển. | Người trên điện thoại là Andy qua lời gọi tên và tin nhắn, dù HUD ban đầu ghi Unknown. Giữ ranh giới giữa cuộc gọi đó với cảnh riêng tại tiệm trang sức The Siren's Chest. |
+| 00013 · 04:00–08:40 | Shirley nói mình lo cho Peggy và đổ lỗi cho chiếc xe điện của bà. Sau đoạn liên quan xe Peggy, Shirley cho Jason dùng chiếc Penumbra của mình. | Xe điện hỗ trợ của Peggy không phải chiếc ô tô của Shirley. Đó là ý kiến Shirley về bạn mình, không phải kết luận về sức khỏe hay động cơ của Peggy. |
+| 00013 · 09:00–11:23 | Andy nhắn Jason vì lo cho Lucia; Jason chuyển thực phẩm và quần áo về nhà. | Tách lời nhận xét của Andy khỏi sự kiện đã thấy. Kết thúc file Jason còn ở sân dưới nhà, chưa thấy cảnh đón Lucia. |
+
+Nguồn mốc: [cảnh 00012–00013](v2_00012-00013_scene_anchors.tsv).
