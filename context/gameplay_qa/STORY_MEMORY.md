@@ -164,3 +164,14 @@ Nguồn mốc: [cảnh](v2_00021-00022_scene_anchors.tsv), [câu đã hiệu đ�
 | 00024 · 02:14–10:54 | Jason gặp Lucia ở quán sau ca làm, hai người đi cùng nhóm bạn ra du thuyền. Có lo lắng về việc giám sát; đoạn mô tô nước tiếp ở 00025. | Jason khen Lucia bằng xưng hô thân mật tại quán; giữ riêng giọng bạn bè, lời khoe về thuyền và các câu ngoài khung chưa rõ người nói. |
 
 Nguồn mốc: [cảnh](v2_00023-00024_scene_anchors.tsv), [câu đã hiệu đính](v2_00023-00024_verified_fixes.tsv).
+
+## File 00025–00026
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00025 · 00:00–08:55 | Từ mô tô nước trở lại du thuyền, Lucia thay váy mượn trước khi quay lại với Jason. | “Salty” nói về muối biển trên người; câu về chai rượu đùa nối với hoạt động vừa diễn ra. |
+| 00025 · 08:55–16:08 → 00026 · 00:00–03:30 | Cả nhóm đi Nine1Nine. “Jay” là lời gọi Jason khi nhảy, rồi Lucia đi tìm anh; sau chuyển cảnh nhóm bàn công việc trên du thuyền. | Tách thoại ngoài hình/nhiều người, nhạc và tiếng Ý. Không coi việc được đề nghị là đã làm xong. |
+| 00026 · 03:30–06:25 | Jason nhận cuộc gọi Brian rồi nói riêng với Lucia về Mattia. Jason nghi ngờ, Lucia không đồng tình. | Xưng anh–em cho câu gọi Lu đã khớp; nghi ngờ không phải sự thật về Mattia. |
+| 00026 · 06:25–14:10 | Jason gặp Brian và Lori, nhắc chuyện Donnie và đi tìm anh ta; tình huống chưa kết thúc trong file. | Không áp một cặp đại từ cho cả Brian, Jason và Lori. Giữ lời chêm và mốc ngoài khung trong hàng đợi rà lại. |
+
+Nguồn mốc: [cảnh](v2_00025-00026_scene_anchors.tsv), [câu đã hiệu đính](v2_00025-00026_verified_fixes.tsv).
