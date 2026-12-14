@@ -123,3 +123,13 @@ Nguồn mốc: [cảnh 00016–00017](v2_00016-00017_scene_anchors.tsv).
 | 00018 · 12:00–13:02 | Về nhà, hai người nhắc Tommy, bàn hỏi thăm dì Lucia và nói tới khoản tiết kiệm chung để dành cho con. | 'Little man' ở đây chỉ con của hai người. Chuyện tài khoản chung/số tiền để dành vẫn là đề xuất, không ghi thành việc đã làm; lời trò chuyện tiếp sang 00019. |
 
 Nguồn mốc: [cảnh 00018](v2_00018-00018_scene_anchors.tsv).
+
+## File 00019
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00:00–01:25 | Nối cảnh gia đình ở 00018. Giao diện BuckMe cho thấy Jason chuyển $100 sang Tiết kiệm Gia đình trong lượt chơi này. | Phân biệt khoản đã chuyển với ý định tiết kiệm ở phần trước; không nhập lời quảng cáo app vào thoại Jason–Lucia. |
+| 01:25–07:40 | Jason và Lucia ở nhà, lời TV xen trò chuyện; bàn về ca làm, xem Snapmatic của Kat, rồi sáng hôm sau gặp nhau trong bếp. | Không gán phát ngôn trên TV cho hai người; cue ngoài khung hoặc chồng tiếng vẫn cần kiểm. |
+| 14:20–22:53 | Brian giao việc tại bến; Lucia tới và đi cùng Jason. Tại 18:13–18:23, Jason dặn Lucia nghe lời anh, cô đùa đáp lại. Hai người lên thủy phi cơ, cảnh tiếp sang 00020. | Áp dụng anh–em cho ba cue đã đối chiếu trong đoạn dặn dò, không suy cho mọi nhánh. Giữ radio và lời trên tàu riêng. |
+
+Nguồn mốc: [cảnh 00019](v2_00019-00019_scene_anchors.tsv), [bốn câu đã hiệu đính](v2_00019-00019_verified_fixes.tsv).
