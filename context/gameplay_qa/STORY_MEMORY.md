@@ -386,3 +386,14 @@ Nguồn mốc: [cảnh](v2_00058_scene_anchors.tsv), [câu đã hiệu đính](v
 | 00060 · 03:19–11:21 | Jason chọn đồ ở sân bán đồ, qua Burnout Scooters rồi tới khu nhà thấp. Clip kết tại cửa căn bếp hồng. | Người bán nói về nhà nghỉ dưỡng, không phải nhà nghỉ. Tách UI thẻ sưu tầm khỏi thoại; câu nền cuối clip còn mở. |
 
 Nguồn mốc: [cảnh](v2_00059-00060_scene_anchors.tsv), [câu đã hiệu đính](v2_00059-00060_verified_fixes.tsv).
+
+### 00061–00062 · Tin nhắn Vicki, Brooks Boatworks và cây xăng 247
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00061 · 00:00–03:07 | Nối cảnh khu nhà, sau đó ghé khu bãi tạm giữ. Vicki nhắn cho cả Jason và Lucia về phần chia. Hai người bàn về nhóm buôn thuốc và kể chuyện hàng xóm cũ. | Đây là nhắn nhóm; không dùng đại từ số ít ở câu gửi phần. The cook thuộc hồi tưởng về chỗ nấu đá. |
+| 00061 · 03:07–11:13 | Jason và Lucia tới Brooks Boatworks, xem tin Cal gửi, nhắc Ambrosia và Mattia. Clip kết bên bàn bi-a. | Nhận định về vụ việc là suy đoán của các nhân vật. Không khóa bản trùng từ một phụ đề. |
+| 00062 · 00:00–08:35 | Nối trong xưởng, sau đó ra lại khu xe bán tải cam. | Tách giao diện khỏi tiếng ngoài khung; ASR không đủ xác nhận nhiều cue. |
+| 00062 · 08:35–14:18 | Mở bản đồ ở Emerald Springs, tới cây xăng 247 rồi đi tiếp. Cuối clip, SUV tối chạy ban ngày. | Thẻ tin của Dunk phải giữ mức nghe đồn. Câu That's everything xác nhận đã lấy đủ, không phải chỗ đó trống. |
+
+Nguồn mốc: [cảnh](v2_00061-00062_scene_anchors.tsv), [câu đã hiệu đính](v2_00061-00062_verified_fixes.tsv).
