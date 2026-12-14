@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 24,
+  "completed_sample_pass_count": 26,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 25,
+  "next_file_index": 27,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -68,7 +68,10 @@
     "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv",
     "context/gameplay_qa/v2_00023-00024_pass01.tsv",
     "context/gameplay_qa/v2_00023-00024_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00025-00026_pass01.tsv",
+    "context/gameplay_qa/v2_00025-00026_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -96,42 +99,44 @@
     "00021: lời NPC/radio ngoài khung khi di chuyển và trên chuyến bay; chưa gán hết lời ở nhà chứa máy bay.",
     "00022: lời chồng trước 05:21, đầu kia cuộc gọi cán bộ giám sát và biến thể trên đường đi cần rà thêm; chỉ có một lượt chơi.",
     "00023: giọng ngoài khung và lời lặp vùng lồng chim, thoại nền trạm xăng, biến thể sau cuộc gọi cần đối chiếu lại.",
-    "00024: thoại chồng nhiều người trên ca nô/du thuyền, lời chêm tiếng Ý và nhánh mô tô nước chưa rà từng câu; nối 00025."
+    "00024: thoại chồng nhiều người trên ca nô/du thuyền, lời chêm tiếng Ý và nhánh mô tô nước chưa rà từng câu; nối 00025.",
+    "00025: chồng tiếng, lời Ý, nhạc và thoại từ nhiều xe/khách ở Nine1Nine cần rà sâu; Jay xác định được nhưng người gọi ở vài cue chưa rõ.",
+    "00026: lời ngoài hình và câu trùng trong hành lang; lời Brian/Lori nghe xen khi đi xe, chưa xác minh mọi người nghe/biến thể. Tiếp 00027."
   ],
-  "updated": "2026-12-14T04:55:04.063Z",
+  "updated": "2026-12-14T05:26:27.384Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T04:51:20Z",
-    "first_file": 23,
-    "last_file": 24,
-    "source_seconds": 1440.348,
+    "scheduled_for": "2026-12-14T05:21:20Z",
+    "first_file": 25,
+    "last_file": 26,
+    "source_seconds": 1817.536,
     "corrections": [
       {
-        "file": 23,
-        "patch": 581,
-        "key": "0x877CD8B1",
-        "commit": "8b94206a409d62d805b25f62a6428a34992f8729",
-        "report": "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv"
+        "file": 25,
+        "patch": 702,
+        "key": "0xA4A554F8",
+        "commit": "ca584035873e2153631fba29866c71b9ca0d1984",
+        "report": "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv"
       },
       {
-        "file": 23,
-        "patch": 901,
-        "key": "0x843517BD",
-        "commit": "953756b3559b6491538cb25f21e3dd430bb4054a",
-        "report": "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv"
-      },
-      {
-        "file": 24,
+        "file": 25,
         "patch": 703,
-        "key": "0x78D71FFB",
-        "commit": "713ba27b232866636f2837cfa2c6948c3567106a",
-        "report": "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv"
+        "key": "0xDAFA2869",
+        "commit": "1bef69822d6c5b4678b507013018172f8af81025",
+        "report": "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv"
       },
       {
-        "file": 24,
+        "file": 25,
         "patch": 703,
-        "key": "0x9F97F067",
-        "commit": "713ba27b232866636f2837cfa2c6948c3567106a",
-        "report": "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv"
+        "key": "0x8B23280A",
+        "commit": "1bef69822d6c5b4678b507013018172f8af81025",
+        "report": "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv"
+      },
+      {
+        "file": 26,
+        "patch": 872,
+        "key": "0xF073F52F",
+        "commit": "bcb7d898f5aa45f43e0a1e85544f2b2c9022545b",
+        "report": "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
