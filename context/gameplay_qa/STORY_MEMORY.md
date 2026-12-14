@@ -249,3 +249,14 @@ Nguồn mốc: [cảnh](v2_00037-00038_scene_anchors.tsv), [câu đã hiệu đ�
 | 00039 · 16:40–21:14 | Cal giúp đưa Jason đi; Lucia quay về lấy đồ. Sau cảnh nhà cháy, cô thoát ra và gọi Andy ở cuối clip. | Phân biệt cuộc gọi Cal, lời Lucia xin người khác tới đón, tiếng ngoài hình và lần gọi Andy có tên xác nhận trên HUD. Nối clip 00040 ở lượt sau. |
 
 Nguồn mốc: [cảnh](v2_00039-00039_scene_anchors.tsv), [câu đã hiệu đính](v2_00039-00039_verified_fixes.tsv).
+
+## File 00040
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00040 · 00:00–04:43 | Andy trả lời cuộc gọi nối từ 00039 và đón Lucia. Lucia nói Jason đang ở viện, chưa muốn kéo bạn vào chuyện của hai người. Andy chở tới nơi và cho mượn đồ. | Lời từ chối nhờ thêm là cảm ơn Andy, không phải nói bạn làm đủ rồi với giọng trách. |
+| 00040 · 04:43–17:25 | Cal chỉ chỗ Jason nằm. Lucia thấy thông báo của Cal về viện phí và BuckMe, vào ICU rồi đưa Jason rời viện. Jason biết mình kiệt sức và gọi Lu trực tiếp. | Tách tin Cal gửi khỏi lời Jason–Lucia; không mặc định tài khoản riêng. Giữ anh–em ở câu gọi Lu và lời Lucia kể chuyện ở nhà. |
+| 00040 · 17:25–21:45 | Jason dưỡng thương ở chỗ trọ. TV đưa tin Grassrivers và bệnh viện nhưng chưa chốt liên hệ. Hai người mở túi, thấy tượng và vật trông như ổ cứng. | Tách bản tin và chuyện được kể khi nhận phòng khỏi sự kiện tận mắt; câu khắc trên tượng khác key lời đọc. |
+| 00040 · 21:45–26:49 | Linda đổi người đối thoại từ Chester sang Lucia, đòi tiền thuê cộng 10% và giữ dây chuyền. Lucia ghé cửa hàng ALPHA rồi đi bộ ở Gellhorn. | Thêm 10% vì phiền phức là khoản thu thêm, không phải tiền công. Dây chuyền là đồ giữ làm tin. Nối 00041 theo Lucia. |
+
+Nguồn mốc: [cảnh](v2_00040-00040_scene_anchors.tsv), [câu đã hiệu đính](v2_00040-00040_verified_fixes.tsv).
