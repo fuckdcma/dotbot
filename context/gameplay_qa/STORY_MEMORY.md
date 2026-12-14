@@ -374,3 +374,15 @@ Nguồn mốc: [cảnh](v2_00056-00057_scene_anchors.tsv), [câu đã hiệu đ�
 | 00058 · 17:00–17:42 | UI chuyển đồ gần Dunk’s Trailer; kết trên xe xám ban đêm. | Tiếp 00059 từ điểm này; không mặc định là mốc cốt truyện toàn game. |
 
 Nguồn mốc: [cảnh](v2_00058_scene_anchors.tsv), [câu đã hiệu đính](v2_00058_verified_fixes.tsv).
+
+### 00059–00060 · Đêm Quý cô tại Delights và cuộc gặp ở bến
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00059 · 00:00–03:05 | Từ xe xám, Lucia và Jason tới Delights. Lucia được vào, nói với Vicki ở quầy rồi liên lạc Jason. | Mục Gặp Billy trên bản đồ là nhánh riêng. Câu Đêm Quý cô có bản trùng; không đồng nhất key. |
+| 00059 · 03:05–12:40 | Jason đến hậu trường rồi lên sân khấu. Có lời giới thiệu nhắc Mario; nhạc và đám đông xen với thoại. | Tách lời nhân vật trên sân khấu, lời hô dành cho khách và thoại riêng. Người biểu diễn phàn nàn vì không có người diễn thay khi có người quá liều. |
+| 00059 · 12:40–20:12 | Hai người rời Delights, sau đó Jason thay đồ, gặp lại Lucia và nói đùa về màn diễn. Clip kết trên đường ban ngày. | Câu trêu về Mario nối bối cảnh sang 00060; không gộp với lời hô trong quán. |
+| 00060 · 00:00–03:19 | Gặp một phụ nữ ở bến ven nước, nói về tiền; khi chỉ còn hai người, Lucia trêu Jason diễn riêng cho mình. | Anh–em có căn cứ ở câu đùa này; không áp xưng hô đó cho NPC ở bến. |
+| 00060 · 03:19–11:21 | Jason chọn đồ ở sân bán đồ, qua Burnout Scooters rồi tới khu nhà thấp. Clip kết tại cửa căn bếp hồng. | Người bán nói về nhà nghỉ dưỡng, không phải nhà nghỉ. Tách UI thẻ sưu tầm khỏi thoại; câu nền cuối clip còn mở. |
+
+Nguồn mốc: [cảnh](v2_00059-00060_scene_anchors.tsv), [câu đã hiệu đính](v2_00059-00060_verified_fixes.tsv).
