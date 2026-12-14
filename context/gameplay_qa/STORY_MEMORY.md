@@ -479,3 +479,15 @@ Nguồn mốc: [cảnh](v2_00072-00073_scene_anchors.tsv), [câu đã hiệu đ�
 | 00075 · 11:42–16:33 | Jason–Lucia chuẩn bị đi gặp Brian và Lori trong mạch Meet the Heders. Lucia khoe góc nhìn thành phố và bộ váy hồng. Cuối clip, hai người đang nói chuyện trong xe cam. | Xưng anh–em theo các lượt đã chứng minh ở căn hộ. Ý về tình báo Cộng hòa Dominica là suy đoán theo lời Cal; 00076 nối từ cuộc trò chuyện còn dang dở. |
 
 Nguồn mốc: [cảnh](v2_00074-00075_scene_anchors.tsv), [câu đã hiệu đính](v2_00074-00075_verified_fixes.tsv).
+
+### 00076–00077: Bữa ăn tại Effluvia, cuộc gọi về Pegassi và đường tới Capri
+
+| Mốc trong clip | Cảnh và người đối thoại | Lưu ý cho bản dịch |
+|---|---|---|
+| 00076 · 00:00–01:12 | Nối chuyến xe cam từ 00075. Jason và Lucia bàn khả năng Brian giúp hai người; tới Effluvia, Lucia nói về taco cá và đoán Jason sẽ gọi bò với hải sản. | Xưng em–anh ở các lượt đã đối chiếu; đoạn taco được nhắc lại trong 00077. “Even before” nhấn mạnh cả trước khi Brian nghỉ hưu. |
+| 00076 · 02:10–04:19; 07:57 | Lori chào hai người ở quầy Effluvia, Brian ngắt lời để họ có thời gian thở rồi mời đồ uống. Cả nhóm chuyển tới bàn. Đoạn sau Jason và Brian nói riêng bên lan can. | Giữ riêng giọng nhân viên và khách. Câu “mùa hè” là Brian hồi tưởng, không phải thuyết minh hiện tại. |
+| 00076 · 08:45–cuối; 00077 · 00:01–01:20 | Port Vice City, các cảnh ở cảng chuyển sang chiếc Pegassi chạy đêm qua ranh clip. Nhắc Raúl, cuộc gọi không giải thích vì sao chiếc xe đặc biệt. | HUD Unknown và phụ đề trùng không đủ để gán người nói hay khóa biến thể. |
+| 00077 · 03:40–04:20 | Lucia gọi Jason, kể chuyện bị ghi hình lúc lấy xe và hỏi Jason có lấy phần taco mang về cho mình không. Jason đáp có thể gọi món cho cô. | HUD Jason xác nhận cuộc gọi. Nguồn hình là phỏng đoán của Lucia; không ghi thành sự kiện. Taco nối lại chuyện tại Effluvia. |
+| 00077 · 05:50–17:00 | HUD kết thúc cuộc gọi Cal xuất hiện ở căn hộ có TV; sau đó có UI laptop. Phần sau hai người đi Capri, cuối clip xe cam tới trước tiệm đồ cổ Evelyn Andrews. | Tách TV, cuộc gọi và đối thoại; nối 00078 ở xe cam sát vỉa hè. Các mốc là thứ tự trong bản quay, không phải trình tự chung của thế giới mở. |
+
+Nguồn mốc: [cảnh](v2_00076-00077_scene_anchors.tsv), [câu đã hiệu đính](v2_00076-00077_verified_fixes.tsv).
