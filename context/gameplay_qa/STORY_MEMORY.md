@@ -525,3 +525,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00082 · 08:50–10:30 | Đã đổi sang Jason; NPC cạnh xe cháy phàn nàn về Sahara, xin Jason ủng hộ. | Giữ giọng biện bạch, không nhảy từ tôi sang tao; đó là lời NPC, không phải sự kiện xác nhận (956). |
 | 00083 · 00:20–00:48 | HUD Dook gọi Jason; Dook đang ở cùng Ty, hỏi về cơ sở vừa ngừng hoạt động. Jason nhắc Spin On This. | Tiệm giặt chỉ **bị nghi** là bình phong. Chỉ đối chiếu cụm khớp c0218; không đổi các nhánh khác. |
 | 00083 · 02:37–17:16 | Jack of Hearts: Jason/Lucia đi tìm Dre; tách lời trong hậu trường khỏi nhạc. Sau đó Lucia gọi món, cả nhóm ăn rồi tới tiệc tối. | Câu phòng thay đồ trùng key; tiếng chồng chưa gán. Nối 00084 ở sân tiệc, Lucia áo xanh và Jason áo trắng. |
+
+## File 00084–00085
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00084 · 00:00–05:15 | Tiếp cảnh tiệc tối; lúc Lucia vào nhà, TV, nhạc và khách nói chồng nhau. | Phụ đề 02:10 là “door”; nghe máy nhầm “dope”. Không gán lời nền theo người đứng gần. |
+| 00084 · 05:30–06:45 | Jason và Lucia uống cà phê; Dre’Quan, thời ở Ambrosia, việc đón Tommy về và chuyện làm nhạc. | Bản nói rõ Tommy khác bản “thoát khỏi đời này”; đón Tommy về, không phải “có được” một đứa trẻ (753). |
+| 00084 · 17:38–18:25 | Lucia gọi Jay trong câu về gấu bông và hỏi chuyện Boobie. Andy nhắn báo có nhà. | Không biến câu hỏi về Boobie thành sự kiện đã biết; không nhập tin Andy vào lời trong xe. |
+| 00085 · 00:13–01:00 | Randy gọi Lucia, nhắc Jason ở ngôi ba. Họ nói đùa về CV; Randy khoe “mở cửa” theo nghĩa có quan hệ. | Dùng tôi–cô cho lời Randy với Lucia ở cảnh này; “hai người” trong lời nhận cả hai về phía mình. |
+| 00085 · 01:48–11:19 | Lucia chọn lái xe, bàn riêng với Jason về ổ cứng, sau đó gặp Raul. Kết clip đang chở Raul trên xe van đỏ. | Lời thân mật Jason/Lucia khác lời với Randy/Raul. Tách biến thể cùng câu hỏi ở đầu cảnh; nối 86 từ xe van. |
