@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 48,
+  "completed_sample_pass_count": 49,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 49,
+  "next_file_index": 50,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -107,7 +107,10 @@
     "context/gameplay_qa/v2_00045-00046_verified_fixes.tsv",
     "context/gameplay_qa/v2_00047-00048_pass01.tsv",
     "context/gameplay_qa/v2_00047-00048_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00047-00048_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00047-00048_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00049_pass01.tsv",
+    "context/gameplay_qa/v2_00049_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00049_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -159,35 +162,57 @@
     "00045: hai key tin Cal giống nhau; lời đệm ở chợ và câu ngoài hình trong phần chăm Jason chưa khóa hết.",
     "00046: lời ngoài cửa tiệm, lời chồng trên đường và mục đích khoản BuckMe từ Wyman chưa xác nhận. Nối 00047 khi Lucia đang lái Penumbra.",
     "00047: tiếng ngoài cửa Gellhorn Outfitters, thoại nền ở quán và hai key menu món sáng chưa khóa hết; không gán các câu ngắn trùng cho nhóm ATV.",
-    "00048: lời về Ron ngoài bãi chưa xác minh người nghe; tại xưởng Moses có hai biến thể lời dặn giữ điện thoại. Nối 00049 từ xe trắng khi trời chạng vạng."
+    "00048: lời về Ron ngoài bãi chưa xác minh người nghe; tại xưởng Moses có hai biến thể lời dặn giữ điện thoại. Nối 00049 từ xe trắng khi trời chạng vạng.",
+    "00049: còn lời NPC ở bãi và radio chưa gán hết; chưa xác định mọi nhánh giữa Zach và Lucia. Nối 00050 từ đoạn theo Dunk và hỏi nơi gặp Bill."
   ],
-  "updated": "2026-12-14T11:25:17.501Z",
+  "updated": "2026-12-14T11:55:48.365Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T11:21:20Z",
-    "first_file": 47,
-    "last_file": 48,
-    "source_seconds": 1509.746,
+    "scheduled_for": "2026-12-14T11:51:20Z",
+    "first_file": 49,
+    "last_file": 49,
+    "source_seconds": 1323.404,
     "corrections": [
       {
-        "file": 47,
-        "patch": 900,
-        "key": "0xD083DAAE",
-        "commit": "e12938d9d153af82704e547ebee52fde3fb848df",
-        "report": "context/gameplay_qa/v2_00047-00048_verified_fixes.tsv"
+        "file": 49,
+        "patch": 835,
+        "key": "0x7D988E76",
+        "commit": "b8c02954babeafe0dba0e03c78eeb4b8d8d2512c",
+        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
       },
       {
-        "file": 47,
-        "patch": 900,
-        "key": "0x92CFDB34",
-        "commit": "e12938d9d153af82704e547ebee52fde3fb848df",
-        "report": "context/gameplay_qa/v2_00047-00048_verified_fixes.tsv"
+        "file": 49,
+        "patch": 835,
+        "key": "0x8F303CB2",
+        "commit": "b8c02954babeafe0dba0e03c78eeb4b8d8d2512c",
+        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
       },
       {
-        "file": 47,
-        "patch": 900,
-        "key": "0xB9646FB2",
-        "commit": "e12938d9d153af82704e547ebee52fde3fb848df",
-        "report": "context/gameplay_qa/v2_00047-00048_verified_fixes.tsv"
+        "file": 49,
+        "patch": 835,
+        "key": "0x36CE0214",
+        "commit": "b8c02954babeafe0dba0e03c78eeb4b8d8d2512c",
+        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
+      },
+      {
+        "file": 49,
+        "patch": 871,
+        "key": "0x436FCE4E",
+        "commit": "57421d8c4ea132a17ef17ec370b49d83f9aa3516",
+        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
+      },
+      {
+        "file": 49,
+        "patch": 1116,
+        "key": "0x3185CEF8",
+        "commit": "f0eb186509d734f31fae352a64d0dff07e54eb98",
+        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
+      },
+      {
+        "file": 49,
+        "patch": 738,
+        "key": "0x52A891A0",
+        "commit": "507db8a7f4a5d67059721f85c183b92a6ded7d63",
+        "report": "context/gameplay_qa/v2_00049_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
