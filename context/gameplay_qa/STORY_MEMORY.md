@@ -206,3 +206,14 @@ Nguồn mốc: [cảnh](v2_00029-00030_scene_anchors.tsv), [câu đã hiệu đ�
 | 00032 · 06:42–11:41 | Jason và Lucia bàn chuyện Cal, định rủ đi câu cho khuây khỏa; ghé mua bia rồi đến gần nhà Cal. Có nhắc lại lời kể đã nói cho Cal về Donnie. | Tách lời trấn an và câu chuyện kể cho Cal khỏi điều xác nhận trên hình; chưa biết Cal sẽ phản ứng ra sao. |
 
 Nguồn mốc: [cảnh](v2_00031-00032_scene_anchors.tsv), [câu đã hiệu đính](v2_00031-00032_verified_fixes.tsv).
+
+## File 00033–00034
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00033 · 00:00–05:10 | Jason và Lucia rủ Cal đi câu. Trên thuyền, nhóm bàn về Donnie rồi nói rõ hơn với Cal; không có cảnh trực tiếp xác minh lời kể về cái chết. | Tách giả thuyết của Cal và lời trần thuật của nhóm; không dùng đại từ giống nhau cho cả ba. |
+| 00033 · 05:10–13:04 | Cal hỏi Lu chuyện ra tù; cô nói vẫn đeo vòng. Cả nhóm làm cá ở bến, Cal hỏi Jason tính gì khi Brian giảm việc. Lucia rời bàn trước. | Tách lời về cá và lời về người; không biến ra tù thành đã hết giám sát. |
+| 00034 · 00:00–03:40 | Jason theo Lucia ra trước nhà Cal. Lucia muốn về nghỉ, rồi nói Jason xứng đáng có công việc tốt hơn. Sau chuyển cảnh, Jason nhận cuộc gọi nhắc việc của Kat. | Chốt anh–em trong hai cue đã khớp; câu về công việc hướng tới Jason. |
+| 00034 · 03:40–13:46 | Jason xem mục mua mồi câu, đi mua rồi ra khơi. Cal nhắn về món cá. | Tách tin nhắn, lời ở quầy và giao diện. Nối 00035 khi Jason còn trên thuyền. |
+
+Nguồn mốc: [cảnh](v2_00033-00034_scene_anchors.tsv), [câu đã hiệu đính](v2_00033-00034_verified_fixes.tsv).
