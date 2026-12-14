@@ -102,3 +102,15 @@ Nguồn mốc: [cảnh 00014](v2_00014-00014_scene_anchors.tsv).
 | 00015 · 06:40–21:11 | Hai người tới Rusty Anchor; có cảnh nói riêng, gặp Lori/Brian/Cal và nhảy cùng nhau. Lori tự gọi mình là dì không chính thức của Jason. | Không gán họ hàng ruột thịt cho Lori và Jason. Donnie chêm tiếng Tây Ban Nha, người khác chêm tiếng Ý; đừng trộn các lượt nói đủ giọng thành lời Jason/Lucia. Cuối file vẫn đang nhảy. |
 
 Nguồn mốc: [cảnh 00015](v2_00015-00015_scene_anchors.tsv).
+
+## File 00016–00017
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00016 · 00:00–02:50 | Jason và Lucia nhảy tiếp ở Rusty Anchor, rồi Andy tới. Trong quán có một tương tác riêng với một người đang mang thai. | Đừng nhập em bé được nhắc ở quán vào chuyện Thomas ở file 00015; tách người đang nói khỏi người được điều khiển. |
+| 00016 · 15:00–18:40 | Jason và Lucia nói riêng sau khi về nhà; câu về chỗ ở như một khởi đầu nhấn tương lai của cả hai. | Giữ 'hai đứa mình' trong 0x9D8D966C; không dùng giọng khách quán cho cảnh riêng. |
+| 00016 · 22:20 → 00017 đầu file | Jason đọc tin Lucia than mệt và gửi ảnh áo phản quang. Lựa chọn trả lời khen vẻ ngoài của Lucia. | Câu 0x9DCF79F3 hướng tới Lucia, không phải khen trang phục nói chung. |
+| 00017 · 06:57–07:33 | Lucia nói cán bộ giám sát giục mở tài khoản nhận tiền. Jason đáp Brian trả anh bằng tiền mặt và anh không phải trả tiền thuê nhà; Lucia hẹn anh ở Fleeca. | Cuộc gọi có bằng chứng cho nhóm c0286, dùng anh–em ở các câu đã khớp. Không sửa key trùng ở nhóm khác. |
+| 00017 · 08:10–11:18 | Jason gọi Cal rồi gặp người câu cá ở bến. Cuối file Jason vẫn ở bến. | Tách thoại Cal qua điện thoại khỏi người trên bến, HUD và tiếng vùng đầm; nối file 00018. |
+
+Nguồn mốc: [cảnh 00016–00017](v2_00016-00017_scene_anchors.tsv).
