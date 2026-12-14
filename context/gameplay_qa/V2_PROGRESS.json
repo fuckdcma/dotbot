@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 75,
+  "completed_sample_pass_count": 77,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 76,
+  "next_file_index": 78,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -152,7 +152,10 @@
     "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv",
     "context/gameplay_qa/v2_00074-00075_pass01.tsv",
     "context/gameplay_qa/v2_00074-00075_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00076-00077_pass01.tsv",
+    "context/gameplay_qa/v2_00076-00077_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00076-00077_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -231,134 +234,65 @@
     "00072: tiếng nền Little Cuba, tiệm và đường phố; ASR lặp giả; các nhánh gọi Yasmani giống chữ chưa khóa riêng.",
     "00073: nhánh Brian c0351/c0353 có cue nguyên văn trùng; các lời nền í ới, lời quảng bá và một số câu không hiện phụ đề chỉ rà mẫu. Tiếp 00074 từ Lucia ở sân căn nhà tại Hamlet.",
     "00074: chưa xác định từng người nói ngoài khung, cụm gọi về skunk ape và các short cue UI; giữ riêng lời nhắn trại giam, cuộc gọi Lorena và lời kể của Mia.",
-    "00075: variant cuộc gọi Yasmani, các lời nền salon/TV và hai key ‘Damn. Worth the wait.’ còn trùng. Nối 00076 tại xe cam, Jason và Lucia đang nói về bữa tối."
+    "00075: variant cuộc gọi Yasmani, các lời nền salon/TV và hai key ‘Damn. Worth the wait.’ còn trùng. Nối 00076 tại xe cam, Jason và Lucia đang nói về bữa tối.",
+    "00076: lời nền Effluvia, cue khi nhiều người lên tiếng và các câu nhánh ở cảng chưa so hết; HUD Unknown không dùng để chốt danh tính.",
+    "00077: câu trả lời lặp trong cuộc gọi về Pegassi, tiếng TV/tiếng Tây Ban Nha, người ngoài khung và cue ngắn không phụ đề chưa khóa hết. Nối 00078 từ xe cam ngoài tiệm đồ cổ."
   ],
-  "updated": "2026-12-14T18:55:59Z",
+  "updated": "2026-12-14T19:24:02Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T18:51:20Z",
-    "first_file": 74,
-    "last_file": 75,
+    "scheduled_for": "2026-12-14T19:21:20Z",
+    "first_file": 76,
+    "last_file": 77,
     "clip_count": 2,
-    "source_seconds": 1737.822,
-    "elapsed_seconds_to_checkpoint_write": 279,
-    "batch_size_decision": "Hai clip 28:58; thêm 00076 (18:00) thành 46:58, vượt mốc thử ba clip ~35 phút nguồn. Đã chuẩn bị 00076–00077 (35:05 tổng).",
+    "source_seconds": 2104.741,
+    "elapsed_seconds_to_checkpoint_write": 162,
+    "batch_size_decision": "76–77 tổng 35:04.741; chỉ nhỉnh hơn mốc xấp xỉ 35 phút, đủ thời gian đối chiếu cả hai; không thêm clip thứ ba.",
     "open_cue_categories": [
-      "thoại ngoài khung và tiếng TV",
-      "câu trùng giữa các biến thể",
-      "chưa QA đủ từng câu"
+      "00076: lời nền Effluvia, cue khi nhiều người lên tiếng và các câu nhánh ở cảng chưa so hết; HUD Unknown không dùng để chốt danh tính.",
+      "00077: câu trả lời lặp trong cuộc gọi về Pegassi, tiếng TV/tiếng Tây Ban Nha, người ngoài khung và cue ngắn không phụ đề chưa khóa hết. Nối 00078 từ xe cam ngoài tiệm đồ cổ."
     ],
     "corrections": [
       {
-        "file": 74,
-        "patch": 809,
-        "key": "0xCB7B8718",
-        "commit": "bd9d62119bd9a3a7ffa72abb920a6163062410c5",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 74,
-        "patch": 809,
-        "key": "0xEFE2B7FF",
-        "commit": "bd9d62119bd9a3a7ffa72abb920a6163062410c5",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 74,
-        "patch": 809,
-        "key": "0x702084C7",
-        "commit": "bd9d62119bd9a3a7ffa72abb920a6163062410c5",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 74,
-        "patch": 809,
-        "key": "0xDCD2DE2A",
-        "commit": "bd9d62119bd9a3a7ffa72abb920a6163062410c5",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 74,
-        "patch": 809,
-        "key": "0x498E36FE",
-        "commit": "bd9d62119bd9a3a7ffa72abb920a6163062410c5",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 74,
-        "patch": 809,
-        "key": "0x54295053",
-        "commit": "bd9d62119bd9a3a7ffa72abb920a6163062410c5",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 74,
-        "patch": 809,
-        "key": "0x6EE55D97",
-        "commit": "bd9d62119bd9a3a7ffa72abb920a6163062410c5",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 74,
-        "patch": 809,
-        "key": "0x51A3CA30",
-        "commit": "bd9d62119bd9a3a7ffa72abb920a6163062410c5",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 74,
-        "patch": 872,
-        "key": "0x464AFB96",
-        "commit": "d5df6fdbed1af1afa7b3d76649b9db65a80aea59",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 74,
-        "patch": 866,
-        "key": "0x609E42E8",
-        "commit": "f5a4eb0078a1a25b053064c99f88ccad18d72125",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 75,
-        "patch": 585,
-        "key": "0x8620344E",
-        "commit": "d0eec989fdf9f20870c228144c104faf757d9213",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 75,
-        "patch": 583,
-        "key": "0x4F27481B",
-        "commit": "8ceb16be87728f6b67bdb1b3cf147e74374036f5",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 75,
+        "file": 77,
         "patch": 1108,
-        "key": "0x2D95E984",
-        "commit": "4d6b3a377a5e878d0c680aa25678d3769308764c",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
+        "key": "0x558C44B6",
+        "commit": "1da9b6614599e546684d2c05228ee61c74203c29",
+        "report": "context/gameplay_qa/v2_00076-00077_verified_fixes.tsv"
       },
       {
-        "file": 75,
+        "file": 77,
+        "patch": 1108,
+        "key": "0xED7B4F7C",
+        "commit": "1da9b6614599e546684d2c05228ee61c74203c29",
+        "report": "context/gameplay_qa/v2_00076-00077_verified_fixes.tsv"
+      },
+      {
+        "file": 76,
+        "patch": 1108,
+        "key": "0x3C18113D",
+        "commit": "1da9b6614599e546684d2c05228ee61c74203c29",
+        "report": "context/gameplay_qa/v2_00076-00077_verified_fixes.tsv"
+      },
+      {
+        "file": 76,
+        "patch": 1108,
+        "key": "0x0F029430",
+        "commit": "1da9b6614599e546684d2c05228ee61c74203c29",
+        "report": "context/gameplay_qa/v2_00076-00077_verified_fixes.tsv"
+      },
+      {
+        "file": 76,
+        "patch": 1108,
+        "key": "0x5F9AD842",
+        "commit": "1da9b6614599e546684d2c05228ee61c74203c29",
+        "report": "context/gameplay_qa/v2_00076-00077_verified_fixes.tsv"
+      },
+      {
+        "file": 77,
         "patch": 1107,
-        "key": "0x4927A0AB",
-        "commit": "7021d0413cc050ce66870ed107c43568f8633860",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 75,
-        "patch": 1108,
-        "key": "0xAC51648C",
-        "commit": "4d6b3a377a5e878d0c680aa25678d3769308764c",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
-      },
-      {
-        "file": 75,
-        "patch": 1108,
-        "key": "0x5D6C30FE",
-        "commit": "46f8e298137af082ed622247a4ca8ce0096ade06",
-        "report": "context/gameplay_qa/v2_00074-00075_verified_fixes.tsv"
+        "key": "0xF63560F0",
+        "commit": "7dbea04f1a4843634dd50307ca60ac3f1ccb2548",
+        "report": "context/gameplay_qa/v2_00076-00077_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
