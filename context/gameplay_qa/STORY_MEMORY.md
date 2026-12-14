@@ -60,3 +60,14 @@ Nguồn mốc: [cảnh 00007-00008](v2_00007-00008_scene_anchors.tsv).
 | 00010 · 11:20–16:56 | Dobbs được gọi tên trong đoạn lặn; sau đó nhóm quay lên boong, về bến. Cuối file có tin của Cal và cuộc gọi của Kenton vừa bắt đầu. | Cảnh 13:00 có hai lời riêng về giữ cặp và mắc kẹt (0x073B633B). Không gộp thành một người nói; giữ luồng cuộc gọi nối file 00011. |
 
 Nguồn mốc: [cảnh 00009-00010](v2_00009-00010_scene_anchors.tsv).
+
+## File 00011
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00010 cuối file → 00011 · 00:00–00:25 | Kenton gọi Jason sau chuyến lặn, mời xem thêm xác tàu. Jason có thuyền nhưng chưa có đồ lặn. | Kenton đề nghị cho Jason dùng đồ của mình; *gear* trong cuộc gọi là đồ lặn. Cuối file 00011 tin Kenton báo đã để đồ trên thuyền Jason. |
+| 00011 · 00:40–06:40 | Cal và Jason sắp lại phòng khách ở nhà Jason. Cal nói đến phong thủy và cách để khách thấy thoải mái. | *Flow* trong lời Cal nói về cách bày đồ, không phải thông gió. Jason nói cô ấy cắt liên lạc khi anh đi xa; không gán nguyên nhân cho phong thủy. |
+| 00011 · 07:00–18:40 | Jason và Cal chơi Tenebrae Lux rồi Street Trash III Dezombifier trên JoySystem. | Phân biệt lời nhân vật trong trò với Jason và Cal. Lát sau Cal nói hai người là anh em trong lời thân tình, không đủ chứng minh quan hệ ruột thịt. |
+| 00011 · 21:20–22:20 | Lucia gọi từ Hamlet Correctional cho Jason. Cô nói có thể được thả ngày mai, nhờ nếu Jason rảnh lấy giúp đồ Andy cho mượn. Jason đồng ý đón khi biết giờ. | Tách lời tổng đài khỏi Lucia; 'ngày mai' là dự kiến của Lucia. Người nói/người nghe có căn cứ, nhưng xưng hô đang lẫn trong bản dịch và cần rà cả cuộc gọi, không suy sang cảnh sau. |
+
+Nguồn mốc: [cảnh 00011](v2_00011-00011_scene_anchors.tsv).
