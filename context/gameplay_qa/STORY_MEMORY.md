@@ -92,3 +92,13 @@ Nguồn mốc: [cảnh 00012–00013](v2_00012-00013_scene_anchors.tsv).
 | 00014 · 14:00–17:49 → 00015 | Nhiệm vụ đưa Jason tới Hamlet Correctional. Jason tự giới thiệu ở quầy và hỏi đón Lucia Caminos; chưa gặp Lucia trong phần này. | Đừng gộp cách Jason nói ở quầy với giọng khi gọi Lucia. Câu nhân viên hỏi có gặp trước đây không vẫn là câu hỏi, không phải xác nhận. |
 
 Nguồn mốc: [cảnh 00014](v2_00014-00014_scene_anchors.tsv).
+
+## File 00015
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00015 · 00:08–02:35 | Sau quầy tiếp nhận, cảnh cắt về cuộc gọi trước đó từ Hamlet. Jason nói đã gọi/nhắn nhiều lần và không nghĩ hai người từng chia tay; Lucia xem chuyện đó là chia tay. Lucia nói Jason là bố Thomas và dì mình đang chăm bé. | Xưng hô anh–em trong cuộc gọi đã đối chiếu; sửa chiều của lời trách mất liên lạc ở 0x7A5C5F46. Ghi nhận việc ai chăm Thomas theo lời Lucia; không nhập hồi tưởng vào cảnh đón hiện tại. |
+| 00015 · 02:40–06:35 | Jason gặp Lucia ở cổng Hamlet. Trên xe họ nói về Thomas, thu xếp chỗ ở, tiền và công việc. | Đây là đoàn tụ sau khi Lucia ra trại; những gì hai người tính làm vẫn là kế hoạch. |
+| 00015 · 06:40–21:11 | Hai người tới Rusty Anchor; có cảnh nói riêng, gặp Lori/Brian/Cal và nhảy cùng nhau. Lori tự gọi mình là dì không chính thức của Jason. | Không gán họ hàng ruột thịt cho Lori và Jason. Donnie chêm tiếng Tây Ban Nha, người khác chêm tiếng Ý; đừng trộn các lượt nói đủ giọng thành lời Jason/Lucia. Cuối file vẫn đang nhảy. |
+
+Nguồn mốc: [cảnh 00015](v2_00015-00015_scene_anchors.tsv).
