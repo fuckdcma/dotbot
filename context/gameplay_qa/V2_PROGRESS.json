@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 71,
+  "completed_sample_pass_count": 73,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 72,
+  "next_file_index": 74,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -146,7 +146,10 @@
     "context/gameplay_qa/v2_00068-00069_verified_fixes.tsv",
     "context/gameplay_qa/v2_00070-00071_pass01.tsv",
     "context/gameplay_qa/v2_00070-00071_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00072-00073_pass01.tsv",
+    "context/gameplay_qa/v2_00072-00073_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -221,109 +224,94 @@
     "00068: bộ đàm, lời ngoài khung gần tranh tường, cue phòng tập trùng và các lượt ngắn trong cuộc gọi chưa khóa biến thể.",
     "00069: lời nền trong quán, key mời Jason lại gần trong căn hộ và lời chỉ xuống tiệm có bản ngắn/dài; không suy từ phụ đề trùng. Nối 00070 khi Greta trắng rẽ gần xe buýt.",
     "00070: cuộc gọi Tyrone xác nhận túi, không phải lọ; nhiều key trùng nguyên văn. Lời nền, lời trêu và các đoạn chuyển ngữ trên đường chưa khóa hết người nói.",
-    "00071: tiếng nền khi tới chỗ Big Mike, biến thể chỉ dẫn trên nước, lời nhân viên và câu đáp Dook còn trùng; nối 00072 từ Jason cạnh giá bưu thiếp Little Cuba Souvenirs."
+    "00071: tiếng nền khi tới chỗ Big Mike, biến thể chỉ dẫn trên nước, lời nhân viên và câu đáp Dook còn trùng; nối 00072 từ Jason cạnh giá bưu thiếp Little Cuba Souvenirs.",
+    "00072: tiếng nền Little Cuba, tiệm và đường phố; ASR lặp giả; các nhánh gọi Yasmani giống chữ chưa khóa riêng.",
+    "00073: nhánh Brian c0351/c0353 có cue nguyên văn trùng; các lời nền í ới, lời quảng bá và một số câu không hiện phụ đề chỉ rà mẫu. Tiếp 00074 từ Lucia ở sân căn nhà tại Hamlet."
   ],
-  "updated": "2026-12-14T17:57:15.745Z",
+  "updated": "2026-12-14T18:26:42Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T17:51:20Z",
-    "first_file": 70,
-    "last_file": 71,
+    "scheduled_for": "2026-12-14T18:21:20Z",
+    "first_file": 72,
+    "last_file": 73,
     "clip_count": 2,
-    "source_seconds": 1571.076,
-    "elapsed_seconds_to_checkpoint_write": 356,
-    "batch_size_decision": "00070–00071 tổng 26:11; 00072 dài 15:32, ba clip sẽ thành 41:43. Giữ hai. Cache máy hiện tại chỉ có 00068/00069 đã dùng nên phải lấy lại 00070/00071 (8s/7s). Đã tải, kiểm byte/SHA hai file kế tiếp 00072/00073 (7s/66s), không tính riêng thời gian máy thành QA.",
-    "open_cue_categories": 7,
+    "source_seconds": 1920.05,
+    "elapsed_seconds_to_checkpoint_write": 322,
+    "batch_size_decision": "Hai clip 32:00; thêm 00074 (12:24) thành 44:24, vượt mốc thử ba clip ~35 phút video. Đã tải và xác minh 00074–00075 cho lượt sau (28:58 tổng).",
+    "open_cue_categories": [
+      "thoại nền và chuyển ngữ",
+      "câu cuộc gọi trùng giữa biến thể",
+      "chưa QA đủ từng câu"
+    ],
     "corrections": [
       {
-        "file": 70,
-        "patch": 774,
-        "key": "0x60507EE0",
-        "commit": "6ff924c65669366dcefbb855e009b4d8acb48a9c",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
+        "file": 73,
+        "patch": 867,
+        "key": "0x71E55239",
+        "commit": "e1b8ead4bc69498e70ad567b63e1f7b3ec267a39",
+        "report": "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
       },
       {
-        "file": 70,
-        "patch": 774,
-        "key": "0x4EE220F0",
-        "commit": "6ff924c65669366dcefbb855e009b4d8acb48a9c",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
+        "file": 73,
+        "patch": 872,
+        "key": "0x841AF6A4",
+        "commit": "b76d24bfbf486cbf1b7427553f89326f720b2cd5",
+        "report": "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
       },
       {
-        "file": 70,
-        "patch": 906,
-        "key": "0xEF56D9FD",
-        "commit": "8c54fc4614e345991d87a169139203b2382be352",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
+        "file": 73,
+        "patch": 869,
+        "key": "0x1AE9A443",
+        "commit": "c39771b3ce03280293130569b3bf6a859f6d2bfb",
+        "report": "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
       },
       {
-        "file": 71,
-        "patch": 772,
-        "key": "0x5C4A7E63",
-        "commit": "be2cb5ae584d6b1e605b8f07117586326ba4aca7",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
+        "file": 73,
+        "patch": 869,
+        "key": "0x58059E7A",
+        "commit": "c39771b3ce03280293130569b3bf6a859f6d2bfb",
+        "report": "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
       },
       {
-        "file": 71,
-        "patch": 772,
-        "key": "0x492045D7",
-        "commit": "be2cb5ae584d6b1e605b8f07117586326ba4aca7",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
+        "file": 73,
+        "patch": 870,
+        "key": "0x62C3B3F6",
+        "commit": "6c52f8d1db4382fbcad057e0356276085ca9e792",
+        "report": "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
       },
       {
-        "file": 71,
-        "patch": 772,
-        "key": "0x58CFB997",
-        "commit": "be2cb5ae584d6b1e605b8f07117586326ba4aca7",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
+        "file": 73,
+        "patch": 809,
+        "key": "0xA7FA9ACC",
+        "commit": "3c3c17d560e58840026946b245585d0f61fb277a",
+        "report": "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
       },
       {
-        "file": 71,
-        "patch": 772,
-        "key": "0x77D2D9D4",
-        "commit": "be2cb5ae584d6b1e605b8f07117586326ba4aca7",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
+        "file": 73,
+        "patch": 809,
+        "key": "0xA9B80531",
+        "commit": "3c3c17d560e58840026946b245585d0f61fb277a",
+        "report": "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
       },
       {
-        "file": 71,
-        "patch": 772,
-        "key": "0xDA2E1E85",
-        "commit": "be2cb5ae584d6b1e605b8f07117586326ba4aca7",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
+        "file": 73,
+        "patch": 809,
+        "key": "0x6444FBB8",
+        "commit": "3c3c17d560e58840026946b245585d0f61fb277a",
+        "report": "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
       },
       {
-        "file": 71,
-        "patch": 772,
-        "key": "0xE522B46E",
-        "commit": "be2cb5ae584d6b1e605b8f07117586326ba4aca7",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
-      },
-      {
-        "file": 71,
-        "patch": 539,
-        "key": "0x5A5404DB",
-        "commit": "4a3e4493c74f033a89c25cb73a78de7a03a4af68",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
-      },
-      {
-        "file": 70,
-        "patch": 772,
-        "key": "0xE8BE92A8",
-        "commit": "b998a5de5f4cdb6d6216c26d8bd8da9d72690d30",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
-      },
-      {
-        "file": 71,
-        "patch": 772,
-        "key": "0x2B0807A4",
-        "commit": "b998a5de5f4cdb6d6216c26d8bd8da9d72690d30",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
-      },
-      {
-        "file": 71,
+        "file": 72,
         "patch": 865,
-        "key": "0x5AA810AB",
-        "commit": "ca2629bf2913dc82c125b154d398a7478bfc1dd9",
-        "report": "context/gameplay_qa/v2_00070-00071_verified_fixes.tsv"
+        "key": "0x565D26AD",
+        "commit": "10b184d6c17eb61d2d3325f99eab0dea4e1d11df",
+        "report": "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
+      },
+      {
+        "file": 73,
+        "patch": 809,
+        "key": "0xD2568623",
+        "commit": "cd569df35db7c93b37d70e3f868ef82d3b7c1079",
+        "report": "context/gameplay_qa/v2_00072-00073_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
