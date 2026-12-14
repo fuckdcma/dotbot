@@ -316,3 +316,15 @@ Nguồn mốc: [cảnh](v2_00047-00048_scene_anchors.tsv), [câu đã hiệu đ�
 | 00049 · 20:55–22:03 | Hôm sau Lucia gặp Dunk, nhắc ông giúp và đi theo ông; hỏi nơi gặp “Bill with the Pill”. | Tiếp 00050 ở giữa cuộc trò chuyện; chưa ghi việc gặp Bill hay nhận thuốc trong 00049. |
 
 Nguồn mốc: [cảnh](v2_00049_scene_anchors.tsv), [câu đã hiệu đính](v2_00049_verified_fixes.tsv).
+
+### 00050–00051 · Bill, thuốc cho Jason và Howe Farm
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00050 · 00:00–03:40 | Nối 00049, Dunk đưa Lucia tới cửa hàng gặp bác sĩ Bill. Dunk nhận ra con chó và bảo Lucia tỏ vẻ bình thường. | Dr. B, Dr. Bill và Bill with the Pill được dùng trong cùng mạch gặp Bill; không tự gán cho tên khác ngoài cảnh. |
+| 00050 · 03:40–17:20 | Chuyến xe có Bill và Dunk dẫn tới vụ lộn xộn. Lucia và Dunk rời đi với thuốc; Lucia đưa Dunk về nhà lưu động. | Giữ riêng giọng người trong xe và tiếng chồng ngoài hình. Câu hết pin giao tiếp là trò đùa của Dunk, không nói về điện thoại. |
+| 00050 · 17:35–20:14 | Lucia mang thuốc về Starlet Motel cho Jason. Jason nói thuốc bắt đầu có tác dụng. Lucia rời phòng và sau đó lái Penumbra đỏ. | Anh–em ở giường bệnh; lời trên TV về Grassrivers không phải của Jason hay Lucia. Các câu trùng ở hai nhóm phụ giữ nguyên nếu chưa khóa được. |
+| 00051 · 00:00–06:55 | Lucia gặp người lái máy kéo ở Howe Farm; lời kể về Stacy dẫn tới việc rải phân trước nhà. | Ở câu Let her rip, thao tác là rải phân. Không suy diễn lời kể của người lái thành sự kiện đã xác minh độc lập. |
+| 00051 · 07:05–09:36 | Dunk gọi; Lucia cho biết Jason đã đỡ hơn. Dunk nói về số thuốc và phần tiền. Kết clip Lucia lại chạy Penumbra đỏ. | HUD xác nhận ai đang gọi. Không lẫn tên người được nhắc đến trong cuộc gọi với người đang nói. |
+
+Nguồn mốc: [cảnh](v2_00050-00051_scene_anchors.tsv), [câu đã hiệu đính](v2_00050-00051_verified_fixes.tsv).
