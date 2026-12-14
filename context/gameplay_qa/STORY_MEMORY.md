@@ -82,3 +82,13 @@ Nguồn mốc: [cảnh 00011](v2_00011-00011_scene_anchors.tsv).
 | 00013 · 09:00–11:23 | Andy nhắn Jason vì lo cho Lucia; Jason chuyển thực phẩm và quần áo về nhà. | Tách lời nhận xét của Andy khỏi sự kiện đã thấy. Kết thúc file Jason còn ở sân dưới nhà, chưa thấy cảnh đón Lucia. |
 
 Nguồn mốc: [cảnh 00012–00013](v2_00012-00013_scene_anchors.tsv).
+
+## File 00014
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00014 · 08:20–10:20 | Jason đọc tin Lucia gửi từ số lưu là Lucia (Yolanda phone). Lucia nói muốn gặp Jason, chấp nhận nếu anh còn do dự và dặn đừng nhắn lại số này. | Lời trong luồng tin là của Lucia, không gán cho Yolanda. Cùng các cảnh 00011–00013, đây là bằng chứng cho giọng thân mật ngay trước lúc ra tù, không phải quy tắc toàn game. |
+| 00014 · 12:06–12:20 | Lucia gọi báo thủ tục sắp xong và hỏi Jason có đến đón. Jason xác nhận sẽ tới. | Đối chiếu cả bốn câu và chọn anh–em trong nhánh đã khớp c0401; chưa đổi bản trùng ở nhóm khác. |
+| 00014 · 14:00–17:49 → 00015 | Nhiệm vụ đưa Jason tới Hamlet Correctional. Jason tự giới thiệu ở quầy và hỏi đón Lucia Caminos; chưa gặp Lucia trong phần này. | Đừng gộp cách Jason nói ở quầy với giọng khi gọi Lucia. Câu nhân viên hỏi có gặp trước đây không vẫn là câu hỏi, không phải xác nhận. |
+
+Nguồn mốc: [cảnh 00014](v2_00014-00014_scene_anchors.tsv).
