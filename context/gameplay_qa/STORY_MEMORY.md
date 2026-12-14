@@ -217,3 +217,13 @@ Nguồn mốc: [cảnh](v2_00031-00032_scene_anchors.tsv), [câu đã hiệu đ�
 | 00034 · 03:40–13:46 | Jason xem mục mua mồi câu, đi mua rồi ra khơi. Cal nhắn về món cá. | Tách tin nhắn, lời ở quầy và giao diện. Nối 00035 khi Jason còn trên thuyền. |
 
 Nguồn mốc: [cảnh](v2_00033-00034_scene_anchors.tsv), [câu đã hiệu đính](v2_00033-00034_verified_fixes.tsv).
+
+## File 00035–00036
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00035 · 02:45–03:45 | Kenton gọi Jason sau lần lặn, muốn xem đồ để định giá; tiếp đó gửi tin nhắn về áo. | Tách hai kênh liên lạc. Câu nói về khoản có thể thu được, chưa chốt tiền. |
+| 00035 · 04:50 → 00036 · 01:40 | Jason cho WizzyJ!z đi nhờ thuyền. Wizzy nói xen với Jason và người xem livestream, rồi hứa trả tiền ở bến. 00036 hiện giao dịch BuckMe. | Phân biệt Jason với chat; your boy here là Wizzy tự xưng. Tách lời hứa và thông báo giao dịch. |
+| 00036 · 02:45–11:24 | Jason ghé nhà sàn rồi tiếp tục lặn và trở lại bến gần cửa hàng đồ lặn. | Giữ lời nền, giọng ngoài hình và tiếng qua radio chưa khóa trong nhật ký QA. |
+
+Nguồn mốc: [cảnh](v2_00035-00036_scene_anchors.tsv), [câu đã hiệu đính](v2_00035-00036_verified_fixes.tsv).
