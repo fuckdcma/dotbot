@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 64,
+  "completed_sample_pass_count": 65,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 65,
+  "next_file_index": 66,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -134,7 +134,10 @@
     "context/gameplay_qa/v2_00061-00062_verified_fixes.tsv",
     "context/gameplay_qa/v2_00063-00064_pass01.tsv",
     "context/gameplay_qa/v2_00063-00064_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00065_pass01.tsv",
+    "context/gameplay_qa/v2_00065_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00065_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -202,46 +205,75 @@
     "00061: bản trùng cue bài báo Cal và câu hỏi về Mattia chưa khóa; mạch kể hàng xóm chưa dùng để suy diễn vai xưng hô cho toàn nhóm. Tiếng ngoài khung tại Brooks chưa gán.",
     "00062: tiếng chồng tại xưởng, trong xe và cây xăng chưa gán biến thể; tiêu đề Gas Station Meth Front có nhiều key trùng. Nối 00063 từ SUV tối trên đường ban ngày.",
     "00063: giọng ngoài khung bên nhóm Billy và câu ngắn giữa nhiều người chưa khóa đủ người nói hoặc key.",
-    "00064: hai key hỏi trả phòng trùng phụ đề, quảng cáo TV xen tiếng nền, và một số lời trong cảnh hỗn loạn chưa gán nhánh. Tiếp 00065 từ xe mui trần lúc nhá nhem."
+    "00064: hai key hỏi trả phòng trùng phụ đề, quảng cáo TV xen tiếng nền, và một số lời trong cảnh hỗn loạn chưa gán nhánh. Tiếp 00065 từ xe mui trần lúc nhá nhem.",
+    "00065: giọng nền tại Jack of Hearts, quảng cáo/phát thanh chồng lời ở căn hộ và hai key chào hàng xóm còn mở. Tiếp 00066 từ Crosstown Cutz."
   ],
-  "updated": "2026-12-14T15:56:39.726Z",
+  "updated": "2026-12-14T16:26:47.781Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T15:51:20Z",
-    "first_file": 63,
-    "last_file": 64,
-    "clip_count": 2,
-    "source_seconds": 1435.777,
-    "elapsed_seconds_to_checkpoint_write": 320,
-    "batch_size_decision": "00065 dài 1276.907 s; thêm sẽ thành 2712.684 s (45:13), quá ngưỡng thử 35 phút. Giữ hai clip dù lượt còn thời gian.",
-    "open_cue_categories": 4,
+    "scheduled_for": "2026-12-14T16:21:20Z",
+    "first_file": 65,
+    "last_file": 65,
+    "clip_count": 1,
+    "source_seconds": 1276.907,
+    "elapsed_seconds_to_checkpoint_write": 328,
+    "batch_size_decision": "00065 có nhiều thoại chồng tại club và căn hộ; ghép 00066 lên 40:25 nguồn, giữ 1 để đủ thời gian xác minh. Đã chuẩn bị 00066–00067.",
+    "open_cue_categories": 3,
     "corrections": [
       {
-        "file": 63,
-        "patch": 980,
-        "key": "0x55F07A1C",
-        "commit": "dcbbe0b1c8b8b01c1b5a40816a25264f0d7265d0",
-        "report": "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv"
+        "file": 65,
+        "patch": 747,
+        "key": "0x7FB06135",
+        "commit": "a332284c752b418f6bbfedaeaa5fdf81dd99954c",
+        "report": "context/gameplay_qa/v2_00065_verified_fixes.tsv"
       },
       {
-        "file": 63,
-        "patch": 1024,
-        "key": "0xE1C103E6",
-        "commit": "f06a5de90b4c067879145f189e4928588f7cfef7",
-        "report": "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv"
+        "file": 65,
+        "patch": 748,
+        "key": "0xAB9EB915",
+        "commit": "ce06f6ef667b3cbfbe62bf40137730bf48ad72ce",
+        "report": "context/gameplay_qa/v2_00065_verified_fixes.tsv"
       },
       {
-        "file": 63,
-        "patch": 798,
-        "key": "0x437EAE80",
-        "commit": "a382277ce14aaaf6fce05a532a15e1452071d369",
-        "report": "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv"
+        "file": 65,
+        "patch": 748,
+        "key": "0xF54B19E3",
+        "commit": "ce06f6ef667b3cbfbe62bf40137730bf48ad72ce",
+        "report": "context/gameplay_qa/v2_00065_verified_fixes.tsv"
       },
       {
-        "file": 64,
-        "patch": 705,
-        "key": "0x97A6A9B8",
-        "commit": "47453aa34307700e8c5642d4ecb1bda700cd761d",
-        "report": "context/gameplay_qa/v2_00063-00064_verified_fixes.tsv"
+        "file": 65,
+        "patch": 748,
+        "key": "0x3357FA44",
+        "commit": "005c317ae837f57ef99f325dcd56ce61f0928473",
+        "report": "context/gameplay_qa/v2_00065_verified_fixes.tsv"
+      },
+      {
+        "file": 65,
+        "patch": 747,
+        "key": "0xE3F26555",
+        "commit": "31300274aa6444eee16303683f15cb881fa9ee1f",
+        "report": "context/gameplay_qa/v2_00065_verified_fixes.tsv"
+      },
+      {
+        "file": 65,
+        "patch": 747,
+        "key": "0x15EA1118",
+        "commit": "31300274aa6444eee16303683f15cb881fa9ee1f",
+        "report": "context/gameplay_qa/v2_00065_verified_fixes.tsv"
+      },
+      {
+        "file": 65,
+        "patch": 1117,
+        "key": "0xD943E7B9",
+        "commit": "a4d53e363e8517b178dd7960b1f91ba54546ae15",
+        "report": "context/gameplay_qa/v2_00065_verified_fixes.tsv"
+      },
+      {
+        "file": 65,
+        "patch": 1117,
+        "key": "0x29BAFB04",
+        "commit": "a4d53e363e8517b178dd7960b1f91ba54546ae15",
+        "report": "context/gameplay_qa/v2_00065_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
