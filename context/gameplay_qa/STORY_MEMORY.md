@@ -114,3 +114,12 @@ Nguồn mốc: [cảnh 00015](v2_00015-00015_scene_anchors.tsv).
 | 00017 · 08:10–11:18 | Jason gọi Cal rồi gặp người câu cá ở bến. Cuối file Jason vẫn ở bến. | Tách thoại Cal qua điện thoại khỏi người trên bến, HUD và tiếng vùng đầm; nối file 00018. |
 
 Nguồn mốc: [cảnh 00016–00017](v2_00016-00017_scene_anchors.tsv).
+
+## File 00018
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00018 · 08:40–11:45 | Jason đến Fleeca theo lời hẹn ở 00017, rồi Lucia tới. Họ hỏi mở tài khoản và vay để mua nhà; người quản lý chỉ đề nghị BuckMe. | 'Move to Fleeca' là chuyển ngân hàng; 'mortgages' là các gói vay mua nhà trong cảnh này. Giữ riêng giọng giao dịch viên, quản lý và lời riêng giữa cặp đôi. |
+| 00018 · 12:00–13:02 | Về nhà, hai người nhắc Tommy, bàn hỏi thăm dì Lucia và nói tới khoản tiết kiệm chung để dành cho con. | 'Little man' ở đây chỉ con của hai người. Chuyện tài khoản chung/số tiền để dành vẫn là đề xuất, không ghi thành việc đã làm; lời trò chuyện tiếp sang 00019. |
+
+Nguồn mốc: [cảnh 00018](v2_00018-00018_scene_anchors.tsv).
