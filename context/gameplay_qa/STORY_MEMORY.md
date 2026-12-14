@@ -503,3 +503,16 @@ Nguồn mốc: [cảnh](v2_00076-00077_scene_anchors.tsv), [câu đã hiệu đ�
 | 00079 · 07:20–11:33 | Sau gara Downtown, đoạn quay qua tiệm nữ trang rồi trở lại xe cam. Cuối clip HUD hiện tin nhắn Yasmani. | Không gộp tin nhắn của Yasmani với số lạ lúc đầu. Nối 00080 từ chiếc xe và HUD này. |
 
 Nguồn mốc: [cảnh](v2_00078-00079_scene_anchors.tsv), [câu đã hiệu đính](v2_00078-00079_verified_fixes.tsv).
+
+### 00080–00081: Chuyện nuôi Tommy, cuộc đua Yago và cuộc gặp Chase
+
+| Mốc trong clip | Cảnh và người đối thoại | Lưu ý cho bản dịch |
+|---|---|---|
+| 00080 · 00:01–03:51 | Nối xe cam sau tin Yasmani; Jason tới gặp Yasmani trong tiệm. | Có cuộc trao đổi và món Yasmani tặng, không gộp tên món quà với vật phẩm Jason mang đến. |
+| 00080 · 05:00–05:43 | Trên xe, Lucia hỏi Jason về khả năng mua nhà cạnh dì ở Liberty City để nuôi Tommy. Jason cho rằng vẫn quá gần. | Xưng anh–em cho các lượt đã xác nhận; đây là phương án đang cân nhắc, chưa phải quyết định. |
+| 00080 · 06:10–10:54 | Hai người tới chỗ tụ xe, sau đó đua đêm và gặp Yago. Yago hỏi chuyện rồi nói muốn học lái. | Phân biệt lời đùa nhắm vào Jason hay Lucia và câu có nhãn tiếng Tây Ban Nha. Cùng lời không đủ chốt mọi biến thể. |
+| 00080 · 12:45–cuối; 00081 · 00:01–01:17 | Lucia gặp Chase mặc bộ cáo; hai người tiếp tục trên xe màu sáng qua ranh clip. Chase nói về nhóm furry và Pest Control. | “Diệt Thú Hại” là tên gọi đơn vị hư cấu, không phải công ty diệt côn trùng; phân biệt lời kể của Chase với giọng loa cảnh sát. |
+| 00081 · 01:49–09:10 | Chase và Lucia gặp Apex, Spirit và nhóm ở bãi xe. Chase giải thích Lucia đã giúp mình; nhóm gọi cô là Skinny. Họ nói chuyện về Shadow rồi cảm ơn Lucia khi tới nơi trú. | Nhánh có “she/her” và hình Lucia khóa c0042 lúc giới thiệu, không áp giọng này lên bản Jason. Skinny là cách gọi trong cảnh, Shadow vẫn là người họ nhắc đến. |
+| 00081 · 13:20–16:58 | Mạch riêng sang tin nhắn số ẩn và Lucia ở xưởng xe. Kết clip trong xưởng cạnh cửa phòng sáng và tủ trên tường. | Nối 00082 từ cảnh này; giữ lời NPC ngoài hình và bộ đàm ở trạng thái chưa gán khi thiếu căn cứ. |
+
+Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đính](v2_00080-00081_verified_fixes.tsv).
