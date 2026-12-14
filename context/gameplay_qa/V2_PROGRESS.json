@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 19,
+  "completed_sample_pass_count": 20,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 20,
+  "next_file_index": 21,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -59,7 +59,10 @@
     "context/gameplay_qa/v2_00018-00018_verified_fixes.tsv",
     "context/gameplay_qa/v2_00019-00019_pass01.tsv",
     "context/gameplay_qa/v2_00019-00019_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00019-00019_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00019-00019_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00020-00020_pass01.tsv",
+    "context/gameplay_qa/v2_00020-00020_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -82,42 +85,43 @@
     "00016 00:30–14:55: lời chồng quanh ban nhạc, bi-a và tiếng Ý; 18:50–19:30: cuộc gọi Donnie có key trùng, chưa chốt biến thể.",
     "00017 02:50–06:55 và 08:40–11:18: kiểm người nói ngoài khung, hô hiệu radio và lời nền ở bến. Còn câu khác trong nhóm c0286 chưa đối chiếu hết.",
     "00018 00:30–08:20: lời nền, cuộc gọi và biến thể cần rà thêm; 08:40–11:45: đối chiếu riêng một số lời quản lý với Jason/Lucia; cuối file còn đối thoại gia đình nối 00019.",
-    "00019 01:25–04:55: thoại TV chồng hội thoại tại nhà; 19:30–22:53: radio, lời trên tàu và cue ngoài khung chưa rà từng câu; cảnh nối sang 00020."
+    "00019 01:25–04:55: thoại TV chồng hội thoại tại nhà; 19:30–22:53: radio, lời trên tàu và cue ngoài khung chưa rà từng câu; cảnh nối sang 00020.",
+    "00020 đầu file: thoại khoang/radio và câu ngắn có key trùng; 06:48–08:28 còn cue lặp về còng/xe chưa xác nhận biến thể; 11:50–14:25 còn câu trùng nhóm 314/315 và tiếng vọng khi thiền; 17:23–17:45 còn phần gọi Donnie cần đối chiếu."
   ],
-  "updated": "2026-12-14T03:23:10.051Z",
+  "updated": "2026-12-14T03:55:15.902Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T03:21:20Z",
-    "first_file": 19,
-    "last_file": 19,
-    "source_seconds": 1373.126,
+    "scheduled_for": "2026-12-14T03:51:20Z",
+    "first_file": 20,
+    "last_file": 20,
+    "source_seconds": 1189.847,
     "corrections": [
       {
-        "file": 19,
+        "file": 20,
         "patch": 776,
-        "key": "0x2014C73E",
-        "commit": "c8852ccd8a56dbd8f15fcc3d6297616ad98b5f38",
-        "report": "context/gameplay_qa/v2_00019-00019_verified_fixes.tsv"
+        "key": "0xA9EEF2A3",
+        "commit": "0d7f262cb5d38f8b4c9fa215e32f95d7a217b4ba",
+        "report": "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv"
       },
       {
-        "file": 19,
+        "file": 20,
         "patch": 776,
-        "key": "0xF3842C7A",
-        "commit": "c8852ccd8a56dbd8f15fcc3d6297616ad98b5f38",
-        "report": "context/gameplay_qa/v2_00019-00019_verified_fixes.tsv"
+        "key": "0x94C16B0D",
+        "commit": "0d7f262cb5d38f8b4c9fa215e32f95d7a217b4ba",
+        "report": "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv"
       },
       {
-        "file": 19,
-        "patch": 777,
-        "key": "0x2895169B",
-        "commit": "90f14189134e19b553c8da03b679a723e386f214",
-        "report": "context/gameplay_qa/v2_00019-00019_verified_fixes.tsv"
+        "file": 20,
+        "patch": 776,
+        "key": "0x6F25A4EE",
+        "commit": "0d7f262cb5d38f8b4c9fa215e32f95d7a217b4ba",
+        "report": "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv"
       },
       {
-        "file": 19,
-        "patch": 777,
-        "key": "0x9AA7FACF",
-        "commit": "90f14189134e19b553c8da03b679a723e386f214",
-        "report": "context/gameplay_qa/v2_00019-00019_verified_fixes.tsv"
+        "file": 20,
+        "patch": 1116,
+        "key": "0xE351BA97",
+        "commit": "bf6264c07e9b2d2f19d75c7271ffc48f39ac2b5b",
+        "report": "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
