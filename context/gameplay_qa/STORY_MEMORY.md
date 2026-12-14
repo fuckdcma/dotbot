@@ -175,3 +175,14 @@ Nguồn mốc: [cảnh](v2_00023-00024_scene_anchors.tsv), [câu đã hiệu đ�
 | 00026 · 06:25–14:10 | Jason gặp Brian và Lori, nhắc chuyện Donnie và đi tìm anh ta; tình huống chưa kết thúc trong file. | Không áp một cặp đại từ cho cả Brian, Jason và Lori. Giữ lời chêm và mốc ngoài khung trong hàng đợi rà lại. |
 
 Nguồn mốc: [cảnh](v2_00025-00026_scene_anchors.tsv), [câu đã hiệu đính](v2_00025-00026_verified_fixes.tsv).
+
+## File 00027–00028
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00027 · 00:00–09:40 | Jason và Brian đi tìm Donnie, sau đó tìm Lori khi cuộc gặp đổ vỡ. | Tách lời gọi nhân vật, lời ngoài hình và chữ mục tiêu; không gán các câu chồng tiếng theo vị trí dòng. |
+| 00027 · 09:40–11:14 | Brian nói Donnie đã chết và tuyên bố rút lui. Lori hỏi chuyện nghỉ hưu; Jason nói riêng với Cal sau đó. | Câu hỏi của Lori hướng tới Brian. Ghi lời tuyên bố của Brian, không suy công việc đã chính thức chấm dứt. |
+| 00027 · 11:14–13:39 → 00028 · 00:00–02:30 | Lucia kể Andy nhắc tới luật sư có thể giúp chuyện Tommy; Lucia cũng để lại lời nhắn riêng cho Kat hỏi việc làm. Chưa có kết quả của cả hai việc. | Giữ anh–em khi Lucia nói với Jason; giọng “bà ơi” khi gọi Kat. Phân biệt hai đầu mối và tin nhắn Brian. |
+| 00028 · 02:30–10:38 | Jason đi thuyền tới khu nhà đã cháy. Chủ yếu là tuyến đi, địa danh và mục tiêu trên màn hình; cuối cảnh còn nối. | Không biến chữ giao diện hay ứng viên nhận dạng mơ hồ thành lời thoại. |
+
+Nguồn mốc: [cảnh](v2_00027-00028_scene_anchors.tsv), [câu đã hiệu đính](v2_00027-00028_verified_fixes.tsv).
