@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 55,
+  "completed_sample_pass_count": 57,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 56,
+  "next_file_index": 58,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -119,7 +119,10 @@
     "context/gameplay_qa/v2_00052-00053_verified_fixes.tsv",
     "context/gameplay_qa/v2_00054-00055_pass01.tsv",
     "context/gameplay_qa/v2_00054-00055_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00054-00055_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00054-00055_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00056-00057_pass01.tsv",
+    "context/gameplay_qa/v2_00056-00057_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00056-00057_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -178,63 +181,65 @@
     "00052: vài câu radio khi phun thuốc, biến thể cách Kyle chào và tiếng chồng ở kho chưa khóa đủ; cuộc gọi Jason đã xác nhận ở 08:00.",
     "00053: lời nền trên đường và trong nhà lưu động còn mơ hồ; không gán ASR lặp cho NPC. Biến thể The Lost Vista chưa xác nhận. Tiếp 00054 từ xe đỏ sau tin nhắn gửi Dunk.",
     "00054: lời chồng của NPC, giọng radio ngoài xe, và người nói câu 0x410C47E2 trong xe chưa khóa; không gán giọng từ ASR nhiễu.",
-    "00055: các biến thể lời chào và thoại nhóm lái xe giống nhau chưa khóa đủ key; tin BuckMe, lời Dre’Quan và HUD thuê xe là ba nguồn riêng. Tiếp 00056 từ xe máy ở Thrillbilly."
+    "00055: các biến thể lời chào và thoại nhóm lái xe giống nhau chưa khóa đủ key; tin BuckMe, lời Dre’Quan và HUD thuê xe là ba nguồn riêng. Tiếp 00056 từ xe máy ở Thrillbilly.",
+    "00056: lời hô và lời khen sau đua có biến thể trùng ở patch 800/1068; không đổi các key chưa khóa. Vài lời ngoài hình khi tới tòa nhà chưa rõ.",
+    "00057: mục UI chuyển túi đã khớp nhưng thoại ngoài khung và radio nhiễu, chưa khóa đủ speaker/variant. Tiếp 00058 từ xe bán tải cam lúc chạng vạng."
   ],
-  "updated": "2026-12-14T13:32:05Z",
+  "updated": "2026-12-14T14:01:36Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T13:21:20Z",
-    "first_file": 54,
-    "last_file": 55,
-    "source_seconds": 1845.322,
+    "scheduled_for": "2026-12-14T13:51:20Z",
+    "first_file": 56,
+    "last_file": 57,
+    "source_seconds": 1538.259,
     "corrections": [
       {
-        "file": 54,
+        "file": 56,
         "patch": 1068,
-        "key": "0xED659432",
-        "commit": "0349ad15618a44773c63f1b80af89207b68d517c",
-        "report": "context/gameplay_qa/v2_00054-00055_verified_fixes.tsv"
+        "key": "0xB0646A5E",
+        "commit": "1d02d78272d0b2772e3fe74b8a864a6424fd41d6",
+        "report": "context/gameplay_qa/v2_00056-00057_verified_fixes.tsv"
       },
       {
-        "file": 54,
-        "patch": 1068,
-        "key": "0xABD6F1D2",
-        "commit": "0349ad15618a44773c63f1b80af89207b68d517c",
-        "report": "context/gameplay_qa/v2_00054-00055_verified_fixes.tsv"
+        "file": 56,
+        "patch": 865,
+        "key": "0xDC820D44",
+        "commit": "68e60d2be5046166deae7a78d310c2a8a487f386",
+        "report": "context/gameplay_qa/v2_00056-00057_verified_fixes.tsv"
       },
       {
-        "file": 54,
-        "patch": 1067,
-        "key": "0x99674DD7",
-        "commit": "e61e65abba0821338dba88a5a9c2baa417042037",
-        "report": "context/gameplay_qa/v2_00054-00055_verified_fixes.tsv"
+        "file": 56,
+        "patch": 927,
+        "key": "0x461DE8CA",
+        "commit": "571664559bf35e355aa9d3cfe7496a1fcdfefc71",
+        "report": "context/gameplay_qa/v2_00056-00057_verified_fixes.tsv"
       },
       {
-        "file": 54,
-        "patch": 1067,
-        "key": "0x410C47E2",
-        "commit": "9498ab09bfa06ef6335d18949dd2f5c109a3f224",
-        "report": "context/gameplay_qa/v2_00054-00055_verified_fixes.tsv"
+        "file": 56,
+        "patch": 1096,
+        "key": "0xF5E2668D",
+        "commit": "e618843b379bcfbd8ed12150567bff50447e78a5",
+        "report": "context/gameplay_qa/v2_00056-00057_verified_fixes.tsv"
       },
       {
-        "file": 55,
-        "patch": 1067,
-        "key": "0xAA28F074",
-        "commit": "f60b5be1528942c5663353782c0783ed21028fa5",
-        "report": "context/gameplay_qa/v2_00054-00055_verified_fixes.tsv"
+        "file": 56,
+        "patch": 1095,
+        "key": "0x8FB79A39",
+        "commit": "7fdc710a360542a72a638b1da52ac47e4ba27c48",
+        "report": "context/gameplay_qa/v2_00056-00057_verified_fixes.tsv"
       },
       {
-        "file": 55,
-        "patch": 886,
-        "key": "0x498A4F1C",
-        "commit": "599f393d5c9653fa08dbcbe58991edeb8d29b086",
-        "report": "context/gameplay_qa/v2_00054-00055_verified_fixes.tsv"
+        "file": 56,
+        "patch": 1097,
+        "key": "0xA26D3FA4",
+        "commit": "ca08fc2d3b28725256b5a86cef5edb34588b78e9",
+        "report": "context/gameplay_qa/v2_00056-00057_verified_fixes.tsv"
       },
       {
-        "file": 55,
-        "patch": 868,
-        "key": "0x953274B6",
-        "commit": "1457b3fa0b81bd90c3d8b390b2299f19e54793c7",
-        "report": "context/gameplay_qa/v2_00054-00055_verified_fixes.tsv"
+        "file": 57,
+        "patch": 564,
+        "key": "0x4A46AAD3",
+        "commit": "93491a49cbf2ae0a0301c4eb1a7ae26f4d6a7824",
+        "report": "context/gameplay_qa/v2_00056-00057_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
