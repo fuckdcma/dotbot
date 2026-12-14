@@ -420,3 +420,15 @@ Nguồn mốc: [cảnh](v2_00063-00064_scene_anchors.tsv), [câu đã hiệu đ�
 | 00065 · 18:30–21:16 | Jason gặp người gần tòa nhà rồi tới Crosstown Cutz. Kết ở giao diện chọn tóc húi cua. | Chưa khóa key trùng trong lời chào hoặc toàn bộ nhóm giọng hàng xóm. Nối 00066 từ tiệm tóc, không áp timeline cho nhánh khác. |
 
 Nguồn mốc: [cảnh](v2_00065_scene_anchors.tsv), [câu đã hiệu đính](v2_00065_verified_fixes.tsv).
+
+### 00066–00067 · Phòng thu, Honeycomb và trở lại căn hộ 201
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00066 · 00:00–07:53 | Nối từ tiệm tóc, Jason mua quần áo rồi quay lại Jack of Hearts. Dre’Quan làm việc với nhóm trong phòng thu. | Tách chữ menu, lời rap, lời góp ý và lựa chọn điệp khúc. Chỉ sửa những lời đã khớp phụ đề–key. |
+| 00066 · 07:53–13:15 | Jason cảm ơn Boobie cho ở nhờ, rồi đi cùng Dre’Quan tới khu nhà. Dre’Quan bảo đồ trong căn hộ là của Vanessa và chỉ chỗ gọi là Honeycomb. | “Honeycomb” là biệt danh khu trong câu này; không đổi từ này khi nói về họa tiết. Câu về Vanessa không đủ để kết luận quan hệ pháp lý với căn hộ. |
+| 00066 · 13:15–19:07 → 00067 · 00:00–05:40 | Jason gặp thêm người ở khu Honeycomb, về sau đeo ba lô đỏ đi cạnh Dre’Quan áo số 19. | Từng nhóm có giọng khác nhau; lời của người ngoài khung chưa gán, không dùng một cặp đại từ cho mọi người. |
+| 00067 · 05:40–10:20 | Cuộc gọi với Lucia rồi trở lại căn hộ 201. Một vị khách đến xem ổ cứng; sau đó Jason nói với Lucia về việc trang trí. | HUD xác nhận cuộc gọi, nhưng câu trên đường về trùng hai key. Phân biệt lời TV với lời nhân vật, giữ sắc thái tự trêu của khách. |
+| 00067 · 10:20–13:56 | Nói chuyện ở hành lang rồi ra xe tới Stockyard. Clip kết với Jason đeo túi trên đường có tường vẽ. | Câu hỏi về Boobie là hỏi tính người, không phải có nhìn rõ mặt không. Nối từ đúng hình cuối sang 00068. |
+
+Nguồn mốc: [cảnh](v2_00066-00067_scene_anchors.tsv), [câu đã hiệu đính](v2_00066-00067_verified_fixes.tsv).
