@@ -563,3 +563,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00091 · 02:58–03:21 | Hai người nói về nhà thuyền của Raul và đùa về dân ở thuyền tại Key Lento. | Tách câu châm chọc/suy đoán khỏi dữ kiện nhân vật; c0042 và c0043 còn trùng. |
 | 00091 · 08:10–10:50 | Raul giới thiệu Andrea và Karim với Jason/Lucia. Andrea phụ trách các vụ lừa; lời về Karim quen người mới sau vài năm là trêu. | “Operators” chỉ người trực tiếp làm việc, không phải vận hành máy. Giữ lượt chào riêng và không gán lời nhóm cho người chỉ hiện trong khung. |
 | 00091 · 11:32–12:58 | Jason và Lucia trao đổi, trêu nhau bằng “bro”, cạnh xe vàng và xe bạc ở sân. | Giữ nhịp nhại xưng hô, không coi đây là cách gọi phổ quát. Nối 92 từ sân xe. |
+
+## File 00092–00093
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00092 · 00:00–11:45 | Nối trực tiếp từ sân xe vào chuỗi nhiệm vụ Fleeca, Jason và Lucia còn đi cùng nhau. Câu đùa về lông mi và buồng tắm trại tạm giam là chuyện kể trên xe giữa hai đoạn nhiệm vụ. | Tách lời trên xe, lời qua máy, tiếng nền và HUD; không chọn variant theo ASR đơn lẻ. |
+| 00093 · 01:30–04:16 | Về căn hộ; Valentina tự giới thiệu với Jason và Lucia. “Ngân hàng” là biệt danh trong tin nhắn Raul, được nhắc lại khi gặp mặt. Sau khi Valentina đi, Lucia nói đùa thân mật với Jason rằng cuộc sống cùng anh rối ren nhưng không nhàm chán. | Giữ biệt danh bằng ngoặc kép, tránh xưng “cưng” với khách mới gặp. Câu tự trào của Lucia không phải trách Jason làm hỏng việc. |
+| 00093 · 04:30–13:25 | Căn hộ có tiếng TV và thông báo điện thoại. Sau đó hai người ra ngoài, lên xe vàng, ghé cửa hàng; có giao diện chuyển tiền. | Tách âm TV, hội thoại trực tiếp, tin nhắn và UI. |
+| 00093 · 13:48–14:00 | Trên xe vàng, cặp đôi nói về việc Tommy ở nơi an toàn, có người thương; một người bày tỏ đồng tình và sẵn sàng giúp. | Nối câu điều kiện giữa patch 866 và 868 theo c0451. Không áp sang biến thể c0104. |
+| 00093 · 14:10–14:54 | Kết ở cảnh xe vàng ngoài phố; điểm nối kiểm lại ngay đầu 00094. | Không coi số thứ tự file là mốc thời gian của thế giới mở. |
