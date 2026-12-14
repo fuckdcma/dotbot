@@ -408,3 +408,15 @@ Nguồn mốc: [cảnh](v2_00061-00062_scene_anchors.tsv), [câu đã hiệu đ�
 | 00064 · 07:00–14:03 | Cảnh ở nhà nghỉ trở nên hỗn loạn; clip kết trên xe mui trần với Lucia và Jason. | Nối 00065 từ câu hỏi tiếp theo làm gì trong xe `0x21912A82`. Câu ngắn chồng tiếng và các biến thể ngoài khung chưa khóa. |
 
 Nguồn mốc: [cảnh](v2_00063-00064_scene_anchors.tsv), [câu đã hiệu đính](v2_00063-00064_verified_fixes.tsv).
+
+### 00065 · Tới Vice City, Jack of Hearts và căn hộ 201
+
+| Video · mốc | Chuyện diễn ra | Lưu ý khi Việt hóa |
+|---|---|---|
+| 00065 · 00:00–02:51 | Jason và Lucia đi vào Vice City. Dre’Quan gọi, tự nhận Jack of Hearts là club của mình và mời ghé. | HUD và phụ đề xác nhận người gọi. Giữ câu nhại “hôm nay mệt rồi” và câu đùa về vũ công ở đúng mạch, không làm thành lời của Dre’Quan sau khi đã cúp. |
+| 00065 · 02:51–09:10 | Dre’Quan đón hai người, dẫn qua club rồi giới thiệu Boobie. | `0x3357FA44` dẫn sang lời xác nhận Boobie ở trên lầu. “Club của tao” là lời Dre’Quan, không kết luận về quyền sở hữu từ đó. |
+| 00065 · 09:10–12:10 | Rời club, tới căn hộ 201. Một người ví chỗ ở sắp tới như cung điện, rồi than chỉ muốn lên giường. | Câu ví là kỳ vọng trước khi thấy phòng; “bro” ở cầu thang là tiếng than thân mật, không dùng “ông bạn/tao”. |
+| 00065 · 12:10–18:30 | Buổi sáng ở căn hộ, hai người bàn về tương lai, ổ cứng và chuyện hỗ trợ nhau. | Quảng cáo/phát thanh lẫn trong phòng không phải lời hai người. Tách lời bàn về thành phố khỏi UI, giữ câu đáp thân mật ở bếp. |
+| 00065 · 18:30–21:16 | Jason gặp người gần tòa nhà rồi tới Crosstown Cutz. Kết ở giao diện chọn tóc húi cua. | Chưa khóa key trùng trong lời chào hoặc toàn bộ nhóm giọng hàng xóm. Nối 00066 từ tiệm tóc, không áp timeline cho nhánh khác. |
+
+Nguồn mốc: [cảnh](v2_00065_scene_anchors.tsv), [câu đã hiệu đính](v2_00065_verified_fixes.tsv).
