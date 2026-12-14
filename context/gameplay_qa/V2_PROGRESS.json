@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 28,
+  "completed_sample_pass_count": 30,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 29,
+  "next_file_index": 31,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -74,7 +74,10 @@
     "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv",
     "context/gameplay_qa/v2_00027-00028_pass01.tsv",
     "context/gameplay_qa/v2_00027-00028_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00029-00030_pass01.tsv",
+    "context/gameplay_qa/v2_00029-00030_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00029-00030_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -106,42 +109,44 @@
     "00025: chồng tiếng, lời Ý, nhạc và thoại từ nhiều xe/khách ở Nine1Nine cần rà sâu; Jay xác định được nhưng người gọi ở vài cue chưa rõ.",
     "00026: lời ngoài hình và câu trùng trong hành lang; lời Brian/Lori nghe xen khi đi xe, chưa xác minh mọi người nghe/biến thể. Tiếp 00027.",
     "00027: lời chồng trong lúc tìm Lori, biến thể ở khu trại và cuộc gọi Cal còn cần đối chiếu. Không trộn lời Brian với lời trong bếp.",
-    "00028: câu ngắn ngoài hiên và cặp Look at us trùng ở thoại/tin nhắn; lời nền ở khu nhà cháy chưa đối chiếu từng câu. Nối 00029."
+    "00028: câu ngắn ngoài hiên và cặp Look at us trùng ở thoại/tin nhắn; lời nền ở khu nhà cháy chưa đối chiếu từng câu. Nối 00029.",
+    "00029: cảnh Rainbow Ripple còn lời nhạo nhanh và cuộc gọi Brian có nhiều key trùng; chỉ sửa cue khớp duy nhất.",
+    "00030: chưa khóa người để lại lời nhắn hoặc mọi người ngoài nhà Donnie. Nhóm Lucia–Jason có ba câu đã khớp; chưa QA từng câu. Nối 00031."
   ],
-  "updated": "2026-12-14T05:54:40.126Z",
+  "updated": "2026-12-14T06:25:54.152Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T05:51:20Z",
-    "first_file": 27,
-    "last_file": 28,
-    "source_seconds": 1457.627,
+    "scheduled_for": "2026-12-14T06:21:20Z",
+    "first_file": 29,
+    "last_file": 30,
+    "source_seconds": 1361.974,
     "corrections": [
       {
-        "file": 27,
-        "patch": 963,
-        "key": "0xB0578732",
-        "commit": "c649ae43f597705c7faec2db0d3bf0a96659bdb6",
-        "report": "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv"
+        "file": 29,
+        "patch": 852,
+        "key": "0xA550CB03",
+        "commit": "713327f9a49516a55cef51b8dc45f9c46692e697",
+        "report": "context/gameplay_qa/v2_00029-00030_verified_fixes.tsv"
       },
       {
-        "file": 27,
-        "patch": 964,
-        "key": "0xBE1ABB54",
-        "commit": "a9dc21f3e3317d7f4c8aaeb73750b0fadb0e7c30",
-        "report": "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv"
+        "file": 30,
+        "patch": 866,
+        "key": "0xB359471C",
+        "commit": "f84a9336664df467e8555902dcff9b263af19244",
+        "report": "context/gameplay_qa/v2_00029-00030_verified_fixes.tsv"
       },
       {
-        "file": 27,
-        "patch": 962,
-        "key": "0xA0BC8098",
-        "commit": "f764f32af04952ababd054f8f9900be20e2a25b8",
-        "report": "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv"
+        "file": 30,
+        "patch": 865,
+        "key": "0xD5F70C57",
+        "commit": "2157db72bfabd860beb5a2ec243e65aa06183d6d",
+        "report": "context/gameplay_qa/v2_00029-00030_verified_fixes.tsv"
       },
       {
-        "file": 27,
-        "patch": 1114,
-        "key": "0xC42522E4",
-        "commit": "88c5be9e928822fb0dc1a76b52b22ff3f25a630b",
-        "report": "context/gameplay_qa/v2_00027-00028_verified_fixes.tsv"
+        "file": 30,
+        "patch": 870,
+        "key": "0x335DC72B",
+        "commit": "2c6684f7bc641bb99696117e608bf5f7639ad1bd",
+        "report": "context/gameplay_qa/v2_00029-00030_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
