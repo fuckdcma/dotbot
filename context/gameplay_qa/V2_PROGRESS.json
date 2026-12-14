@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 46,
+  "completed_sample_pass_count": 48,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 47,
+  "next_file_index": 49,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -104,7 +104,10 @@
     "context/gameplay_qa/v2_00043-00044_verified_fixes.tsv",
     "context/gameplay_qa/v2_00045-00046_pass01.tsv",
     "context/gameplay_qa/v2_00045-00046_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00045-00046_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00045-00046_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00047-00048_pass01.tsv",
+    "context/gameplay_qa/v2_00047-00048_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00047-00048_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -154,49 +157,37 @@
     "00043: lời nhân viên/tiếng nền ở cửa hàng và biến thể ngắn tại gara chưa khóa hết. Tin nhắn Linda tách khỏi giọng giao diện.",
     "00044: lời chồng tiếng quanh xe cứu thương còn chưa gán hết cho từng người; không dùng kết quả nhận dạng lặp để xác nhận. Tiếp 00045 từ bãi đỗ.",
     "00045: hai key tin Cal giống nhau; lời đệm ở chợ và câu ngoài hình trong phần chăm Jason chưa khóa hết.",
-    "00046: lời ngoài cửa tiệm, lời chồng trên đường và mục đích khoản BuckMe từ Wyman chưa xác nhận. Nối 00047 khi Lucia đang lái Penumbra."
+    "00046: lời ngoài cửa tiệm, lời chồng trên đường và mục đích khoản BuckMe từ Wyman chưa xác nhận. Nối 00047 khi Lucia đang lái Penumbra.",
+    "00047: tiếng ngoài cửa Gellhorn Outfitters, thoại nền ở quán và hai key menu món sáng chưa khóa hết; không gán các câu ngắn trùng cho nhóm ATV.",
+    "00048: lời về Ron ngoài bãi chưa xác minh người nghe; tại xưởng Moses có hai biến thể lời dặn giữ điện thoại. Nối 00049 từ xe trắng khi trời chạng vạng."
   ],
-  "updated": "2026-12-14T10:56:47.459Z",
+  "updated": "2026-12-14T11:25:17.501Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T10:51:20Z",
-    "first_file": 45,
-    "last_file": 46,
-    "source_seconds": 1859.413,
+    "scheduled_for": "2026-12-14T11:21:20Z",
+    "first_file": 47,
+    "last_file": 48,
+    "source_seconds": 1509.746,
     "corrections": [
       {
-        "file": 45,
-        "patch": 945,
-        "key": "0x2E9A6096",
-        "commit": "6ce468abbbc35176ee85a2881b217414dd2d9080",
-        "report": "context/gameplay_qa/v2_00045-00046_verified_fixes.tsv"
+        "file": 47,
+        "patch": 900,
+        "key": "0xD083DAAE",
+        "commit": "e12938d9d153af82704e547ebee52fde3fb848df",
+        "report": "context/gameplay_qa/v2_00047-00048_verified_fixes.tsv"
       },
       {
-        "file": 45,
-        "patch": 877,
-        "key": "0x0B5FD8B0",
-        "commit": "7f2a22c97ed24ad2777e0234b4cce81b6dfb621a",
-        "report": "context/gameplay_qa/v2_00045-00046_verified_fixes.tsv"
+        "file": 47,
+        "patch": 900,
+        "key": "0x92CFDB34",
+        "commit": "e12938d9d153af82704e547ebee52fde3fb848df",
+        "report": "context/gameplay_qa/v2_00047-00048_verified_fixes.tsv"
       },
       {
-        "file": 45,
-        "patch": 1063,
-        "key": "0xF02A7EAA",
-        "commit": "308b641c76679de8cbd1f0dbf1aff78f6115ef4d",
-        "report": "context/gameplay_qa/v2_00045-00046_verified_fixes.tsv"
-      },
-      {
-        "file": 45,
-        "patch": 868,
-        "key": "0x7C3778E9",
-        "commit": "659310f5691ddc7ae51c3bb5f71a756d2cdd1cfd",
-        "report": "context/gameplay_qa/v2_00045-00046_verified_fixes.tsv"
-      },
-      {
-        "file": 46,
-        "patch": 738,
-        "key": "0xB3801122",
-        "commit": "a8aa6b7a33db10e8506e747ec5642344b6dd6fa5",
-        "report": "context/gameplay_qa/v2_00045-00046_verified_fixes.tsv"
+        "file": 47,
+        "patch": 900,
+        "key": "0xB9646FB2",
+        "commit": "e12938d9d153af82704e547ebee52fde3fb848df",
+        "report": "context/gameplay_qa/v2_00047-00048_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
