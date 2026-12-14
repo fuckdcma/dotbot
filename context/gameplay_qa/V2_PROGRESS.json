@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 22,
+  "completed_sample_pass_count": 24,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 23,
+  "next_file_index": 25,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -65,7 +65,10 @@
     "context/gameplay_qa/v2_00020-00020_verified_fixes.tsv",
     "context/gameplay_qa/v2_00021-00022_pass01.tsv",
     "context/gameplay_qa/v2_00021-00022_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00023-00024_pass01.tsv",
+    "context/gameplay_qa/v2_00023-00024_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -91,42 +94,44 @@
     "00019 01:25–04:55: thoại TV chồng hội thoại tại nhà; 19:30–22:53: radio, lời trên tàu và cue ngoài khung chưa rà từng câu; cảnh nối sang 00020.",
     "00020 đầu file: thoại khoang/radio và câu ngắn có key trùng; 06:48–08:28 còn cue lặp về còng/xe chưa xác nhận biến thể; 11:50–14:25 còn câu trùng nhóm 314/315 và tiếng vọng khi thiền; 17:23–17:45 còn phần gọi Donnie cần đối chiếu.",
     "00021: lời NPC/radio ngoài khung khi di chuyển và trên chuyến bay; chưa gán hết lời ở nhà chứa máy bay.",
-    "00022: lời chồng trước 05:21, đầu kia cuộc gọi cán bộ giám sát và biến thể trên đường đi cần rà thêm; chỉ có một lượt chơi."
+    "00022: lời chồng trước 05:21, đầu kia cuộc gọi cán bộ giám sát và biến thể trên đường đi cần rà thêm; chỉ có một lượt chơi.",
+    "00023: giọng ngoài khung và lời lặp vùng lồng chim, thoại nền trạm xăng, biến thể sau cuộc gọi cần đối chiếu lại.",
+    "00024: thoại chồng nhiều người trên ca nô/du thuyền, lời chêm tiếng Ý và nhánh mô tô nước chưa rà từng câu; nối 00025."
   ],
-  "updated": "2026-12-14T04:26:15.899Z",
+  "updated": "2026-12-14T04:55:04.063Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T04:21:20Z",
-    "first_file": 21,
-    "last_file": 22,
-    "source_seconds": 2020.815,
+    "scheduled_for": "2026-12-14T04:51:20Z",
+    "first_file": 23,
+    "last_file": 24,
+    "source_seconds": 1440.348,
     "corrections": [
       {
-        "file": 21,
-        "patch": 967,
-        "key": "0x79B216AA",
-        "commit": "2122111fbc1b599bcd47d76fa56f436f29ce2e75",
-        "report": "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv"
+        "file": 23,
+        "patch": 581,
+        "key": "0x877CD8B1",
+        "commit": "8b94206a409d62d805b25f62a6428a34992f8729",
+        "report": "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv"
       },
       {
-        "file": 21,
-        "patch": 968,
-        "key": "0x79245A3B",
-        "commit": "a76e5a59c6ed50b1ae572816384bb8d327d42b41",
-        "report": "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv"
+        "file": 23,
+        "patch": 901,
+        "key": "0x843517BD",
+        "commit": "953756b3559b6491538cb25f21e3dd430bb4054a",
+        "report": "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv"
       },
       {
-        "file": 22,
-        "patch": 780,
-        "key": "0xBEAC0AF7",
-        "commit": "6336c8f5e777c514938a5580dc98a424b10b465e",
-        "report": "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv"
+        "file": 24,
+        "patch": 703,
+        "key": "0x78D71FFB",
+        "commit": "713ba27b232866636f2837cfa2c6948c3567106a",
+        "report": "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv"
       },
       {
-        "file": 22,
-        "patch": 780,
-        "key": "0x39794CC4",
-        "commit": "6336c8f5e777c514938a5580dc98a424b10b465e",
-        "report": "context/gameplay_qa/v2_00021-00022_verified_fixes.tsv"
+        "file": 24,
+        "patch": 703,
+        "key": "0x9F97F067",
+        "commit": "713ba27b232866636f2837cfa2c6948c3567106a",
+        "report": "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
