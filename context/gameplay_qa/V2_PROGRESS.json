@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 10,
+  "completed_sample_pass_count": 11,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 11,
+  "next_file_index": 12,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -38,7 +38,10 @@
     "context/gameplay_qa/v2_00007-00008_verified_fixes.tsv",
     "context/gameplay_qa/v2_00009-00010_pass01.tsv",
     "context/gameplay_qa/v2_00009-00010_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00009-00010_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00009-00010_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00011-00011_pass01.tsv",
+    "context/gameplay_qa/v2_00011-00011_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00011-00011_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -52,49 +55,50 @@
     "00007 02:00–02:20 và 12:20–13:40: lời cuộc gọi/TV chưa rõ, không gán Jason hoặc Brian chỉ từ HUD/ASR.",
     "00008 08:20–11:40 và 12:20–13:26: tên gọi, người ngoài khung và câu biến thể cần kiểm có trọng điểm; giữ cảnh chuyển sang 00009.",
     "00009 00:20–02:20 và 03:20–04:45: tiếng xe/lời ở hồ có chồng và ASR đọc sai tên; giữ người nói chưa đủ chứng cứ ngoài những cue đã khớp.",
-    "00010 01:20, 06:40–12:40 và 13:00–15:00: cue chào trùng key, nhiều giọng qua thiết bị lặn/cảnh đối đáp; chưa gán mọi câu. Nối cuộc gọi Kenton từ cuối file vào 00011."
+    "00010 01:20, 06:40–12:40 và 13:00–15:00: cue chào trùng key, nhiều giọng qua thiết bị lặn/cảnh đối đáp; chưa gán mọi câu. Nối cuộc gọi Kenton từ cuối file vào 00011.",
+    "00011 00:40–06:40: cảnh kê đồ có nhánh và tag, cần rà biến thể; 07:00–18:40: tách lời minigame khỏi Jason/Cal và định key trùng; 21:20–22:20: xác minh xưng hô toàn cuộc gọi Lucia–Jason và biến thể lời tổng đài."
   ],
-  "updated": "2026-12-13T23:56:59.072Z",
+  "updated": "2026-12-14T00:24:39.346Z",
   "last_batch": {
-    "scheduled_for": "2026-12-13T23:51:20Z",
-    "first_file": 9,
-    "last_file": 10,
-    "source_seconds": 1855.395,
+    "scheduled_for": "2026-12-14T00:21:20Z",
+    "first_file": 11,
+    "last_file": 11,
+    "source_seconds": 1492.973,
     "corrections": [
       {
-        "file": 9,
-        "patch": 731,
-        "key": "0x2BF7FBF7",
-        "commit": "0afa9d9dfb46feec8c2c29dd4cb569549d3112b2",
-        "report": "context/gameplay_qa/v2_00009-00010_verified_fixes.tsv"
+        "file": 11,
+        "patch": 864,
+        "key": "0xE1CA0822",
+        "commit": "c7426a8dbf8b48cd3349b3883b841f9b3f2ab1f2",
+        "report": "context/gameplay_qa/v2_00011-00011_verified_fixes.tsv"
       },
       {
-        "file": 9,
-        "patch": 509,
-        "key": "0x2C88B9B4",
-        "commit": "25e5b0179a05bf513802fdb3244e74ca664e3fe6",
-        "report": "context/gameplay_qa/v2_00009-00010_verified_fixes.tsv"
+        "file": 11,
+        "patch": 869,
+        "key": "0xF410ACAF",
+        "commit": "9602e03efcc8233ac990d79ebd1d200ec04bc0ba",
+        "report": "context/gameplay_qa/v2_00011-00011_verified_fixes.tsv"
       },
       {
-        "file": 9,
-        "patch": 777,
-        "key": "0x0622C2E3",
-        "commit": "512b510720334fbf7601565ee62c4bf278904e23",
-        "report": "context/gameplay_qa/v2_00009-00010_verified_fixes.tsv"
+        "file": 11,
+        "patch": 871,
+        "key": "0x07DCD447",
+        "commit": "dd76de19209befc604e91510fa9037951509fac1",
+        "report": "context/gameplay_qa/v2_00011-00011_verified_fixes.tsv"
       },
       {
-        "file": 10,
-        "patch": 818,
-        "key": "0xEACBF2C1",
-        "commit": "7f2de2d56c1b4e0b88949dd3f191366737f56ded",
-        "report": "context/gameplay_qa/v2_00009-00010_verified_fixes.tsv"
+        "file": 11,
+        "patch": 780,
+        "key": "0x84D533B3",
+        "commit": "65687c2e5014392cf2a5ad130379b042c2439bee",
+        "report": "context/gameplay_qa/v2_00011-00011_verified_fixes.tsv"
       },
       {
-        "file": 10,
-        "patch": 818,
-        "key": "0x073B633B",
-        "commit": "f355225de2c98878a50da3f900430468b1bb93f7",
-        "report": "context/gameplay_qa/v2_00009-00010_verified_fixes.tsv"
+        "file": 11,
+        "patch": 564,
+        "key": "0x89AEB17A",
+        "commit": "c46b5358742c132092c157514b766cb545d44178",
+        "report": "context/gameplay_qa/v2_00011-00011_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
