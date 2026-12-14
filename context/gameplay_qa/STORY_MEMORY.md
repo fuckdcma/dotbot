@@ -544,3 +544,12 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00086 · 03:28–04:35 | Hai người bàn chuyện tin Raul tới đâu và chưa nên tiết lộ ổ cứng. Sau đó chuyển sang cảnh đua. | “Put the brakes on” là ẩn dụ, không phải thao tác lái xe (1093). Tách câu đời thường khỏi UI đua. |
 | 00087 · 00:31–02:24 | Dre’Quan gọi về bài nhạc và chuyện Snapmatic; cuộc gọi Raul sau đó nêu Courtyard Bar, Stockyard. | Phụ đề đối chứng c0271, không đổi c0098. Không gộp tên và lời hai cuộc gọi. |
 | 00087 · 07:10–11:31 | Jason đưa dây chuyền ở quầy, nghe giới thiệu Nico; sau đó cắt qua Raul–Lucia ở quán và Jason–Karim ở bãi thuyền. | Nico được nhắc tới, không phải người nói tại quầy. Tách các cảnh song song; tiếp clip 88 tại tuyến Jason–Karim, đối chiếu lại khi cắt sang quán. |
+
+## File 00088–00089
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00088 · 00:50–01:15 | Raul hỏi Lucia về Liberty City, việc hai mẹ con chuyển nơi ở và khả năng nói tiếng Tây Ban Nha. | Raul xưng tôi, gọi Lucia là cô. “She” trong lời đoán chỉ mẹ Lucia; đừng biến phỏng đoán của Raul thành tiểu sử (1104). |
+| 00088 · 02:10–14:45 | Cắt giữa Jason và Lucia, đoạn tàu và nước; sau đó Lucia cầm điện thoại khi HUD hiện Andy. | Giữ nhãn chuyển tiếng và phân biệt HUD, lời ngoài hình, người nghe tại chỗ và người nói trên điện thoại. |
+| 00088 · 17:25 → 00089 · 00:29 | Jason và Lucia nói đùa về dơi và gián, xen ký ức lớn lên ở nơi đầy gián. | Bám hai con vật, không lẫn “rat” nghĩa kẻ chỉ điểm ở đoạn khác; tránh tự gán đại từ khi khung hình đã rời người nói. |
+| 00089 · 01:28–14:36 | Tiệm tóc Au Courant, thử đồ Slinger, quầy kem Milk King, rồi sang khu công nghiệp. | Tách tiêu đề UI khỏi câu thoại. Giữ “Muy bien” trong câu đổi tiếng. Nối 90 từ Jason đeo túi đỏ trong kho có đèn tím. |
