@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 166,
+  "completed_sample_pass_count": 168,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 167,
+  "next_file_index": 169,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -296,7 +296,10 @@
     "context/gameplay_qa/v2_00163-00164_verified_fixes.tsv",
     "context/gameplay_qa/v2_00165-00166_pass01.tsv",
     "context/gameplay_qa/v2_00165-00166_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00165-00166_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00165-00166_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00167-00168_pass01.tsv",
+    "context/gameplay_qa/v2_00167-00168_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00167-00168_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -466,78 +469,59 @@
     "00163: các câu ‘chivalry’ và lời xin lỗi của Gustavo có nhiều khóa giống nhau; giữ các biến thể nguyên trạng. Thoại Cal và Jason sáng/mờ được tách ở mốc 01:38.",
     "00164: giữ riêng lời từ xa, lời ngoài khung và lời chồng khi đổi góc; chưa xác minh hết các mã giọng dẫn xuất. Cảnh cuối trong phòng hướng biển, kiểm nối 00165.",
     "00165: thoại TV, tiếng Tây Ban Nha và chào ngắn nhiều khóa lặp; không gán theo ASR khi cảnh đổi.",
-    "00166: lời nhóm, radio và HUD chồng nhau tại công trường; mở đầu 00167 kiểm nối từ lúc Jason đi xe. Dòng mờ ‘Sure’ là lượt riêng."
+    "00166: lời nhóm, radio và HUD chồng nhau tại công trường; mở đầu 00167 kiểm nối từ lúc Jason đi xe. Dòng mờ ‘Sure’ là lượt riêng.",
+    "00167: lời nhân viên, HUD và nội dung mạng xã hội là nguồn riêng; cần đối chiếu thêm các cue mờ hoặc không có phụ đề.",
+    "00168: còn thoại chồng, camera và lời trong video trên laptop chưa xác minh hết từng người. Đầu 00169 nối cảnh Fleeca."
   ],
-  "updated": "2026-12-15T18:54:15Z",
+  "updated": "2026-12-15T19:28:14Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T18:51:20Z",
-    "first_file": 165,
-    "last_file": 166,
+    "scheduled_for": "2026-12-15T19:21:20Z",
+    "first_file": 167,
+    "last_file": 168,
     "clip_count": 2,
-    "source_seconds": 1688.324,
-    "elapsed_seconds_to_checkpoint_write": 175,
-    "work_elapsed_seconds_to_checkpoint_write": 199,
-    "batch_size_decision": "Hai clip 28:08; thêm 00167 thành 42:00, vượt ngưỡng ba clip để còn thời gian đối chiếu hình ảnh và lời thoại.",
+    "source_seconds": 1876.788,
+    "elapsed_seconds_to_checkpoint_write": 414,
+    "work_elapsed_seconds_to_checkpoint_write": 174,
+    "batch_size_decision": "Hai clip 31:17; thêm 00169 thành 51:36. Giữ hai để phân biệt lời trong video, camera và đối thoại trực tiếp.",
     "open_cue_categories": [
-      "00165: thoại TV, tiếng Tây Ban Nha và chào ngắn nhiều khóa lặp; không gán theo ASR khi cảnh đổi.",
-      "00166: lời nhóm, radio và HUD chồng nhau tại công trường; mở đầu 00167 kiểm nối từ lúc Jason đi xe. Dòng mờ ‘Sure’ là lượt riêng."
+      "00167: lời nhân viên, HUD và nội dung mạng xã hội là nguồn riêng; cần đối chiếu thêm các cue mờ hoặc không có phụ đề.",
+      "00168: còn thoại chồng, camera và lời trong video trên laptop chưa xác minh hết từng người. Đầu 00169 nối cảnh Fleeca."
     ],
     "corrections": [
       {
-        "file": 165,
-        "patch": 1119,
-        "key": "0x00E11165",
-        "commit": "248ce7098cb63f78b39f25357183908de7de873f",
-        "report": "context/gameplay_qa/v2_00165-00166_verified_fixes.tsv"
+        "file": 167,
+        "patch": 668,
+        "key": "0x005F157D",
+        "commit": "eeb094ead225813eab074e763ab30710443f0d61",
+        "report": "context/gameplay_qa/v2_00167-00168_verified_fixes.tsv"
       },
       {
-        "file": 165,
-        "patch": 1121,
-        "key": "0xDC624868",
-        "commit": "f93f940170280ad05434b1a8f84eec23a33e1cd6",
-        "report": "context/gameplay_qa/v2_00165-00166_verified_fixes.tsv"
+        "file": 168,
+        "patch": 663,
+        "key": "0x44BDDD48",
+        "commit": "e2370a7214298756155e4965f96bb76375e765b2",
+        "report": "context/gameplay_qa/v2_00167-00168_verified_fixes.tsv"
       },
       {
-        "file": 165,
-        "patch": 1122,
-        "key": "0xABF0E782",
-        "commit": "43706c4f90192938c56a8b4d328da6928eec0a6d",
-        "report": "context/gameplay_qa/v2_00165-00166_verified_fixes.tsv"
+        "file": 168,
+        "patch": 662,
+        "key": "0x3365D8F7",
+        "commit": "fdc624fe7fe3cccc6eacdc23ba83de6569241a99",
+        "report": "context/gameplay_qa/v2_00167-00168_verified_fixes.tsv"
       },
       {
-        "file": 165,
-        "patch": 1122,
-        "key": "0xF2F87594",
-        "commit": "43706c4f90192938c56a8b4d328da6928eec0a6d",
-        "report": "context/gameplay_qa/v2_00165-00166_verified_fixes.tsv"
+        "file": 168,
+        "patch": 662,
+        "key": "0xAB417066",
+        "commit": "fdc624fe7fe3cccc6eacdc23ba83de6569241a99",
+        "report": "context/gameplay_qa/v2_00167-00168_verified_fixes.tsv"
       },
       {
-        "file": 165,
-        "patch": 865,
-        "key": "0xB8662657",
-        "commit": "14643592bbc1592357dc67039546e4352eddf7c8",
-        "report": "context/gameplay_qa/v2_00165-00166_verified_fixes.tsv"
-      },
-      {
-        "file": 165,
-        "patch": 872,
-        "key": "0xA25DFA3F",
-        "commit": "d4d1c196c5caf60ca7beec0a6db8d3c98224e4a3",
-        "report": "context/gameplay_qa/v2_00165-00166_verified_fixes.tsv"
-      },
-      {
-        "file": 166,
-        "patch": 673,
-        "key": "0x5CA2ECA5",
-        "commit": "2b9e9ff8bdc26147a2a1550da3ae6f8c5a1edd2c",
-        "report": "context/gameplay_qa/v2_00165-00166_verified_fixes.tsv"
-      },
-      {
-        "file": 166,
-        "patch": 673,
-        "key": "0x7D422DF9",
-        "commit": "2b9e9ff8bdc26147a2a1550da3ae6f8c5a1edd2c",
-        "report": "context/gameplay_qa/v2_00165-00166_verified_fixes.tsv"
+        "file": 168,
+        "patch": 662,
+        "key": "0x18F7CC0D",
+        "commit": "fdc624fe7fe3cccc6eacdc23ba83de6569241a99",
+        "report": "context/gameplay_qa/v2_00167-00168_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
