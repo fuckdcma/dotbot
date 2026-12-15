@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 142,
+  "completed_sample_pass_count": 144,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 143,
+  "next_file_index": 145,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -260,7 +260,10 @@
     "context/gameplay_qa/v2_00139-00140_verified_fixes.tsv",
     "context/gameplay_qa/v2_00141-00142_pass01.tsv",
     "context/gameplay_qa/v2_00141-00142_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00141-00142_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00141-00142_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00143-00144_pass01.tsv",
+    "context/gameplay_qa/v2_00143-00144_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00143-00144_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -406,71 +409,66 @@
     "00139: lời nền ở Zenith, tên/biến thể NPC phòng tập và cue kề đoạn Sean còn cần rà từng câu. Không gán người nói theo người đang điều khiển.",
     "00140: lời nói chồng lúc lên xe và đoạn Dimez chưa xác minh từng lượt, lời móc về D và Bae-Luxe là phỏng đoán của Lucia. Cuối clip ở hẻm dưới cầu; xem mở 00141 để xác định nối cảnh.",
     "00141: lời radio và NPC chồng, nhiều mẩu ASR không có phụ đề; để mở key UI bộ thẻ Right Wing. Tách cuộc gọi Raul khỏi tin nhắn Andrés.",
-    "00142: Pawn Stash và lời chào Eddie có nhiều key trùng. Không suy ngữ cảnh khác từ nhánh giá Apocrycoin hai mươi nghìn. Cuối clip Lucia xuống xe bạc ở khu dân cư; kiểm hình nối 00143."
+    "00142: Pawn Stash và lời chào Eddie có nhiều key trùng. Không suy ngữ cảnh khác từ nhánh giá Apocrycoin hai mươi nghìn. Cuối clip Lucia xuống xe bạc ở khu dân cư; kiểm hình nối 00143.",
+    "00143: nhiều key trùng của cuộc gọi Andy về khách Sally, chuyện ở Y và ‘self enlightenment’. Lời NPC về Captain Stevens và radio ngoài đường chưa đối chiếu từng lượt.",
+    "00144: tiếng radio/lời nền ngoài cửa hàng và phần tiếng Tây Ban Nha quanh Raul chưa rà từng câu. Cuối clip Raul gặp Lucia bên cầu thang; kiểm mở 00145 trước khi xác định cảnh nối."
   ],
-  "updated": "2026-12-15T12:55:14Z",
+  "updated": "2026-12-15T13:25:30Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T12:51:20Z",
-    "first_file": 141,
-    "last_file": 142,
+    "scheduled_for": "2026-12-15T13:21:20Z",
+    "first_file": 143,
+    "last_file": 144,
     "clip_count": 2,
-    "source_seconds": 2112.587,
-    "elapsed_seconds_to_checkpoint_write": 235,
-    "work_elapsed_seconds_to_checkpoint_write": 271,
-    "batch_size_decision": "Hai clip 35:13; thêm 00143 (12:52) sẽ thành 48:05, vượt ngưỡng thử ba clip.",
+    "source_seconds": 1426.404,
+    "elapsed_seconds_to_checkpoint_write": 251,
+    "work_elapsed_seconds_to_checkpoint_write": 223,
+    "batch_size_decision": "Hai clip 23:46. Clip kế tiếp 18:05, đưa ba clip lên 41:52, vượt ngưỡng. Giữ hai để đối chiếu các lượt thoại Andy và lời Raul.",
     "open_cue_categories": [
-      "00141: lời radio và NPC chồng, nhiều mẩu ASR không có phụ đề; để mở key UI bộ thẻ Right Wing. Tách cuộc gọi Raul khỏi tin nhắn Andrés.",
-      "00142: Pawn Stash và lời chào Eddie có nhiều key trùng. Không suy ngữ cảnh khác từ nhánh giá Apocrycoin hai mươi nghìn. Cuối clip Lucia xuống xe bạc ở khu dân cư; kiểm hình nối 00143."
+      "00143: nhiều key trùng của cuộc gọi Andy về khách Sally, chuyện ở Y và ‘self enlightenment’. Lời NPC về Captain Stevens và radio ngoài đường chưa đối chiếu từng lượt.",
+      "00144: tiếng radio/lời nền ngoài cửa hàng và phần tiếng Tây Ban Nha quanh Raul chưa rà từng câu. Cuối clip Raul gặp Lucia bên cầu thang; kiểm mở 00145 trước khi xác định cảnh nối."
     ],
     "corrections": [
       {
-        "file": 141,
-        "patch": 1094,
-        "key": "0xEDED7E8B",
-        "commit": "6ed96165b0cbe1b7c1d9b218bd07da30a8df10ce",
-        "report": "context/gameplay_qa/v2_00141-00142_verified_fixes.tsv"
+        "file": 143,
+        "patch": 801,
+        "key": "0x2F8DB1F5",
+        "commit": "b28bd16360bb2026fd1d0983d31b123794b74d6c",
+        "report": "context/gameplay_qa/v2_00143-00144_verified_fixes.tsv"
       },
       {
-        "file": 141,
-        "patch": 1093,
-        "key": "0xBBE59A7C",
-        "commit": "ed0324d9257bd0a2c3bdc6073656e8159a6044d7",
-        "report": "context/gameplay_qa/v2_00141-00142_verified_fixes.tsv"
+        "file": 144,
+        "patch": 865,
+        "key": "0xB0A90DE6",
+        "commit": "a3f3a0029053ae98ba4abe14a8e5befaf2d21ed7",
+        "report": "context/gameplay_qa/v2_00143-00144_verified_fixes.tsv"
       },
       {
-        "file": 141,
-        "patch": 868,
-        "key": "0x99A97062",
-        "commit": "063cdeeb77b71c44e083fa092579ad0ceb104860",
-        "report": "context/gameplay_qa/v2_00141-00142_verified_fixes.tsv"
+        "file": 144,
+        "patch": 871,
+        "key": "0xDDF7E883",
+        "commit": "b151fc8a3929872f43be85f220faa0cfb24b7fd2",
+        "report": "context/gameplay_qa/v2_00143-00144_verified_fixes.tsv"
       },
       {
-        "file": 141,
-        "patch": 868,
-        "key": "0xED5E7DF6",
-        "commit": "063cdeeb77b71c44e083fa092579ad0ceb104860",
-        "report": "context/gameplay_qa/v2_00141-00142_verified_fixes.tsv"
+        "file": 144,
+        "patch": 865,
+        "key": "0xBD9227B8",
+        "commit": "a3f3a0029053ae98ba4abe14a8e5befaf2d21ed7",
+        "report": "context/gameplay_qa/v2_00143-00144_verified_fixes.tsv"
       },
       {
-        "file": 142,
-        "patch": 788,
-        "key": "0xA838B63F",
-        "commit": "b66bff5081c587590bfba1159c9b0d24069def1a",
-        "report": "context/gameplay_qa/v2_00141-00142_verified_fixes.tsv"
+        "file": 144,
+        "patch": 899,
+        "key": "0x58E96D9A",
+        "commit": "2cf1d3af891404641349e171b79d901a8f97064c",
+        "report": "context/gameplay_qa/v2_00143-00144_verified_fixes.tsv"
       },
       {
-        "file": 142,
-        "patch": 927,
-        "key": "0x34EC7FAC",
-        "commit": "366ff9bb29bc56fd1ba71237473725f88f9108eb",
-        "report": "context/gameplay_qa/v2_00141-00142_verified_fixes.tsv"
-      },
-      {
-        "file": 142,
-        "patch": 927,
-        "key": "0xBA789ADE",
-        "commit": "366ff9bb29bc56fd1ba71237473725f88f9108eb",
-        "report": "context/gameplay_qa/v2_00141-00142_verified_fixes.tsv"
+        "file": 144,
+        "patch": 672,
+        "key": "0xCEC1BD6F",
+        "commit": "9ef7cc71afeb5404e7456cdbbd83675baab0f32b",
+        "report": "context/gameplay_qa/v2_00143-00144_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
