@@ -774,3 +774,12 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00132 · 04:10–05:50 | Jason do người chơi điều khiển tại Ajax Gym; một người tập dẫn đi xem. | Giữ nghĩa từ vựng thể hình; lời nền chưa đủ để chốt mọi người nói. |
 | 00132 · 18:27 → 00133 · 00:54 | Cảnh xe chạy đêm nối clip. Jason và Lucia nói họ đã giao ổ cứng đi; điện thoại hiện Karim, sau đó lời thoại nhắc Mattia Tauro và việc Kat từng ở tù cùng Lu. | “Off our hands” là giao ổ cứng, không phải bán/vứt; Karim nói với hai người, không gọi “mấy ông”. |
 | 00133 · 13:20–13:50 | HUD ghi Valentina, báo việc liên quan Megamundo và Andrés de León. | Đây là cuộc gọi khác cuộc gọi Karim. “Nửa làm vệ sĩ, nửa làm cảnh” đúng nghĩa; các biến thể trùng chữ chưa gán key. |
+
+### 00134–00136 · AudaCity, nhóm Billy và cuộc gặp Felipe
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00134 · 00:01–03:45 | Lucia gặp người quảng bá ở quầy AudaCity sau đoạn công viên. Quầy có cả video quảng cáo lẫn người trực tiếp nói với cô. | “Hype rocket” là ví von làm dậy sóng quảng bá; không dùng như tên vật phẩm. |
+| 00135 · 00:22–11:25 | Lucia gặp nhóm Billy, Sam, Ian; ở cuối clip giao diện điện thoại của Lucia hiện tin từ Jason. | Không lẫn tin nhắn với thoại đang phát. Jason hỏi Lucia còn khó chịu sau khi uống rượu không. |
+| 00136 · 00:50–02:30 | Lucia rồi Jason dùng dịch vụ ở Fabiola’s Unisex Salon. | Tách nhãn trang điểm khỏi tên kiểu tóc; tên UI gặp ở hơn một key không mặc định cùng nhánh. |
+| 00136 · 09:03–10:51 | Trước quán Lucia bảo Jason đợi ngoài, Jason đáp đùa. Cuối clip HUD xác định Felipe. | Hai câu đầu dùng anh–em đúng chiều. Giữ lựa chọn với Felipe ở trạng thái chưa biết, đợi hình 00137. |
