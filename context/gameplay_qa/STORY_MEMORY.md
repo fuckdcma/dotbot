@@ -954,3 +954,17 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00166 · 10:40–10:45 | 0x5CA2ECA5; 0x71D29704 | Andrea được gọi tên; ở câu tiếp theo Jason được nhắc làm việc với Andrea. ‘Sure’ nằm ở dòng mờ, là lượt đáp, không gộp người nói. |
 | 00166 · 11:39–11:44 | 0x7D422DF9 | Jason nghe điện thoại ở bàn ngoài trời. Giữ thuật ngữ ‘chuyên viên thẩm định rượu vang’ nhất quán với cảnh trước; người hiện hình không mặc nhiên là người nói. |
 | 00166 · 12:10–13:16 | — | Heist Planning là mục giao diện. Cuối clip Jason đi xe sáng màu; đối chiếu đầu 00167. |
+
+### 00167–00168 · Andrea, Karim và cuộc nói chuyện tại bến
+
+| Mốc | Mã câu nếu khớp | Ngữ cảnh và lưu ý |
+|---|---|---|
+| 00167 · 00:00–01:30 | — | Tiếp Jason đi xe sáng màu từ cuối 00166; xe và chỉ dẫn đường là bối cảnh hình ảnh/UI. |
+| 00167 · 02:12–02:30 | 0x005F157D; 0x9D21B633 | Raul trách cách làm cẩu thả, nói với Andrea; câu dưới mờ là lượt riêng. Sau đó Andrea nói với Jason rằng Lucia tự lo được. Không gộp lời hai người. |
+| 00167 · 05:30 | 0x6A1760DC | Nhân viên ở quầy đang thử gọi và nhận xét không ai bắt máy; khác lời của Jason và mục tiêu trên HUD. |
+| 00167 · 13:47 → 00168 00:00 | 0x515437C4 | Nối cùng bài đăng trên điện thoại trong xe. Chữ trong ảnh và chú thích bài đăng là văn bản mạng xã hội hư cấu, không phải thoại của tài xế hay Jason. |
+| 00168 · 04:10–04:40 | 0x44F7808F; 0xBEDA9D3B | Jason ngồi cùng Karim trong xe. Câu hỏi về ổ cứng sáng, lời đáp mờ; không gán cả hai cho người nói chính trong database. |
+| 00168 · 08:40–14:30 | 0x01B2F14E | ‘Quay lại chương trình thường lệ’ là câu nói đùa, không phải thông báo TV. Các lượt nghe từ camera và chỉ dẫn giao diện cần được phân biệt; chưa khóa hết các giọng chồng. |
+| 00168 · 15:20–16:10 | 0xDC1AA936; 0x3365D8F7 | Tách lời trong đoạn phim trên laptop khỏi lời nhóm tại bến. Raul nói về thứ có nhiều người nhòm ngó; chuyện người mua là lời của nhân vật. |
+| 00168 · 16:56–17:00 | 0xAB417066; 0x18F7CC0D | Jason tưởng Lucia nhắc ca sĩ khác với chính trị gia; Lucia đính chính là cùng một người. SQLite khớp chiều Jason→Lucia rồi Lucia→Jason. |
+| 00168 · 17:21 | 0x44BDDD48 | Lucia nhận ra chi nhánh Fleeca mà họ đang tới. Không hiểu ‘our’ là nhóm sở hữu ngân hàng; kiểm cầu nối đầu 00169. |
