@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 152,
+  "completed_sample_pass_count": 154,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 153,
+  "next_file_index": 155,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -275,7 +275,10 @@
     "context/gameplay_qa/v2_00149-00150_verified_fixes.tsv",
     "context/gameplay_qa/v2_00151-00152_pass01.tsv",
     "context/gameplay_qa/v2_00151-00152_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00151-00152_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00151-00152_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00153-00154_pass01.tsv",
+    "context/gameplay_qa/v2_00153-00154_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -431,50 +434,59 @@
     "00149: cuộc gọi chung của Abe có hai key ‘paper trail’ trùng câu. Giữ ứng viên, không đổi hàng loạt xưng hô. Lời nền trên đường và lượt tại tiệm đồng hồ chưa rà từng câu.",
     "00150: câu đáp mờ ở 0x7000C198 cần xác minh riêng người nói; lời quanh hồ bơi và các lượt chồng tiếng tại Ajax Gym chưa phân vai từng câu. Cuối clip Lucia ở sảnh Ajax, kiểm nối 00151.",
     "00151: phân biệt giấc mơ và lời TV, cuộc gọi Nate và cuộc gọi Andy; chưa rà từng key lặp quanh các cảnh này.",
-    "00152: lời nền ở bãi biển và giọng chồng khi Nate nghe điện thoại chưa gán từng lượt. Cuối clip còn Lucia và Nate trên xe; kiểm hình mở 00153."
+    "00152: lời nền ở bãi biển và giọng chồng khi Nate nghe điện thoại chưa gán từng lượt. Cuối clip còn Lucia và Nate trên xe; kiểm hình mở 00153.",
+    "00153: nhiều lời nền ở tiệm kem và lúc chuyển sang Jason; giữ tách nhiệm vụ/UI khỏi thoại. Cuộc gọi cuối clip là của Andrés bên hồ bơi.",
+    "00154: nhiều phụ đề chồng ở The Vault; dòng mờ không mặc định là lời của người nói dòng sáng. Cuối clip còn ở cầu thang hộp đêm; kiểm đầu 00155."
   ],
-  "updated": "2026-12-15T15:23:33Z",
+  "updated": "2026-12-15T15:56:11Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T15:21:20Z",
-    "first_file": 151,
-    "last_file": 152,
+    "scheduled_for": "2026-12-15T15:51:20Z",
+    "first_file": 153,
+    "last_file": 154,
     "clip_count": 2,
-    "source_seconds": 2039.177,
-    "elapsed_seconds_to_checkpoint_write": 133,
-    "work_elapsed_seconds_to_checkpoint_write": 161,
-    "batch_size_decision": "Hai clip 33:59; thêm 00153 sẽ lên 46:00. Giữ hai để kiểm thoại Lucia–Jason và các lượt chuyển nhân vật.",
+    "source_seconds": 1938.235,
+    "elapsed_seconds_to_checkpoint_write": 291,
+    "work_elapsed_seconds_to_checkpoint_write": 186,
+    "batch_size_decision": "Hai clip 32:18; thêm 00155 sẽ lên 51:24. Giữ hai để kiểm kỹ phụ đề kép và đổi người nghe.",
     "open_cue_categories": [
-      "00151: phân biệt giấc mơ và lời TV, cuộc gọi Nate và cuộc gọi Andy; chưa rà từng key lặp quanh các cảnh này.",
-      "00152: lời nền ở bãi biển và giọng chồng khi Nate nghe điện thoại chưa gán từng lượt. Cuối clip còn Lucia và Nate trên xe; kiểm hình mở 00153."
+      "00153: nhiều lời nền ở tiệm kem và lúc chuyển sang Jason; giữ tách nhiệm vụ/UI khỏi thoại. Cuộc gọi cuối clip là của Andrés bên hồ bơi.",
+      "00154: nhiều phụ đề chồng ở The Vault; dòng mờ không mặc định là lời của người nói dòng sáng. Cuối clip còn ở cầu thang hộp đêm; kiểm đầu 00155."
     ],
     "corrections": [
       {
-        "file": 151,
-        "patch": 564,
-        "key": "0x578EB0C2",
-        "commit": "2cd2d7c4ef6ac4ccd73e00149023c6aa63d04e8c",
-        "report": "context/gameplay_qa/v2_00151-00152_verified_fixes.tsv"
+        "file": 153,
+        "patch": 660,
+        "key": "0xEDD037D7",
+        "commit": "e3aced2aba3a0a025e7b1bc3be5c3e34c15997c9",
+        "report": "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
       },
       {
-        "file": 151,
-        "patch": 1117,
-        "key": "0x23E8E2D7",
-        "commit": "010f77a24eefb9f51ed990e8b11510de91a9d9e1",
-        "report": "context/gameplay_qa/v2_00151-00152_verified_fixes.tsv"
+        "file": 154,
+        "patch": 1052,
+        "key": "0xF0230E44",
+        "commit": "f49fb858d6f1e70bf22018aaa4c29b62bbc77c3a",
+        "report": "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
       },
       {
-        "file": 151,
-        "patch": 1118,
-        "key": "0x502EBB9A",
-        "commit": "56adbaa87f8b2f508161ecdec1cbbc456d705aea",
-        "report": "context/gameplay_qa/v2_00151-00152_verified_fixes.tsv"
+        "file": 154,
+        "patch": 1053,
+        "key": "0x13D3D5A5",
+        "commit": "c720149fcdc52161723971d7d521c57d64f04e9a",
+        "report": "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
       },
       {
-        "file": 151,
-        "patch": 1118,
-        "key": "0xC96AADDC",
-        "commit": "56adbaa87f8b2f508161ecdec1cbbc456d705aea",
-        "report": "context/gameplay_qa/v2_00151-00152_verified_fixes.tsv"
+        "file": 154,
+        "patch": 1055,
+        "key": "0x4551389F",
+        "commit": "e783331c8fc84031227d82fb114e128e276cb134",
+        "report": "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
+      },
+      {
+        "file": 154,
+        "patch": 1052,
+        "key": "0x3BF5822C",
+        "commit": "2ebb836836b8bf120c1dd2171daf7f33f9575b80",
+        "report": "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
