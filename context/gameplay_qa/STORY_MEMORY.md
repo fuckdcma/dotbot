@@ -984,3 +984,18 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00170 · 02:54–03:33 | — | Lucia nhận cuộc gọi của Kordell (HUD + khung hình), thay cảnh nói chuyện với Andre ở quầy. Không quy các câu về tiền và chia phần cho Andre. |
 | 00170 · 11:10–14:10 | 0xBF011575; 0xA1B6CAF3 | Lời ở quầy và đoạn sau trong phòng có Celine/Andre không phải một lượt thoại. Vẫn để mở những câu chen hoặc lời kể về người thứ ba. |
 | 00170 · 15:10–15:30 | — | Menu Makeup ở Bellissima là giao diện, không phải lời nói. |
+
+### 00171–00172 · Câu chuyện làm cha và đêm mở VYB
+
+| Mốc | Mã câu nếu khớp | Ngữ cảnh và lưu ý |
+|---|---|---|
+| 00171 · 00:00 | — | Tiếp cảnh Pfister sáng màu trên cao tốc từ cuối 00170; lời nhạc nền tách khỏi người đang lái. |
+| 00171 · 05:45–06:35 | 0x6FC135C7; 0xF0B2B7AC | Lucia và Jason đứng cùng ở đoạn chuyển cảnh; có nhiều lượt liên tiếp. Sang cảnh khác, Jason nói chuyện với Raul. Không gán loạt câu chỉ vì có cùng nhân vật trong hình. |
+| 00171 · 06:32 | 0xED0BB1CE | Raul nói Valentina đã đem đồ tới; Valentina được nhắc tới, không phải người nói. |
+| 00171 · 08:55–10:33 | 0x34FE64DD; 0x9C433389; 0xBC3E75A7 | Raul kể về con trai và nói trẻ nhỏ học theo người lớn; Jason dùng thành ngữ đảo để trêu rằng con không giống bố. Sau chuyển cảnh có giọng vang lại, không phải lượt nói mới. |
+| 00171 · 11:18–12:12 | 0x166DA738; 0x08200965; 0x436E7EE9 | Jason kể lại cho Lucia. Lucia nghi ngờ động cơ của Raul và trấn an Jason về chuyện làm cha. Ý kiến của Lucia không bác bỏ hay xác nhận Raul có con. |
+| 00171 · 18:12 → 00172 00:00 | 0x78C51939 | Cùng hồ bơi và Lucia. Địa chỉ VYB trong Doigt D’or đến từ thông báo tin nhắn mang tên Dre’Quan, không phải khách bên hồ nói. |
+| 00172 · 03:39–04:17 | 0xC1D8066D; 0x735EE978; 0x6FEE17E1 | Dre’Quan giới thiệu văn phòng và VYB với Lucia, gọi cô Loony và nói về vai trò tại Only Raw Events. Jay được nhắc tới, không phải người nghe tại chỗ. |
+| 00172 · 05:44–06:45 | 0xFCBA77FD | Dre’Quan nói sẽ giới thiệu Royce với Lucia; các lượt nhóm tách khỏi đoạn hai người lên cầu thang. ‘Người nhà’ ở đoạn riêng chỉ sự thân thiết, không phải xác nhận huyết thống. |
+| 00172 · 08:10–09:30 | — | Giao diện đèn/sân khấu tách khỏi lời nhóm nhạc và nhân viên. |
+| 00172 · 10:34–15:54 | — | Jason xuất hiện trong phần sự kiện VYB. Lời của Dre’Quan, nhóm khách, nhạc nền và thông tin trên thẻ khách là các nguồn khác nhau. Cuối clip HUD hiển thị KD; không tự suy người đang nói từ HUD. |
