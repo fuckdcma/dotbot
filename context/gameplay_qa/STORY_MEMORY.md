@@ -897,3 +897,16 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00157 · cuối → 00158 · đầu | Jason gọi Billy và nêu giả thiết. Lượt đáp gọi Jason là Jay. | Giữ câu điều kiện. Không coi tên trên HUD hay người đang điều khiển là người nói tất cả các lượt. |
 | 00158 · 00:35–05:20 | Chuyển giữa lời bình ở trường đua, khách và các lượt của Jason/Lucia. | Phụ đề, giọng nói và HUD phải đối chiếu riêng, không ghép thành một giọng. |
 | 00158 · 15:46–16:14 | Jason và Lucia nói riêng về việc Billy đẩy mọi chuyện quá xa, chuyện Ambrosia rồi đùa về ám nhau. | Dùng anh–em đúng chiều; cả khi hình chỉ hiện Jason, lời Lucia vẫn là lượt riêng. Tin Dre’Quan và The Lone Rider không phải thoại. |
+
+### 00159–00160 · Randy nhận xe, Velvet Palm Motel và cuộc gọi của Nate
+
+| Mốc | Mã câu nếu khớp | Ngữ cảnh và lưu ý |
+|---|---|---|
+| 00159 · 00:00 | — | Jason lên Albany Primo; nối từ bãi xe gần cửa hàng Emerald Springs ở cuối 00158. Tên xe là HUD. |
+| 00159 · 05:54–06:05 | 0x08C146C5; 0x4D84860D; 0x76A2DD6F | Randy nhận chiếc xe đỏ bị trầy. Hai câu đã sửa làm rõ Randy đang nói về xe; câu bãi phế liệu là lượt khác. |
+| 00159 · 09:08–10:02 | 0xD6C123ED | Góc điều khiển đã chuyển sang Lucia. Cô từ chối lời khoe khoang ở hành lang; lượt hỏi dịch vụ đưa đón ở sảnh và lời tài xế là các lượt riêng. |
+| 00159 · 10:59–12:34 | 0x62E9F354 | Lucia tới gặp nhóm; sau đó tin từ Andrea hiện địa chỉ Velvet Palm Motel. Tách người gửi tin khỏi người đọc thành tiếng. |
+| 00159 · 15:56 → 00160 00:00 | — | Lucia đi dọc tường bên ngoài nhà nghỉ; cảnh đi bộ vắt qua chỗ cắt. |
+| 00160 · 04:23–04:51 | 0xEA32F0FB; 0x16C64A21 | HUD bảo Jason gặp lại Lucia. Hai người nói riêng sau cảnh nhà nghỉ; câu khen anh diễn thật là Lucia nói với Jason theo phụ đề khớp khóa và SQLite. Lượt nhận xét về cô ấy tiếp theo là riêng. |
+| 00160 · 05:34–07:08 | 0x26D2032D; 0x13EB939A (ứng viên) | Nate gọi cho Lucia nhắc chuyện Raina; cảnh hồ bơi là lượt tiếp theo trong clip. Không lấy thoại điện thoại gán cho người đang xuất hiện trên hình. |
+| 00160 · 17:18 | 0x94A9697F | Jason đứng cạnh xe đỏ đen và một người khác; câu về chiếc xe tách khỏi mục tiêu HUD. Kiểm cầu nối ở đầu 00161. |
