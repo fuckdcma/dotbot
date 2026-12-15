@@ -856,3 +856,14 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00150 · 02:25–02:55 | Jason và Dre’Quan tìm KD ở sảnh. | KD là người họ đang tìm, không phải Royce. |
 | 00150 · 05:47–05:53 | Câu hỏi về bài nổi nhất ở dòng sáng, ‘Don’t matter’ ở dòng mờ. | Hai lượt trong cùng cue `0x7000C198`; giữ `~n~~m~` và không tự gán người nói câu đáp. |
 | 00150 · 06:06–06:42 | Trao đổi ở cạnh hồ bơi chuyển sang chuyện một người nói có bằng chứng. | Receipts là bằng chứng theo lời nhân vật; không khẳng định bằng chứng đã được thấy. |
+
+### 00151–00152 · Cisco, cuộc gọi Cellerica và Nate
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00151 · 00:00–01:35 | Nối từ Lucia ở Ajax sang Jason ở căn hộ. | Người được điều khiển có thể đổi; không gán mọi câu cho nhân vật đang hiện trước máy quay. |
+| 00151 · 04:02–04:25 | Lucia kể với Jason rằng cô tình cờ gặp Cisco trước giờ hẹn Raul ở Stockyard. | Dùng em–anh trong cảnh này. Việc Cisco theo dõi và quan hệ với người đi cùng đều chưa được xác nhận. |
+| 00151 · 08:00–09:35 | Jason và Lucia chuyển sang kể giấc mơ. | Phần được kể là giấc mơ, không nhập vào diễn biến đã xảy ra; TV là nguồn riêng. |
+| 00151 · 17:39–18:14, 22:03–22:07 | Andy nêu phí gia nhập Cellerica; về cuối một thông báo riêng của BuckMe báo đạt mục tiêu tiết kiệm gia đình. | Đủ điều kiện gia nhập không phải đã trả phí. Không gộp lời Andy với thông báo BuckMe. |
+| 00152 · 00:00–05:12 | Nối bãi biển với Lucia, xen lời nền và menu quầy kem. | Không nhận người nói từ ASR một mình khi nhiều NPC cùng lên tiếng. |
+| 00152 · 06:33–06:42, 09:36–09:55 | Lucia nhắc Nate rằng anh muốn tập. Về sau Nate khoe chiếc Invetero Coquette. | Giữ riêng cuộc nói chuyện Lucia–Nate, giọng bên điện thoại và lời miêu tả tên xe. |
