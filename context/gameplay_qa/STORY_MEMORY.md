@@ -924,3 +924,18 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00162 · 01:46–02:16 | 0x676BB263; 0x16761079; 0x2E1D3FC7; 0xE59E2ECA | Abe nói trong cuộc gọi có cả Lucia và Jason. Giữ lời trách, điều kiện và tiếng Tây Ban Nha; bỏ đại từ chỉ một người nếu chưa xác định Abe quay sang ai. |
 | 00162 · 02:27–03:30 | — | Lượt nói chuyện ở sân khu nhà tách khỏi cuộc gọi Abe; các cửa hàng có lời khách, nhân viên và thông báo màn hình riêng. |
 | 00162 · 07:25–11:10 | — | Có tiếng bộ đàm và lời nền chồng lên gameplay. Cuối clip Lucia ở gần biển Usher, đang trên xe máy; kiểm nối ở 00163. |
+
+### 00163–00164 · Cal ở công viên, Megamundo và đoạn gặp Rafa
+
+| Mốc | Mã câu nếu khớp | Ngữ cảnh và lưu ý |
+|---|---|---|
+| 00163 · 00:00–01:10 | — | Nối phần Lucia đi xe máy từ cuối 00162; tên địa điểm và chỉ dẫn trên bản đồ là UI. |
+| 00163 · 01:28–01:38 | 0x110ED4FF; 0xD51DDD2A; 0x034DB97D | Cal và Jason ngồi ghế công viên. Cal vừa lo vừa đùa về áo choàng tắm; lời chào ‘Bye, Cal’ bên dưới là Jason, không gộp vào lượt Cal. |
+| 00163 · 06:00 | 0x61E67038 / 0xC8406221 / 0x024EA622 (ứng viên) | Jason nói chuyện bên xe với một người khác. Câu đùa ‘chivalry’ có nhiều khóa trùng; chưa chọn biến thể. |
+| 00163 · 07:57–08:27 | 0x05C76B43 / 0x61BA245F / 0x1C6B835B (cùng lời) | Jason được đón ở Megamundo. Gustavo xin lỗi về khởi đầu không thuận và khen Jason; đúng cảnh, nhưng ba khóa trùng vẫn chưa phân biệt. |
+| 00163 · 10:00–12:10 | — | Tại Megamundo, Andrés gọi tên Gustavo, Max và Alejandro. Sau đó Jason nghe một người trong xe thừa nhận sợ hãi; không coi hình chỉ hiện Jason là bằng chứng anh nói mọi câu. |
+| 00163 · 14:23 → 00164 00:00 | 0x0B8C2BD5 | Câu gọi Lu ở cuối 00163 và cùng chiếc xe đầu 00164 là cầu nối; không suy ra lịch chung của các nhiệm vụ thế giới mở. |
+| 00164 · 02:30–05:30 | 0xB53C111E; 0x8BCF83A8 | Trong đoạn trao đổi về Rafa, có lời từ xa lúc góc nhìn ở Lucia. Giữ nói lắp và tách lời đối thoại khỏi HUD. |
+| 00164 · 06:08–07:10 | 0x1CBC9CC6; 0x550E0D90 | Lucia gặp Rafa trong phòng có đồ chơi. Câu về app và thông báo cập nhật chồng nhau lúc cảnh đổi; metadata gán một số câu cho mã giọng dẫn xuất, chưa đủ để gọi tên người nói theo hình. |
+| 00164 · 20:50 | 0x818D97F0 | Tại quán ăn, người đang nói chỉ về Jason và Lucia. ‘These guys’ chỉ đúng hai người, giọng nói đùa; còn lời cười trong mã âm giọng. |
+| 00164 · 23:19 | — | Jason mặc áo hoa ở phòng hướng biển, có người ngoài ban công. Kiểm danh tính và mạch cảnh khi mở 00165. |
