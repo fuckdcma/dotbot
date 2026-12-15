@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 129,
+  "completed_sample_pass_count": 131,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 130,
+  "next_file_index": 132,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -242,7 +242,10 @@
     "context/gameplay_qa/v2_00126-00127_verified_fixes.tsv",
     "context/gameplay_qa/v2_00128-00129_pass01.tsv",
     "context/gameplay_qa/v2_00128-00129_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00128-00129_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00128-00129_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00130-00131_pass01.tsv",
+    "context/gameplay_qa/v2_00130-00131_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00130-00131_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -375,43 +378,66 @@
     "00126: các biến thể lời ở sảnh khách sạn và các câu nói chồng lúc Lucia nói với Mia/Tomás chưa rà hết. Không chuyển ngôi mẹ–con thành quy tắc cho mọi đoạn.",
     "00127: lời nền hồ bơi và các biến thể Celine/Pablo còn mở; giữ cảnh giấc mơ Tommy riêng. Đầu 00128 kiểm nối từ hành lang có biển Hotel × Zenith.",
     "00128: lời nền trong phòng tập, lời NPC ở hành lang Y và các mục trang điểm/tóc chưa đối chiếu hết; chỉ áp sửa Celine và tên mục bắt sáng có hình xác nhận.",
-    "00129: hai biến thể trùng lời lễ tân và Rob chưa chốt key; thoại chồng với điện thoại và TV chưa rà từng câu. Cuối clip Lucia ngồi xe do khách sạn gọi; kiểm hình mở 00130."
+    "00129: hai biến thể trùng lời lễ tân và Rob chưa chốt key; thoại chồng với điện thoại và TV chưa rà từng câu. Cuối clip Lucia ngồi xe do khách sạn gọi; kiểm hình mở 00130.",
+    "00130: lời về Yago và cảnh trên cầu có nhiều người nói cùng lúc; chưa chốt người nói cho cue kéo người lên bằng một tay. Mục UI quần áo và lời NPC nền chưa rà hết.",
+    "00131: lễ tân có lời chỉ đường trùng key; thoại nhanh và chồng ở Lucretia còn cần rà. Buck Yourself xuất hiện trong giao diện chuyển vào quỹ gia đình, có hai key ứng viên nên chưa sửa. Cuối clip kiểm cảnh nối trên thuyền ở 00132."
   ],
-  "updated": "2026-12-15T09:55:09Z",
+  "updated": "2026-12-15T10:25:21Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T09:51:20Z",
-    "first_file": 128,
-    "last_file": 129,
+    "scheduled_for": "2026-12-15T10:21:20Z",
+    "first_file": 130,
+    "last_file": 131,
     "clip_count": 2,
-    "source_seconds": 2350.426,
-    "elapsed_seconds_to_checkpoint_write": 229,
+    "source_seconds": 1638.938,
+    "elapsed_seconds_to_checkpoint_write": 241,
     "work_elapsed_seconds_to_checkpoint_write": 181,
-    "batch_size_decision": "Hai clip 39:10, có nhiều cảnh thoại tại phòng tập, sảnh và đại lý. Clip thứ ba sẽ đưa tổng lên 52:35.",
+    "batch_size_decision": "Hai clip 27:19, đủ đối chiếu xưng hô ở Ocean Beach và cuộc hẹn tại Lucretia. Clip thứ ba sẽ nâng tổng lên 45:48.",
     "open_cue_categories": [
-      "00128: lời nền trong phòng tập, lời NPC ở hành lang Y và các mục trang điểm/tóc chưa đối chiếu hết; chỉ áp sửa Celine và tên mục bắt sáng có hình xác nhận.",
-      "00129: hai biến thể trùng lời lễ tân và Rob chưa chốt key; thoại chồng với điện thoại và TV chưa rà từng câu. Cuối clip Lucia ngồi xe do khách sạn gọi; kiểm hình mở 00130."
+      "00130: lời về Yago và cảnh trên cầu có nhiều người nói cùng lúc; chưa chốt người nói cho cue kéo người lên bằng một tay. Mục UI quần áo và lời NPC nền chưa rà hết.",
+      "00131: lễ tân có lời chỉ đường trùng key; thoại nhanh và chồng ở Lucretia còn cần rà. Buck Yourself xuất hiện trong giao diện chuyển vào quỹ gia đình, có hai key ứng viên nên chưa sửa. Cuối clip kiểm cảnh nối trên thuyền ở 00132."
     ],
     "corrections": [
       {
-        "file": 128,
-        "patch": 737,
-        "key": "0x2B5A9992",
-        "commit": "dba7588f0c311ab54c779847afc064eb8b3e5743",
-        "report": "context/gameplay_qa/v2_00128-00129_verified_fixes.tsv"
+        "file": 130,
+        "patch": 1095,
+        "key": "0x424E9144",
+        "commit": "fb7e21ba296e15db2aaac58e13a14354ec8cb773",
+        "report": "context/gameplay_qa/v2_00130-00131_verified_fixes.tsv"
       },
       {
-        "file": 128,
-        "patch": 584,
-        "key": "0x56195854",
-        "commit": "a79610cdcc1a796fb999b4344128a4b1e93007fa",
-        "report": "context/gameplay_qa/v2_00128-00129_verified_fixes.tsv"
+        "file": 130,
+        "patch": 1097,
+        "key": "0x7814FCD0",
+        "commit": "a75c6edd3d27231c5621065b198afb763fe5e6bd",
+        "report": "context/gameplay_qa/v2_00130-00131_verified_fixes.tsv"
       },
       {
-        "file": 129,
-        "patch": 1051,
-        "key": "0x591C6C12",
-        "commit": "e49a88a18200b6493d77d5789976ae6caa6d0d04",
-        "report": "context/gameplay_qa/v2_00128-00129_verified_fixes.tsv"
+        "file": 130,
+        "patch": 1096,
+        "key": "0x2DD0E849",
+        "commit": "4dd69fd14683184f78ab1bfb89dc1e9b55bfbdf5",
+        "report": "context/gameplay_qa/v2_00130-00131_verified_fixes.tsv"
+      },
+      {
+        "file": 131,
+        "patch": 798,
+        "key": "0x7CC5E095",
+        "commit": "292f5971281fa3734f317662bf914cbdd2a71402",
+        "report": "context/gameplay_qa/v2_00130-00131_verified_fixes.tsv"
+      },
+      {
+        "file": 131,
+        "patch": 798,
+        "key": "0xDB751F56",
+        "commit": "292f5971281fa3734f317662bf914cbdd2a71402",
+        "report": "context/gameplay_qa/v2_00130-00131_verified_fixes.tsv"
+      },
+      {
+        "file": 131,
+        "patch": 798,
+        "key": "0x45896719",
+        "commit": "292f5971281fa3734f317662bf914cbdd2a71402",
+        "report": "context/gameplay_qa/v2_00130-00131_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
