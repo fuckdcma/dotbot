@@ -1074,3 +1074,16 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00180 · 21:47–23:20 | 0x5904CAF3; 0xBD163D1A | Lucia hỏi Jason về tin nhắn Vinny và nói hai người có lẽ đã đặt cược nhầm người. Tin nhắn Vinny hiện ở HUD, không phải lời đang nói trong phòng tập. |
 | 00180 · 25:35–26:52 | 0xD261050A | Lucia nói chuyện với Darden ở khu ghế sát cửa kính; Jason đang ở phía xa. Không hiểu lời mở đầu làm thân là quan hệ vốn thân thiết. |
 | 00180 · 27:47–28:59 | 0x8EDB5F37 / 0xE98486B8 (hai key trùng) | Jason lái xe màu cam; cuộc gọi về bệnh viện và sinh con riêng với chỉ dẫn dẫn đường. Chưa xác minh biến thể key cuộc gọi; kiểm nối đầu 00181. |
+
+## Gameplay v2 · 00181 · Rà mẫu và đối chiếu SQLite (chưa QA từng câu)
+
+| Clip · Mốc | Key / ứng viên | Ngữ cảnh |
+|---|---|---|
+| 00181 · 00:00–00:33 | 0x8EDB5F37 / 0xE98486B8 (hai key trùng) | Nối xe màu cam từ 00180. Jason lái Mattia đến bệnh viện, không phải chở Lucia đi sinh. Tách giọng qua điện thoại, câu tiếng Ý và đồng hồ nhiệm vụ. |
+| 00181 · 00:50–01:05 | 0xD04D3E72; 0x9E925AF5; 0xD3CBC56F | Mattia lo bỏ lỡ lúc vợ sinh, Jason trấn an. SQLite khớp lời nguồn và từng vị trí/key; xác định người nghe theo đoạn hội thoại. |
+| 00181 · 01:17–02:25 | 0x083AEEB3; 0xDA9C9377 | Cuộc gọi vào St. Vitus Medical Center tách khỏi người đang nói trong xe. HIPAA là chữ trong thoại, không chép theo ASR thành hip-hop. |
+| 00181 · 03:00–03:49 | 0xBEF13C93; 0x5E5B6C81 | Tại bệnh viện, Mattia nói với Jason về dự định đưa vợ con rời Vice City. Đó là dự định của Mattia, không phải quyết định đã thực hiện hay lời thoại về Tommy. |
+| 00181 · 04:21–05:06 | 0x3614EC8F; 0x68D3520B; 0x7EB67DD1 | Jason kể lại việc sinh con của vợ Mattia; Lucia đáp lại dè dặt và hai người nói về thỏa thuận Giorgio. Đây là hai cuộc trao đổi riêng. |
+| 00181 · 06:30–08:15 | — | Vinny nói với cả Jason và Lucia trên sân thượng; sau đó đổi cảnh. Không gộp thoại của nhóm với tiếng ngoài khung. |
+| 00181 · 08:15–15:53 | — | Đoạn chơi tập trung vào Lucia trên tàu; lời bộ đàm, phụ đề và chữ nhiệm vụ là các lớp riêng. Tiếng nói trùng và câu không có tag cần nghe lại. |
+| 00181 · 16:05–17:32 | — | Jason và Lucia nói tại khu ghế ngoài trời; sau đó sang buổi họp của nhóm trong phòng tối. Kiểm nối tại đầu 00182; không cố định trình tự cho các nhánh thế giới mở. |
