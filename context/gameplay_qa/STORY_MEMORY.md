@@ -795,3 +795,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00138 · 03:24–03:32, 05:58 | Lucia nói móc một người đàn ông về đôi giày; sau đó cô hỏi Jason đã gặp Andrés chưa. | “Them” là đôi giày, không phải vật vô danh; câu với Jason vẫn là anh–em. |
 | 00138 · 14:58–15:40 | Sau sự cố ở buổi tiệc, các nhân vật nhắc FAP; phụ đề ghi tên đầy đủ Fuerzas Armadas Populares. | Giữ tên riêng và viết tắt. Câu hỏi và câu đáp đậm/mờ là hai lượt. Ghi nhận đây là lời xác định của nhân vật trong cảnh. |
 | 00138 · 21:05–21:28 | Cuối clip Lucia ở menu Makeup của Oomph!, có mục Smoky White Gold. | Đây là màu trang điểm, không phải màu nhuộm tóc. Kiểm hình mở 00139 trước khi nối cảnh. |
+
+### 00139–00140 · Zenith, khách sạn Y và Dimez
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00139 · 00:12–04:10 | Nối menu Oomph! của Lucia rồi tới menu tóc của Jason và Zenith. Lucia gặp Celine ở khu tập. | Tách thoại khách khỏi nhân viên, UI và tiếng phát trong phòng tập. Câu than về công giữ dáng không mặc định do Lucia nói chỉ vì đang điều khiển cô. |
+| 00139 · 16:55–17:58 | Jason kể riêng với Lucia về chú Sean: người vừa khiến anh vướng chuyện vừa đối xử tử tế với anh. | Hai câu dùng ngôi anh với Lucia; không gọi Sean là cậu đồng trang lứa. “Net neutral” là hai mặt bù nhau. |
+| 00139 · 18:18–19:14 → 00140 · 00:22 | Nhân viên nhắc ông Ye ngủ ở sảnh; Lucia trêu Jason về việc ngủ say. Tại cùng khách sạn, lễ tân sắp xếp xe. | Giữ tên Ye theo phụ đề. Lễ tân và tài xế là hai người; xe sẽ đợi ông bà Walker, không dùng “họ” như nhiều tài xế. |
+| 00140 · 03:49–07:10 | Dre’Quan nói về chụp Dimez; phần sau có UI Take Photo. | ‘Shots’ là ảnh chụp; ‘money shot’ là cảnh chụp ăn tiền. Giữ Dimez là tên nhóm. |
+| 00140 · 16:54–17:10 | Lucia nói với Jason về D và Bae-Luxe, rồi cảnh chuyển sang hai người ở hẻm dưới cầu. | Ghi nhận lời đoán của Lucia, không chốt hai người kia là một cặp. Kiểm hình mở 00141 trước khi nối cảnh. |
