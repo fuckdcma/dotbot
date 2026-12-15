@@ -1046,3 +1046,17 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00178 · 04:10–05:50 | 0xF688F54C; 0xE3FB5031 | Jason trấn an Lucia, hai người sẽ tiếp tục ở bên nhau và đón Tommy. Hai mẩu nguồn nối thành một lời ở đoạn xe cũ; sau đó Lucia gọi Andrea. |
 | 00178 · 07:20–10:30 | — | Cuộc gọi Abe và cuộc gặp Andrea ở khu khán đài là hai cảnh. Lời của nhân vật về người khác là lời kể, không tự biến thành xác nhận sự việc. |
 | 00178 · 11:10–13:47 | — | Starting From Zero là tên mục trên bản đồ. Cuối đoạn là mô tô nước tím ở bờ đô thị ban ngày, kiểm nối đầu 00179. |
+
+## Gameplay v2 · 00179 · Rà mẫu (chưa QA từng câu)
+
+| Clip · Mốc | Key / ứng viên | Ngữ cảnh |
+|---|---|---|
+| 00179 · 00:00–02:15 | — | Nối mô tô nước tím tại bến từ cuối 00178. Sau đó hình chuyển sang Lucia đi bộ; tách chữ mục tiêu và HUD khỏi lời ngoài khung. |
+| 00179 · 02:19–02:46 | 0xA8674872 | Lucia đọc lời nhắn hẹn ở quầy bar sân thượng Açaí Dreams. Phân biệt người đọc lời nhắn với người viết lời nhắn. |
+| 00179 · 02:46–03:19 | 0xF5C650F7; 0x24BC2EDA; 0x87A3F4A8; 0x55891073 | Dòng phụ đề mờ «Oh» là phản ứng riêng. Ngoài High Life Hotel, Jason lo Lucia vào một mình; Lucia đáp lại anh và nói rõ về ổ cứng. Xưng hô anh–em được xác nhận trong cảnh này, không áp cho NPC. |
+| 00179 · 03:48–04:55 | 0x696BA3C9 (ứng viên) | Lucia và Jason nói ở cửa thang máy; ở quầy Açaí Dreams nhân viên chỉ Lucia tới buổi tiệc riêng. Hai lượt thoại có người nghe khác nhau. |
+| 00179 · 05:15–07:55 | — | Buổi gặp trên sân thượng đổi giữa các góc nhìn của Lucia và Jason. Không gán giọng ngoài khung cho người đang hiện hình. |
+| 00179 · 09:10–14:27 | — | Cảnh đối thoại trong phòng rồi chuyển ra ban công. Tên cơ quan National Office of Security Enforcement xuất hiện ở phụ đề; phân biệt lời kể nhân vật với sự kiện đã kiểm chứng. |
+| 00179 · 14:30–17:50 | 0xC0DA8094 (ứng viên) | Cảnh nghỉ đêm tiếp sang sáng; lưu dấu In Italian, không lấy ASR tiếng Anh để gán người nói. The Game Archivist là dấu video. |
+| 00179 · 18:10–19:50 | 0xDA25795F; 0x2843959A | Vinny và Liz được giới thiệu trước Kevin. Savage Mentality Mindset là tên chương trình; các key lặp ở patch khác cần kiểm ngữ cảnh riêng. |
+| 00179 · 20:10–26:16 | — | Chuyển lên trực thăng; tách lời qua tai nghe khỏi chữ giao diện và lời nói trực tiếp. Cuối clip còn ở trên không gần bờ; kiểm điểm nối ở đầu 00180. |
