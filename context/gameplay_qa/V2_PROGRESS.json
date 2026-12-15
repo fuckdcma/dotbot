@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 176,
+  "completed_sample_pass_count": 178,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 177,
+  "next_file_index": 179,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -311,7 +311,10 @@
     "context/gameplay_qa/v2_00173-00174_verified_fixes.tsv",
     "context/gameplay_qa/v2_00175-00176_pass01.tsv",
     "context/gameplay_qa/v2_00175-00176_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00175-00176_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00175-00176_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00177-00178_pass01.tsv",
+    "context/gameplay_qa/v2_00177-00178_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -491,48 +494,102 @@
     "00173: lời sân khấu hoặc nhạc nền chồng các câu của nhóm tại VYB; phản hồi hai dòng không tự gán.",
     "00174: phân biệt thoại qua điện thoại và trong phòng, tên xưng Patrick trong cảnh Janice và người nói thực. Một số câu ngắn hoặc lặp cần đối chiếu biến thể.",
     "00175: thoại chồng, giọng qua thiết bị, chuyển góc và cue tiếng Tây Ban Nha; không khóa tên từ ASR.",
-    "00176: biến thể câu Jason nhắc đón Tommy và lời qua cuộc gọi nhóm cuối clip cần đối chiếu thêm; thời gian hiển thị là cục bộ."
+    "00176: biến thể câu Jason nhắc đón Tommy và lời qua cuộc gọi nhóm cuối clip cần đối chiếu thêm; thời gian hiển thị là cục bộ.",
+    "00177: biến thể giống nhau trong câu đùa Tomás/Tommy giữ mã độc lập; không tuyên bố key cụ thể phát lúc chạy. Lời nhóm/nói đè cuối cảnh chưa khóa hết.",
+    "00178: giọng ngoài khung, lời điện thoại và các thông báo giao diện cần phân biệt."
   ],
-  "updated": "2026-12-15T21:26:38.766Z",
+  "updated": "2026-12-15T21:54:30.290Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T21:21:20+00:00",
-    "first_file": 175,
-    "last_file": 176,
+    "scheduled_for": "2026-12-15T21:51:20+00:00",
+    "first_file": 177,
+    "last_file": 178,
     "clip_count": 2,
-    "source_seconds": 2404.817,
-    "elapsed_seconds_to_checkpoint_write": 319,
-    "work_elapsed_seconds_to_checkpoint_write": 189,
-    "batch_size_decision": "Hai clip tổng 40:05; clip 175 dài gần 25 phút và nhiều đoạn đổi góc, không thêm clip thứ ba.",
+    "source_seconds": 1904.8529999999998,
+    "elapsed_seconds_to_checkpoint_write": 190,
+    "work_elapsed_seconds_to_checkpoint_write": 182,
+    "batch_size_decision": "Hai clip tổng 31:45; có đoạn thoại dài và biến thể cần xác minh, clip 00179 thêm hơn 26 phút.",
     "open_cue_categories": [
-      "thoại chồng",
-      "giọng qua thiết bị",
-      "cue tiếng Tây Ban Nha",
-      "biến thể thoại quanh Tommy"
+      "biến thể cùng câu",
+      "giọng ngoài khung",
+      "lời cuộc gọi",
+      "chữ giao diện"
     ],
     "corrections": [
       {
-        "file": 175,
-        "patch": 664,
-        "key": "0x9101E29A",
-        "commit": "4ff37459ec3d7f1da8d3923a0c018fabe70adc05",
-        "report": "context/gameplay_qa/v2_00175-00176_verified_fixes.tsv"
+        "file": 177,
+        "patch": 869,
+        "key": "0xE5C9A97F",
+        "commit": "307fc311ab2942a51dd949f9e29142cade313ff8",
+        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
       },
       {
-        "file": 176,
-        "patch": 664,
-        "key": "0x12931ACF",
-        "commit": "4ff37459ec3d7f1da8d3923a0c018fabe70adc05",
-        "report": "context/gameplay_qa/v2_00175-00176_verified_fixes.tsv"
+        "file": 177,
+        "patch": 889,
+        "key": "0x8EFA7820",
+        "commit": "d358e6974c785b4ca0a326396e008d2bb4271814",
+        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
       },
       {
-        "file": 176,
-        "patch": 665,
-        "key": "0xA118B7D8",
-        "commit": "d8937b4da8224a189ceab66bc267fc06474d67d7",
-        "report": "context/gameplay_qa/v2_00175-00176_verified_fixes.tsv"
+        "file": 177,
+        "patch": 889,
+        "key": "0x4480D11C",
+        "commit": "d358e6974c785b4ca0a326396e008d2bb4271814",
+        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
+      },
+      {
+        "file": 177,
+        "patch": 889,
+        "key": "0x6D9C3931",
+        "commit": "80a49dcee0c196a4d27985c930c1d65b2bc57960",
+        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
+      },
+      {
+        "file": 177,
+        "patch": 889,
+        "key": "0xA36FFABD",
+        "commit": "80a49dcee0c196a4d27985c930c1d65b2bc57960",
+        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
+      },
+      {
+        "file": 177,
+        "patch": 889,
+        "key": "0x3CF2ADC0",
+        "commit": "80a49dcee0c196a4d27985c930c1d65b2bc57960",
+        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
+      },
+      {
+        "file": 177,
+        "patch": 889,
+        "key": "0xF40F4619",
+        "commit": "80a49dcee0c196a4d27985c930c1d65b2bc57960",
+        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
   },
-  "story_memory": "context/gameplay_qa/STORY_MEMORY.md"
+  "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
+  "source_split_180": {
+    "source_sha256": "38a8efa88366536f3a42eabbd70db13a1f5e35b0d3f83c36a573aafaac56dad1",
+    "source_duration": 1738.984,
+    "segments": [
+      {
+        "name": "part_00180_00.mkv",
+        "start": 0,
+        "end": 903.636,
+        "duration": 903.644,
+        "size": 130927556,
+        "sha256": "21fe4563c17e12fc0abef491f14b6a35f09c1cb7c25623ca60cfbe49621db620"
+      },
+      {
+        "name": "part_00180_01.mkv",
+        "start": 903.636,
+        "end": 1738.904,
+        "duration": 835.348,
+        "size": 106083519,
+        "sha256": "cf487f0a26c94ed8e5074b5ce4eb6027650750d82f17bd3b1d18c310b77744d0"
+      }
+    ],
+    "status": "prepared_not_reviewed",
+    "note": "Nguồn 00180 dài hơn 28 phút. Hai phần liên tiếp theo keyframe; đủ cả hai mới ghi nhận một clip 00180, quy mốc về thời gian nguồn."
+  }
 }
