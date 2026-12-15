@@ -757,3 +757,11 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00128 · 11:26 | Lucia mở bảng màu trang điểm Oomph!. | Gold Highlights là mục bắt sáng vàng kim. |
 | 00128 · 21:03 → 00129 · 00:42 | Cuộc nói chuyện về xe tiếp tục ở cùng quầy Y. Người đối diện lễ tân là Lucia; Mr. Walker sẽ được báo sau. | Không dùng “anh chị” cho lời nói riêng với Lucia ở cue 0x591C6C12; không chốt các câu trùng key chỉ từ chữ. |
 | 00129 · 01:35–03:10 | Rob nhận ra Jason và Lucia rồi giới thiệu xe ở Status Auto Imports. | Comet Retro và Baller là mẫu xe. Không áp cách xưng hô ở quầy lễ tân cho Rob. |
+
+### 00130–00131 · Ocean Beach, Lucretia Law Group và Big House Storage
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00130 · 00:01–01:44 | Nối xe khách sạn. Tại Ocean Beach, Jason đi cùng Lucia và kể về thời còn trong quân đội. Lucia hỏi Jason về quyền tự quyết; anh nói chọn cô và Tommy. | Xưng anh–em trong cảnh này. Đây là chuyện của Jason, khác với hồi tưởng Lucia nuôi bé. |
+| 00131 · 01:15–04:45 | Tại Lucretia Law Group, lễ tân hướng dẫn gặp Sandy, sau đó cả hai lên gặp Abe. Abe nói giọng khoa trương trước cả hai rồi hỏi riêng Lucia liệu cô có chịu tố Jason không. | Lời đề nghị chưa được Lucia chấp nhận. Không dịch “give him up” như giao người theo nghĩa đen; phân biệt lúc Abe nói với cả hai và lúc chỉ nói với Lucia. |
+| 00131 · 08:10–14:00 | Họ trở lại kho Big House Storage vì ổ cứng, sau đó bàn chuyện gặp Raul. Cuối clip chuyển sang cuộc nói chuyện trên thuyền. | Phân biệt thoại về ổ cứng với giao diện BuckMe. Kiểm người nói và cảnh nối ở 00132. |
