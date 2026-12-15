@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 133,
+  "completed_sample_pass_count": 136,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 134,
+  "next_file_index": 137,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -248,7 +248,10 @@
     "context/gameplay_qa/v2_00130-00131_verified_fixes.tsv",
     "context/gameplay_qa/v2_00132-00133_pass01.tsv",
     "context/gameplay_qa/v2_00132-00133_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00132-00133_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00132-00133_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00134-00136_pass01.tsv",
+    "context/gameplay_qa/v2_00134-00136_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -385,43 +388,54 @@
     "00130: lời về Yago và cảnh trên cầu có nhiều người nói cùng lúc; chưa chốt người nói cho cue kéo người lên bằng một tay. Mục UI quần áo và lời NPC nền chưa rà hết.",
     "00131: lễ tân có lời chỉ đường trùng key; thoại nhanh và chồng ở Lucretia còn cần rà. Buck Yourself xuất hiện trong giao diện chuyển vào quỹ gia đình, có hai key ứng viên nên chưa sửa. Cuối clip kiểm cảnh nối trên thuyền ở 00132.",
     "00132: lời nền tại Ajax Gym, chuyển từ Jason sang Lucia, và đoạn Lucia gặp Nate ở buồng nhuộm da còn cần rà từng câu; phân biệt Raina ở phòng tạo dáng với tên Kat trong cuộc gọi sau.",
-    "00133: còn các biến thể lời chồng trong thang máy/Grand Majestic. Cuộc gọi Valentina về Andrés de León có ba key trùng chữ, chưa chọn. 00134 kiểm nối Lucia ở công viên."
+    "00133: còn các biến thể lời chồng trong thang máy/Grand Majestic. Cuộc gọi Valentina về Andrés de León có ba key trùng chữ, chưa chọn. 00134 kiểm nối Lucia ở công viên.",
+    "00134: lời quảng cáo AudaCity và lời nền người đi công viên chưa rà hết; phân biệt giọng trong video quảng cáo với người đứng ở quầy.",
+    "00135: nhiều tiếng chồng và tín hiệu bộ đàm, ASR không bắt toàn bộ thoại. Chưa chốt hai biến thể về Ian.",
+    "00136: cảnh ngoài đường có đoạn ASR thưa dù toàn bộ âm thanh đã được đưa qua nhận dạng; chưa xác minh hết lời nền hoặc mỗi lựa chọn. Mở 00137 ở mốc Felipe, không suy kết quả."
   ],
-  "updated": "2026-12-15T10:55:21Z",
+  "updated": "2026-12-15T11:28:20Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T10:51:20Z",
-    "first_file": 132,
-    "last_file": 133,
-    "clip_count": 2,
-    "source_seconds": 2121.234,
-    "elapsed_seconds_to_checkpoint_write": 241,
-    "work_elapsed_seconds_to_checkpoint_write": 227,
-    "batch_size_decision": "Hai clip 35:21, đủ đối chiếu cảnh đổi nhân vật và hai cuộc gọi; clip thứ ba nâng tổng lên 46:09.",
+    "scheduled_for": "2026-12-15T11:21:20Z",
+    "first_file": 134,
+    "last_file": 136,
+    "clip_count": 3,
+    "source_seconds": 1987.638,
+    "elapsed_seconds_to_checkpoint_write": 420,
+    "work_elapsed_seconds_to_checkpoint_write": 304,
+    "batch_size_decision": "Ba clip ngắn tổng 33:08, đã xác minh đủ thời lượng và còn thời gian soi các cue. Nhận dạng riêng clip 00135 chậm hơn do nhiều tiếng chồng; không coi 3 clip là mặc định.",
     "open_cue_categories": [
-      "00132: lời nền tại Ajax Gym, chuyển từ Jason sang Lucia, và đoạn Lucia gặp Nate ở buồng nhuộm da còn cần rà từng câu; phân biệt Raina ở phòng tạo dáng với tên Kat trong cuộc gọi sau.",
-      "00133: còn các biến thể lời chồng trong thang máy/Grand Majestic. Cuộc gọi Valentina về Andrés de León có ba key trùng chữ, chưa chọn. 00134 kiểm nối Lucia ở công viên."
+      "00134: lời quảng cáo AudaCity và lời nền người đi công viên chưa rà hết; phân biệt giọng trong video quảng cáo với người đứng ở quầy.",
+      "00135: nhiều tiếng chồng và tín hiệu bộ đàm, ASR không bắt toàn bộ thoại. Chưa chốt hai biến thể về Ian.",
+      "00136: cảnh ngoài đường có đoạn ASR thưa dù toàn bộ âm thanh đã được đưa qua nhận dạng; chưa xác minh hết lời nền hoặc mỗi lựa chọn. Mở 00137 ở mốc Felipe, không suy kết quả."
     ],
     "corrections": [
       {
-        "file": 132,
-        "patch": 670,
-        "key": "0x0370E033",
-        "commit": "28a299b7ffa81c81803f3f035468297b2a178a00",
-        "report": "context/gameplay_qa/v2_00132-00133_verified_fixes.tsv"
+        "file": 134,
+        "patch": 814,
+        "key": "0x0C25E949",
+        "commit": "2039eed72ccb70554a04393dd634b730088ce4a5",
+        "report": "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv"
       },
       {
-        "file": 133,
-        "patch": 670,
-        "key": "0xFECCE0EB",
-        "commit": "de8e8f0cd78a8a8587c35c22cea29ae6d4c68e99",
-        "report": "context/gameplay_qa/v2_00132-00133_verified_fixes.tsv"
+        "file": 135,
+        "patch": 569,
+        "key": "0x8DDF3825",
+        "commit": "14398d7091b76ede940c641b38f585b1b891146b",
+        "report": "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv"
       },
       {
-        "file": 133,
-        "patch": 670,
-        "key": "0x7236A175",
-        "commit": "de8e8f0cd78a8a8587c35c22cea29ae6d4c68e99",
-        "report": "context/gameplay_qa/v2_00132-00133_verified_fixes.tsv"
+        "file": 136,
+        "patch": 780,
+        "key": "0xD43BAECB",
+        "commit": "060f1838f3e19dc2e8d3290abad84e096398c3f9",
+        "report": "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv"
+      },
+      {
+        "file": 136,
+        "patch": 779,
+        "key": "0xC1E68A21",
+        "commit": "aff88b4d85fcffdcc55acd9e028a4d468a26b819",
+        "report": "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
