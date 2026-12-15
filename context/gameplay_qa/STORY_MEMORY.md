@@ -677,3 +677,14 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **00114 · 04:45–05:55:** Màn hình ốp điện thoại là UI; cuộc gọi có tên Mia, hẹn Lucia gặp ở nhà.
 - **00114 · 07:50–10:55:** Lucia tìm mẹ, gọi họ tên Mia lúc lo và bực. Sau đó nói chuyện trực tiếp với Mia; giữ quan hệ mẹ–con trong cảnh này.
 - **00114 · 11:00–13:04:** Cảnh cạnh hàng rào; đối thoại về khu dân cư được phân cấp để phát triển đô thị. Giữ đó là lời nhân vật, không xác nhận đã giải phóng mặt bằng. Kiểm điểm nối 00115.
+
+### Gameplay v2 · 00115–00116
+- **00115 · 00:00–01:20:** Nối cảnh sân bên hàng rào của 00114. Mia đổi sang tiếng Tây Ban Nha, nói người cộng sự trước không cởi mở với đề xuất. Không gán câu chồng tiếng lân cận cho Mia.
+- **00115 · 01:20–04:30:** Mia và Lucia đi xe mui trần xanh cùng khách xem nhà. Mia nói Caminos Associates với Lucia; đó là tên cơ sở môi giới, không phải tên riêng của khách.
+- **00115 · 04:54–08:40:** Trong nhà Mia chuyển sang giọng môi giới; đồ chủ để lại là vật dụng, và phòng tắm cho khách hiện rõ bồn. Khi Lucia nói riêng với Mia ở sân, giữ mẹ–con. Không áp xưng hô với khách.
+- **00115 · 12:10–15:55:** Lucia trở lại bên Mia ở căn nhà, Mia tiếp tục nói về giao dịch rồi có cuộc gọi riêng. Lucia đến Layin’ Ink; giao diện xăm ở đầu 00116 nối đúng chỗ này.
+- **00116 · 00:00–01:45:** Menu Layin’ Ink: lựa chọn mẫu và vị trí hình xăm là giao diện, không phải lời người thợ.
+- **00116 · 03:50–04:34:** Cảnh phụ ở gara: phụ đề và nguồn xác nhận cát vệ sinh cho mèo và nến thơm, không phải vật ASR đọc nhầm. Tách lời đồn của nhân vật khỏi những gì cảnh xác nhận.
+- **00116 · 05:48–06:36:** The Missing Link: Andrea tự dùng tên Maria và giao Lucia vai Izzy, đưa túi quần áo. Quan hệ họ hàng là nội dung vai diễn, không đưa vào hồ sơ gia đình thật.
+- **00116 · 08:08–15:05:** Khu tụ tập rồi gặp Monty. Xưng hô mami trong lời chào ở đây không có nghĩa mẹ; giữ dấu tiếng Tây Ban Nha và tách lời chào nền, đối thoại chính, nút chụp ảnh.
+- **00116 · 17:50–18:33:** Lucia trở ra sân khu nhà kho cạnh xe đen. Kiểm đầu 00117, chưa suy kết quả nhánh này từ mốc cắt.
