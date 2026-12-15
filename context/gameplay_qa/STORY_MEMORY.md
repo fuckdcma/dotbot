@@ -867,3 +867,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00151 · 17:39–18:14, 22:03–22:07 | Andy nêu phí gia nhập Cellerica; về cuối một thông báo riêng của BuckMe báo đạt mục tiêu tiết kiệm gia đình. | Đủ điều kiện gia nhập không phải đã trả phí. Không gộp lời Andy với thông báo BuckMe. |
 | 00152 · 00:00–05:12 | Nối bãi biển với Lucia, xen lời nền và menu quầy kem. | Không nhận người nói từ ASR một mình khi nhiều NPC cùng lên tiếng. |
 | 00152 · 06:33–06:42, 09:36–09:55 | Lucia nhắc Nate rằng anh muốn tập. Về sau Nate khoe chiếc Invetero Coquette. | Giữ riêng cuộc nói chuyện Lucia–Nate, giọng bên điện thoại và lời miêu tả tên xe. |
+
+### 00153–00154 · Lucia và Nate, Andrés giới thiệu Rafa, đặt đồ uống qua email
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00153 · 00:06–00:12 | Lucia nói với Nate sẽ hỗ trợ anh; Nate đáp thân tình. | ‘My girl’ là lời hưởng ứng, không suy ra người yêu. Tách lời thoại của mỗi người. |
+| 00153 · 03:34–05:08 | Lucia hỏi Nate về tiền và chuyện tập; câu chuyện nối sang Lickety Split. | Giữ đúng tên tiệm, tách lượt nhân viên quầy. |
+| 00153 · cuối → 00154 · 00:49 | Jason gặp Andrés bên hồ bơi. Andrés kết thúc cuộc gọi rồi giới thiệu Jason với con trai Rafa. | Dùng bố–con khi Andrés nói với Rafa; Jason là chú được giới thiệu. Dòng mờ ‘Hey’ là lượt riêng; giữ `~n~~m~`. |
+| 00154 · 01:10–02:35 | Andrés nói với Jason về nhà đài, rồi hỏi Emelda trông Rafa. | Không gộp thành một người nghe. Chưa gán quan hệ họ hàng cho cụm ‘old man’. |
+| 00154 · 12:19–12:44 | Andrés nói sẽ gửi email gọi đồ uống. Jason chuyển lời cho nhân viên quầy, người trả lời sẽ mang đồ tới. | Câu ‘if he mailed it’ nói về email bàn bảy, không phải bưu điện. |
