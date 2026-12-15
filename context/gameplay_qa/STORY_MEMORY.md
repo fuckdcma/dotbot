@@ -887,3 +887,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00155 · cuối → 00156 · 01:36 | Gia đình trao đổi về Rafa trước hiên. Jason ngỏ lời giúp Andrés; Gustavo cắt lời trước khi Andrés bảo Jason đi. | Câu ‘you’ve done enough’ là lời trách của Gustavo với Jason. Giữ riêng câu chửi tiếng Tây Ban Nha ở dòng mờ cuối 00155. |
 | 00156 · 01:50–06:48 | Sau cuộc gọi với Lucia, góc điều khiển chuyển sang Lucia ở Ajax, nơi cô nghe Cisco và Reyna nói chuyện. Sau đó có cuộc gọi về buổi quay. | HUD xác nhận hướng cuộc gọi, không chứng minh người đang hiện là người nói từng câu. Giữ lời kể của Cisco và chuyện quay phim đúng phạm vi cảnh. |
 | 00156 · 14:03–14:10 | Francisco khen Lucia trong xe mui trần đỏ. | ‘Get down to business’ là vào việc không vòng vo và câu tiếp theo khen cô diễn thuyết phục. Chỉ sửa biến thể khớp phụ đề. |
+
+### 00157–00158 · Xe ở sảnh Y, Billy và cuộc nói chuyện tại Emerald Springs
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00157 · 00:00–00:15 | Nối Francisco và Lucia trên xe mui trần đỏ. HUD gọi riêng xe của Francisco. | Câu khen ở cuối 00156 vắt qua điểm cắt; giữ lời thoại riêng với mục tiêu HUD. |
+| 00157 · 07:01–07:32 | Lucia nhờ lễ tân gọi xe rồi được tài xế chào là Mrs. Walker. | Lễ tân nói với một người; bỏ ‘ông bà’ ở hai câu dùng chung. Không dùng một lời chào làm bằng chứng về tình trạng hôn nhân. |
+| 00157 · cuối → 00158 · đầu | Jason gọi Billy và nêu giả thiết. Lượt đáp gọi Jason là Jay. | Giữ câu điều kiện. Không coi tên trên HUD hay người đang điều khiển là người nói tất cả các lượt. |
+| 00158 · 00:35–05:20 | Chuyển giữa lời bình ở trường đua, khách và các lượt của Jason/Lucia. | Phụ đề, giọng nói và HUD phải đối chiếu riêng, không ghép thành một giọng. |
+| 00158 · 15:46–16:14 | Jason và Lucia nói riêng về việc Billy đẩy mọi chuyện quá xa, chuyện Ambrosia rồi đùa về ám nhau. | Dùng anh–em đúng chiều; cả khi hình chỉ hiện Jason, lời Lucia vẫn là lượt riêng. Tin Dre’Quan và The Lone Rider không phải thoại. |
