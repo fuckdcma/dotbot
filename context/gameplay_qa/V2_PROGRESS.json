@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 178,
+  "completed_sample_pass_count": 179,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 179,
+  "next_file_index": 180,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -314,7 +314,10 @@
     "context/gameplay_qa/v2_00175-00176_verified_fixes.tsv",
     "context/gameplay_qa/v2_00177-00178_pass01.tsv",
     "context/gameplay_qa/v2_00177-00178_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00179-00179_pass01.tsv",
+    "context/gameplay_qa/v2_00179-00179_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -496,73 +499,54 @@
     "00175: thoại chồng, giọng qua thiết bị, chuyển góc và cue tiếng Tây Ban Nha; không khóa tên từ ASR.",
     "00176: biến thể câu Jason nhắc đón Tommy và lời qua cuộc gọi nhóm cuối clip cần đối chiếu thêm; thời gian hiển thị là cục bộ.",
     "00177: biến thể giống nhau trong câu đùa Tomás/Tommy giữ mã độc lập; không tuyên bố key cụ thể phát lúc chạy. Lời nhóm/nói đè cuối cảnh chưa khóa hết.",
-    "00178: giọng ngoài khung, lời điện thoại và các thông báo giao diện cần phân biệt."
+    "00178: giọng ngoài khung, lời điện thoại và các thông báo giao diện cần phân biệt.",
+    "00179: giọng mờ/ngoài khung, tiếng Ý và lời qua tai nghe chưa được gán hết; tên chương trình đã xác nhận tại cảnh giới thiệu, các biến thể ở patch khác chưa rà từng dòng."
   ],
-  "updated": "2026-12-15T21:54:30.290Z",
+  "updated": "2026-12-15T22:25:16.000Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T21:51:20+00:00",
-    "first_file": 177,
-    "last_file": 178,
-    "clip_count": 2,
-    "source_seconds": 1904.8529999999998,
-    "elapsed_seconds_to_checkpoint_write": 190,
-    "work_elapsed_seconds_to_checkpoint_write": 182,
-    "batch_size_decision": "Hai clip tổng 31:45; có đoạn thoại dài và biến thể cần xác minh, clip 00179 thêm hơn 26 phút.",
+    "scheduled_for": "2026-12-15T22:21:20+00:00",
+    "first_file": 179,
+    "last_file": 179,
+    "clip_count": 1,
+    "source_seconds": 1576.025,
+    "elapsed_seconds_to_checkpoint_write": 236,
+    "work_elapsed_seconds_to_checkpoint_write": 139,
+    "batch_size_decision": "00179 dài 26:16, cộng 00180 sẽ hơn 55 phút; rà riêng để kiểm các lượt thoại chuyển người. Hai phần nối của 00180 và clip 00181 đã được tải và kiểm hash.",
     "open_cue_categories": [
-      "biến thể cùng câu",
       "giọng ngoài khung",
-      "lời cuộc gọi",
-      "chữ giao diện"
+      "phụ đề dòng mờ",
+      "tiếng Ý",
+      "lời qua tai nghe",
+      "biến thể tên chương trình"
     ],
     "corrections": [
       {
-        "file": 177,
-        "patch": 869,
-        "key": "0xE5C9A97F",
-        "commit": "307fc311ab2942a51dd949f9e29142cade313ff8",
-        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
+        "file": 179,
+        "patch": 700,
+        "key": "0x55891073",
+        "commit": "7e130daa84acc496f0bd9e3d188880e5bc81369b",
+        "report": "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv"
       },
       {
-        "file": 177,
-        "patch": 889,
-        "key": "0x8EFA7820",
-        "commit": "d358e6974c785b4ca0a326396e008d2bb4271814",
-        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
+        "file": 179,
+        "patch": 701,
+        "key": "0x24BC2EDA",
+        "commit": "b4a2ba04e20d6d326eb5d13e0fdbc139bad53ecf",
+        "report": "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv"
       },
       {
-        "file": 177,
-        "patch": 889,
-        "key": "0x4480D11C",
-        "commit": "d358e6974c785b4ca0a326396e008d2bb4271814",
-        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
+        "file": 179,
+        "patch": 701,
+        "key": "0x87A3F4A8",
+        "commit": "b4a2ba04e20d6d326eb5d13e0fdbc139bad53ecf",
+        "report": "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv"
       },
       {
-        "file": 177,
-        "patch": 889,
-        "key": "0x6D9C3931",
-        "commit": "80a49dcee0c196a4d27985c930c1d65b2bc57960",
-        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
-      },
-      {
-        "file": 177,
-        "patch": 889,
-        "key": "0xA36FFABD",
-        "commit": "80a49dcee0c196a4d27985c930c1d65b2bc57960",
-        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
-      },
-      {
-        "file": 177,
-        "patch": 889,
-        "key": "0x3CF2ADC0",
-        "commit": "80a49dcee0c196a4d27985c930c1d65b2bc57960",
-        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
-      },
-      {
-        "file": 177,
-        "patch": 889,
-        "key": "0xF40F4619",
-        "commit": "80a49dcee0c196a4d27985c930c1d65b2bc57960",
-        "report": "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv"
+        "file": 179,
+        "patch": 763,
+        "key": "0x2843959A",
+        "commit": "1fa8dc2a98eba87b3bcad1361327d3f44077f9cf",
+        "report": "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
