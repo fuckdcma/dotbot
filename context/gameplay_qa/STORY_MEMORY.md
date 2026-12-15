@@ -748,3 +748,12 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00126 · 09:10–13:50 | Hồi tưởng Lucia chăm bé, HUD ghi Tomás. Trong cuộc gọi có tên Mia trên HUD, Mia nhắc phần tiền điện Lucia đã hứa góp. | Phân biệt Mia xưng mẹ gọi con, Lucia nói với bé và tổng đài vô nhân xưng. Không nhập dòng hồi tưởng vào thời điểm ở khách sạn. |
 | 00127 · 00:00–07:32 | Eddie Acosta khoe về tiệc crypto với Jason. Sau đó Jason và Lucia nói riêng ở hồ bơi; Lucia kể giấc mơ về Tommy khi ra bãi biển. | Lời quảng bá chỉ là thoại nhân vật; câu đùa sugar daddy không phải họ hàng. Xưng anh–em theo riêng cảnh kể giấc mơ. |
 | 00127 · 12:17–14:52 | Celine tự giới thiệu cạnh Lucia tại Zenith Fitness Club. Cuối clip Lucia đi trong hành lang ghi Hotel × Zenith. | Không gán thoại Celine cho nhân viên. So hình mở đầu 00128 trước khi nối cảnh. |
+
+### 00128–00129 · Zenith, lễ tân Y và Status Auto Imports
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00128 · 00:00–06:50 | Lucia tiếp tục từ hành lang Hotel × Zenith, thay đồ, tập rồi nói với nhân viên quầy về Celine. | Nhận xét về Celine là của nhân viên, không phải của Celine; nói trực tiếp với Lucia. |
+| 00128 · 11:26 | Lucia mở bảng màu trang điểm Oomph!. | Gold Highlights là mục bắt sáng vàng kim. |
+| 00128 · 21:03 → 00129 · 00:42 | Cuộc nói chuyện về xe tiếp tục ở cùng quầy Y. Người đối diện lễ tân là Lucia; Mr. Walker sẽ được báo sau. | Không dùng “anh chị” cho lời nói riêng với Lucia ở cue 0x591C6C12; không chốt các câu trùng key chỉ từ chữ. |
+| 00129 · 01:35–03:10 | Rob nhận ra Jason và Lucia rồi giới thiệu xe ở Status Auto Imports. | Comet Retro và Baller là mẫu xe. Không áp cách xưng hô ở quầy lễ tân cho Rob. |
