@@ -1015,3 +1015,17 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00174 · 06:50–10:35 | — | Cảnh nhóm rồi chuyển sang Lucia và Nate ở sân bay; giọng nhân viên, lời nhóm và thoại riêng không gộp thành một đoạn. |
 | 00174 · 13:10–14:12 | 0xDABDBC03; 0x027167BF; 0xF03BC354 | Nate xưng là Patrick với Janice. Tách tên xưng trong cảnh khỏi danh tính nhân vật; hỏi về Syrah, Janice đáp về vang Côte-Rôtie. Không dùng tên do ASR đoán. |
 | 00174 · 19:03 | — | Cuối clip sang cảnh nhân vật áo phản quang; đồng hồ đếm là UI, không phải giờ trong cốt truyện. Kiểm cầu nối đầu 00175. |
+
+### 00175–00176 · Chuyện hầm rượu, cảnh hồ bơi và Tommy
+
+| Mốc | Mã câu nếu khớp | Ngữ cảnh và lưu ý |
+|---|---|---|
+| 00175 · 00:00 | — | Nối đúng phân đoạn sân bay cuối 00174; đồng hồ góc màn hình là UI. Phân biệt giọng qua thiết bị với nhân vật hiện hình. |
+| 00175 · 02:23–02:55 | 0x9101E29A | Góc theo Lucia trong hành lang. Người đi cùng ví chỗ kín với hầm rượu để trấn an; không phải tên phòng hay mô tả một hầm rượu thật. |
+| 00175 · 04:18–04:45 | 0x2CCAE843 | Lucia cầm chai; ‘vintage’ chỉ niên vụ của vang trong màn đối thoại, không phải phong cách đồ cổ. |
+| 00175 · 05:30–22:40 | — | Nhiều chuyển góc giữa Jason, Lucia và nhóm phụ; thẻ mục tiêu, lời qua thiết bị và phụ đề là các lớp khác nhau. Chưa xác minh hết các câu chen hoặc ngắn. |
+| 00175 · 24:56 → 00176 00:00 | 0x315B509A | Hai clip nối tại cùng cảnh xe sáng màu; Vapid Reclaimer là tên xe trên UI, không phải lời nói. |
+| 00176 · 01:40–07:30 | — | Cảnh đổi điểm nhìn Jason/Lucia rồi chuyển bối cảnh ở bến; để mở các lời từ ngoài khung, không lấy nhân vật đang điều khiển làm mặc định. |
+| 00176 · 09:04–09:15 | 0xEAD34B50; 0xA118B7D8; 0x12931ACF | Tách lời khách về tấm ảnh khỏi lời nhân viên đưa dừa cho cả Jason và Lucia. Câu đáp mờ ở cue kép là lượt khác. |
+| 00176 · 10:40 | 0xDCAA9C46; 0x600962D7 | Jason nói với Lucia về việc đón Tommy nếu cần rời đi. Phương án có điều kiện, không phải đã quyết định. Hai bản cùng lời nguồn, chưa khóa biến thể. |
+| 00176 · 12:00–15:05 | 0x47B781BE; 0x196709E7 | Nút nắm tay và màn hình Reminders là UI. Cuối clip hai người ở lối đi cây cọ; kiểm nối đầu 00177. |
