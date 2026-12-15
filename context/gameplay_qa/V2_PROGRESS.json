@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 100,
+  "completed_sample_pass_count": 102,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 101,
+  "next_file_index": 103,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -194,7 +194,10 @@
     "context/gameplay_qa/v2_00099_verified_fixes.tsv",
     "context/gameplay_qa/v2_00100_pass01.tsv",
     "context/gameplay_qa/v2_00100_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00100_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00100_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00101-00102_pass01.tsv",
+    "context/gameplay_qa/v2_00101-00102_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00101-00102_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -298,56 +301,59 @@
     "00097: nhiều khách nói chồng trong ERIS và ở Jaguar; còn mở các variant lặp, người gọi trong cảnh xe tím và tiếng nền ngoài phố. Đối chiếu điểm nối bãi đỗ khi mở 00098.",
     "00098: tách giọng radio, quảng cáo, NPC nói nền và hội thoại trong sảnh SNB. Cuộc gọi Lorena xác minh nhóm c0585, không áp sang nhóm khác. Cuối clip Lucia gần cửa, đối chiếu đầu 00099.",
     "00099: lời trong phòng Nicole có biến thể gần nhau, giọng tiếng Tây Ban Nha ngoài hình và tiếng đám đông lúc đua chưa gán từng người. Lời về Tommy, câu đáp của Nicole và tem xe đã đối chiếu; cuối clip đang đua, kiểm điểm nối đầu 00100.",
-    "00100: tiếng nền và người ngoài xe trong đoạn đua; câu ngắn/variant gần nhau trong cảnh Kirk chưa gán theo hash. Cuối clip ở cạnh cây có dấu hiệu, kiểm điểm nối 00101."
+    "00100: tiếng nền và người ngoài xe trong đoạn đua; câu ngắn/variant gần nhau trong cảnh Kirk chưa gán theo hash. Cuối clip ở cạnh cây có dấu hiệu, kiểm điểm nối 00101.",
+    "00101: câu về cân nặng trùng ở c0045/c0047; thoại nền và vai nói chồng trong phần sân bay chưa QA từng câu.",
+    "00102: lời tự giới thiệu của Felipe có hai key trùng; cuộc gọi Raul có nhiều nhóm lặp. Đã xác minh phần chia 15% nhưng chưa gán cả cụm key/xưng hô. Cuối clip xe cam sọc đen ra bãi cỏ."
   ],
-  "updated": "2026-12-15T01:54:05Z",
+  "updated": "2026-12-15T02:25:15Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T01:51:20Z",
-    "first_file": 100,
-    "last_file": 100,
-    "clip_count": 1,
-    "source_seconds": 1180.499,
-    "elapsed_seconds_to_checkpoint_write": 165,
-    "work_elapsed_seconds_to_checkpoint_write": 103,
-    "batch_size_decision": "00100 dài 19:40, có hai nhóm thoại cần đối chiếu riêng (sau cuộc đua và Kirk). Cộng 00101 là 41:57, chọn một để xác minh đúng biến thể.",
+    "scheduled_for": "2026-12-15T02:21:20Z",
+    "first_file": 101,
+    "last_file": 102,
+    "clip_count": 2,
+    "source_seconds": 2432.411,
+    "elapsed_seconds_to_checkpoint_write": 235,
+    "work_elapsed_seconds_to_checkpoint_write": 154,
+    "batch_size_decision": "Hai clip đã tải sẵn, nhiều đoạn lái xe/tập gym ít thoại; tổng 40:32 vẫn đủ thời gian xác minh cụm thoại. Không thêm clip 103 vì sẽ vượt ngưỡng cho lô 3.",
     "open_cue_categories": [
-      "00100: tiếng nền và người ngoài xe trong đoạn đua; câu ngắn/variant gần nhau trong cảnh Kirk chưa gán theo hash. Cuối clip ở cạnh cây có dấu hiệu, kiểm điểm nối 00101."
+      "00101: câu về cân nặng trùng ở c0045/c0047; thoại nền và vai nói chồng trong phần sân bay chưa QA từng câu.",
+      "00102: lời tự giới thiệu của Felipe có hai key trùng; cuộc gọi Raul có nhiều nhóm lặp. Đã xác minh phần chia 15% nhưng chưa gán cả cụm key/xưng hô. Cuối clip xe cam sọc đen ra bãi cỏ."
     ],
     "corrections": [
       {
-        "file": 100,
-        "patch": 812,
-        "key": "0xA1BFA1C6",
-        "commit": "44f2a90f814a22c80b551b495c3f5cb77a2f4f67",
-        "report": "context/gameplay_qa/v2_00100_verified_fixes.tsv"
-      },
-      {
-        "file": 100,
-        "patch": 812,
-        "key": "0x122A472C",
-        "commit": "44f2a90f814a22c80b551b495c3f5cb77a2f4f67",
-        "report": "context/gameplay_qa/v2_00100_verified_fixes.tsv"
-      },
-      {
-        "file": 100,
-        "patch": 813,
-        "key": "0x3909CAB8",
-        "commit": "e17bcd832801fa31f719c0954a15743b1b8d4a3a",
-        "report": "context/gameplay_qa/v2_00100_verified_fixes.tsv"
-      },
-      {
-        "file": 100,
-        "patch": 813,
-        "key": "0x58083E2C",
-        "commit": "e17bcd832801fa31f719c0954a15743b1b8d4a3a",
-        "report": "context/gameplay_qa/v2_00100_verified_fixes.tsv"
-      },
-      {
-        "file": 100,
+        "file": 101,
         "patch": 826,
-        "key": "0x098A9A86",
-        "commit": "5967ae31eb90132294f3be86618320a48b840691",
-        "report": "context/gameplay_qa/v2_00100_verified_fixes.tsv"
+        "key": "0x4B74AC40",
+        "commit": "890a28f68a7e0764f8fee58328f439b083bfce49",
+        "report": "context/gameplay_qa/v2_00101-00102_verified_fixes.tsv"
+      },
+      {
+        "file": 101,
+        "patch": 685,
+        "key": "0x5C57A3F7",
+        "commit": "81815e4c83065d9e753adaa231e6331ca6ebd23d",
+        "report": "context/gameplay_qa/v2_00101-00102_verified_fixes.tsv"
+      },
+      {
+        "file": 101,
+        "patch": 685,
+        "key": "0xDC2E239E",
+        "commit": "81815e4c83065d9e753adaa231e6331ca6ebd23d",
+        "report": "context/gameplay_qa/v2_00101-00102_verified_fixes.tsv"
+      },
+      {
+        "file": 102,
+        "patch": 655,
+        "key": "0xEAD767AB",
+        "commit": "a0ab0c5eefdf02585d4b465d7b3d18b3395f2428",
+        "report": "context/gameplay_qa/v2_00101-00102_verified_fixes.tsv"
+      },
+      {
+        "file": 102,
+        "patch": 655,
+        "key": "0x7B4FB426",
+        "commit": "a0ab0c5eefdf02585d4b465d7b3d18b3395f2428",
+        "report": "context/gameplay_qa/v2_00101-00102_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
