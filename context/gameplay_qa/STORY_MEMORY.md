@@ -617,3 +617,7 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 13:40–15:42 | Cuộc gọi Raul, rồi Jason gặp người áo ba lỗ ở quán. | Hai nguồn thoại riêng. |
 | 16:10–19:45 | Trò chuyện về đua xe, vào Euroform Automotive và xem xe đã đổi ngoại hình. | ‘Looks’ nói về tem và kiểu xe; phân biệt màn hình cấu hình xe với lời thoại. |
 | 20:32–22:56 | Người đi cùng kể đã mất hai anh em, sau đó có một khoản tiền; cuối clip đang đua. | Giữ lời kể theo nhân vật, không nói rõ nguồn tiền hay thứ bậc anh em; nối 00100 từ cuộc đua nếu hình đầu xác nhận. |
+
+### Gameplay v2 · 00100
+- **00:00–07:08 | Cuộc đua và lời sau cuộc đua:** Mở đúng từ xe đua có tem và đèn gầm cuối 00099. Người đi cùng kể về hai anh em và nói đua xe giúp mình có việc làm. Khi đã đứng cạnh xe, anh ta coi một lần phối hợp ăn ý là gắn bó cả đời; Jason nhắc mới quen. Câu “slow down” là bảo bớt làm quá, không phải bảo giảm tốc (813:0x3909CAB8; 812:0xA1BFA1C6).
+- **13:50–19:40 | Jason và Kirk:** Kirk áo đỏ nói về Mr. Mangrove (một Skunk Ape, theo lời Kirk), rồi cùng Jason vào rừng tìm dấu vết. Jason kể đã thấy thứ gì đó ăn thịt hươu sống bên đường; câu không xác nhận con hươu còn sống (826:0x098A9A86). Đừng xem các giả thuyết của Kirk là sự kiện đã kiểm chứng. Cuối clip cả hai còn ở cạnh cây có dấu hiệu; đối chiếu đầu 00101.
