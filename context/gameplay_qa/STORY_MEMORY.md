@@ -877,3 +877,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00153 · cuối → 00154 · 00:49 | Jason gặp Andrés bên hồ bơi. Andrés kết thúc cuộc gọi rồi giới thiệu Jason với con trai Rafa. | Dùng bố–con khi Andrés nói với Rafa; Jason là chú được giới thiệu. Dòng mờ ‘Hey’ là lượt riêng; giữ `~n~~m~`. |
 | 00154 · 01:10–02:35 | Andrés nói với Jason về nhà đài, rồi hỏi Emelda trông Rafa. | Không gộp thành một người nghe. Chưa gán quan hệ họ hàng cho cụm ‘old man’. |
 | 00154 · 12:19–12:44 | Andrés nói sẽ gửi email gọi đồ uống. Jason chuyển lời cho nhân viên quầy, người trả lời sẽ mang đồ tới. | Câu ‘if he mailed it’ nói về email bàn bảy, không phải bưu điện. |
+
+### 00155–00156 · Từ hộp đêm đến buổi gặp ở Ajax
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00155 · 00:00–00:30 | Nối cảnh hộp đêm. Andrés trêu rồi tự giới thiệu với Donatello. | Lời ‘Pardon’ khi đi qua đám đông là lượt riêng; không gộp vào câu giới thiệu. |
+| 00155 · 06:15–07:15 | Âm nhạc, lời trên sân khấu, tiếng khách và lời thoại nhiệm vụ cùng xuất hiện. | Không gán lời biểu diễn hoặc thoại nền cho Jason. |
+| 00155 · cuối → 00156 · 01:36 | Gia đình trao đổi về Rafa trước hiên. Jason ngỏ lời giúp Andrés; Gustavo cắt lời trước khi Andrés bảo Jason đi. | Câu ‘you’ve done enough’ là lời trách của Gustavo với Jason. Giữ riêng câu chửi tiếng Tây Ban Nha ở dòng mờ cuối 00155. |
+| 00156 · 01:50–06:48 | Sau cuộc gọi với Lucia, góc điều khiển chuyển sang Lucia ở Ajax, nơi cô nghe Cisco và Reyna nói chuyện. Sau đó có cuộc gọi về buổi quay. | HUD xác nhận hướng cuộc gọi, không chứng minh người đang hiện là người nói từng câu. Giữ lời kể của Cisco và chuyện quay phim đúng phạm vi cảnh. |
+| 00156 · 14:03–14:10 | Francisco khen Lucia trong xe mui trần đỏ. | ‘Get down to business’ là vào việc không vòng vo và câu tiếp theo khen cô diễn thuyết phục. Chỉ sửa biến thể khớp phụ đề. |
