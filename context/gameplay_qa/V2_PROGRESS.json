@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 154,
+  "completed_sample_pass_count": 156,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 155,
+  "next_file_index": 157,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -278,7 +278,10 @@
     "context/gameplay_qa/v2_00151-00152_verified_fixes.tsv",
     "context/gameplay_qa/v2_00153-00154_pass01.tsv",
     "context/gameplay_qa/v2_00153-00154_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00155-00156_pass01.tsv",
+    "context/gameplay_qa/v2_00155-00156_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00155-00156_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -436,57 +439,38 @@
     "00151: phân biệt giấc mơ và lời TV, cuộc gọi Nate và cuộc gọi Andy; chưa rà từng key lặp quanh các cảnh này.",
     "00152: lời nền ở bãi biển và giọng chồng khi Nate nghe điện thoại chưa gán từng lượt. Cuối clip còn Lucia và Nate trên xe; kiểm hình mở 00153.",
     "00153: nhiều lời nền ở tiệm kem và lúc chuyển sang Jason; giữ tách nhiệm vụ/UI khỏi thoại. Cuộc gọi cuối clip là của Andrés bên hồ bơi.",
-    "00154: nhiều phụ đề chồng ở The Vault; dòng mờ không mặc định là lời của người nói dòng sáng. Cuối clip còn ở cầu thang hộp đêm; kiểm đầu 00155."
+    "00154: nhiều phụ đề chồng ở The Vault; dòng mờ không mặc định là lời của người nói dòng sáng. Cuối clip còn ở cầu thang hộp đêm; kiểm đầu 00155.",
+    "00155: tiếng sân khấu, NPC và phụ đề kép ở The Vault chưa gán hết. Câu mờ tiếng Tây Ban Nha cuối clip giữ riêng, không suy người nói từ key của dòng sáng.",
+    "00156: tách phát ngôn của gia đình Andrés khỏi cuộc gọi Lucia và cảnh Ajax. Nhiều key trùng về lời thoại trên xe; cuối clip Francisco nói với Lucia, kiểm nối 00157."
   ],
-  "updated": "2026-12-15T15:56:11Z",
+  "updated": "2026-12-15T16:26:02Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T15:51:20Z",
-    "first_file": 153,
-    "last_file": 154,
+    "scheduled_for": "2026-12-15T16:21:20Z",
+    "first_file": 155,
+    "last_file": 156,
     "clip_count": 2,
-    "source_seconds": 1938.235,
-    "elapsed_seconds_to_checkpoint_write": 291,
-    "work_elapsed_seconds_to_checkpoint_write": 186,
-    "batch_size_decision": "Hai clip 32:18; thêm 00155 sẽ lên 51:24. Giữ hai để kiểm kỹ phụ đề kép và đổi người nghe.",
+    "source_seconds": 1995.611,
+    "elapsed_seconds_to_checkpoint_write": 282,
+    "work_elapsed_seconds_to_checkpoint_write": 197,
+    "batch_size_decision": "Hai clip 33:16; thêm 00157 sẽ lên 46:03. Giữ hai để kiểm hội thoại nhiều người và biến thể.",
     "open_cue_categories": [
-      "00153: nhiều lời nền ở tiệm kem và lúc chuyển sang Jason; giữ tách nhiệm vụ/UI khỏi thoại. Cuộc gọi cuối clip là của Andrés bên hồ bơi.",
-      "00154: nhiều phụ đề chồng ở The Vault; dòng mờ không mặc định là lời của người nói dòng sáng. Cuối clip còn ở cầu thang hộp đêm; kiểm đầu 00155."
+      "00155: tiếng sân khấu, NPC và phụ đề kép ở The Vault chưa gán hết. Câu mờ tiếng Tây Ban Nha cuối clip giữ riêng, không suy người nói từ key của dòng sáng.",
+      "00156: tách phát ngôn của gia đình Andrés khỏi cuộc gọi Lucia và cảnh Ajax. Nhiều key trùng về lời thoại trên xe; cuối clip Francisco nói với Lucia, kiểm nối 00157."
     ],
     "corrections": [
       {
-        "file": 153,
-        "patch": 660,
-        "key": "0xEDD037D7",
-        "commit": "e3aced2aba3a0a025e7b1bc3be5c3e34c15997c9",
-        "report": "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
+        "file": 156,
+        "patch": 661,
+        "key": "0xA064BC17",
+        "commit": "0da95fc2fcbf603bb9437504e0623cca42f5546f",
+        "report": "context/gameplay_qa/v2_00155-00156_verified_fixes.tsv"
       },
       {
-        "file": 154,
-        "patch": 1052,
-        "key": "0xF0230E44",
-        "commit": "f49fb858d6f1e70bf22018aaa4c29b62bbc77c3a",
-        "report": "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
-      },
-      {
-        "file": 154,
+        "file": 156,
         "patch": 1053,
-        "key": "0x13D3D5A5",
-        "commit": "c720149fcdc52161723971d7d521c57d64f04e9a",
-        "report": "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
-      },
-      {
-        "file": 154,
-        "patch": 1055,
-        "key": "0x4551389F",
-        "commit": "e783331c8fc84031227d82fb114e128e276cb134",
-        "report": "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
-      },
-      {
-        "file": 154,
-        "patch": 1052,
-        "key": "0x3BF5822C",
-        "commit": "2ebb836836b8bf120c1dd2171daf7f33f9575b80",
-        "report": "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv"
+        "key": "0x992E9E34",
+        "commit": "f91bc84c1842e8ddf4b04fd2a8dfd617033beeb5",
+        "report": "context/gameplay_qa/v2_00155-00156_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
