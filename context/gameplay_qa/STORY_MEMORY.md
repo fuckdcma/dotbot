@@ -710,3 +710,12 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **15:20–16:14:** Lucia giao hàng; Jenna hỏi Lucia có phải thành viên chính thức không. Không suy Lucia đã gia nhập chỉ vì cô giúp Andy.
 - **18:12–20:00:** Gặp lại Jason ở trạm RON, đổi sang cảnh di chuyển; nhiều tiếng nền và thông báo xen vào.
 - **20:04–23:32:** Lucia vào phòng tập. REPS và RERACK là số lần tập và lệnh đặt tạ lại giá, không phải thoại. Kết ở bài đẩy tạ nằm; kiểm đầu 00120.
+
+### 00120–00121 · Ổ cứng, Brother to Brother và Guardias
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00120 · 00:00–02:18 | Lucia tiếp tục tập từ 00119, chuyển từ đẩy tạ sang máy chạy. | Tách thông báo hoàn thành bài tập và nghỉ phục hồi khỏi lời thoại. |
+| 00120 · 10:50–12:50 | Lucia và Jason nói với người ngồi trước laptop về ổ cứng. Jason nói bạn mình là Cal đã xem qua. Lucia nói cả hai muốn bắt đầu lại; người kia nhắc đến Valentina. | Giữ đúng người nói và đối tượng; Cal không có mặt trong cuộc nói chuyện, chưa có bằng chứng họ đọc được dữ liệu. |
+| 00121 · 10:50–12:34 | Brother to Brother: người mặc áo khoác xanh mời Jason bánh mì Cubano. Khi ngồi cùng xe, người này kể chuyện các anh em ruột ưu tiên Guardias hơn mình. | Cubano là món bánh mì; lời về ngã rẽ sai là ẩn dụ về cuộc đời. Guardias là tên riêng. |
+| 00121 · 13:15–14:06 | Gặp nhóm Manuel/Yago, có thoại chuyển sang tiếng Tây Ban Nha. | Giữ dấu chuyển ngôn ngữ; chưa gán biệt danh cho người nghe cụ thể khi thiếu chứng cứ. Kiểm tra nối đầu 00122 theo cảnh, không theo thứ tự nhiệm vụ. |
