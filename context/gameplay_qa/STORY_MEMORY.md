@@ -816,3 +816,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00142 · 00:26–00:49 | Jason bảo Lucia đợi trước khi vào gặp Tyrone. HUD ghi Tyrone ở đoạn nhắc Kitty Litter. | Phân biệt Jason nói với Lucia ở hành lang và Tyrone đón Jason bên trong. |
 | 00142 · 11:45–14:52 | Jason gọi Eddie tại sảnh rồi gặp anh ở thang máy; Eddie chào hàng Apocrycoin qua cửa sân thượng. | Giá và lời khoa trương là nhánh chào hàng của Eddie trong game, không phải sự thật đã xác nhận. Phụ đề và giá trong UI khớp phương án hai mươi nghìn; giữ BTD. |
 | 00142 · 18:10–19:55 | Billy gọi Lucia về Ambrosia. Sau đó BuckMe hiển thị khoản chuyển tới Lucretia Law Group. Cuối clip Lucia xuống xe bạc trước nhà ở khu dân cư. | Không gộp hai cuộc gọi hoặc đánh đồng thông báo chuyển tiền với việc đã nhận giấy tờ. Đối chiếu mở clip 00143. |
+
+### 00143–00144 · Hai cuộc gọi Andy, Sally và lời chào của Raul
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00143 · 01:35–05:11 | Andy nhờ Lucia giao Manifesticks cho Sally; Lucia kể hai người đã chuyển tới Y ở Ocean Beach. Sally nhận hàng và nói về nguy cơ mất nhà nếu không dừng. | Andy gọi điện, Sally là người nhận. Lời về tài chính là điều Sally kể, không phải kết quả đã xảy ra. Hai người nói chuyện thân tình; dò nhánh riêng cho các câu trùng nguyên văn. |
+| 00143 · 09:52 | Lucia hỏi Jason về nhóm đi mô tô. HUD xác định Jason là đầu dây bên kia. | Dùng em hỏi anh. Mối liên hệ với vụ việc là nghi vấn, không phải kết luận. |
+| 00144 · 06:47–07:06 | Andy bị Bailey thúc giao hàng và vẫn cần giúp; Lucia hứa không để Andy xoay xở một mình. | Andy đáp lại lời hứa, không phải nói Lucia sẽ không giúp. ‘Love you, babe’ là lời chào thân mật giữa bạn bè ở đây. |
+| 00144 · 09:17–09:24 | Một người lạ nói trực tiếp với Lucia gần ATM và hỏi mượn năm trăm đô. | Dùng cách gọi không sai giới; lựa chọn hiện trên màn hình không phải lời nhân vật. |
+| 00144 · 10:45–10:54 | Raul chuyển từ tiếng Tây Ban Nha sang gọi Lucia lúc cô tới chân cầu thang bên phòng màn hình. | ‘The woman of the hour’ là lời chào pha đùa về người đang được chú ý. Giữ dấu hiệu ngôn ngữ; kiểm đầu 00145 để nối. |
