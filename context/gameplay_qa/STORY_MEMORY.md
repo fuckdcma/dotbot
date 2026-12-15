@@ -773,3 +773,4 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00132 · 00:01–00:30 | Cuộc nói chuyện trên thuyền tiếp diễn. Lucia phản bác khi vấn đề của cô bị gọi là nhỏ. | “From where I’m sitting” là góc nhìn của Lucia; phần gọi Mami thuộc lượt đáp sau. |
 | 00132 · 04:10–05:50 | Jason do người chơi điều khiển tại Ajax Gym; một người tập dẫn đi xem. | Giữ nghĩa từ vựng thể hình; lời nền chưa đủ để chốt mọi người nói. |
 | 00132 · 18:27 → 00133 · 00:54 | Cảnh xe chạy đêm nối clip. Jason và Lucia nói họ đã giao ổ cứng đi; điện thoại hiện Karim, sau đó lời thoại nhắc Mattia Tauro và việc Kat từng ở tù cùng Lu. | “Off our hands” là giao ổ cứng, không phải bán/vứt; Karim nói với hai người, không gọi “mấy ông”. |
+| 00133 · 13:20–13:50 | HUD ghi Valentina, báo việc liên quan Megamundo và Andrés de León. | Đây là cuộc gọi khác cuộc gọi Karim. “Nửa làm vệ sĩ, nửa làm cảnh” đúng nghĩa; các biến thể trùng chữ chưa gán key. |
