@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 121,
+  "completed_sample_pass_count": 123,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 122,
+  "next_file_index": 124,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -230,7 +230,10 @@
     "context/gameplay_qa/v2_00119_verified_fixes.tsv",
     "context/gameplay_qa/v2_00120-00121_pass01.tsv",
     "context/gameplay_qa/v2_00120-00121_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00120-00121_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00120-00121_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00122-00123_pass01.tsv",
+    "context/gameplay_qa/v2_00122-00123_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00122-00123_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -355,29 +358,66 @@
     "00118: tin nhắn và bài đăng trên điện thoại chưa so từng dòng; các câu ngoài khung khi chuyển giữa Jason và Lucia cuối clip chưa khóa. Kiểm nối 00119.",
     "00119: chưa chọn phiên bản của câu trùng về mang đồ về an toàn; lời nền ở trạm RON, nội dung điện thoại và các mục phòng tập chưa đối chiếu từng dòng. Kiểm nối 00120 khi Lucia đang tập.",
     "00120: câu lẫn tiếng nền và cuộc gọi cuối clip chưa rà từng câu; chưa gán key cho các biến thể ngắn ở phòng gym và đoạn chuyển nhân vật.",
-    "00121: chưa khóa key cho câu Cubano và lời về Guardias; câu tiếng Tây Ban Nha và người được gọi bằng biệt danh cuối clip cần xác minh, không đoán từ bản nhận dạng. Đầu 00122 kiểm tra còn cùng cảnh nhóm Manuel/Yago không."
+    "00121: chưa khóa key cho câu Cubano và lời về Guardias; câu tiếng Tây Ban Nha và người được gọi bằng biệt danh cuối clip cần xác minh, không đoán từ bản nhận dạng. Đầu 00122 kiểm tra còn cùng cảnh nhóm Manuel/Yago không.",
+    "00122: đoạn thoại Tây Ban Nha, lời nền quanh nhóm Yago và các câu chồng tiếng ở Venture Apartments chưa tách từng người; không gán tên theo âm nhận dạng.",
+    "00123: còn các biến thể thoại ngắn trong chung cư, câu xen khi lái xe, và mục giao diện ở phòng gym chưa đối chiếu từng dòng. Đầu 00124 kiểm tra nối xe bán tải đỏ ở bãi tường graffiti."
   ],
-  "updated": "2026-12-15T07:58:41Z",
+  "updated": "2026-12-15T08:26:45Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T07:51:20Z",
-    "first_file": 120,
-    "last_file": 121,
+    "scheduled_for": "2026-12-15T08:21:20Z",
+    "first_file": 122,
+    "last_file": 123,
     "clip_count": 2,
-    "source_seconds": 2198.011,
-    "elapsed_seconds_to_checkpoint_write": 441,
-    "work_elapsed_seconds_to_checkpoint_write": 483,
-    "batch_size_decision": "Hai clip tổng 36:38. Có đủ thời gian đối chiếu cảnh ở phòng tập, cuộc nói chuyện về ổ cứng và Brother to Brother. Clip thứ ba sẽ đưa tổng lên 59:20.",
+    "source_seconds": 2484.802,
+    "elapsed_seconds_to_checkpoint_write": 325,
+    "work_elapsed_seconds_to_checkpoint_write": 216,
+    "batch_size_decision": "Hai clip tổng 41:25. Còn đủ thời gian tách hai cảnh liên tiếp và kiểm lại phụ đề; thêm clip thứ ba sẽ lên 56:36.",
     "open_cue_categories": [
-      "00120: câu lẫn tiếng nền và cuộc gọi cuối clip chưa rà từng câu; chưa gán key cho các biến thể ngắn ở phòng gym và đoạn chuyển nhân vật.",
-      "00121: chưa khóa key cho câu Cubano và lời về Guardias; câu tiếng Tây Ban Nha và người được gọi bằng biệt danh cuối clip cần xác minh, không đoán từ bản nhận dạng. Đầu 00122 kiểm tra còn cùng cảnh nhóm Manuel/Yago không."
+      "00122: đoạn thoại Tây Ban Nha, lời nền quanh nhóm Yago và các câu chồng tiếng ở Venture Apartments chưa tách từng người; không gán tên theo âm nhận dạng.",
+      "00123: còn các biến thể thoại ngắn trong chung cư, câu xen khi lái xe, và mục giao diện ở phòng gym chưa đối chiếu từng dòng. Đầu 00124 kiểm tra nối xe bán tải đỏ ở bãi tường graffiti."
     ],
     "corrections": [
       {
+        "file": 120,
+        "patch": 691,
+        "key": "0x0CC345FD",
+        "commit": "024a029cfedd2584f903062649d841f85ab7f369",
+        "report": "context/gameplay_qa/v2_00122-00123_verified_fixes.tsv"
+      },
+      {
         "file": 121,
-        "patch": 875,
-        "key": "0x124BD02A",
-        "commit": "9f0122c8201e4a8d6fb6bab1e7b6b960f28af335",
-        "report": "context/gameplay_qa/v2_00120-00121_verified_fixes.tsv"
+        "patch": 812,
+        "key": "0x4FEA0E30",
+        "commit": "8aec3dccd2b8b5d45cf7a19d1857f093bfd72632",
+        "report": "context/gameplay_qa/v2_00122-00123_verified_fixes.tsv"
+      },
+      {
+        "file": 121,
+        "patch": 812,
+        "key": "0xD8641EA7",
+        "commit": "8aec3dccd2b8b5d45cf7a19d1857f093bfd72632",
+        "report": "context/gameplay_qa/v2_00122-00123_verified_fixes.tsv"
+      },
+      {
+        "file": 122,
+        "patch": 811,
+        "key": "0x627D49F1",
+        "commit": "3070bad7d789992339ec418e6062a7d0e371bded",
+        "report": "context/gameplay_qa/v2_00122-00123_verified_fixes.tsv"
+      },
+      {
+        "file": 123,
+        "patch": 756,
+        "key": "0x98CECE6D",
+        "commit": "c94210b051e3fe59c42ef3149496349d11f61a1a",
+        "report": "context/gameplay_qa/v2_00122-00123_verified_fixes.tsv"
+      },
+      {
+        "file": 123,
+        "patch": 757,
+        "key": "0xA7006AD0",
+        "commit": "ce8cc5934cddea613c81b35d43e32e61df8d4816",
+        "report": "context/gameplay_qa/v2_00122-00123_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
