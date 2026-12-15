@@ -700,3 +700,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **00118 · 07:50–10:35:** Hair by Clair và quầy đồ uống: màn hình trang điểm, món nước và giá là UI. Giữ tên Rainé.
 - **00118 · 11:42–13:13:** Quay lại việc đồ cổ. Người ở cửa hàng nói đồ có giá trị đã bị mang đi với lý do thẩm định và sợ bê bối nếu báo cảnh sát. Mục tiêu sau đó ghi đến nhà Maryam; không gán Maryam là người nói trong cửa hàng.
 - **00118 · 14:20–20:04:** Đến nhà ven nước; các đoạn sau chuyển giữa Jason và Lucia, bao gồm cuộc gọi có HUD Jason khi Lucia tìm anh. Cuối clip Lucia đang đạp xe ban đêm; kiểm đầu 00119.
+
+### Gameplay v2 · 00119
+- **00:00–01:38:** Lucia đi xe đạp nối 00118; tại cầu gỗ Halifax nói về pho tượng và chửi cả Lucia lẫn Jason. Câu chê gu và văn hóa, không nói về học vấn.
+- **01:45–02:58:** Phần trong phòng nhỏ tiếp tục câu chuyện tượng. Lucia gọi Jason là Jay; chưa khóa key trùng của câu mang đồ về an toàn hoặc mỗi lời chen ngắn.
+- **04:10–05:22:** HUD Boobie gọi Lucia. Boobie nói nhóm mình cần chỗ riêng, Lucia lịch sự từ chối. Tách với cuộc gọi mời nhảy ở 00111.
+- **05:30–10:50:** Cpt. Starlings Barber, xem mẫu tóc rồi đến khu phố khác. Tách bài đăng, mục bản đồ và WhatUp khỏi câu nói trong xe.
+- **11:25–13:15:** Andy quay nội dung quảng cáo Manifestick và nói về Vitality; đoạn sau mới quay sang nhờ Lucia giao hộp trên quầy bếp, rồi nhắn vị trí. Lời nói về tác dụng là quảng cáo trong cảnh.
+- **15:20–16:14:** Lucia giao hàng; Jenna hỏi Lucia có phải thành viên chính thức không. Không suy Lucia đã gia nhập chỉ vì cô giúp Andy.
+- **18:12–20:00:** Gặp lại Jason ở trạm RON, đổi sang cảnh di chuyển; nhiều tiếng nền và thông báo xen vào.
+- **20:04–23:32:** Lucia vào phòng tập. REPS và RERACK là số lần tập và lệnh đặt tạ lại giá, không phải thoại. Kết ở bài đẩy tạ nằm; kiểm đầu 00120.
