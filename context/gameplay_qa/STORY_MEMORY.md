@@ -730,3 +730,11 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00123 · 15:00–18:42 | Lucia ở phòng gym, HUD báo mở mẫu hình xăm dùng tại tiệm xăm. Sau đó chuyển sang đường phố và xe bán tải đỏ. | Phần báo mở khóa là UI. Kiểm tra mở đầu 00124 theo xe và bối cảnh, không suy thứ tự nhiệm vụ. |
 
 Đối chiếu lũy tiến: đã khóa key lời về ổ cứng cất kỹ ở 00120 và hai câu về bánh mì Cubano/ngã rẽ đời người ở 00121. Không đổi Guardias thành từ thường hoặc đoán người được gọi bằng biệt danh.
+
+### 00124–00125 · The Cartel Heist và cuộc gọi Raul
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00124 · 00:01–03:01 | Từ xe bán tải đỏ ở 00123, Lucia vào gặp nhóm. Phụ đề xác nhận Karim, Nicole, Andrea, Felipe. Lời nói về tiền và khả năng thành bạn cùng buồng giam đối đáp mỉa nhau. | Giữ đúng tên và sắc thái mỉa; không ghi chuyện buồng giam như việc đã xảy ra. |
+| 00124–00125 · The Cartel Heist | Góc nhìn và nguồn lời thay đổi giữa Jason, Lucia, các thành viên khác và bộ đàm. Có lời nói tiếng Tây Ban Nha và cách gọi Mamita. | Không đồng nhất người đang được điều khiển với người nói hoặc người nghe. Biến thể trùng chưa khóa. |
+| 00125 · 17:17–17:49 | Jason và Lucia cùng ngồi khi Raul gọi. Sau hỏi thăm cánh tay, Raul nói đã ứng một khoản cho cả hai. Jason hỏi bao giờ nhận nốt. | The rest chỉ phần tiền còn lại, không phải người đến muộn. Câu hỏi cánh tay có nhiều biến thể nên chưa khóa key. |
