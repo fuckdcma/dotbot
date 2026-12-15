@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 104,
+  "completed_sample_pass_count": 106,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 105,
+  "next_file_index": 107,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -200,7 +200,10 @@
     "context/gameplay_qa/v2_00101-00102_verified_fixes.tsv",
     "context/gameplay_qa/v2_00103-00104_pass01.tsv",
     "context/gameplay_qa/v2_00103-00104_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00103-00104_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00103-00104_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00105-00106_pass01.tsv",
+    "context/gameplay_qa/v2_00105-00106_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -308,50 +311,73 @@
     "00101: câu về cân nặng trùng ở c0045/c0047; thoại nền và vai nói chồng trong phần sân bay chưa QA từng câu.",
     "00102: lời tự giới thiệu của Felipe có hai key trùng; cuộc gọi Raul có nhiều nhóm lặp. Đã xác minh phần chia 15% nhưng chưa gán cả cụm key/xưng hô. Cuối clip xe cam sọc đen ra bãi cỏ.",
     "00103: tiếng ứng dụng, lời nhân viên và NPC ngoài đường có chồng; chưa khóa mọi cue ngắn và các variant ở hai điểm giao.",
-    "00104: thoại cảm ơn của nhân viên Sahara có hai nhóm trùng; thoại nền ở cửa hàng không gộp vào cuộc gọi Boobie. Kiểm điểm nối khu ven nước ở 00105."
+    "00104: thoại cảm ơn của nhân viên Sahara có hai nhóm trùng; thoại nền ở cửa hàng không gộp vào cuộc gọi Boobie. Kiểm điểm nối khu ven nước ở 00105.",
+    "00105: giọng bộ đàm, giọng trực tiếp và tiếng Tây Ban Nha trên tàu chưa gán từng cue; cuộc gọi Kenton đã xác minh riêng.",
+    "00106: thoại nền và lời trêu trong xe có nhiều variant; tách người trong đoàn, lời diễn và người được nhắc trong cảnh quay. Kiểm điểm nối cạnh hồ bơi ở 00107."
   ],
-  "updated": "2026-12-15T02:54:22Z",
+  "updated": "2026-12-15T03:25:21Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T02:51:20Z",
-    "first_file": 103,
-    "last_file": 104,
+    "scheduled_for": "2026-12-15T03:21:20Z",
+    "first_file": 105,
+    "last_file": 106,
     "clip_count": 2,
-    "source_seconds": 1230.754,
-    "elapsed_seconds_to_checkpoint_write": 182,
-    "work_elapsed_seconds_to_checkpoint_write": 104,
-    "batch_size_decision": "00103–00104 dài 20:31; thêm 00105 lên 41:44, vượt ngưỡng 35 phút của lô 3. Giữ 2 và đối chiếu trọn cụm giao hàng Sahara cùng cuộc gọi Boobie.",
+    "source_seconds": 2029.062,
+    "elapsed_seconds_to_checkpoint_write": 241,
+    "work_elapsed_seconds_to_checkpoint_write": 126,
+    "batch_size_decision": "Hai clip đã tải sẵn, dài 33:49. Thêm 00107 lên 51:34; giữ 2 để tách giọng chồng và phân biệt đoạn đang quay với hội thoại bên ngoài.",
     "open_cue_categories": [
-      "00103: tiếng ứng dụng, lời nhân viên và NPC ngoài đường có chồng; chưa khóa mọi cue ngắn và các variant ở hai điểm giao.",
-      "00104: thoại cảm ơn của nhân viên Sahara có hai nhóm trùng; thoại nền ở cửa hàng không gộp vào cuộc gọi Boobie. Kiểm điểm nối khu ven nước ở 00105."
+      "00105: giọng bộ đàm, giọng trực tiếp và tiếng Tây Ban Nha trên tàu chưa gán từng cue; cuộc gọi Kenton đã xác minh riêng.",
+      "00106: thoại nền và lời trêu trong xe có nhiều variant; tách người trong đoàn, lời diễn và người được nhắc trong cảnh quay. Kiểm điểm nối cạnh hồ bơi ở 00107."
     ],
     "corrections": [
       {
-        "file": 103,
-        "patch": 945,
-        "key": "0x5FA1D431",
-        "commit": "9fd6c7aff7e0117ecf6c202bff2ecb87325b0817",
-        "report": "context/gameplay_qa/v2_00103-00104_verified_fixes.tsv"
+        "file": 105,
+        "patch": 819,
+        "key": "0xDE0E0547",
+        "commit": "288258f2688ff02b4e649a79d2279c6c63d3ab38",
+        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
       },
       {
-        "file": 103,
-        "patch": 946,
-        "key": "0x14BC7A69",
-        "commit": "2abbde8aec6d6ce82894a246427f787e65762d4a",
-        "report": "context/gameplay_qa/v2_00103-00104_verified_fixes.tsv"
+        "file": 105,
+        "patch": 819,
+        "key": "0xFEF74719",
+        "commit": "288258f2688ff02b4e649a79d2279c6c63d3ab38",
+        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
       },
       {
-        "file": 103,
-        "patch": 946,
-        "key": "0x002C3850",
-        "commit": "2abbde8aec6d6ce82894a246427f787e65762d4a",
-        "report": "context/gameplay_qa/v2_00103-00104_verified_fixes.tsv"
+        "file": 105,
+        "patch": 820,
+        "key": "0xA2A30E72",
+        "commit": "0662f4a8eb989f7d5949a62f06fc3842450e8cd4",
+        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
       },
       {
-        "file": 104,
-        "patch": 870,
-        "key": "0xA637BDF0",
-        "commit": "da063d032d20cee95673769aa53bbe0abf4dde6b",
-        "report": "context/gameplay_qa/v2_00103-00104_verified_fixes.tsv"
+        "file": 105,
+        "patch": 819,
+        "key": "0x05B27AF9",
+        "commit": "288258f2688ff02b4e649a79d2279c6c63d3ab38",
+        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
+      },
+      {
+        "file": 106,
+        "patch": 694,
+        "key": "0x6D464B44",
+        "commit": "5cad2d9d4c8f24947d22a22cd7dc14a4693a8fdf",
+        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
+      },
+      {
+        "file": 106,
+        "patch": 694,
+        "key": "0xB1AE1370",
+        "commit": "5cad2d9d4c8f24947d22a22cd7dc14a4693a8fdf",
+        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
+      },
+      {
+        "file": 106,
+        "patch": 694,
+        "key": "0x6F5788FF",
+        "commit": "5cad2d9d4c8f24947d22a22cd7dc14a4693a8fdf",
+        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
