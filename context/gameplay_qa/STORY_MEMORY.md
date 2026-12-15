@@ -845,3 +845,14 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00147 · 08:57–09:48 | Omar tự hào về trách nhiệm của đội bốc xếp. | Giữ đây là lời khoa trương của Omar. ‘Write them up’ ở cuối clip là lập biên bản xử lý vi phạm tại nơi làm việc. |
 | 00148 · 03:06–04:18 | Omar bảo cả nhóm dừng lại rồi chất vấn Jason. Một đoạn riêng nói về ca đêm và tiền làm thêm còn nợ. | ‘Everyone’ là cả nhóm, ‘you’ ở câu hỏi nhận việc là Jason. Không gộp lời than của đồng nghiệp vào lời Omar. |
 | 00148 · 14:14–14:18 | Jason ở trong phòng có bàn làm việc, HUD có sao. | Chưa gán lời nền hay kết luận nối cảnh trước khi kiểm 00149. |
+
+### 00149–00150 · Cuộc gọi Abe, chuyện đồng hồ và buổi gặp bên tổ chức show
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00149 · 04:15–05:12 | HUD ghi Abe và Group call with Lucia; Abe đùa rằng đã chuẩn bị một bộ hồ sơ dài. | Đây là lời Abe trong cuộc gọi chung. Hai key có nguyên văn trùng nhau; chưa dùng HUD để chốt biến thể. |
+| 00149 · 06:05–06:58 | Người ở quầy phân biệt đồng hồ độ đá với món Dre’Quan mang tới; lúc ra ngoài Dre’Quan nói muốn lấy lại tiền hoặc đổi. | Không gộp hai lượt, không coi chất lượng món đồ là kết luận ngoài lời thoại. |
+| 00149 · cuối → 00150 · 01:20 | Hai người tới cửa hàng chọn trang phục rồi đi gặp người tổ chức. Dre’Quan nói với Jason về việc kiếm show và chất riêng của dòng rap. | ‘Sauce’ là chất riêng. Câu sau quay về chủ đề ca từ; giữ giọng bỗ bã thay vì dịch sát từng từ. |
+| 00150 · 02:25–02:55 | Jason và Dre’Quan tìm KD ở sảnh. | KD là người họ đang tìm, không phải Royce. |
+| 00150 · 05:47–05:53 | Câu hỏi về bài nổi nhất ở dòng sáng, ‘Don’t matter’ ở dòng mờ. | Hai lượt trong cùng cue `0x7000C198`; giữ `~n~~m~` và không tự gán người nói câu đáp. |
+| 00150 · 06:06–06:42 | Trao đổi ở cạnh hồ bơi chuyển sang chuyện một người nói có bằng chứng. | Receipts là bằng chứng theo lời nhân vật; không khẳng định bằng chứng đã được thấy. |
