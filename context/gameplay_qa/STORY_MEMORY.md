@@ -910,3 +910,17 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00160 · 04:23–04:51 | 0xEA32F0FB; 0x16C64A21 | HUD bảo Jason gặp lại Lucia. Hai người nói riêng sau cảnh nhà nghỉ; câu khen anh diễn thật là Lucia nói với Jason theo phụ đề khớp khóa và SQLite. Lượt nhận xét về cô ấy tiếp theo là riêng. |
 | 00160 · 05:34–07:08 | 0x26D2032D; 0x13EB939A (ứng viên) | Nate gọi cho Lucia nhắc chuyện Raina; cảnh hồ bơi là lượt tiếp theo trong clip. Không lấy thoại điện thoại gán cho người đang xuất hiện trên hình. |
 | 00160 · 17:18 | 0x94A9697F | Jason đứng cạnh xe đỏ đen và một người khác; câu về chiếc xe tách khỏi mục tiêu HUD. Kiểm cầu nối ở đầu 00161. |
+
+### 00161–00162 · Dre’Quan kể chuyện hãng đĩa, các bản ghi và cuộc gọi nhóm của Abe
+
+| Mốc | Mã câu nếu khớp | Ngữ cảnh và lưu ý |
+|---|---|---|
+| 00161 · 00:00–01:25 | 0xA5A21DD5; 0x6D0BC9AC; 0xD3391529 | Nối xe đỏ đen cuối 00160. Dre’Quan kể với Jason về thời gian ngắn ở hãng đĩa, Levi (quản lý của DWNPLY) và Rico. Câu về buổi tiệc là lời đính chính ngập ngừng, không xác nhận đã gặp Dante ở đó. |
+| 00161 · 05:59–06:30 | 0x2A9C300C | Hai người đùa về con hổ nổi tiếng hơn Dante. Tách câu đùa khỏi lời dẫn giao diện. |
+| 00161 · 14:50 | — | Màn hình phát một bản ghi; lời phát từ bản ghi không nhất thiết do người đứng trước màn hình nói. |
+| 00161 · 19:34–19:58 | 0x6841B0A0 | Người phụ nữ trao đổi với Jason và Dre’Quan tại bàn; lời cảm ơn nhắc việc mang các bản ghi tới kín đáo. Không giả định đó là băng vật lý. |
+| 00161 · 20:52–21:05 | 0xADE7A5AA | Jason hỏi về sự tin tưởng; Lucia đáp qua điện thoại. Giữ chiều em–anh và nối câu trả lời với câu hỏi, không dịch như lời rủ của người ngoài. |
+| 00162 · 00:00–01:11 | — | Nối Jason trên vỉa hè sau cuộc gọi. Thông tin trên điện thoại và mục Nate Will Be In Touch là UI. Sau đó chuyển sang Lucia. |
+| 00162 · 01:46–02:16 | 0x676BB263; 0x16761079; 0x2E1D3FC7; 0xE59E2ECA | Abe nói trong cuộc gọi có cả Lucia và Jason. Giữ lời trách, điều kiện và tiếng Tây Ban Nha; bỏ đại từ chỉ một người nếu chưa xác định Abe quay sang ai. |
+| 00162 · 02:27–03:30 | — | Lượt nói chuyện ở sân khu nhà tách khỏi cuộc gọi Abe; các cửa hàng có lời khách, nhân viên và thông báo màn hình riêng. |
+| 00162 · 07:25–11:10 | — | Có tiếng bộ đàm và lời nền chồng lên gameplay. Cuối clip Lucia ở gần biển Usher, đang trên xe máy; kiểm nối ở 00163. |
