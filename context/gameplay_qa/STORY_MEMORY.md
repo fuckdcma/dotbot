@@ -688,3 +688,15 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **00116 · 05:48–06:36:** The Missing Link: Andrea tự dùng tên Maria và giao Lucia vai Izzy, đưa túi quần áo. Quan hệ họ hàng là nội dung vai diễn, không đưa vào hồ sơ gia đình thật.
 - **00116 · 08:08–15:05:** Khu tụ tập rồi gặp Monty. Xưng hô mami trong lời chào ở đây không có nghĩa mẹ; giữ dấu tiếng Tây Ban Nha và tách lời chào nền, đối thoại chính, nút chụp ảnh.
 - **00116 · 17:50–18:33:** Lucia trở ra sân khu nhà kho cạnh xe đen. Kiểm đầu 00117, chưa suy kết quả nhánh này từ mốc cắt.
+
+### Gameplay v2 · 00117–00118
+- **00117 · 00:00–01:30:** Xe đen nối cuối 00116. Trong xe, nhận xét về engagement là lượt tương tác của nội dung mạng xã hội, không nói đến quan hệ.
+- **00117 · 01:56–03:15:** Phân biệt cuộc gọi cho Jason nhờ báo Raul với lời trò chuyện trong xe về chuyện làm việc cho Raul. Them đáp lại lời hỏi No complaints, không phải chỉ đồ vật.
+- **00117 · 03:22–09:52:** Chuyển sang Jason ở công trình có hồ bơi. Monty là người nhóm gặp trước đó. Chỗ nhiều giọng, chữ mục tiêu và hội thoại chưa đủ chứng cứ để gán từng câu; không ghi số từ ASR làm dữ liệu chuẩn.
+- **00117 · 10:05–16:35:** Jason và Lucia tại chỗ ở; lời bàn về người lái xe của Raul tách khỏi TV, tin nhắn và màn hình tủ đồ.
+- **00117 · 17:25–19:42:** Crosstown Cutz rồi cửa hàng Urban Legends; menu tóc và quần áo là UI, không phải thoại. 00118 bắt đầu ngay trong cửa hàng.
+- **00118 · 00:05–01:12:** Save Found Eyewear là cất kính đã nhặt vào tủ để không mất. Hai khóa là tiêu đề và chú thích cùng một hộp thoại.
+- **00118 · 06:30–07:37:** HUD Pete xác nhận Pete gọi Jason, tự xưng Pilot Pete và nhắc Bri. Không gộp với đối thoại tại salon hoặc xác định vai anh/em từ brother.
+- **00118 · 07:50–10:35:** Hair by Clair và quầy đồ uống: màn hình trang điểm, món nước và giá là UI. Giữ tên Rainé.
+- **00118 · 11:42–13:13:** Quay lại việc đồ cổ. Người ở cửa hàng nói đồ có giá trị đã bị mang đi với lý do thẩm định và sợ bê bối nếu báo cảnh sát. Mục tiêu sau đó ghi đến nhà Maryam; không gán Maryam là người nói trong cửa hàng.
+- **00118 · 14:20–20:04:** Đến nhà ven nước; các đoạn sau chuyển giữa Jason và Lucia, bao gồm cuộc gọi có HUD Jason khi Lucia tìm anh. Cuối clip Lucia đang đạp xe ban đêm; kiểm đầu 00119.
