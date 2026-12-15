@@ -1060,3 +1060,17 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00179 · 14:30–17:50 | 0xC0DA8094 (ứng viên) | Cảnh nghỉ đêm tiếp sang sáng; lưu dấu In Italian, không lấy ASR tiếng Anh để gán người nói. The Game Archivist là dấu video. |
 | 00179 · 18:10–19:50 | 0xDA25795F; 0x2843959A | Vinny và Liz được giới thiệu trước Kevin. Savage Mentality Mindset là tên chương trình; các key lặp ở patch khác cần kiểm ngữ cảnh riêng. |
 | 00179 · 20:10–26:16 | — | Chuyển lên trực thăng; tách lời qua tai nghe khỏi chữ giao diện và lời nói trực tiếp. Cuối clip còn ở trên không gần bờ; kiểm điểm nối ở đầu 00180. |
+
+## Gameplay v2 · 00180 · Rà mẫu hai phần nối tiếp (chưa QA từng câu)
+
+| Clip · Mốc theo video nguồn | Key / ứng viên | Ngữ cảnh |
+|---|---|---|
+| 00180 · 00:00–02:10 | 0x130799C9 | Nối chuyến trực thăng từ cuối 00179; khẩu hiệu của Mindset là lời qua tai nghe, không phải HUD. «G» giữ như phụ đề, không tự mở rộng tên. |
+| 00180 · 02:10–15:04 | — | Các cảnh chơi có đổi nhân vật, thoại radio và thoại trực tiếp đan xen. Không lấy góc camera để gán toàn bộ câu cho Jason hoặc Lucia. Hình cuối phần một nối trực tiếp đầu phần hai. |
+| 00180 · 15:04–15:45 | 0x146438E9; 0x991A3B7A | Đầu phần hai tiếp cảnh bay, rồi cả nhóm nói chuyện dưới sân. «Birds» chỉ hai trực thăng trong cảnh; «we are back» là trở lại guồng, không phải vừa quay về một địa điểm. |
+| 00180 · 15:45–17:15 | 0x74367573 | Taking Liberties hiện dưới dạng tên nhiệm vụ. Jason và Lucia vào căn hộ; dấu In Italian là nhãn ngôn ngữ phụ đề, không phải câu thoại. |
+| 00180 · 17:26–17:58 | 0xA11D8DBA; 0xAAE3A146; 0xCC1F6381 | Người đối thoại nhắc con trai và ảnh của bé; Lucia yêu cầu đừng lôi bé vào. Lời hứa về danh tính trong thang máy chỉ là điều nhân vật nói. |
+| 00180 · 18:10–21:40 | — | Cuộc họp tách khỏi cuộc đối thoại ngoài hành lang. Giọng chồng và tên riêng cần xác minh, không lấy bản chép tự động làm bằng chứng duy nhất. |
+| 00180 · 21:47–23:20 | 0x5904CAF3; 0xBD163D1A | Lucia hỏi Jason về tin nhắn Vinny và nói hai người có lẽ đã đặt cược nhầm người. Tin nhắn Vinny hiện ở HUD, không phải lời đang nói trong phòng tập. |
+| 00180 · 25:35–26:52 | 0xD261050A | Lucia nói chuyện với Darden ở khu ghế sát cửa kính; Jason đang ở phía xa. Không hiểu lời mở đầu làm thân là quan hệ vốn thân thiết. |
+| 00180 · 27:47–28:59 | 0x8EDB5F37 / 0xE98486B8 (hai key trùng) | Jason lái xe màu cam; cuộc gọi về bệnh viện và sinh con riêng với chỉ dẫn dẫn đường. Chưa xác minh biến thể key cuộc gọi; kiểm nối đầu 00181. |
