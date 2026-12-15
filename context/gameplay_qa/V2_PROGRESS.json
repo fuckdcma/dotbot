@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 108,
+  "completed_sample_pass_count": 109,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 109,
+  "next_file_index": 110,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -206,7 +206,10 @@
     "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv",
     "context/gameplay_qa/v2_00107-00108_pass01.tsv",
     "context/gameplay_qa/v2_00107-00108_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00109_pass01.tsv",
+    "context/gameplay_qa/v2_00109_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00109_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -318,78 +321,50 @@
     "00105: giọng bộ đàm, giọng trực tiếp và tiếng Tây Ban Nha trên tàu chưa gán từng cue; cuộc gọi Kenton đã xác minh riêng.",
     "00106: thoại nền và lời trêu trong xe có nhiều variant; tách người trong đoàn, lời diễn và người được nhắc trong cảnh quay. Kiểm điểm nối cạnh hồ bơi ở 00107.",
     "00107: cảnh đông người cạnh hồ bơi có lời nói chồng và variant; phần ở xưởng tách thoại qua điện thoại/thoại trực tiếp. Cuộc gọi Lorena xác minh riêng nhóm c0589.",
-    "00108: một số câu trùng trong nhóm ở buổi quay và chữ phát trực tiếp chưa gán từng người. Cuối clip còn cảnh bên xe trong đêm; kiểm đầu 00109."
+    "00108: một số câu trùng trong nhóm ở buổi quay và chữ phát trực tiếp chưa gán từng người. Cuối clip còn cảnh bên xe trong đêm; kiểm đầu 00109.",
+    "00109: chưa khóa người nói cue ngắn quanh xe tím, các variant câu về lịch Halifax và giọng nền trong phần motel. Cuộc gọi Mia và lời về nguồn gốc tượng đã xác minh riêng. Kiểm điểm nối hiên gỗ ở 00110."
   ],
-  "updated": "2026-12-15T04:00:07Z",
+  "updated": "2026-12-15T04:26:21Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T03:51:20Z",
-    "first_file": 107,
-    "last_file": 108,
-    "clip_count": 2,
-    "source_seconds": 2238.803,
-    "elapsed_seconds_to_checkpoint_write": 527,
-    "work_elapsed_seconds_to_checkpoint_write": 144,
-    "batch_size_decision": "Hai clip đã tải sẵn, tổng 37:19, đủ thời gian để đối chiếu cảnh quay, cuộc gọi Lorena và phân biệt thoại với bình luận. Clip thứ ba nâng tổng lên 59:03, vượt ngưỡng lô 3.",
+    "scheduled_for": "2026-12-15T04:21:20Z",
+    "first_file": 109,
+    "last_file": 109,
+    "clip_count": 1,
+    "source_seconds": 1304.124,
+    "elapsed_seconds_to_checkpoint_write": 301,
+    "work_elapsed_seconds_to_checkpoint_write": 152,
+    "batch_size_decision": "00109 dài 21:44, có cụm thoại Mia và Halifax cần đối chiếu riêng; thêm 00110 lên 47:27. Chọn một clip để xác minh vai nói và nguồn gốc tượng.",
     "open_cue_categories": [
-      "00107: cảnh đông người cạnh hồ bơi có lời nói chồng và variant; phần ở xưởng tách thoại qua điện thoại/thoại trực tiếp. Cuộc gọi Lorena xác minh riêng nhóm c0589.",
-      "00108: một số câu trùng trong nhóm ở buổi quay và chữ phát trực tiếp chưa gán từng người. Cuối clip còn cảnh bên xe trong đêm; kiểm đầu 00109."
+      "00109: chưa khóa người nói cue ngắn quanh xe tím, các variant câu về lịch Halifax và giọng nền trong phần motel. Cuộc gọi Mia và lời về nguồn gốc tượng đã xác minh riêng. Kiểm điểm nối hiên gỗ ở 00110."
     ],
     "corrections": [
       {
-        "file": 107,
-        "patch": 694,
-        "key": "0xCEEF4AFB",
-        "commit": "eb88d3f7093121e19ff960f0d4889dd38c0d8221",
-        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
+        "file": 109,
+        "patch": 870,
+        "key": "0xC4B4B4AB",
+        "commit": "519b8e152bfc32069fea7cc66e1774c2d5d57bfd",
+        "report": "context/gameplay_qa/v2_00109_verified_fixes.tsv"
       },
       {
-        "file": 107,
-        "patch": 694,
-        "key": "0x5DA80767",
-        "commit": "eb88d3f7093121e19ff960f0d4889dd38c0d8221",
-        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
+        "file": 109,
+        "patch": 871,
+        "key": "0xD6F0D923",
+        "commit": "cc84e16b759c38ac0f27adee50ed276fdb52d279",
+        "report": "context/gameplay_qa/v2_00109_verified_fixes.tsv"
       },
       {
-        "file": 107,
-        "patch": 695,
-        "key": "0x293DA9E9",
-        "commit": "b2e6dc01f4d993a5a89077e469ca4f273aa2dd53",
-        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
-      },
-      {
-        "file": 107,
-        "patch": 695,
-        "key": "0xFE3DA8E2",
-        "commit": "b2e6dc01f4d993a5a89077e469ca4f273aa2dd53",
-        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
-      },
-      {
-        "file": 107,
-        "patch": 868,
-        "key": "0x7E7A78AD",
-        "commit": "e817252ee4aa4e67103db29b448bbf63464ed549",
-        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
-      },
-      {
-        "file": 107,
+        "file": 109,
         "patch": 865,
-        "key": "0x8D62167C",
-        "commit": "a682e2b1b79c7758e007ec712e62e384542bf6fd",
-        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
+        "key": "0x7DD726F5",
+        "commit": "8085ed49f954b253908369d7fce16fac30a438e8",
+        "report": "context/gameplay_qa/v2_00109_verified_fixes.tsv"
       },
       {
-        "file": 107,
-        "patch": 865,
-        "key": "0xA4C61A3B",
-        "commit": "a682e2b1b79c7758e007ec712e62e384542bf6fd",
-        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
-      },
-      {
-        "file": 108,
-        "patch": 758,
-        "key": "0xC277026C",
-        "commit": "dfbd296b41b18725bdb1e44d3015d706fd25f3a2",
-        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
+        "file": 109,
+        "patch": 679,
+        "key": "0x62F5ACB4",
+        "commit": "faa08b842782d91a82839cc036fa755263945a67",
+        "report": "context/gameplay_qa/v2_00109_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
