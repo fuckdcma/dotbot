@@ -826,3 +826,12 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00144 · 06:47–07:06 | Andy bị Bailey thúc giao hàng và vẫn cần giúp; Lucia hứa không để Andy xoay xở một mình. | Andy đáp lại lời hứa, không phải nói Lucia sẽ không giúp. ‘Love you, babe’ là lời chào thân mật giữa bạn bè ở đây. |
 | 00144 · 09:17–09:24 | Một người lạ nói trực tiếp với Lucia gần ATM và hỏi mượn năm trăm đô. | Dùng cách gọi không sai giới; lựa chọn hiện trên màn hình không phải lời nhân vật. |
 | 00144 · 10:45–10:54 | Raul chuyển từ tiếng Tây Ban Nha sang gọi Lucia lúc cô tới chân cầu thang bên phòng màn hình. | ‘The woman of the hour’ là lời chào pha đùa về người đang được chú ý. Giữ dấu hiệu ngôn ngữ; kiểm đầu 00145 để nối. |
+
+### 00145–00146 · Buổi tập với Nate, Raul và sảnh khách sạn
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00145 · 00:00–01:30 | Nối cảnh phòng màn hình ở cuối 00144. Raul và Andrea trao đổi với Lucia; Lucia hỏi về vỏ bọc trước khi tới phòng tập. | Tách lượt Raul và Andrea. `0x7C3E33B7` là câu Lucia hỏi về vỏ bọc, không phải chuyện kể thông thường. |
+| 00145 · 02:50–04:20 | Lucia bắt chuyện ở ghế tập; Nate nhắc cô từng giúp mình ra khỏi giường tắm nắng rồi đề nghị chỉ cách tập. | Mẩu nhắc chuyện cũ không có nghĩa đây là lần gặp đầu tiên. Nhiều biến thể gần giống; bám phụ đề và thời điểm, không sửa theo mỗi cụm “tanning bed”. |
+| 00146 · 01:02–01:12 | Raul nhận xét Lucia đã trông hợp vai, Jason nhận xét công tập có kết quả. Raul hỏi Jason về chuyện làm bên âm nhạc. | Giữ mamita là cách gọi. Không dùng lời khen ngoại hình cho câu đánh giá vỏ bọc. Lượt về âm nhạc hướng tới Jason, còn Lucia là người được nhắc tới ở câu liền trước. |
+| 00146 · 07:15–08:35 | Ở sảnh, Santino có lượt với Rivera và lượt riêng với Jason/Mr. Walker. | Xác định người nghe theo từng lượt; không lấy một cách xưng hô cho cả đoạn sảnh. |
