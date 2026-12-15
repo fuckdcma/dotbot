@@ -939,3 +939,18 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00164 · 06:08–07:10 | 0x1CBC9CC6; 0x550E0D90 | Lucia gặp Rafa trong phòng có đồ chơi. Câu về app và thông báo cập nhật chồng nhau lúc cảnh đổi; metadata gán một số câu cho mã giọng dẫn xuất, chưa đủ để gọi tên người nói theo hình. |
 | 00164 · 20:50 | 0x818D97F0 | Tại quán ăn, người đang nói chỉ về Jason và Lucia. ‘These guys’ chỉ đúng hai người, giọng nói đùa; còn lời cười trong mã âm giọng. |
 | 00164 · 23:19 | — | Jason mặc áo hoa ở phòng hướng biển, có người ngoài ban công. Kiểm danh tính và mạch cảnh khi mở 00165. |
+
+### 00165–00166 · Ban công Y Hotel, cuộc gọi Nate và kế hoạch mới
+
+| Mốc | Mã câu nếu khớp | Ngữ cảnh và lưu ý |
+|---|---|---|
+| 00165 · 00:00–00:22 | 0xABF0E782; 0x00E11165; 0xDC624868; 0xF2F87594 | Nối ban công Y Hotel cuối 00164. Jason nói Lucia trông như ở nhà; Lucia khen cảnh đẹp và trêu về nước nóng; Jason đáp rằng anh tự lắp bình ở nhà cũ. Giữ anh–em đúng chiều. |
+| 00165 · 00:23–00:54 | 0x982A6777 (TV) | Bản tin Weazel News về Sir Todd Bancroft phát trên TV. Không gán giọng phóng viên cho Jason hay Lucia. |
+| 00165 · 02:34–03:51 | 0xB8662657; 0xA25DFA3F | Lucia nói câu mở đầu và hỏi Nate có đang ở phòng gym không. Nate gọi cô là Juice và nhắc lại lời hứa của cô. HUD ghi Nate là đầu dây kia, không phải chủ thể mọi câu. |
+| 00165 · 05:49–06:26 | 0xC86091F4; 0xE5124B5B | Lucia gặp nhóm; thoại tiếng Tây Ban Nha trước cửa tách khỏi trao đổi với Nate. Câu chào ngắn có nhiều biến thể, gồm bản có dòng mờ; chưa quy cùng người nói. |
+| 00165 · 07:30–11:50 | 0x626B9F25 | Góc điều khiển chuyển sang Jason tại Vice-Dale Water and Sewer. Lời trao đổi, chữ trên bảng và mục tiêu trên HUD là nguồn riêng. |
+| 00165 · 14:44 → 00166 00:00 | — | Cảnh công trường nối qua điểm cắt. Không coi thay đổi góc camera là đổi người nói. |
+| 00166 · 08:00–09:00 | 0x65A0E8C5; 0x07F42D81 | Kordell nói với cả nhóm ở Mega Muscle Bootcamp, Francisco đáp. Câu hỏi nhắm nhiều người, không đổi thành lời riêng với Lucia. |
+| 00166 · 10:40–10:45 | 0x5CA2ECA5; 0x71D29704 | Andrea được gọi tên; ở câu tiếp theo Jason được nhắc làm việc với Andrea. ‘Sure’ nằm ở dòng mờ, là lượt đáp, không gộp người nói. |
+| 00166 · 11:39–11:44 | 0x7D422DF9 | Jason nghe điện thoại ở bàn ngoài trời. Giữ thuật ngữ ‘chuyên viên thẩm định rượu vang’ nhất quán với cảnh trước; người hiện hình không mặc nhiên là người nói. |
+| 00166 · 12:10–13:16 | — | Heist Planning là mục giao diện. Cuối clip Jason đi xe sáng màu; đối chiếu đầu 00167. |
