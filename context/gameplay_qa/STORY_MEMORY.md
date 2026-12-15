@@ -659,3 +659,12 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **04:30–06:40:** HUD thiền chuyển sang Jason; sau đó Bandito là tên xe hiển thị riêng trong bản đồ/mục tiêu, không phải người. (835:0x48F75FFD)
 - **16:20–16:42:** Moses nói đùa với người giao xe trong xưởng; bên ngoài Lucia hỏi Jason đã đem xe qua chưa, Jason xác nhận Moses đã nhận xe. Tách thông báo BuckMe mang tên Moses khỏi thoại. (792:0x4C94EA61;1021:0xB1C09995;990:0x22BDBF39)
 - **23:07–25:43:** Chuyển quyền điều khiển sang Lucia trong khu nhà; cuối clip ở cạnh hàng rào ngoài sân. Kiểm điểm nối 00111.
+
+### Gameplay v2 · 00111–00112
+- **00111 · 03:54–04:50:** Boobie gọi Lucia, tự xưng Mr. Dream Maker. Lucia nhại biệt hiệu; lời mời là tới CLB nhảy, không phải lời mời tuyển Cellerica ở cảnh sau.
+- **00111 · 08:19–10:46:** Andy giới thiệu Bailey với Lucia và giải thích Pillar là người dìu dắt. Lucia đến giúp giao hàng, không đồng ý gia nhập. Manifestick là tên sản phẩm; các công dụng do nhân vật quảng cáo.
+- **00111 · 11:45–12:55:** HUD Jason trên điện thoại khi Lucia kể chuyện nhà Andy và việc giao hàng. Jason nói đùa đừng mời chào mình. Chưa chọn variant nếu câu giống nhau và không có khóa phân biệt.
+- **00111 · 13:16–14:38:** Lucia giao thùng Cellerica cho nhóm đọc sách. Shiela và chuyện vợ truyền thống là nội dung họ đang bàn, không phải nhân vật nhận hàng.
+- **00111 · 15:20–17:09:** Chuyển sang Jason; đến khu bến rồi rời bờ bằng tàu mui xanh.
+- **00112 · 00:00–07:20:** Jason trên cùng tàu. HUD dưới nước cho thấy Urca de Santa Sierra và trạng thái Complete; giữ nguyên tên riêng, không gán một key UI từ hình đơn lẻ.
+- **00112 · 08:10–13:39:** Trở lại tàu, có giao diện tin nhắn riêng, rồi lặn lần nữa; cuối clip vẫn dưới nước. Không tính nhận dạng âm thanh thưa là kiểm hết chữ HUD.
