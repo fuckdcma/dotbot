@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 156,
+  "completed_sample_pass_count": 158,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 157,
+  "next_file_index": 159,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -281,7 +281,10 @@
     "context/gameplay_qa/v2_00153-00154_verified_fixes.tsv",
     "context/gameplay_qa/v2_00155-00156_pass01.tsv",
     "context/gameplay_qa/v2_00155-00156_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00155-00156_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00155-00156_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00157-00158_pass01.tsv",
+    "context/gameplay_qa/v2_00157-00158_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00157-00158_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -441,36 +444,73 @@
     "00153: nhiều lời nền ở tiệm kem và lúc chuyển sang Jason; giữ tách nhiệm vụ/UI khỏi thoại. Cuộc gọi cuối clip là của Andrés bên hồ bơi.",
     "00154: nhiều phụ đề chồng ở The Vault; dòng mờ không mặc định là lời của người nói dòng sáng. Cuối clip còn ở cầu thang hộp đêm; kiểm đầu 00155.",
     "00155: tiếng sân khấu, NPC và phụ đề kép ở The Vault chưa gán hết. Câu mờ tiếng Tây Ban Nha cuối clip giữ riêng, không suy người nói từ key của dòng sáng.",
-    "00156: tách phát ngôn của gia đình Andrés khỏi cuộc gọi Lucia và cảnh Ajax. Nhiều key trùng về lời thoại trên xe; cuối clip Francisco nói với Lucia, kiểm nối 00157."
+    "00156: tách phát ngôn của gia đình Andrés khỏi cuộc gọi Lucia và cảnh Ajax. Nhiều key trùng về lời thoại trên xe; cuối clip Francisco nói với Lucia, kiểm nối 00157.",
+    "00157: nhiều key chào Mrs. Walker; chưa xác định key đúng của câu tài xế chào. Tách kiểu tóc, trang điểm và HUD nhiệm vụ khỏi lời thoại.",
+    "00158: các lượt bình luận, radio và NPC cùng lúc ở trường đua chưa xác minh từng câu. Tin Dre’Quan và menu nhiệm vụ ở Emerald Springs giữ riêng; kiểm mở đầu 00159."
   ],
-  "updated": "2026-12-15T16:26:02Z",
+  "updated": "2026-12-15T16:54:11Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T16:21:20Z",
-    "first_file": 155,
-    "last_file": 156,
+    "scheduled_for": "2026-12-15T16:51:20Z",
+    "first_file": 157,
+    "last_file": 158,
     "clip_count": 2,
-    "source_seconds": 1995.611,
-    "elapsed_seconds_to_checkpoint_write": 282,
-    "work_elapsed_seconds_to_checkpoint_write": 197,
-    "batch_size_decision": "Hai clip 33:16; thêm 00157 sẽ lên 46:03. Giữ hai để kiểm hội thoại nhiều người và biến thể.",
+    "source_seconds": 1807.324,
+    "elapsed_seconds_to_checkpoint_write": 171,
+    "work_elapsed_seconds_to_checkpoint_write": 201,
+    "batch_size_decision": "Hai clip 30:07; thêm 00159 sẽ lên 46:10. Giữ hai để kiểm lượt đổi nhân vật và các đoạn thoại riêng.",
     "open_cue_categories": [
-      "00155: tiếng sân khấu, NPC và phụ đề kép ở The Vault chưa gán hết. Câu mờ tiếng Tây Ban Nha cuối clip giữ riêng, không suy người nói từ key của dòng sáng.",
-      "00156: tách phát ngôn của gia đình Andrés khỏi cuộc gọi Lucia và cảnh Ajax. Nhiều key trùng về lời thoại trên xe; cuối clip Francisco nói với Lucia, kiểm nối 00157."
+      "00157: nhiều key chào Mrs. Walker; chưa xác định key đúng của câu tài xế chào. Tách kiểu tóc, trang điểm và HUD nhiệm vụ khỏi lời thoại.",
+      "00158: các lượt bình luận, radio và NPC cùng lúc ở trường đua chưa xác minh từng câu. Tin Dre’Quan và menu nhiệm vụ ở Emerald Springs giữ riêng; kiểm mở đầu 00159."
     ],
     "corrections": [
       {
-        "file": 156,
-        "patch": 661,
-        "key": "0xA064BC17",
-        "commit": "0da95fc2fcbf603bb9437504e0623cca42f5546f",
-        "report": "context/gameplay_qa/v2_00155-00156_verified_fixes.tsv"
+        "file": 157,
+        "patch": 799,
+        "key": "0x92714517",
+        "commit": "6a296d2b06d15eee048b585fbeb12f0433cf707c",
+        "report": "context/gameplay_qa/v2_00157-00158_verified_fixes.tsv"
       },
       {
-        "file": 156,
-        "patch": 1053,
-        "key": "0x992E9E34",
-        "commit": "f91bc84c1842e8ddf4b04fd2a8dfd617033beeb5",
-        "report": "context/gameplay_qa/v2_00155-00156_verified_fixes.tsv"
+        "file": 157,
+        "patch": 734,
+        "key": "0x907D0B94",
+        "commit": "bd66808d825a77401268898cec137d5c09691a97",
+        "report": "context/gameplay_qa/v2_00157-00158_verified_fixes.tsv"
+      },
+      {
+        "file": 157,
+        "patch": 734,
+        "key": "0x8987CC98",
+        "commit": "bd66808d825a77401268898cec137d5c09691a97",
+        "report": "context/gameplay_qa/v2_00157-00158_verified_fixes.tsv"
+      },
+      {
+        "file": 158,
+        "patch": 1095,
+        "key": "0x6B6E59E5",
+        "commit": "565fa1ab5d75f5b94e483a4a5432d84729c72a6b",
+        "report": "context/gameplay_qa/v2_00157-00158_verified_fixes.tsv"
+      },
+      {
+        "file": 158,
+        "patch": 1095,
+        "key": "0x051B0D40",
+        "commit": "565fa1ab5d75f5b94e483a4a5432d84729c72a6b",
+        "report": "context/gameplay_qa/v2_00157-00158_verified_fixes.tsv"
+      },
+      {
+        "file": 158,
+        "patch": 1096,
+        "key": "0x7899743B",
+        "commit": "5efa0473b2bd67e2d76635ff1e09f46ab165afce",
+        "report": "context/gameplay_qa/v2_00157-00158_verified_fixes.tsv"
+      },
+      {
+        "file": 158,
+        "patch": 1097,
+        "key": "0x9D443D90",
+        "commit": "dd2abef338b52e104b12db127dfe61260a04f8cc",
+        "report": "context/gameplay_qa/v2_00157-00158_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
