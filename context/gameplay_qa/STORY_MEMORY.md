@@ -739,3 +739,12 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00124–00125 · The Cartel Heist | Góc nhìn và nguồn lời thay đổi giữa Jason, Lucia, các thành viên khác và bộ đàm. Có lời nói tiếng Tây Ban Nha và cách gọi Mamita. | Không đồng nhất người đang được điều khiển với người nói hoặc người nghe. Biến thể trùng chưa khóa. |
 | 00125 · 17:17–17:49 | Jason và Lucia cùng ngồi khi Raul gọi. Sau hỏi thăm cánh tay, Raul nói đã ứng một khoản cho cả hai. Jason hỏi bao giờ nhận nốt. | The rest chỉ phần tiền còn lại, không phải người đến muộn. Câu hỏi cánh tay có nhiều biến thể nên chưa khóa key. |
 | 00125 · 21:07–21:40 | Trên xe, Lucia nhớ thời chỉ có cô và Tommy. Jason nói chưa hỏi không phải vì không quan tâm và ước đã có mặt để giúp. | Dùng anh–em theo cảnh riêng này. Kiểm nối đầu 00126 từ chiếc xe hoa văn và câu đáp của Lucia. |
+
+### 00126–00127 · Valentina, hồi tưởng của Lucia và khách sạn
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00126 · 00:00–03:34 | Nối 00125 trên xe; đến khách sạn, Valentina nói với Jason và Lucia về Tommy, giới thiệu Santino và nhắc đến cuộc hẹn với Abraham Gonzalez. | Valentina xưng tôi, gọi anh chị theo cảnh; lời về Tommy không phải Jason nói. Tên Walker là cách gọi trong cảnh khách sạn. |
+| 00126 · 09:10–13:50 | Hồi tưởng Lucia chăm bé, HUD ghi Tomás. Trong cuộc gọi có tên Mia trên HUD, Mia nhắc phần tiền điện Lucia đã hứa góp. | Phân biệt Mia xưng mẹ gọi con, Lucia nói với bé và tổng đài vô nhân xưng. Không nhập dòng hồi tưởng vào thời điểm ở khách sạn. |
+| 00127 · 00:00–07:32 | Eddie Acosta khoe về tiệc crypto với Jason. Sau đó Jason và Lucia nói riêng ở hồ bơi; Lucia kể giấc mơ về Tommy khi ra bãi biển. | Lời quảng bá chỉ là thoại nhân vật; câu đùa sugar daddy không phải họ hàng. Xưng anh–em theo riêng cảnh kể giấc mơ. |
+| 00127 · 12:17–14:52 | Celine tự giới thiệu cạnh Lucia tại Zenith Fitness Club. Cuối clip Lucia đi trong hành lang ghi Hotel × Zenith. | Không gán thoại Celine cho nhân viên. So hình mở đầu 00128 trước khi nối cảnh. |
