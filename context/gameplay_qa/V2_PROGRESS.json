@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 160,
+  "completed_sample_pass_count": 162,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 161,
+  "next_file_index": 163,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -287,7 +287,10 @@
     "context/gameplay_qa/v2_00157-00158_verified_fixes.tsv",
     "context/gameplay_qa/v2_00159-00160_pass01.tsv",
     "context/gameplay_qa/v2_00159-00160_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00159-00160_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00159-00160_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00161-00162_pass01.tsv",
+    "context/gameplay_qa/v2_00161-00162_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00161-00162_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -451,43 +454,66 @@
     "00157: nhiều key chào Mrs. Walker; chưa xác định key đúng của câu tài xế chào. Tách kiểu tóc, trang điểm và HUD nhiệm vụ khỏi lời thoại.",
     "00158: các lượt bình luận, radio và NPC cùng lúc ở trường đua chưa xác minh từng câu. Tin Dre’Quan và menu nhiệm vụ ở Emerald Springs giữ riêng; kiểm mở đầu 00159.",
     "00159: lời khách ở hành lang, chào Mrs. Walker và các lượt ngắn ở sảnh chưa khớp hết key; không suy quan hệ từ lời chào.",
-    "00160: thoại chồng và cue tiếng Nga tại nhà nghỉ chưa kiểm từng câu. Cảnh Ajax và cuộc gọi về ảnh giữ riêng; cuối clip Jason cạnh xe đỏ đen, kiểm nối 00161."
+    "00160: thoại chồng và cue tiếng Nga tại nhà nghỉ chưa kiểm từng câu. Cảnh Ajax và cuộc gọi về ảnh giữ riêng; cuối clip Jason cạnh xe đỏ đen, kiểm nối 00161.",
+    "00161: tách lời trong bản ghi phát trên màn hình khỏi lời trực tiếp; chưa khớp từng câu/biến thể và tên của mọi giọng phụ.",
+    "00162: Abe gọi nhóm, không đồng nhất nhân vật đang hiện với người được nhắm ở từng câu; tiếng bộ đàm và lời nền chưa xác minh từng cue."
   ],
-  "updated": "2026-12-15T17:25:27Z",
+  "updated": "2026-12-15T17:54:30Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T17:21:20Z",
-    "first_file": 159,
-    "last_file": 160,
+    "scheduled_for": "2026-12-15T17:51:20Z",
+    "first_file": 161,
+    "last_file": 162,
     "clip_count": 2,
-    "source_seconds": 2006.09,
-    "elapsed_seconds_to_checkpoint_write": 247,
-    "work_elapsed_seconds_to_checkpoint_write": 163,
-    "batch_size_decision": "Hai clip 33:26; thêm 00161 thành 54:37. Tách đủ thời gian xác minh thoại và người nói tại nhà nghỉ.",
+    "source_seconds": 1946.414,
+    "elapsed_seconds_to_checkpoint_write": 190,
+    "work_elapsed_seconds_to_checkpoint_write": 168,
+    "batch_size_decision": "Hai clip 32:26. Thêm 00163 thành 46:54; giữ hai để đối chiếu lời trong bản ghi và cuộc gọi nhóm.",
     "open_cue_categories": [
-      "00159: lời khách ở hành lang, chào Mrs. Walker và các lượt ngắn ở sảnh chưa khớp hết key; không suy quan hệ từ lời chào.",
-      "00160: thoại chồng và cue tiếng Nga tại nhà nghỉ chưa kiểm từng câu. Cảnh Ajax và cuộc gọi về ảnh giữ riêng; cuối clip Jason cạnh xe đỏ đen, kiểm nối 00161."
+      "00161: tách lời trong bản ghi phát trên màn hình khỏi lời trực tiếp; chưa khớp từng câu/biến thể và tên của mọi giọng phụ.",
+      "00162: Abe gọi nhóm, không đồng nhất nhân vật đang hiện với người được nhắm ở từng câu; tiếng bộ đàm và lời nền chưa xác minh từng cue."
     ],
     "corrections": [
       {
-        "file": 159,
-        "patch": 793,
-        "key": "0x4D84860D",
-        "commit": "fafa7c506c81a0f684633cc523b0fbd63273acd3",
-        "report": "context/gameplay_qa/v2_00159-00160_verified_fixes.tsv"
+        "file": 161,
+        "patch": 744,
+        "key": "0x6D0BC9AC",
+        "commit": "72d978b37edb60066e7ab025db42d6e72a07a6e0",
+        "report": "context/gameplay_qa/v2_00161-00162_verified_fixes.tsv"
       },
       {
-        "file": 159,
-        "patch": 793,
-        "key": "0x08C146C5",
-        "commit": "fafa7c506c81a0f684633cc523b0fbd63273acd3",
-        "report": "context/gameplay_qa/v2_00159-00160_verified_fixes.tsv"
+        "file": 161,
+        "patch": 745,
+        "key": "0x6841B0A0",
+        "commit": "21a308c8cb3cd25a5e7859bef7059faa423a313f",
+        "report": "context/gameplay_qa/v2_00161-00162_verified_fixes.tsv"
       },
       {
-        "file": 160,
-        "patch": 666,
-        "key": "0xEA32F0FB",
-        "commit": "77d6e3bbb9b111c67aab3ace0a6dc0d67afc7875",
-        "report": "context/gameplay_qa/v2_00159-00160_verified_fixes.tsv"
+        "file": 161,
+        "patch": 869,
+        "key": "0xADE7A5AA",
+        "commit": "d46fe6040b1e8121969ed24bff6cac0b61a6471b",
+        "report": "context/gameplay_qa/v2_00161-00162_verified_fixes.tsv"
+      },
+      {
+        "file": 162,
+        "patch": 865,
+        "key": "0x16761079",
+        "commit": "bc15022dfc78f464e0074befaca91f0670929a88",
+        "report": "context/gameplay_qa/v2_00161-00162_verified_fixes.tsv"
+      },
+      {
+        "file": 162,
+        "patch": 866,
+        "key": "0x2E1D3FC7",
+        "commit": "09875d1e040b6e4e40ab5e92aaa5edd2cc3b6a99",
+        "report": "context/gameplay_qa/v2_00161-00162_verified_fixes.tsv"
+      },
+      {
+        "file": 162,
+        "patch": 866,
+        "key": "0xE59E2ECA",
+        "commit": "09875d1e040b6e4e40ab5e92aaa5edd2cc3b6a99",
+        "report": "context/gameplay_qa/v2_00161-00162_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
