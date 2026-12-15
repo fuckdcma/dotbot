@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 148,
+  "completed_sample_pass_count": 150,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 149,
+  "next_file_index": 151,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -269,7 +269,10 @@
     "context/gameplay_qa/v2_00145-00146_verified_fixes.tsv",
     "context/gameplay_qa/v2_00147-00148_pass01.tsv",
     "context/gameplay_qa/v2_00147-00148_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00147-00148_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00147-00148_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00149-00150_pass01.tsv",
+    "context/gameplay_qa/v2_00149-00150_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00149-00150_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -421,36 +424,45 @@
     "00145: còn thoại nhanh/tiếng nền trong phòng tập và biến thể gần trùng của Nate; chưa gán từng câu lẫn giọng. Cuối clip Jason và Lucia trên xe bạc; cảnh xe tiếp sang đầu 00146.",
     "00146: còn lời khách và UI quanh sảnh/hồ bơi, không suy người nói từ ASR. Gần cuối Jason đi về lối EXIT cạnh hồ bơi; kiểm đầu clip 00147 để nối.",
     "00147: phân biệt lời Omar trực tiếp với Jason và giọng chen qua thiết bị; nhiều phụ đề nối/chồng quanh buổi hướng dẫn chưa chốt từng key.",
-    "00148: tách cuộc gọi sau khi rời sân bay khỏi thoại nền, tin nhắn và UI. Cuối clip Jason ở phòng bàn làm việc; kiểm nối 00149."
+    "00148: tách cuộc gọi sau khi rời sân bay khỏi thoại nền, tin nhắn và UI. Cuối clip Jason ở phòng bàn làm việc; kiểm nối 00149.",
+    "00149: cuộc gọi chung của Abe có hai key ‘paper trail’ trùng câu. Giữ ứng viên, không đổi hàng loạt xưng hô. Lời nền trên đường và lượt tại tiệm đồng hồ chưa rà từng câu.",
+    "00150: câu đáp mờ ở 0x7000C198 cần xác minh riêng người nói; lời quanh hồ bơi và các lượt chồng tiếng tại Ajax Gym chưa phân vai từng câu. Cuối clip Lucia ở sảnh Ajax, kiểm nối 00151."
   ],
-  "updated": "2026-12-15T14:25:50Z",
+  "updated": "2026-12-15T14:54:52Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T14:21:20Z",
-    "first_file": 147,
-    "last_file": 148,
+    "scheduled_for": "2026-12-15T14:51:20Z",
+    "first_file": 149,
+    "last_file": 150,
     "clip_count": 2,
-    "source_seconds": 1828.319,
-    "elapsed_seconds_to_checkpoint_write": 270,
-    "work_elapsed_seconds_to_checkpoint_write": 152,
-    "batch_size_decision": "Hai clip 30:28; thêm 00149 sẽ thành 42:22. Giữ hai để xác minh các lượt giao tiếp nơi làm việc.",
+    "source_seconds": 1852.37,
+    "elapsed_seconds_to_checkpoint_write": 212,
+    "work_elapsed_seconds_to_checkpoint_write": 177,
+    "batch_size_decision": "Hai clip 30:52; thêm 00151 sẽ gần 53 phút. Giữ hai để đối chiếu cảnh âm nhạc và phụ đề kép.",
     "open_cue_categories": [
-      "00147: phân biệt lời Omar trực tiếp với Jason và giọng chen qua thiết bị; nhiều phụ đề nối/chồng quanh buổi hướng dẫn chưa chốt từng key.",
-      "00148: tách cuộc gọi sau khi rời sân bay khỏi thoại nền, tin nhắn và UI. Cuối clip Jason ở phòng bàn làm việc; kiểm nối 00149."
+      "00149: cuộc gọi chung của Abe có hai key ‘paper trail’ trùng câu. Giữ ứng viên, không đổi hàng loạt xưng hô. Lời nền trên đường và lượt tại tiệm đồng hồ chưa rà từng câu.",
+      "00150: câu đáp mờ ở 0x7000C198 cần xác minh riêng người nói; lời quanh hồ bơi và các lượt chồng tiếng tại Ajax Gym chưa phân vai từng câu. Cuối clip Lucia ở sảnh Ajax, kiểm nối 00151."
     ],
     "corrections": [
       {
-        "file": 147,
-        "patch": 669,
-        "key": "0x4D1186A5",
-        "commit": "75a176785498985e5d03ad159e2429cc773da16d",
-        "report": "context/gameplay_qa/v2_00147-00148_verified_fixes.tsv"
+        "file": 150,
+        "patch": 752,
+        "key": "0xA894EC95",
+        "commit": "9fcdd8de19e4b320c65936b1d493a719be788fc7",
+        "report": "context/gameplay_qa/v2_00149-00150_verified_fixes.tsv"
       },
       {
-        "file": 147,
-        "patch": 669,
-        "key": "0xE04ADE9D",
-        "commit": "75a176785498985e5d03ad159e2429cc773da16d",
-        "report": "context/gameplay_qa/v2_00147-00148_verified_fixes.tsv"
+        "file": 150,
+        "patch": 752,
+        "key": "0x05D1ECB2",
+        "commit": "9fcdd8de19e4b320c65936b1d493a719be788fc7",
+        "report": "context/gameplay_qa/v2_00149-00150_verified_fixes.tsv"
+      },
+      {
+        "file": 150,
+        "patch": 752,
+        "key": "0x3874D1F7",
+        "commit": "9fcdd8de19e4b320c65936b1d493a719be788fc7",
+        "report": "context/gameplay_qa/v2_00149-00150_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
