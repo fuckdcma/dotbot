@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 138,
+  "completed_sample_pass_count": 140,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 139,
+  "next_file_index": 141,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -254,7 +254,10 @@
     "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv",
     "context/gameplay_qa/v2_00137-00138_pass01.tsv",
     "context/gameplay_qa/v2_00137-00138_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00139-00140_pass01.tsv",
+    "context/gameplay_qa/v2_00139-00140_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00139-00140_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -396,50 +399,66 @@
     "00135: nhiều tiếng chồng và tín hiệu bộ đàm, ASR không bắt toàn bộ thoại. Chưa chốt hai biến thể về Ian.",
     "00136: cảnh ngoài đường có đoạn ASR thưa dù toàn bộ âm thanh đã được đưa qua nhận dạng; chưa xác minh hết lời nền hoặc mỗi lựa chọn. Mở 00137 ở mốc Felipe, không suy kết quả.",
     "00137: lời Andrea trùng hai key; cặp biến thể telenovela/SecuroServ chưa chốt nhánh. Tách câu mờ đáp lại khỏi lời chính lúc gặp Andrés. Buck Yourself còn hai key UI.",
-    "00138: thoại tiếng Tây Ban Nha, thoại nhanh/chồng và lời qua điện thoại còn câu chưa đối chiếu từng dòng. Dòng mờ sau câu hỏi về FAP là lượt đáp riêng. Cuối clip Lucia ở menu Makeup Oomph!; kiểm chuyển cảnh ở 00139."
+    "00138: thoại tiếng Tây Ban Nha, thoại nhanh/chồng và lời qua điện thoại còn câu chưa đối chiếu từng dòng. Dòng mờ sau câu hỏi về FAP là lượt đáp riêng. Cuối clip Lucia ở menu Makeup Oomph!; kiểm chuyển cảnh ở 00139.",
+    "00139: lời nền ở Zenith, tên/biến thể NPC phòng tập và cue kề đoạn Sean còn cần rà từng câu. Không gán người nói theo người đang điều khiển.",
+    "00140: lời nói chồng lúc lên xe và đoạn Dimez chưa xác minh từng lượt, lời móc về D và Bae-Luxe là phỏng đoán của Lucia. Cuối clip ở hẻm dưới cầu; xem mở 00141 để xác định nối cảnh."
   ],
-  "updated": "2026-12-15T11:57:48Z",
+  "updated": "2026-12-15T12:27:45Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T11:51:20Z",
-    "first_file": 137,
-    "last_file": 138,
+    "scheduled_for": "2026-12-15T12:21:20Z",
+    "first_file": 139,
+    "last_file": 140,
     "clip_count": 2,
-    "source_seconds": 2452.05,
-    "elapsed_seconds_to_checkpoint_write": 389,
-    "work_elapsed_seconds_to_checkpoint_write": 329,
-    "batch_size_decision": "Hai clip tổng 40:52; còn đủ thời gian rà cảnh và xác minh bốn câu. Không mở clip thứ ba vì riêng hai clip đã vượt ngưỡng thử ba clip.",
+    "source_seconds": 2198.411,
+    "elapsed_seconds_to_checkpoint_write": 385,
+    "work_elapsed_seconds_to_checkpoint_write": 317,
+    "batch_size_decision": "Hai clip tổng 36:38, vượt ngưỡng thử ba clip. Giữ hai và kiểm thêm lời về Sean, ông Ye và ngữ cảnh chụp Dimez.",
     "open_cue_categories": [
-      "00137: lời Andrea trùng hai key; cặp biến thể telenovela/SecuroServ chưa chốt nhánh. Tách câu mờ đáp lại khỏi lời chính lúc gặp Andrés. Buck Yourself còn hai key UI.",
-      "00138: thoại tiếng Tây Ban Nha, thoại nhanh/chồng và lời qua điện thoại còn câu chưa đối chiếu từng dòng. Dòng mờ sau câu hỏi về FAP là lượt đáp riêng. Cuối clip Lucia ở menu Makeup Oomph!; kiểm chuyển cảnh ở 00139."
+      "00139: lời nền ở Zenith, tên/biến thể NPC phòng tập và cue kề đoạn Sean còn cần rà từng câu. Không gán người nói theo người đang điều khiển.",
+      "00140: lời nói chồng lúc lên xe và đoạn Dimez chưa xác minh từng lượt, lời móc về D và Bae-Luxe là phỏng đoán của Lucia. Cuối clip ở hẻm dưới cầu; xem mở 00141 để xác định nối cảnh."
     ],
     "corrections": [
       {
-        "file": 137,
-        "patch": 1094,
-        "key": "0x84F1C7BE",
-        "commit": "b1201a1e81b24335928b5c9288e5b8875a3669b3",
-        "report": "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv"
+        "file": 139,
+        "patch": 737,
+        "key": "0xC471D851",
+        "commit": "5c8b274acbb4f0b40b5fa2428717717ae50a7341",
+        "report": "context/gameplay_qa/v2_00139-00140_verified_fixes.tsv"
       },
       {
-        "file": 137,
-        "patch": 1096,
-        "key": "0x921B6211",
-        "commit": "476a3d15f18c9c6fee2470a6e65a88d7feca6f3b",
-        "report": "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv"
-      },
-      {
-        "file": 137,
+        "file": 139,
         "patch": 1095,
-        "key": "0xC9C35160",
-        "commit": "522c376a95af2dad49cebcce0c31aad3469246f5",
-        "report": "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv"
+        "key": "0xF6FF5667",
+        "commit": "7fb3ad577f5a013e0d5411f16274ee247093f1e5",
+        "report": "context/gameplay_qa/v2_00139-00140_verified_fixes.tsv"
       },
       {
-        "file": 138,
-        "patch": 1059,
-        "key": "0xEB30D7BA",
-        "commit": "56e081e3b12e3ce7fcdfa68ac458c1f2ef90ac43",
-        "report": "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv"
+        "file": 139,
+        "patch": 1095,
+        "key": "0x9BA31FB0",
+        "commit": "7fb3ad577f5a013e0d5411f16274ee247093f1e5",
+        "report": "context/gameplay_qa/v2_00139-00140_verified_fixes.tsv"
+      },
+      {
+        "file": 139,
+        "patch": 737,
+        "key": "0xFEE59F5D",
+        "commit": "e608af9824b968184f9f490d0c54809f7faedb9c",
+        "report": "context/gameplay_qa/v2_00139-00140_verified_fixes.tsv"
+      },
+      {
+        "file": 140,
+        "patch": 734,
+        "key": "0xAC18C2CB",
+        "commit": "20755ebbda3e87d5a43fa3e424019a762fdcea87",
+        "report": "context/gameplay_qa/v2_00139-00140_verified_fixes.tsv"
+      },
+      {
+        "file": 140,
+        "patch": 746,
+        "key": "0xCA068553",
+        "commit": "ea9c7580bea14db5a2b78472a1332939e111ec15",
+        "report": "context/gameplay_qa/v2_00139-00140_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
