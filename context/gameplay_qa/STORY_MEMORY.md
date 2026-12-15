@@ -765,3 +765,11 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00130 · 00:01–01:44 | Nối xe khách sạn. Tại Ocean Beach, Jason đi cùng Lucia và kể về thời còn trong quân đội. Lucia hỏi Jason về quyền tự quyết; anh nói chọn cô và Tommy. | Xưng anh–em trong cảnh này. Đây là chuyện của Jason, khác với hồi tưởng Lucia nuôi bé. |
 | 00131 · 01:15–04:45 | Tại Lucretia Law Group, lễ tân hướng dẫn gặp Sandy, sau đó cả hai lên gặp Abe. Abe nói giọng khoa trương trước cả hai rồi hỏi riêng Lucia liệu cô có chịu tố Jason không. | Lời đề nghị chưa được Lucia chấp nhận. Không dịch “give him up” như giao người theo nghĩa đen; phân biệt lúc Abe nói với cả hai và lúc chỉ nói với Lucia. |
 | 00131 · 08:10–14:00 | Họ trở lại kho Big House Storage vì ổ cứng, sau đó bàn chuyện gặp Raul. Cuối clip chuyển sang cuộc nói chuyện trên thuyền. | Phân biệt thoại về ổ cứng với giao diện BuckMe. Kiểm người nói và cảnh nối ở 00132. |
+
+### 00132–00133 · Cuộc nói chuyện trên thuyền, Ajax Gym và cuộc gọi Karim
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00132 · 00:01–00:30 | Cuộc nói chuyện trên thuyền tiếp diễn. Lucia phản bác khi vấn đề của cô bị gọi là nhỏ. | “From where I’m sitting” là góc nhìn của Lucia; phần gọi Mami thuộc lượt đáp sau. |
+| 00132 · 04:10–05:50 | Jason do người chơi điều khiển tại Ajax Gym; một người tập dẫn đi xem. | Giữ nghĩa từ vựng thể hình; lời nền chưa đủ để chốt mọi người nói. |
+| 00132 · 18:27 → 00133 · 00:54 | Cảnh xe chạy đêm nối clip. Jason và Lucia nói họ đã giao ổ cứng đi; điện thoại hiện Karim, sau đó lời thoại nhắc Mattia Tauro và việc Kat từng ở tù cùng Lu. | “Off our hands” là giao ổ cứng, không phải bán/vứt; Karim nói với hai người, không gọi “mấy ông”. |
