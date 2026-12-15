@@ -835,3 +835,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00145 · 02:50–04:20 | Lucia bắt chuyện ở ghế tập; Nate nhắc cô từng giúp mình ra khỏi giường tắm nắng rồi đề nghị chỉ cách tập. | Mẩu nhắc chuyện cũ không có nghĩa đây là lần gặp đầu tiên. Nhiều biến thể gần giống; bám phụ đề và thời điểm, không sửa theo mỗi cụm “tanning bed”. |
 | 00146 · 01:02–01:12 | Raul nhận xét Lucia đã trông hợp vai, Jason nhận xét công tập có kết quả. Raul hỏi Jason về chuyện làm bên âm nhạc. | Giữ mamita là cách gọi. Không dùng lời khen ngoại hình cho câu đánh giá vỏ bọc. Lượt về âm nhạc hướng tới Jason, còn Lucia là người được nhắc tới ở câu liền trước. |
 | 00146 · 07:15–08:35 | Ở sảnh, Santino có lượt với Rivera và lượt riêng với Jason/Mr. Walker. | Xác định người nghe theo từng lượt; không lấy một cách xưng hô cho cả đoạn sảnh. |
+
+### 00147–00148 · Buổi hướng dẫn nhận việc ở sân bay
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00147 · 05:40–05:53 | Jason trả lời bảo vệ ở cổng rằng tới dự buổi hướng dẫn nhận việc. | ‘Orientation’ là buổi hướng dẫn cho nhân viên mới, không phải dẫn đường. Jason giữ lịch sự khi nói với người chưa quen. |
+| 00147 · 06:55–07:13 | Omar kiểm hồ sơ trước mặt Andrea và Jason; Jason là người có địa chỉ bị điền nhầm. | ‘His’ chỉ Jason ở ngôi ba. Không gán giọng khinh miệt chỉ vì câu có một lời đùa trước đó. |
+| 00147 · 08:57–09:48 | Omar tự hào về trách nhiệm của đội bốc xếp. | Giữ đây là lời khoa trương của Omar. ‘Write them up’ ở cuối clip là lập biên bản xử lý vi phạm tại nơi làm việc. |
+| 00148 · 03:06–04:18 | Omar bảo cả nhóm dừng lại rồi chất vấn Jason. Một đoạn riêng nói về ca đêm và tiền làm thêm còn nợ. | ‘Everyone’ là cả nhóm, ‘you’ ở câu hỏi nhận việc là Jason. Không gộp lời than của đồng nghiệp vào lời Omar. |
+| 00148 · 14:14–14:18 | Jason ở trong phòng có bàn làm việc, HUD có sao. | Chưa gán lời nền hay kết luận nối cảnh trước khi kiểm 00149. |
