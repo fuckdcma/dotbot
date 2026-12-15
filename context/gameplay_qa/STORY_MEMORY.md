@@ -783,3 +783,15 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00135 · 00:22–11:25 | Lucia gặp nhóm Billy, Sam, Ian; ở cuối clip giao diện điện thoại của Lucia hiện tin từ Jason. | Không lẫn tin nhắn với thoại đang phát. Jason hỏi Lucia còn khó chịu sau khi uống rượu không. |
 | 00136 · 00:50–02:30 | Lucia rồi Jason dùng dịch vụ ở Fabiola’s Unisex Salon. | Tách nhãn trang điểm khỏi tên kiểu tóc; tên UI gặp ở hơn một key không mặc định cùng nhánh. |
 | 00136 · 09:03–10:51 | Trước quán Lucia bảo Jason đợi ngoài, Jason đáp đùa. Cuối clip HUD xác định Felipe. | Hai câu đầu dùng anh–em đúng chiều. Giữ lựa chọn với Felipe ở trạng thái chưa biết, đợi hình 00137. |
+
+### 00137–00138 · Tiền dành cho Tommy và buổi tiệc Megamundo
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00137 · 00:08–00:45 | Jason và Lucia tiếp tục cảnh ngoài đường từ cuối 00136. Khi họ lên xe, HUD hiện cuộc gọi Andrea; cô nói sẽ gửi tiền cho họ. | Khoản Andrea nhắc và thao tác chuyển vào Family Savings sau đó là hai việc khác nhau. Hai key lời Andrea trùng chữ, không tự chọn. |
+| 00137 · 02:24–02:44 | Jason và Lucia bàn để dành tiền cho Tommy. Jason không muốn cậu thành cậu ấm sống dựa vào tiền nhà; Lucia nói mình nghiêm và muốn có khoản dự phòng nếu rắc rối của hai người ảnh hưởng đến con. | Anh–em theo từng lượt. “Catch up with him” ở đây là hậu quả vạ lây, không phải có người đuổi theo Tommy. |
+| 00137 · 07:10–08:50, 15:40 | Valentina nói rõ việc liên quan Andrés de León, rồi giới thiệu anh với Jason và Lucia ở sân bay. Tại Megamundo, Petra muốn Andrés có mặt lúc phát biểu. | Cảnh sân bay có phụ đề kép: “Total smokeshow, huh?” và “Well…” là hai lượt, không gán cả hai cho cùng người. |
+| 00137 · 12:30 | Trên đường tới Megamundo, lời thoại gọi một món uống trong thực đơn bí mật là The Purge. | Giữ đây là tên món trong game, không đọc như tên nhiệm vụ hay sự kiện. |
+| 00138 · 03:24–03:32, 05:58 | Lucia nói móc một người đàn ông về đôi giày; sau đó cô hỏi Jason đã gặp Andrés chưa. | “Them” là đôi giày, không phải vật vô danh; câu với Jason vẫn là anh–em. |
+| 00138 · 14:58–15:40 | Sau sự cố ở buổi tiệc, các nhân vật nhắc FAP; phụ đề ghi tên đầy đủ Fuerzas Armadas Populares. | Giữ tên riêng và viết tắt. Câu hỏi và câu đáp đậm/mờ là hai lượt. Ghi nhận đây là lời xác định của nhân vật trong cảnh. |
+| 00138 · 21:05–21:28 | Cuối clip Lucia ở menu Makeup của Oomph!, có mục Smoky White Gold. | Đây là màu trang điểm, không phải màu nhuộm tóc. Kiểm hình mở 00139 trước khi nối cảnh. |
