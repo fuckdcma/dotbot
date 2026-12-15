@@ -595,3 +595,13 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00096 · 14:45–16:28 → 00097 · 00:00–01:26 | Jason ở sự kiện giày ERIS/DWNPLY; lời khách, người giới thiệu hàng và nhạc cùng vang. Sau đó hỏi mua đôi giày Work Forever từ người cầm túi. | Giữ tên mẫu, nhận sắc thái chào mời/khoe hàng, không mặc định tao–mày khi người bán chưa đối đầu. Watermark không phải tên của NPC. |
 | 00097 · 02:28–11:00 | Từ lời rủ xin chữ ký sang cảnh lounge Jaguar rồi xe tím. Lời qua điện thoại căng thẳng, xen thoại trong xe. | Mức tục phụ thuộc người nghe và nhánh; không áp lời chửi qua điện thoại cho cuộc đối thoại với Jason. |
 | 00097 · 12:50–17:35 | Jason thử mẫu xăm, mở bản đồ, rồi ra đường ban đêm. Kết trong bãi đỗ. | Loaded Dice và Five-Flower Bunch là nhãn mẫu xăm; nối 00098 từ hình ảnh đầu clip, không mặc định liền mạch. |
+
+## File 00098
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00:00–03:59 | Nối Jason trong bãi đỗ ban đêm cuối 00097. | Tách radio, chữ nhiệm vụ và người đang được điều khiển. |
+| 04:10–04:34 | Jason gặp Randy trực tiếp ở ga-ra; Randy thanh toán, nói xe chỉ xước nhẹ rồi trả lời cộc về bảng xe. | “My guys” là thợ bên Randy; câu đáp không phải lời nhờ vả. Không lẫn với cuộc gọi Randy–Lucia ở 00095. |
+| 06:26–07:11 | HUD xác nhận Lorena gọi Lucia. Lorena biết ơn phần giúp đỡ, kể chú Diego có thêm vài ca và Tommy được chơi với các trẻ khác. Lucia nhờ dì hôn Tommy hộ. | Dì–con trong nhóm c0585. “A few” là vài ca làm; người luôn cười là Tommy. Không gán chuyện vợ chồng qua quảng cáo cho gia đình này. |
+| 07:30–17:32 | Lucia thử đồ ở Suburban; sau đó gặp Jason trong sảnh SNB. | Nhãn áo/màu là UI, không phải tên người hay lời nói. Nhiều lượt nói song song ở sảnh còn chờ xác minh. |
+| 17:40–19:36 | Cặp đôi trong xe vàng, sau đó xuống ở khu dân cư. Cuối clip Lucia ở gần cửa. | Nối hình ở đầu 00099 trước khi gom các lượt thoại; số thứ tự clip không phải thời tuyến thế giới mở. |
