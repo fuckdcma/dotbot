@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 116,
+  "completed_sample_pass_count": 118,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 117,
+  "next_file_index": 119,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -221,7 +221,10 @@
     "context/gameplay_qa/v2_00113-00114_verified_fixes.tsv",
     "context/gameplay_qa/v2_00115-00116_pass01.tsv",
     "context/gameplay_qa/v2_00115-00116_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00115-00116_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00115-00116_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00117-00118_pass01.tsv",
+    "context/gameplay_qa/v2_00117-00118_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00117-00118_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -341,57 +344,59 @@
     "00113: các bản lặp trong cuộc gọi Andy chưa khóa. Không suy danh tính người nói qua ASR nếu cảnh trên tàu không hiện miệng.",
     "00114: thoại nền chồng tiếng và đoạn cuối cạnh hàng rào chưa QA từng câu; kiểm nối 00115.",
     "00115: câu chồng giọng ở sân và nhiều biến thể câu giới thiệu nhà gần nhau chưa khóa từng người; phần thoại riêng giữa Lucia–Mia không áp sang khách.",
-    "00116: lời nền tại buổi tụ tập, câu có mami và đoạn nhiều người nói cuối clip chưa QA từng câu. Maria/Izzy đã khóa là vai trong cảnh; kiểm điểm nối 00117."
+    "00116: lời nền tại buổi tụ tập, câu có mami và đoạn nhiều người nói cuối clip chưa QA từng câu. Maria/Izzy đã khóa là vai trong cảnh; kiểm điểm nối 00117.",
+    "00117: giữ mở người nói ở cụm nhiều giọng tại công trình; phân biệt cảnh chỗ ở với tiếng TV và các biến thể lặp.",
+    "00118: tin nhắn và bài đăng trên điện thoại chưa so từng dòng; các câu ngoài khung khi chuyển giữa Jason và Lucia cuối clip chưa khóa. Kiểm nối 00119."
   ],
-  "updated": "2026-12-15T06:24:11.000Z",
+  "updated": "2026-12-15T06:56:37.000Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T06:21:20Z",
-    "first_file": 115,
-    "last_file": 116,
+    "scheduled_for": "2026-12-15T06:51:20Z",
+    "first_file": 117,
+    "last_file": 118,
     "clip_count": 2,
-    "source_seconds": 2069.787,
-    "elapsed_seconds_to_checkpoint_write": 171,
-    "work_elapsed_seconds_to_checkpoint_write": 183,
-    "batch_size_decision": "Hai clip dài 34:30, dày thoại giữa Mia và Lucia, khách xem nhà và nhóm ở The Missing Link. Thêm 00117 sẽ vượt 54 phút, nên giữ hai clip.",
+    "source_seconds": 2385.833,
+    "elapsed_seconds_to_checkpoint_write": 317,
+    "work_elapsed_seconds_to_checkpoint_write": 192,
+    "batch_size_decision": "Hai clip dài 39:46, có nhiều phần UI/di chuyển xen cảnh thoại; còn đủ thời gian đối chiếu cảnh và không thêm clip thứ ba.",
     "open_cue_categories": [
-      "00115: câu chồng giọng ở sân và nhiều biến thể câu giới thiệu nhà gần nhau chưa khóa từng người; phần thoại riêng giữa Lucia–Mia không áp sang khách.",
-      "00116: lời nền tại buổi tụ tập, câu có mami và đoạn nhiều người nói cuối clip chưa QA từng câu. Maria/Izzy đã khóa là vai trong cảnh; kiểm điểm nối 00117."
+      "00117: giữ mở người nói ở cụm nhiều giọng tại công trình; phân biệt cảnh chỗ ở với tiếng TV và các biến thể lặp.",
+      "00118: tin nhắn và bài đăng trên điện thoại chưa so từng dòng; các câu ngoài khung khi chuyển giữa Jason và Lucia cuối clip chưa khóa. Kiểm nối 00119."
     ],
     "corrections": [
       {
-        "file": 116,
-        "patch": 683,
-        "key": "0x5E051F5B",
-        "commit": "ffff05feb942dd5c682503fbb5ad6218f4c28ade",
-        "report": "context/gameplay_qa/v2_00115-00116_verified_fixes.tsv"
+        "file": 118,
+        "patch": 516,
+        "key": "0x89617ED7",
+        "commit": "84d710268cf9b5b93b328804f2ddee35c1f921cb",
+        "report": "context/gameplay_qa/v2_00117-00118_verified_fixes.tsv"
       },
       {
-        "file": 116,
+        "file": 118,
+        "patch": 545,
+        "key": "0xE77C9F0A",
+        "commit": "910f4b6fd5261c824464743c44095f3c0c3b4c6e",
+        "report": "context/gameplay_qa/v2_00117-00118_verified_fixes.tsv"
+      },
+      {
+        "file": 118,
+        "patch": 677,
+        "key": "0xD2FDD638",
+        "commit": "0234a91526dfdbba3e37b6ed2c59039c29522438",
+        "report": "context/gameplay_qa/v2_00117-00118_verified_fixes.tsv"
+      },
+      {
+        "file": 118,
+        "patch": 677,
+        "key": "0xF7699F13",
+        "commit": "0234a91526dfdbba3e37b6ed2c59039c29522438",
+        "report": "context/gameplay_qa/v2_00117-00118_verified_fixes.tsv"
+      },
+      {
+        "file": 117,
         "patch": 684,
-        "key": "0x8CC6FCDE",
-        "commit": "7ab9a7cac6480690625a2a23479870bd8e014cea",
-        "report": "context/gameplay_qa/v2_00115-00116_verified_fixes.tsv"
-      },
-      {
-        "file": 115,
-        "patch": 810,
-        "key": "0xE06B22A4",
-        "commit": "7a8e6f1e68ec764e68ee12cbbfdf83706733e78f",
-        "report": "context/gameplay_qa/v2_00115-00116_verified_fixes.tsv"
-      },
-      {
-        "file": 115,
-        "patch": 810,
-        "key": "0xFC416ABD",
-        "commit": "7a8e6f1e68ec764e68ee12cbbfdf83706733e78f",
-        "report": "context/gameplay_qa/v2_00115-00116_verified_fixes.tsv"
-      },
-      {
-        "file": 115,
-        "patch": 811,
-        "key": "0x6B9C9FB6",
-        "commit": "6a0e358eb61d3da7d45bb0f1a9ecabe6c1fb5181",
-        "report": "context/gameplay_qa/v2_00115-00116_verified_fixes.tsv"
+        "key": "0x43CC3F85",
+        "commit": "988809121444e815897fffad02977eac5257ee8c",
+        "report": "context/gameplay_qa/v2_00117-00118_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
