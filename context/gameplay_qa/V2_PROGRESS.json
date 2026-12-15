@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 95,
+  "completed_sample_pass_count": 97,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 96,
+  "next_file_index": 98,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -182,7 +182,10 @@
     "context/gameplay_qa/v2_00092-00093_verified_fixes.tsv",
     "context/gameplay_qa/v2_00094-00095_pass01.tsv",
     "context/gameplay_qa/v2_00094-00095_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00096-00097_pass01.tsv",
+    "context/gameplay_qa/v2_00096-00097_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00096-00097_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -281,63 +284,72 @@
     "00092: tách giọng qua máy, lời của Jason/Lucia, nhân viên Fleeca và tiếng nền; chưa chốt biến thể trùng bằng ASR.",
     "00093: lời trên TV/ngoài khung và lời ngắn ở căn hộ còn mở; hội thoại về Tommy đã đối chiếu c0451 nhưng không áp sang c0104. Nối 00094 từ xe vàng ngoài phố.",
     "00094: tiếng nền ngoài khung ở xưởng và câu ngắn nhận dạng sai; không gán theo ASR. Nhóm lời Randy trùng nhau ở ranh giới 94–95 chưa xác nhận biến thể.",
-    "00095: tách hộp thư thoại lặp, chữ trên màn hình, thoại trên xe và ngoài đường; cuối clip qua các quầy và mở bản đồ, nối 00096."
+    "00095: tách hộp thư thoại lặp, chữ trên màn hình, thoại trên xe và ngoài đường; cuối clip qua các quầy và mở bản đồ, nối 00096.",
+    "00096: thoại ở tiệm tóc, tiếng nền và video TMi nói chồng; không tự gán các đoạn ASR chưa rõ. Giữ dấu hiệu chuyển tiếng Tây Ban Nha cho cuộc gọi Yasmani.",
+    "00097: nhiều khách nói chồng trong ERIS và ở Jaguar; còn mở các variant lặp, người gọi trong cảnh xe tím và tiếng nền ngoài phố. Đối chiếu điểm nối bãi đỗ khi mở 00098."
   ],
-  "updated": "2026-12-14T23:55:09Z",
+  "updated": "2026-12-15T00:25:22Z",
   "last_batch": {
-    "scheduled_for": "2026-12-14T23:51:20Z",
-    "first_file": 94,
-    "last_file": 95,
+    "scheduled_for": "2026-12-15T00:21:20Z",
+    "first_file": 96,
+    "last_file": 97,
     "clip_count": 2,
-    "source_seconds": 1554.859,
-    "elapsed_seconds_to_checkpoint_write": 229,
-    "batch_size_decision": "94–95 dài 25:55; thêm 96 thành 42:23. Giữ hai clip để đối chiếu giọng qua máy và câu đùa trước khi lưu.",
+    "source_seconds": 2043.792,
+    "elapsed_seconds_to_checkpoint_write": 242,
+    "batch_size_decision": "96–97 dài 34:04; thêm 98 thành 53:39. Giữ hai clip để phân biệt thoại trực tiếp, video TMi và lời rao chồng trong sự kiện giày.",
     "open_cue_categories": [
-      "00094: tiếng nền ngoài khung ở xưởng và câu ngắn nhận dạng sai; không gán theo ASR. Nhóm lời Randy trùng nhau ở ranh giới 94–95 chưa xác nhận biến thể.",
-      "00095: tách hộp thư thoại lặp, chữ trên màn hình, thoại trên xe và ngoài đường; cuối clip qua các quầy và mở bản đồ, nối 00096."
+      "00096: thoại ở tiệm tóc, tiếng nền và video TMi nói chồng; không tự gán các đoạn ASR chưa rõ. Giữ dấu hiệu chuyển tiếng Tây Ban Nha cho cuộc gọi Yasmani.",
+      "00097: nhiều khách nói chồng trong ERIS và ở Jaguar; còn mở các variant lặp, người gọi trong cảnh xe tím và tiếng nền ngoài phố. Đối chiếu điểm nối bãi đỗ khi mở 00098."
     ],
     "corrections": [
       {
-        "file": 95,
-        "patch": 864,
-        "key": "0x27B701E4",
-        "commit": "81e0a52d12daef07358d864b7ac01a2883ad1b0f",
-        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
+        "file": 96,
+        "patch": 540,
+        "key": "0x10241385",
+        "commit": "633231787f3a0cefb247305000b002263cff267c",
+        "report": "context/gameplay_qa/v2_00096-00097_verified_fixes.tsv"
       },
       {
-        "file": 95,
-        "patch": 871,
-        "key": "0x57EDE251",
-        "commit": "c2b35f8404d769cf678ac081e6a2ba2c5c5ef4d7",
-        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
+        "file": 96,
+        "patch": 584,
+        "key": "0x1AB65B80",
+        "commit": "c958265e028240d1e3d0314a64d7ab7e48677296",
+        "report": "context/gameplay_qa/v2_00096-00097_verified_fixes.tsv"
       },
       {
-        "file": 95,
-        "patch": 1094,
-        "key": "0x59B14C5F",
-        "commit": "1cba4c91faf37f9f5ba4be1825b56aadcfa122f2",
-        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
+        "file": 97,
+        "patch": 754,
+        "key": "0x9C35E741",
+        "commit": "91fcdab3284165c5268412dc48bda5c966100d36",
+        "report": "context/gameplay_qa/v2_00096-00097_verified_fixes.tsv"
       },
       {
-        "file": 95,
-        "patch": 1095,
-        "key": "0x3BB31063",
-        "commit": "7a1bb8879e7c1c69d764a9c8b21641d4bb8ffe69",
-        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
+        "file": 97,
+        "patch": 754,
+        "key": "0x047FAAC3",
+        "commit": "91fcdab3284165c5268412dc48bda5c966100d36",
+        "report": "context/gameplay_qa/v2_00096-00097_verified_fixes.tsv"
       },
       {
-        "file": 95,
-        "patch": 794,
-        "key": "0xCF999F0A",
-        "commit": "f2c701be402a4349add84c852809665406719767",
-        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
+        "file": 97,
+        "patch": 755,
+        "key": "0xA54B3024",
+        "commit": "619d76f1410b61a5895b6fce53eb40e5c7db0b86",
+        "report": "context/gameplay_qa/v2_00096-00097_verified_fixes.tsv"
       },
       {
-        "file": 95,
-        "patch": 795,
-        "key": "0x37327B32",
-        "commit": "b2e5b705701a5ef580c7dca080a25734a8f24989",
-        "report": "context/gameplay_qa/v2_00094-00095_verified_fixes.tsv"
+        "file": 97,
+        "patch": 755,
+        "key": "0x58F6D3B0",
+        "commit": "619d76f1410b61a5895b6fce53eb40e5c7db0b86",
+        "report": "context/gameplay_qa/v2_00096-00097_verified_fixes.tsv"
+      },
+      {
+        "file": 97,
+        "patch": 755,
+        "key": "0xF769545F",
+        "commit": "619d76f1410b61a5895b6fce53eb40e5c7db0b86",
+        "report": "context/gameplay_qa/v2_00096-00097_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
