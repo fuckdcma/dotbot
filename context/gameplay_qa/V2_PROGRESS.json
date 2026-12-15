@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 179,
+  "completed_sample_pass_count": 180,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 180,
+  "next_file_index": 181,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -317,7 +317,10 @@
     "context/gameplay_qa/v2_00177-00178_verified_fixes.tsv",
     "context/gameplay_qa/v2_00179-00179_pass01.tsv",
     "context/gameplay_qa/v2_00179-00179_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00180-00180_pass01.tsv",
+    "context/gameplay_qa/v2_00180-00180_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -500,53 +503,59 @@
     "00176: biến thể câu Jason nhắc đón Tommy và lời qua cuộc gọi nhóm cuối clip cần đối chiếu thêm; thời gian hiển thị là cục bộ.",
     "00177: biến thể giống nhau trong câu đùa Tomás/Tommy giữ mã độc lập; không tuyên bố key cụ thể phát lúc chạy. Lời nhóm/nói đè cuối cảnh chưa khóa hết.",
     "00178: giọng ngoài khung, lời điện thoại và các thông báo giao diện cần phân biệt.",
-    "00179: giọng mờ/ngoài khung, tiếng Ý và lời qua tai nghe chưa được gán hết; tên chương trình đã xác nhận tại cảnh giới thiệu, các biến thể ở patch khác chưa rà từng dòng."
+    "00179: giọng mờ/ngoài khung, tiếng Ý và lời qua tai nghe chưa được gán hết; tên chương trình đã xác nhận tại cảnh giới thiệu, các biến thể ở patch khác chưa rà từng dòng.",
+    "00180: giọng radio/ngoài khung và thoại tiếng Ý chưa gán hết; hai key trùng của cuộc gọi cuối clip chưa xác định biến thể nào phát. Những lời về ân xá và danh tính là lời nhân vật, không phải kết quả đã xảy ra."
   ],
-  "updated": "2026-12-15T22:25:16.000Z",
+  "updated": "2026-12-15T22:55:18.000Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T22:21:20+00:00",
-    "first_file": 179,
-    "last_file": 179,
+    "scheduled_for": "2026-12-15T22:51:20+00:00",
+    "first_file": 180,
+    "last_file": 180,
     "clip_count": 1,
-    "source_seconds": 1576.025,
-    "elapsed_seconds_to_checkpoint_write": 236,
-    "work_elapsed_seconds_to_checkpoint_write": 139,
-    "batch_size_decision": "00179 dài 26:16, cộng 00180 sẽ hơn 55 phút; rà riêng để kiểm các lượt thoại chuyển người. Hai phần nối của 00180 và clip 00181 đã được tải và kiểm hash.",
+    "source_seconds": 1738.984,
+    "elapsed_seconds_to_checkpoint_write": 238,
+    "work_elapsed_seconds_to_checkpoint_write": 154,
+    "batch_size_decision": "Hai phần nối của 00180 đã rà đủ, chỉ tính một clip. 00181 (17:32) và hai phần đã xác minh của 00182 (28:08 tổng nguồn) đã sẵn sàng; không ghép cả hai clip trong một lượt vì tổng hơn 45 phút.",
     "open_cue_categories": [
-      "giọng ngoài khung",
-      "phụ đề dòng mờ",
-      "tiếng Ý",
-      "lời qua tai nghe",
-      "biến thể tên chương trình"
+      "giọng radio/ngoài khung",
+      "lời tiếng Ý",
+      "biến thể cuộc gọi bệnh viện"
     ],
     "corrections": [
       {
-        "file": 179,
-        "patch": 700,
-        "key": "0x55891073",
-        "commit": "7e130daa84acc496f0bd9e3d188880e5bc81369b",
-        "report": "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv"
+        "file": 180,
+        "patch": 699,
+        "key": "0xAAE3A146",
+        "commit": "978cb3b2734b1c952fde8bd0be48f7a9e9a804b5",
+        "report": "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
       },
       {
-        "file": 179,
-        "patch": 701,
-        "key": "0x24BC2EDA",
-        "commit": "b4a2ba04e20d6d326eb5d13e0fdbc139bad53ecf",
-        "report": "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv"
-      },
-      {
-        "file": 179,
-        "patch": 701,
-        "key": "0x87A3F4A8",
-        "commit": "b4a2ba04e20d6d326eb5d13e0fdbc139bad53ecf",
-        "report": "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv"
-      },
-      {
-        "file": 179,
+        "file": 180,
         "patch": 763,
-        "key": "0x2843959A",
-        "commit": "1fa8dc2a98eba87b3bcad1361327d3f44077f9cf",
-        "report": "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv"
+        "key": "0x130799C9",
+        "commit": "78e6b30c69afd8dbf254f9e554ce2b7b2aa47004",
+        "report": "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
+      },
+      {
+        "file": 180,
+        "patch": 765,
+        "key": "0x991A3B7A",
+        "commit": "2b5f49f43d52ca679a85624997ded07d4d8df78d",
+        "report": "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
+      },
+      {
+        "file": 180,
+        "patch": 699,
+        "key": "0x5904CAF3",
+        "commit": "7d00c62287feb9f25b699600b4c81f25b90db9c4",
+        "report": "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
+      },
+      {
+        "file": 180,
+        "patch": 699,
+        "key": "0xBD163D1A",
+        "commit": "7d00c62287feb9f25b699600b4c81f25b90db9c4",
+        "report": "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
@@ -573,7 +582,31 @@
         "sha256": "cf487f0a26c94ed8e5074b5ce4eb6027650750d82f17bd3b1d18c310b77744d0"
       }
     ],
-    "status": "prepared_not_reviewed",
+    "status": "sample_pass_both_parts_verified_not_line_complete",
     "note": "Nguồn 00180 dài hơn 28 phút. Hai phần liên tiếp theo keyframe; đủ cả hai mới ghi nhận một clip 00180, quy mốc về thời gian nguồn."
+  },
+  "source_split_182": {
+    "source_sha256": "f09ecb4900c07f4674db598374daff01623f4b083b62fcdb7293752165e87d94",
+    "source_duration": 1688.042,
+    "segments": [
+      {
+        "name": "part_00182_00.mkv",
+        "start": 0,
+        "end": 901.901,
+        "duration": 901.922,
+        "size": 131655704,
+        "sha256": "ec8b26f466b3ea879bf56389e74f1f23d0d1d986536d58922b5cafd1f823539f"
+      },
+      {
+        "name": "part_00182_01.mkv",
+        "start": 901.901,
+        "end": 1687.953,
+        "duration": 786.141,
+        "size": 104424729,
+        "sha256": "4850f29cd9cee1fb5784bcc06cf9f7f0789bc55adf1881ec919a7d0afbe0f2f3"
+      }
+    ],
+    "status": "prepared_not_reviewed",
+    "note": "Nguồn 00182 dài hơn 28 phút; quy mốc hai phần theo thời gian nguồn và chỉ đếm clip 00182 một lần sau khi rà đủ."
   }
 }
