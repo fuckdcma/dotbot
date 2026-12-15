@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 136,
+  "completed_sample_pass_count": 138,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 137,
+  "next_file_index": 139,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -251,7 +251,10 @@
     "context/gameplay_qa/v2_00132-00133_verified_fixes.tsv",
     "context/gameplay_qa/v2_00134-00136_pass01.tsv",
     "context/gameplay_qa/v2_00134-00136_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00137-00138_pass01.tsv",
+    "context/gameplay_qa/v2_00137-00138_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -391,51 +394,52 @@
     "00133: còn các biến thể lời chồng trong thang máy/Grand Majestic. Cuộc gọi Valentina về Andrés de León có ba key trùng chữ, chưa chọn. 00134 kiểm nối Lucia ở công viên.",
     "00134: lời quảng cáo AudaCity và lời nền người đi công viên chưa rà hết; phân biệt giọng trong video quảng cáo với người đứng ở quầy.",
     "00135: nhiều tiếng chồng và tín hiệu bộ đàm, ASR không bắt toàn bộ thoại. Chưa chốt hai biến thể về Ian.",
-    "00136: cảnh ngoài đường có đoạn ASR thưa dù toàn bộ âm thanh đã được đưa qua nhận dạng; chưa xác minh hết lời nền hoặc mỗi lựa chọn. Mở 00137 ở mốc Felipe, không suy kết quả."
+    "00136: cảnh ngoài đường có đoạn ASR thưa dù toàn bộ âm thanh đã được đưa qua nhận dạng; chưa xác minh hết lời nền hoặc mỗi lựa chọn. Mở 00137 ở mốc Felipe, không suy kết quả.",
+    "00137: lời Andrea trùng hai key; cặp biến thể telenovela/SecuroServ chưa chốt nhánh. Tách câu mờ đáp lại khỏi lời chính lúc gặp Andrés. Buck Yourself còn hai key UI.",
+    "00138: thoại tiếng Tây Ban Nha, thoại nhanh/chồng và lời qua điện thoại còn câu chưa đối chiếu từng dòng. Dòng mờ sau câu hỏi về FAP là lượt đáp riêng. Cuối clip Lucia ở menu Makeup Oomph!; kiểm chuyển cảnh ở 00139."
   ],
-  "updated": "2026-12-15T11:28:20Z",
+  "updated": "2026-12-15T11:57:48Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T11:21:20Z",
-    "first_file": 134,
-    "last_file": 136,
-    "clip_count": 3,
-    "source_seconds": 1987.638,
-    "elapsed_seconds_to_checkpoint_write": 420,
-    "work_elapsed_seconds_to_checkpoint_write": 304,
-    "batch_size_decision": "Ba clip ngắn tổng 33:08, đã xác minh đủ thời lượng và còn thời gian soi các cue. Nhận dạng riêng clip 00135 chậm hơn do nhiều tiếng chồng; không coi 3 clip là mặc định.",
+    "scheduled_for": "2026-12-15T11:51:20Z",
+    "first_file": 137,
+    "last_file": 138,
+    "clip_count": 2,
+    "source_seconds": 2452.05,
+    "elapsed_seconds_to_checkpoint_write": 389,
+    "work_elapsed_seconds_to_checkpoint_write": 329,
+    "batch_size_decision": "Hai clip tổng 40:52; còn đủ thời gian rà cảnh và xác minh bốn câu. Không mở clip thứ ba vì riêng hai clip đã vượt ngưỡng thử ba clip.",
     "open_cue_categories": [
-      "00134: lời quảng cáo AudaCity và lời nền người đi công viên chưa rà hết; phân biệt giọng trong video quảng cáo với người đứng ở quầy.",
-      "00135: nhiều tiếng chồng và tín hiệu bộ đàm, ASR không bắt toàn bộ thoại. Chưa chốt hai biến thể về Ian.",
-      "00136: cảnh ngoài đường có đoạn ASR thưa dù toàn bộ âm thanh đã được đưa qua nhận dạng; chưa xác minh hết lời nền hoặc mỗi lựa chọn. Mở 00137 ở mốc Felipe, không suy kết quả."
+      "00137: lời Andrea trùng hai key; cặp biến thể telenovela/SecuroServ chưa chốt nhánh. Tách câu mờ đáp lại khỏi lời chính lúc gặp Andrés. Buck Yourself còn hai key UI.",
+      "00138: thoại tiếng Tây Ban Nha, thoại nhanh/chồng và lời qua điện thoại còn câu chưa đối chiếu từng dòng. Dòng mờ sau câu hỏi về FAP là lượt đáp riêng. Cuối clip Lucia ở menu Makeup Oomph!; kiểm chuyển cảnh ở 00139."
     ],
     "corrections": [
       {
-        "file": 134,
-        "patch": 814,
-        "key": "0x0C25E949",
-        "commit": "2039eed72ccb70554a04393dd634b730088ce4a5",
-        "report": "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv"
+        "file": 137,
+        "patch": 1094,
+        "key": "0x84F1C7BE",
+        "commit": "b1201a1e81b24335928b5c9288e5b8875a3669b3",
+        "report": "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv"
       },
       {
-        "file": 135,
-        "patch": 569,
-        "key": "0x8DDF3825",
-        "commit": "14398d7091b76ede940c641b38f585b1b891146b",
-        "report": "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv"
+        "file": 137,
+        "patch": 1096,
+        "key": "0x921B6211",
+        "commit": "476a3d15f18c9c6fee2470a6e65a88d7feca6f3b",
+        "report": "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv"
       },
       {
-        "file": 136,
-        "patch": 780,
-        "key": "0xD43BAECB",
-        "commit": "060f1838f3e19dc2e8d3290abad84e096398c3f9",
-        "report": "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv"
+        "file": 137,
+        "patch": 1095,
+        "key": "0xC9C35160",
+        "commit": "522c376a95af2dad49cebcce0c31aad3469246f5",
+        "report": "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv"
       },
       {
-        "file": 136,
-        "patch": 779,
-        "key": "0xC1E68A21",
-        "commit": "aff88b4d85fcffdcc55acd9e028a4d468a26b819",
-        "report": "context/gameplay_qa/v2_00134-00136_verified_fixes.tsv"
+        "file": 138,
+        "patch": 1059,
+        "key": "0xEB30D7BA",
+        "commit": "56e081e3b12e3ce7fcdfa68ac458c1f2ef90ac43",
+        "report": "context/gameplay_qa/v2_00137-00138_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
