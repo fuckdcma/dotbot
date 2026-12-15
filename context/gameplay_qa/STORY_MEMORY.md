@@ -805,3 +805,14 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00139 · 18:18–19:14 → 00140 · 00:22 | Nhân viên nhắc ông Ye ngủ ở sảnh; Lucia trêu Jason về việc ngủ say. Tại cùng khách sạn, lễ tân sắp xếp xe. | Giữ tên Ye theo phụ đề. Lễ tân và tài xế là hai người; xe sẽ đợi ông bà Walker, không dùng “họ” như nhiều tài xế. |
 | 00140 · 03:49–07:10 | Dre’Quan nói về chụp Dimez; phần sau có UI Take Photo. | ‘Shots’ là ảnh chụp; ‘money shot’ là cảnh chụp ăn tiền. Giữ Dimez là tên nhóm. |
 | 00140 · 16:54–17:10 | Lucia nói với Jason về D và Bae-Luxe, rồi cảnh chuyển sang hai người ở hẻm dưới cầu. | Ghi nhận lời đoán của Lucia, không chốt hai người kia là một cặp. Kiểm hình mở 00141 trước khi nối cảnh. |
+
+### 00141–00142 · Cuộc hẹn với D, phí của Abe và Eddie
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00141 · 00:03–00:45 | Nối cảnh Jason và Lucia đi chung xe từ 00140. Thông báo Dre’Quan chuyển tiền xuất hiện; Lucia hỏi Jason khi nào nói chuyện với D. | Hai lượt Lucia–Jason dùng em–anh đúng chiều; D là người được nhắc tới, không phải người đang đối thoại. |
+| 00141 · 05:11–06:30 | HUD xuất hiện tên bộ thẻ Right Wing: America's Hero rồi tin nhắn Andrés gửi cho Jason. | Tựa bộ sưu tập và tin nhắn là hai mục UI, không gộp thành thoại nền. |
+| 00141 · 13:55–15:07 | Raul hỏi Lucia về luật sư Abe. Lucia lo khoản phí; Raul đáp sẽ gom đủ tiền. | ‘What he wants’ ở đây là số tiền phí. Giữ mamita là cách Raul gọi Lucia trong cảnh, không diễn là quan hệ mẹ con. |
+| 00142 · 00:26–00:49 | Jason bảo Lucia đợi trước khi vào gặp Tyrone. HUD ghi Tyrone ở đoạn nhắc Kitty Litter. | Phân biệt Jason nói với Lucia ở hành lang và Tyrone đón Jason bên trong. |
+| 00142 · 11:45–14:52 | Jason gọi Eddie tại sảnh rồi gặp anh ở thang máy; Eddie chào hàng Apocrycoin qua cửa sân thượng. | Giá và lời khoa trương là nhánh chào hàng của Eddie trong game, không phải sự thật đã xác nhận. Phụ đề và giá trong UI khớp phương án hai mươi nghìn; giữ BTD. |
+| 00142 · 18:10–19:55 | Billy gọi Lucia về Ambrosia. Sau đó BuckMe hiển thị khoản chuyển tới Lucretia Law Group. Cuối clip Lucia xuống xe bạc trước nhà ở khu dân cư. | Không gộp hai cuộc gọi hoặc đánh đồng thông báo chuyển tiền với việc đã nhận giấy tờ. Đối chiếu mở clip 00143. |
