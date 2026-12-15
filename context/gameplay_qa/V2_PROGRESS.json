@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 181,
+  "completed_sample_pass_count": 182,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 182,
+  "next_file_index": 183,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -323,7 +323,10 @@
     "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv",
     "context/gameplay_qa/v2_00181-00181_pass01.tsv",
     "context/gameplay_qa/v2_00181-00181_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00182-00182_pass01.tsv",
+    "context/gameplay_qa/v2_00182-00182_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00182-00182_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -508,58 +511,45 @@
     "00178: giọng ngoài khung, lời điện thoại và các thông báo giao diện cần phân biệt.",
     "00179: giọng mờ/ngoài khung, tiếng Ý và lời qua tai nghe chưa được gán hết; tên chương trình đã xác nhận tại cảnh giới thiệu, các biến thể ở patch khác chưa rà từng dòng.",
     "00180: giọng radio/ngoài khung và thoại tiếng Ý chưa gán hết; hai key trùng của cuộc gọi cuối clip chưa xác định biến thể nào phát. Những lời về ân xá và danh tính là lời nhân vật, không phải kết quả đã xảy ra.",
-    "00181: biến thể trùng của cuộc gọi bệnh viện chưa xác định; đoạn trên tàu còn giọng qua bộ đàm, câu chồng và tiếng ngoài khung."
+    "00181: biến thể trùng của cuộc gọi bệnh viện chưa xác định; đoạn trên tàu còn giọng qua bộ đàm, câu chồng và tiếng ngoài khung.",
+    "00182: phụ đề Vinny: và SQLite ghi Jason tại 0x3C2F1AE5 chưa thống nhất; cue podcast và các giọng bộ đàm chưa khoá người nói/biến thể."
   ],
-  "updated": "2026-12-15T23:22:46.000Z",
+  "updated": "2026-12-15T23:55:21.000Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T23:21:20+00:00",
-    "first_file": 181,
-    "last_file": 181,
+    "scheduled_for": "2026-12-15T23:51:20+00:00",
+    "first_file": 182,
+    "last_file": 182,
     "clip_count": 1,
-    "source_seconds": 1052.5,
-    "elapsed_seconds_to_checkpoint_write": 86,
-    "work_elapsed_seconds_to_checkpoint_write": 116,
-    "batch_size_decision": "00181 + 00182 trên 45 phút; rà một clip để đối chiếu đoạn bệnh viện và các lượt thoại chuyển cảnh. Hai phần 00182 cùng 00183 đã xác minh trong bộ tải trước.",
+    "source_seconds": 1688.042,
+    "elapsed_seconds_to_checkpoint_write": 241,
+    "work_elapsed_seconds_to_checkpoint_write": 124,
+    "batch_size_decision": "Rà đủ hai phần nối của 00182, tính một clip. 00183 và 00184 sẵn sàng, tổng hơn 45 phút nên ưu tiên rà 00183 riêng.",
     "open_cue_categories": [
-      "biến thể cuộc gọi bệnh viện",
-      "giọng bộ đàm và ngoài khung",
-      "lời tiếng Ý"
+      "xung đột tag Vinny và metadata người nói",
+      "ứng viên podcast",
+      "giọng bộ đàm"
     ],
     "corrections": [
       {
-        "file": 181,
-        "patch": 712,
-        "key": "0x68D3520B",
-        "commit": "17a22ef0954e5ef775241d2e7d32f23d2b1e5429",
-        "report": "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv"
+        "file": 182,
+        "patch": 768,
+        "key": "0x6B6D7881",
+        "commit": "f07e5dac39d11dbaeffc1294789a97b3d9b2c4c0",
+        "report": "context/gameplay_qa/v2_00182-00182_verified_fixes.tsv"
       },
       {
-        "file": 181,
-        "patch": 713,
-        "key": "0xD04D3E72",
-        "commit": "25c002c525d410cf9b61cf3fcd4f46308d9ea9f0",
-        "report": "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv"
-      },
-      {
-        "file": 181,
-        "patch": 713,
-        "key": "0x9E925AF5",
-        "commit": "25c002c525d410cf9b61cf3fcd4f46308d9ea9f0",
-        "report": "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv"
-      },
-      {
-        "file": 181,
-        "patch": 713,
-        "key": "0xBEF13C93",
-        "commit": "25c002c525d410cf9b61cf3fcd4f46308d9ea9f0",
-        "report": "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv"
+        "file": 182,
+        "patch": 768,
+        "key": "0x25EC6E60",
+        "commit": "f07e5dac39d11dbaeffc1294789a97b3d9b2c4c0",
+        "report": "context/gameplay_qa/v2_00182-00182_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete",
     "sqlite_check": {
       "joined_on": "pack/table_index/entry_index/key_hash",
-      "english_exact": 4,
-      "notes": "Khớp văn bản và người nói của bốn dòng sửa; người nghe chưa có chứng cứ trong DB thì dựa đối thoại và hình."
+      "english_exact": 2,
+      "notes": "Hai câu sửa khớp lời nguồn; SQLite chỉ có voice ID dẫn xuất, hình/phụ đề xác định Kevin trong cảnh. Một ứng viên Jason/Vinny giữ chờ kiểm lại."
     }
   },
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
@@ -608,7 +598,7 @@
         "sha256": "4850f29cd9cee1fb5784bcc06cf9f7f0789bc55adf1881ec919a7d0afbe0f2f3"
       }
     ],
-    "status": "prepared_not_reviewed",
+    "status": "sample_pass_both_parts_verified_not_line_complete",
     "note": "Nguồn 00182 dài hơn 28 phút; quy mốc hai phần theo thời gian nguồn và chỉ đếm clip 00182 một lần sau khi rà đủ."
   }
 }
