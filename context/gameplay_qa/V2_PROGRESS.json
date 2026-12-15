@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 180,
+  "completed_sample_pass_count": 181,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 181,
+  "next_file_index": 182,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -320,7 +320,10 @@
     "context/gameplay_qa/v2_00179-00179_verified_fixes.tsv",
     "context/gameplay_qa/v2_00180-00180_pass01.tsv",
     "context/gameplay_qa/v2_00180-00180_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00181-00181_pass01.tsv",
+    "context/gameplay_qa/v2_00181-00181_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -504,61 +507,60 @@
     "00177: biến thể giống nhau trong câu đùa Tomás/Tommy giữ mã độc lập; không tuyên bố key cụ thể phát lúc chạy. Lời nhóm/nói đè cuối cảnh chưa khóa hết.",
     "00178: giọng ngoài khung, lời điện thoại và các thông báo giao diện cần phân biệt.",
     "00179: giọng mờ/ngoài khung, tiếng Ý và lời qua tai nghe chưa được gán hết; tên chương trình đã xác nhận tại cảnh giới thiệu, các biến thể ở patch khác chưa rà từng dòng.",
-    "00180: giọng radio/ngoài khung và thoại tiếng Ý chưa gán hết; hai key trùng của cuộc gọi cuối clip chưa xác định biến thể nào phát. Những lời về ân xá và danh tính là lời nhân vật, không phải kết quả đã xảy ra."
+    "00180: giọng radio/ngoài khung và thoại tiếng Ý chưa gán hết; hai key trùng của cuộc gọi cuối clip chưa xác định biến thể nào phát. Những lời về ân xá và danh tính là lời nhân vật, không phải kết quả đã xảy ra.",
+    "00181: biến thể trùng của cuộc gọi bệnh viện chưa xác định; đoạn trên tàu còn giọng qua bộ đàm, câu chồng và tiếng ngoài khung."
   ],
-  "updated": "2026-12-15T22:55:18.000Z",
+  "updated": "2026-12-15T23:22:46.000Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T22:51:20+00:00",
-    "first_file": 180,
-    "last_file": 180,
+    "scheduled_for": "2026-12-15T23:21:20+00:00",
+    "first_file": 181,
+    "last_file": 181,
     "clip_count": 1,
-    "source_seconds": 1738.984,
-    "elapsed_seconds_to_checkpoint_write": 238,
-    "work_elapsed_seconds_to_checkpoint_write": 154,
-    "batch_size_decision": "Hai phần nối của 00180 đã rà đủ, chỉ tính một clip. 00181 (17:32) và hai phần đã xác minh của 00182 (28:08 tổng nguồn) đã sẵn sàng; không ghép cả hai clip trong một lượt vì tổng hơn 45 phút.",
+    "source_seconds": 1052.5,
+    "elapsed_seconds_to_checkpoint_write": 86,
+    "work_elapsed_seconds_to_checkpoint_write": 116,
+    "batch_size_decision": "00181 + 00182 trên 45 phút; rà một clip để đối chiếu đoạn bệnh viện và các lượt thoại chuyển cảnh. Hai phần 00182 cùng 00183 đã xác minh trong bộ tải trước.",
     "open_cue_categories": [
-      "giọng radio/ngoài khung",
-      "lời tiếng Ý",
-      "biến thể cuộc gọi bệnh viện"
+      "biến thể cuộc gọi bệnh viện",
+      "giọng bộ đàm và ngoài khung",
+      "lời tiếng Ý"
     ],
     "corrections": [
       {
-        "file": 180,
-        "patch": 699,
-        "key": "0xAAE3A146",
-        "commit": "978cb3b2734b1c952fde8bd0be48f7a9e9a804b5",
-        "report": "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
+        "file": 181,
+        "patch": 712,
+        "key": "0x68D3520B",
+        "commit": "17a22ef0954e5ef775241d2e7d32f23d2b1e5429",
+        "report": "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv"
       },
       {
-        "file": 180,
-        "patch": 763,
-        "key": "0x130799C9",
-        "commit": "78e6b30c69afd8dbf254f9e554ce2b7b2aa47004",
-        "report": "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
+        "file": 181,
+        "patch": 713,
+        "key": "0xD04D3E72",
+        "commit": "25c002c525d410cf9b61cf3fcd4f46308d9ea9f0",
+        "report": "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv"
       },
       {
-        "file": 180,
-        "patch": 765,
-        "key": "0x991A3B7A",
-        "commit": "2b5f49f43d52ca679a85624997ded07d4d8df78d",
-        "report": "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
+        "file": 181,
+        "patch": 713,
+        "key": "0x9E925AF5",
+        "commit": "25c002c525d410cf9b61cf3fcd4f46308d9ea9f0",
+        "report": "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv"
       },
       {
-        "file": 180,
-        "patch": 699,
-        "key": "0x5904CAF3",
-        "commit": "7d00c62287feb9f25b699600b4c81f25b90db9c4",
-        "report": "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
-      },
-      {
-        "file": 180,
-        "patch": 699,
-        "key": "0xBD163D1A",
-        "commit": "7d00c62287feb9f25b699600b4c81f25b90db9c4",
-        "report": "context/gameplay_qa/v2_00180-00180_verified_fixes.tsv"
+        "file": 181,
+        "patch": 713,
+        "key": "0xBEF13C93",
+        "commit": "25c002c525d410cf9b61cf3fcd4f46308d9ea9f0",
+        "report": "context/gameplay_qa/v2_00181-00181_verified_fixes.tsv"
       }
     ],
-    "status": "sample_pass_not_line_complete"
+    "status": "sample_pass_not_line_complete",
+    "sqlite_check": {
+      "joined_on": "pack/table_index/entry_index/key_hash",
+      "english_exact": 4,
+      "notes": "Khớp văn bản và người nói của bốn dòng sửa; người nghe chưa có chứng cứ trong DB thì dựa đối thoại và hình."
+    }
   },
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "source_split_180": {
