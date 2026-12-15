@@ -584,3 +584,14 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00095 · 02:48–02:58 | Jason và Lucia nói đùa trong xe vàng; hai lượt “chút” dẫn đến một túi. | Giữ nhịp đối đáp và hình ảnh cái túi, không tự đổi sang cặp xưng hô xa cách. |
 | 00095 · 09:55–10:25 | Tại ga-ra, câu về cột đèn là lời chọc; sau đó nhóm xem bảng WANTED ghi tên xe. | Diễn đạt thành đâm xe vào cột đèn và xác định “board” là bảng danh sách xe. |
 | 00095 · 13:10–13:48 | Hai người qua dãy quầy; có giao diện bản đồ cuối clip. | Đối chiếu đầu 00096 trước khi nối thêm thoại; không suy thành mốc cốt truyện cố định. |
+
+## File 00096–00097
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00096 · 00:00–02:58 | Nối khu quầy mua sắm; Lucia thử kính râm, rồi cả hai thử tóc tại Bellissima. | Phân biệt nhãn phụ kiện, kiểu tóc và lời nền; thống nhất kính râm gọng chữ nhật. |
+| 00096 · 03:10–09:10 | Top Fun Drones là một hoạt động đua trong game; sau đó người chơi mở bản đồ và nhận cuộc gọi Yasmani. | “Meet Dre’Quan” là mục tiêu trong menu, không phải lời thoại. Giữ dấu chuyển tiếng Tây Ban Nha theo phụ đề. |
+| 00096 · 11:32–13:12 | Jason đang chờ; điện thoại phát video TMi, trong đó Vypertec-100 tự xưng The Rage God. Sau video mới trở về nhóm ở ngoài đường. | Tách người trong video khỏi người đang đứng cạnh Jason. Không coi âm thanh phát lại là trao đáp trực tiếp. |
+| 00096 · 14:45–16:28 → 00097 · 00:00–01:26 | Jason ở sự kiện giày ERIS/DWNPLY; lời khách, người giới thiệu hàng và nhạc cùng vang. Sau đó hỏi mua đôi giày Work Forever từ người cầm túi. | Giữ tên mẫu, nhận sắc thái chào mời/khoe hàng, không mặc định tao–mày khi người bán chưa đối đầu. Watermark không phải tên của NPC. |
+| 00097 · 02:28–11:00 | Từ lời rủ xin chữ ký sang cảnh lounge Jaguar rồi xe tím. Lời qua điện thoại căng thẳng, xen thoại trong xe. | Mức tục phụ thuộc người nghe và nhánh; không áp lời chửi qua điện thoại cho cuộc đối thoại với Jason. |
+| 00097 · 12:50–17:35 | Jason thử mẫu xăm, mở bản đồ, rồi ra đường ban đêm. Kết trong bãi đỗ. | Loaded Dice và Five-Flower Bunch là nhãn mẫu xăm; nối 00098 từ hình ảnh đầu clip, không mặc định liền mạch. |
