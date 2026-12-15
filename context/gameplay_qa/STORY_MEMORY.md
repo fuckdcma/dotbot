@@ -652,3 +652,10 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **03:12–03:50 | Mia gọi Lucia:** HUD xác nhận Mia, không phải Lorena như ở 00107. Lucia hỏi mẹ có cần con phụ tiền thuê văn phòng; Mia rủ ghé để hai mẹ con làm gì đó cùng nhau và nói về nghề môi giới (865:0x7DD726F5; 870:0xC4B4B4AB; 871:0xD6F0D923).
 - **07:35–17:10 | Evelyn Andrews Antiques và motel:** Jason/Lucia tìm Halifax về pho tượng từng đem cho ông xem. Bên ngoài phòng, Halifax nói đã định giá tượng nhưng chưa có gì chứng minh nó từ đâu mà ra (679:0x62F5ACB4), không nói tượng là đồ giả. Lời về người mua và người đang giữ tượng là lời Halifax, chưa xác nhận trong cảnh.
 - **Cuối 00109:** Jason áo sáng và Lucia đứng ở hiên gỗ cạnh nhà ven rừng ban đêm; kiểm điểm nối 00110.
+
+### Gameplay v2 · 00110
+- **00:00–01:30:** Jason áo xanh sáng, cầu gỗ và mặt nước tối nối cảnh ven rừng.
+- **01:44–04:10:** Thiền ở bến nến, HUD nút bấm. Trong đó có lời về việc đã qua và lời xưng hô trang trọng với cô Caminos. Người hiện hình không mặc định là người nói. (769:0x5977F1D7;770:0x7C8C06C0,0xB0A66EF4,0x9E69CA7B)
+- **04:30–06:40:** HUD thiền chuyển sang Jason; sau đó Bandito là tên xe hiển thị riêng trong bản đồ/mục tiêu, không phải người. (835:0x48F75FFD)
+- **16:20–16:42:** Moses nói đùa với người giao xe trong xưởng; bên ngoài Lucia hỏi Jason đã đem xe qua chưa, Jason xác nhận Moses đã nhận xe. Tách thông báo BuckMe mang tên Moses khỏi thoại. (792:0x4C94EA61;1021:0xB1C09995;990:0x22BDBF39)
+- **23:07–25:43:** Chuyển quyền điều khiển sang Lucia trong khu nhà; cuối clip ở cạnh hàng rào ngoài sân. Kiểm điểm nối 00111.
