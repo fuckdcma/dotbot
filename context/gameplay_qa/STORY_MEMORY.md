@@ -1031,3 +1031,18 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00176 · 12:00–15:05 | 0x47B781BE; 0x196709E7 | Nút nắm tay và màn hình Reminders là UI. Cuối clip hai người ở lối đi cây cọ; kiểm nối đầu 00177. |
 | 00176 · 08:50 | — | Thẻ TWO WEEKS LATER xác nhận bước nhảy thời gian giữa hai cảnh này (bến → hồ bơi); không dùng để dựng trục thời gian chung cho các đoạn gameplay khác. |
 | 00176 · 14:30–14:55 | — | HUD hiện cuộc gọi nhóm Abe với Jason; Lucia cầm điện thoại. Tách tiếng người gọi và lời đáp, chỉ dùng HUD để nhận diện cuộc gọi. |
+
+### 00177–00178 · Hình xăm, Tomás và lời hứa với Tommy
+
+| Mốc | Mã câu nếu khớp | Ngữ cảnh và lưu ý |
+|---|---|---|
+| 00177 · 00:00–00:11 | 0xB673CABC; 0xE5C9A97F | Nối cảnh nắm tay cuối 00176. Sau cuộc gọi nhóm, Lucia nói riêng với Jason và chưa muốn tính chuyện đó khi chưa có tin chắc chắn. |
+| 00177 · 00:36–01:33 | 0x8EFA7820; 0x1901F8CB; 0x4480D11C | Lucia đề nghị xăm cho Jason và nhắc chuyện từng xăm trong tù. Phân biệt tiếng đáp mờ với câu đang sáng. Cô nói không chắc về gốc tên Tomás/Tommy. |
+| 00177 · 02:57–03:18 | 0x6D9C3931; 0xA36FFABD; 0x3CF2ADC0; 0xF40F4619 | Đi cạnh nhau ngoài tiệm, Jason trêu Lucia về chữ sinh đôi và Lucia trêu lại về hai cách gọi Tom/Tomás. Các biến thể cùng nguyên văn và vai; chưa xác định key thực tế ở runtime. |
+| 00177 · 03:29–05:35 | 0x48BAC5FB; 0x50F2000B | Valentina được xác nhận qua HUD cuộc gọi. Lời khuyên về thỏa thuận tốt thay vì chốt nhanh là lời của Valentina, không phải người đi cạnh Lucia. |
+| 00177 · 06:50–10:36 | — | Y International Hotels và sau đó Ocean Beach Marina là các cảnh khác nhau. Tách cuộc gọi hiển thị trên HUD khỏi lời nói trực tiếp và chữ mục tiêu. |
+| 00177 · 11:30–12:50 | — | Jason và Lucia gặp Raul ở bến; không gán câu ngoài khung vào người đang hiện hình. Cuối clip là cảnh trên thuyền, nối 00178. |
+| 00178 · 00:00–02:30 | — | Tiếp cảnh thuyền đêm từ 00177; tên thuyền ‘Ships And Giggles’ đọc từ hình, không phải lời thoại. |
+| 00178 · 04:10–05:50 | 0xF688F54C; 0xE3FB5031 | Jason trấn an Lucia, hai người sẽ tiếp tục ở bên nhau và đón Tommy. Hai mẩu nguồn nối thành một lời ở đoạn xe cũ; sau đó Lucia gọi Andrea. |
+| 00178 · 07:20–10:30 | — | Cuộc gọi Abe và cuộc gặp Andrea ở khu khán đài là hai cảnh. Lời của nhân vật về người khác là lời kể, không tự biến thành xác nhận sự việc. |
+| 00178 · 11:10–13:47 | — | Starting From Zero là tên mục trên bản đồ. Cuối đoạn là mô tô nước tím ở bờ đô thị ban ngày, kiểm nối đầu 00179. |
