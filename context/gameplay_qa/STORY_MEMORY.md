@@ -646,3 +646,9 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **00107 · 08:28–13:26 | Nicole:** Câu hỏi chen lời hướng tới Gil trên điện thoại, không phải Jason đang ở cạnh (695:0xFE3DA8E2). Khi gọi xong Nicole mới nói trực tiếp với Lucia.
 - **00107 · 15:46–16:28 | Lorena và Lucia:** HUD Lorena, không phải Mia. Dùng dì–con khi nói về tiền gửi, cuộc gọi của ngân hàng và lời nhắn thương thằng bé (865:0x8D62167C, 0xA4C61A3B; 868:0x7E7A78AD). Không lấy “trúng số” trong lời Lorena kể làm sự kiện đã kiểm chứng trong cốt truyện.
 - **00108 | Từ cửa hàng tới buổi quay đêm:** Nối cửa hàng quần áo 00107; sau Clip & Fade, đổi sang Jason. Ở điểm hẹn, lời “be a fan” là vế chế giễu đối phương (758:0xC277026C). Khi giao diện phát trực tiếp xuất hiện, tách bình luận khỏi thoại nhóm và phụ đề. Cuối clip nhóm đứng gần xe trong đêm; đối chiếu đầu 00109.
+
+### Gameplay v2 · 00109
+- **00:00–00:45 | Nhóm bên xe tím:** Nối đoạn cuối 00108; lời nhiều người nói chồng. Không suy danh tính từ giọng ngắn hoặc phụ đề gần nhau.
+- **03:12–03:50 | Mia gọi Lucia:** HUD xác nhận Mia, không phải Lorena như ở 00107. Lucia hỏi mẹ có cần con phụ tiền thuê văn phòng; Mia rủ ghé để hai mẹ con làm gì đó cùng nhau và nói về nghề môi giới (865:0x7DD726F5; 870:0xC4B4B4AB; 871:0xD6F0D923).
+- **07:35–17:10 | Evelyn Andrews Antiques và motel:** Jason/Lucia tìm Halifax về pho tượng từng đem cho ông xem. Bên ngoài phòng, Halifax nói đã định giá tượng nhưng chưa có gì chứng minh nó từ đâu mà ra (679:0x62F5ACB4), không nói tượng là đồ giả. Lời về người mua và người đang giữ tượng là lời Halifax, chưa xác nhận trong cảnh.
+- **Cuối 00109:** Jason áo sáng và Lucia đứng ở hiên gỗ cạnh nhà ven rừng ban đêm; kiểm điểm nối 00110.
