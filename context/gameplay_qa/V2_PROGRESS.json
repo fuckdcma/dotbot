@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 106,
+  "completed_sample_pass_count": 108,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 107,
+  "next_file_index": 109,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -203,7 +203,10 @@
     "context/gameplay_qa/v2_00103-00104_verified_fixes.tsv",
     "context/gameplay_qa/v2_00105-00106_pass01.tsv",
     "context/gameplay_qa/v2_00105-00106_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00107-00108_pass01.tsv",
+    "context/gameplay_qa/v2_00107-00108_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -313,71 +316,80 @@
     "00103: tiếng ứng dụng, lời nhân viên và NPC ngoài đường có chồng; chưa khóa mọi cue ngắn và các variant ở hai điểm giao.",
     "00104: thoại cảm ơn của nhân viên Sahara có hai nhóm trùng; thoại nền ở cửa hàng không gộp vào cuộc gọi Boobie. Kiểm điểm nối khu ven nước ở 00105.",
     "00105: giọng bộ đàm, giọng trực tiếp và tiếng Tây Ban Nha trên tàu chưa gán từng cue; cuộc gọi Kenton đã xác minh riêng.",
-    "00106: thoại nền và lời trêu trong xe có nhiều variant; tách người trong đoàn, lời diễn và người được nhắc trong cảnh quay. Kiểm điểm nối cạnh hồ bơi ở 00107."
+    "00106: thoại nền và lời trêu trong xe có nhiều variant; tách người trong đoàn, lời diễn và người được nhắc trong cảnh quay. Kiểm điểm nối cạnh hồ bơi ở 00107.",
+    "00107: cảnh đông người cạnh hồ bơi có lời nói chồng và variant; phần ở xưởng tách thoại qua điện thoại/thoại trực tiếp. Cuộc gọi Lorena xác minh riêng nhóm c0589.",
+    "00108: một số câu trùng trong nhóm ở buổi quay và chữ phát trực tiếp chưa gán từng người. Cuối clip còn cảnh bên xe trong đêm; kiểm đầu 00109."
   ],
-  "updated": "2026-12-15T03:25:21Z",
+  "updated": "2026-12-15T04:00:07Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T03:21:20Z",
-    "first_file": 105,
-    "last_file": 106,
+    "scheduled_for": "2026-12-15T03:51:20Z",
+    "first_file": 107,
+    "last_file": 108,
     "clip_count": 2,
-    "source_seconds": 2029.062,
-    "elapsed_seconds_to_checkpoint_write": 241,
-    "work_elapsed_seconds_to_checkpoint_write": 126,
-    "batch_size_decision": "Hai clip đã tải sẵn, dài 33:49. Thêm 00107 lên 51:34; giữ 2 để tách giọng chồng và phân biệt đoạn đang quay với hội thoại bên ngoài.",
+    "source_seconds": 2238.803,
+    "elapsed_seconds_to_checkpoint_write": 527,
+    "work_elapsed_seconds_to_checkpoint_write": 144,
+    "batch_size_decision": "Hai clip đã tải sẵn, tổng 37:19, đủ thời gian để đối chiếu cảnh quay, cuộc gọi Lorena và phân biệt thoại với bình luận. Clip thứ ba nâng tổng lên 59:03, vượt ngưỡng lô 3.",
     "open_cue_categories": [
-      "00105: giọng bộ đàm, giọng trực tiếp và tiếng Tây Ban Nha trên tàu chưa gán từng cue; cuộc gọi Kenton đã xác minh riêng.",
-      "00106: thoại nền và lời trêu trong xe có nhiều variant; tách người trong đoàn, lời diễn và người được nhắc trong cảnh quay. Kiểm điểm nối cạnh hồ bơi ở 00107."
+      "00107: cảnh đông người cạnh hồ bơi có lời nói chồng và variant; phần ở xưởng tách thoại qua điện thoại/thoại trực tiếp. Cuộc gọi Lorena xác minh riêng nhóm c0589.",
+      "00108: một số câu trùng trong nhóm ở buổi quay và chữ phát trực tiếp chưa gán từng người. Cuối clip còn cảnh bên xe trong đêm; kiểm đầu 00109."
     ],
     "corrections": [
       {
-        "file": 105,
-        "patch": 819,
-        "key": "0xDE0E0547",
-        "commit": "288258f2688ff02b4e649a79d2279c6c63d3ab38",
-        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
-      },
-      {
-        "file": 105,
-        "patch": 819,
-        "key": "0xFEF74719",
-        "commit": "288258f2688ff02b4e649a79d2279c6c63d3ab38",
-        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
-      },
-      {
-        "file": 105,
-        "patch": 820,
-        "key": "0xA2A30E72",
-        "commit": "0662f4a8eb989f7d5949a62f06fc3842450e8cd4",
-        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
-      },
-      {
-        "file": 105,
-        "patch": 819,
-        "key": "0x05B27AF9",
-        "commit": "288258f2688ff02b4e649a79d2279c6c63d3ab38",
-        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
-      },
-      {
-        "file": 106,
+        "file": 107,
         "patch": 694,
-        "key": "0x6D464B44",
-        "commit": "5cad2d9d4c8f24947d22a22cd7dc14a4693a8fdf",
-        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
+        "key": "0xCEEF4AFB",
+        "commit": "eb88d3f7093121e19ff960f0d4889dd38c0d8221",
+        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
       },
       {
-        "file": 106,
+        "file": 107,
         "patch": 694,
-        "key": "0xB1AE1370",
-        "commit": "5cad2d9d4c8f24947d22a22cd7dc14a4693a8fdf",
-        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
+        "key": "0x5DA80767",
+        "commit": "eb88d3f7093121e19ff960f0d4889dd38c0d8221",
+        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
       },
       {
-        "file": 106,
-        "patch": 694,
-        "key": "0x6F5788FF",
-        "commit": "5cad2d9d4c8f24947d22a22cd7dc14a4693a8fdf",
-        "report": "context/gameplay_qa/v2_00105-00106_verified_fixes.tsv"
+        "file": 107,
+        "patch": 695,
+        "key": "0x293DA9E9",
+        "commit": "b2e6dc01f4d993a5a89077e469ca4f273aa2dd53",
+        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
+      },
+      {
+        "file": 107,
+        "patch": 695,
+        "key": "0xFE3DA8E2",
+        "commit": "b2e6dc01f4d993a5a89077e469ca4f273aa2dd53",
+        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
+      },
+      {
+        "file": 107,
+        "patch": 868,
+        "key": "0x7E7A78AD",
+        "commit": "e817252ee4aa4e67103db29b448bbf63464ed549",
+        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
+      },
+      {
+        "file": 107,
+        "patch": 865,
+        "key": "0x8D62167C",
+        "commit": "a682e2b1b79c7758e007ec712e62e384542bf6fd",
+        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
+      },
+      {
+        "file": 107,
+        "patch": 865,
+        "key": "0xA4C61A3B",
+        "commit": "a682e2b1b79c7758e007ec712e62e384542bf6fd",
+        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
+      },
+      {
+        "file": 108,
+        "patch": 758,
+        "key": "0xC277026C",
+        "commit": "dfbd296b41b18725bdb1e44d3015d706fd25f3a2",
+        "report": "context/gameplay_qa/v2_00107-00108_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
