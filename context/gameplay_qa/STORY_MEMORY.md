@@ -980,3 +980,7 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00170 · 00:42–01:39 | 0xFE44FE56; 0xC821503F | Phân biệt lời tán chuyện, tên thể loại nhạc và lời mời ghé penthouse. Không lấy giờ báo thức trong lời nói làm giờ sự kiện. |
 | 00170 · 01:58–02:04 | 0xDAF8575E; 0x53FC0A55 | Nút I'M A TEN là lựa chọn của Lucia khi tương tác với Andre. Andre đáp rằng cô còn tám điểm; giữ nhịp đùa đối đáp. |
 | 00170 · 18:54 | — | Cuối clip chuyển sang cảnh Pfister sáng màu trên đường lớn; kiểm cầu nối đầu 00171. |
+| 00169 · 12:10–15:35 | — | Ở Riverbank, Kordell và người ngồi đối diện có lời đối đáp từ chuyện cũ; sau đó Lucia gọi Jason và kể lại chuyện gặp Rowan. Phân biệt người đang xuất hiện và người được nhắc trong cuộc gọi. |
+| 00170 · 02:54–03:33 | — | Lucia nhận cuộc gọi của Kordell (HUD + khung hình), thay cảnh nói chuyện với Andre ở quầy. Không quy các câu về tiền và chia phần cho Andre. |
+| 00170 · 11:10–14:10 | 0xBF011575; 0xA1B6CAF3 | Lời ở quầy và đoạn sau trong phòng có Celine/Andre không phải một lượt thoại. Vẫn để mở những câu chen hoặc lời kể về người thứ ba. |
+| 00170 · 15:10–15:30 | — | Menu Makeup ở Bellissima là giao diện, không phải lời nói. |
