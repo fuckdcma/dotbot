@@ -999,3 +999,19 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00172 · 05:44–06:45 | 0xFCBA77FD | Dre’Quan nói sẽ giới thiệu Royce với Lucia; các lượt nhóm tách khỏi đoạn hai người lên cầu thang. ‘Người nhà’ ở đoạn riêng chỉ sự thân thiết, không phải xác nhận huyết thống. |
 | 00172 · 08:10–09:30 | — | Giao diện đèn/sân khấu tách khỏi lời nhóm nhạc và nhân viên. |
 | 00172 · 10:34–15:54 | — | Jason xuất hiện trong phần sự kiện VYB. Lời của Dre’Quan, nhóm khách, nhạc nền và thông tin trên thẻ khách là các nguồn khác nhau. Cuối clip HUD hiển thị KD; không tự suy người đang nói từ HUD. |
+
+### 00173–00174 · VYB, cuộc gọi của Nate và Janice
+
+| Mốc | Mã câu nếu khớp | Ngữ cảnh và lưu ý |
+|---|---|---|
+| 00173 · 00:00 | 0x3DA6A90E; 0x31566D95 | Mở đầu cùng sàn VYB với cuối 00172. Câu sáng gọi Jay ra phía trước; dòng mờ về quảng bá là lượt khác. Không tự gán cả hai cho KD vì tên trên HUD. |
+| 00173 · 02:04–02:14 | 0xF567F98E | Dre’Quan nói về việc khôi phục VYB; phụ đề giữ lối chơi âm vibe–VYB. Người nghe không xác định chỉ từ góc nhìn Jason. |
+| 00173 · 04:03–04:36 | — | Đoạn trêu nhau về ngành thu âm diễn ra cùng lúc nhạc/đám đông trên sàn; tin nhắn hiện riêng, không nhập với lời thoại. |
+| 00173 · 06:30–08:15 | — | Chuyển giữa khu hậu trường/khách và lời xướng tên DWNPLY; phân biệt lời trên mic với lời nhân vật đứng gần. |
+| 00173 · 11:30–13:34 | — | Jason gọi Lucia; ở đoạn hậu trường sau đó nhiều giọng và phụ đề hai dòng. Không chốt người nói cho các câu chen chỉ theo màu dòng. |
+| 00173 · 18:28 → 00174 00:00 | 0x3AC88798; 0x487E2303 | Lucia trên ban công, cùng cuộc gọi Nate. Nate khoe; Lucia đáp trêu. Không gán lời qua điện thoại cho người hiện hình. |
+| 00174 · 00:10–00:23 | 0x902174EB; 0x21C49833 | Nate nói có quà; Lucia đáp riêng. ‘Swolemates’ là đùa về bạn tập chí cốt, không phải tình cảm đôi lứa. |
+| 00174 · 00:37–01:12 | — | Lucia chuyển sang cuộc gọi khác rồi nói trực tiếp với Jason. Thông báo thành tích DWNFALL và tiền từ Dre’Quan là giao diện, không phải lời ai trong phòng. |
+| 00174 · 06:50–10:35 | — | Cảnh nhóm rồi chuyển sang Lucia và Nate ở sân bay; giọng nhân viên, lời nhóm và thoại riêng không gộp thành một đoạn. |
+| 00174 · 13:10–14:12 | 0xDABDBC03; 0x027167BF; 0xF03BC354 | Nate xưng là Patrick với Janice. Tách tên xưng trong cảnh khỏi danh tính nhân vật; hỏi về Syrah, Janice đáp về vang Côte-Rôtie. Không dùng tên do ASR đoán. |
+| 00174 · 19:03 | — | Cuối clip sang cảnh nhân vật áo phản quang; đồng hồ đếm là UI, không phải giờ trong cốt truyện. Kiểm cầu nối đầu 00175. |
