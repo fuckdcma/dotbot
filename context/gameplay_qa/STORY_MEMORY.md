@@ -719,3 +719,14 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00120 · 10:50–12:50 | Lucia và Jason nói với người ngồi trước laptop về ổ cứng. Jason nói bạn mình là Cal đã xem qua. Lucia nói cả hai muốn bắt đầu lại; người kia nhắc đến Valentina. | Giữ đúng người nói và đối tượng; Cal không có mặt trong cuộc nói chuyện, chưa có bằng chứng họ đọc được dữ liệu. |
 | 00121 · 10:50–12:34 | Brother to Brother: người mặc áo khoác xanh mời Jason bánh mì Cubano. Khi ngồi cùng xe, người này kể chuyện các anh em ruột ưu tiên Guardias hơn mình. | Cubano là món bánh mì; lời về ngã rẽ sai là ẩn dụ về cuộc đời. Guardias là tên riêng. |
 | 00121 · 13:15–14:06 | Gặp nhóm Manuel/Yago, có thoại chuyển sang tiếng Tây Ban Nha. | Giữ dấu chuyển ngôn ngữ; chưa gán biệt danh cho người nghe cụ thể khi thiếu chứng cứ. Kiểm tra nối đầu 00122 theo cảnh, không theo thứ tự nhiệm vụ. |
+
+### 00122–00123 · Yago, Venture Apartments và cuộc nói chuyện riêng
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00122 · 00:00–07:50 | Tiếp 00121 ở khu chợ đêm. Jason sốt ruột khi nói với nhóm đối diện. Sau đó HUD nhận diện Yago ở cảnh tai nạn xe. | Không mặc định một người nghe hoặc kéo cách xưng hô qua cảnh mới. |
+| 00122 · 12:32–16:56 | Lucia xuất hiện khi Boobie nhắc chuyện trước đó. Cảnh sau là Jason và Lucia nói riêng rồi gặp một nhóm khác ở Venture Apartments. Phụ đề nhắc tên Raymond. | Tách cách hai người nói với nhau khỏi register với Boobie hoặc NPC. |
+| 00123 · 00:00–09:15 | Nối hành lang Venture Apartments. Sau cảnh trong căn hộ, Jason và Lucia bàn về Boobie trên xe rồi nói về chỗ giữ đồ. | Boobie được nhắc tới, không phải người đang có mặt. Câu về ổ cứng và chỗ ở thuộc cuộc trò chuyện riêng. |
+| 00123 · 15:00–18:42 | Lucia ở phòng gym, HUD báo mở mẫu hình xăm dùng tại tiệm xăm. Sau đó chuyển sang đường phố và xe bán tải đỏ. | Phần báo mở khóa là UI. Kiểm tra mở đầu 00124 theo xe và bối cảnh, không suy thứ tự nhiệm vụ. |
+
+Đối chiếu lũy tiến: đã khóa key lời về ổ cứng cất kỹ ở 00120 và hai câu về bánh mì Cubano/ngã rẽ đời người ở 00121. Không đổi Guardias thành từ thường hoặc đoán người được gọi bằng biệt danh.
