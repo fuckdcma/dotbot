@@ -628,3 +628,9 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **00101 cuối → 00102 · 00:04 | Lucia và Felipe:** Nối cảnh gara cạnh xe. Felipe tự giới thiệu là tài xế; cách nói “baby” không đủ để xác định quan hệ. Giữ phân biệt với cuộc gọi Raul sau đó.
 - **00102 · 02:37–04:16 | Lucia gọi Raul:** HUD hiện tên Raul. Lucia hỏi phần cho cả hai; Raul nói 15%, không phải 50% như một lượt nhận dạng tự động. Nhiều dòng nguồn trùng nhau, chưa cập nhật xưng hô hàng loạt.
 - **00102 · 12:10–18:16 | Jason ở điểm đua:** “New route” là cung đường đua mới; “rides you can use, not for free” là xe cho dùng có phí (655:0xEAD767AB, 0x7B4FB426). Cuối clip xe cam sọc đen ra bãi cỏ, kiểm điểm nối 00103.
+
+### Gameplay v2 · 00103–00104
+- **00103 · 01:30–02:28 | Nhân viên Sahara và Jason:** Mở ở bãi cỏ nơi 00102 kết thúc. Nhân viên bực vì xe giao hàng gặp trục trặc, nhờ Jason chuyển ba gói cuối rồi chụp ảnh xác nhận. Lời nhân viên nói với Jason và giọng quản lý tự động của app là hai nguồn riêng (945:0x5FA1D431; 946:0x14BC7A69).
+- **00103 · 07:40 | Cửa nhà:** Người ở trong nhà thấy Jason không mặc đồng phục Sahara nên nghi anh giả làm người giao hàng (946:0x002C3850). Lời nói về tần suất qua nhà là lời nhân vật kể, không phải quy luật của trò chơi. 00104 mở tiếp ở sân căn nhà tường vàng khác, nơi Jason dừng cuối 00103.
+- **00104 · 02:25–03:34 | Giao hàng xong:** Nhân viên gọi cảm ơn vì ảnh cuối giúp giữ việc. “Saved my ass” là thoát nguy cơ bị sa thải, không phải được cứu mạng. Các dòng c0023/c0024 trùng lời nên chưa gán một key riêng.
+- **00104 · 07:46–08:52 | Boobie gọi Jason:** HUD xác nhận Boobie, không phải người ngoài cửa hàng. Họ nói về tiền và công việc; “real money” là kiếm được khoản đáng kể (870:0xA637BDF0). Cuối clip Jason đi bộ gần bờ nước, đối chiếu đầu 00105.
