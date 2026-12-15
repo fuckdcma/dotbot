@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 112,
+  "completed_sample_pass_count": 114,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 113,
+  "next_file_index": 115,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -215,7 +215,10 @@
     "context/gameplay_qa/v2_00110_verified_fixes.tsv",
     "context/gameplay_qa/v2_00111-00112_pass01.tsv",
     "context/gameplay_qa/v2_00111-00112_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00111-00112_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00111-00112_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00113-00114_pass01.tsv",
+    "context/gameplay_qa/v2_00113-00114_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00113-00114_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -331,50 +334,59 @@
     "00109: chưa khóa người nói cue ngắn quanh xe tím, các variant câu về lịch Halifax và giọng nền trong phần motel. Cuộc gọi Mia và lời về nguồn gốc tượng đã xác minh riêng. Kiểm điểm nối hiên gỗ ở 00110.",
     "00110: chưa khóa người nói ngoài khung hoặc các bản lặp trong hoạt động thiền; không suy việc đang diễn ra hay nhánh khác từ nhân vật đang hiện. Tiếng nền ở xưởng và phần cuối chưa QA từng câu.",
     "00111: chưa chốt biến thể thoại trùng trong cuộc gọi Jason hoặc các dòng chồng giọng ở đầu clip và nhóm đọc sách.",
-    "00112: chưa gán key riêng giữa các bản trùng tên xác tàu và chân nhắc HUD; tin nhắn không được tính là thoại đã xác minh. Cuối clip dưới nước, đối chiếu đầu 00113."
+    "00112: chưa gán key riêng giữa các bản trùng tên xác tàu và chân nhắc HUD; tin nhắn không được tính là thoại đã xác minh. Cuối clip dưới nước, đối chiếu đầu 00113.",
+    "00113: các bản lặp trong cuộc gọi Andy chưa khóa. Không suy danh tính người nói qua ASR nếu cảnh trên tàu không hiện miệng.",
+    "00114: thoại nền chồng tiếng và đoạn cuối cạnh hàng rào chưa QA từng câu; kiểm nối 00115."
   ],
-  "updated": "2026-12-15T05:25:45.000Z",
+  "updated": "2026-12-15T05:54:57.000Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T05:21:20Z",
-    "first_file": 111,
-    "last_file": 112,
+    "scheduled_for": "2026-12-15T05:51:20Z",
+    "first_file": 113,
+    "last_file": 114,
     "clip_count": 2,
-    "source_seconds": 1848.204,
-    "elapsed_seconds_to_checkpoint_write": 265,
-    "work_elapsed_seconds_to_checkpoint_write": 166,
-    "batch_size_decision": "Hai clip tổng 30:48; 00111 dày thoại nhiều người, 00112 phần lớn là cảnh lặn và HUD. Thêm 00113 sẽ lên khoảng 44:04, nên giữ hai clip.",
+    "source_seconds": 1580.224,
+    "elapsed_seconds_to_checkpoint_write": 217,
+    "work_elapsed_seconds_to_checkpoint_write": 157,
+    "batch_size_decision": "Hai clip dài 26:20, có cốt thoại riêng giữa Lucia/Jason, Kenton và Mia. Thêm 00115 sẽ lên 42:17, nên giữ hai clip.",
     "open_cue_categories": [
-      "00111: chưa chốt biến thể thoại trùng trong cuộc gọi Jason hoặc các dòng chồng giọng ở đầu clip và nhóm đọc sách.",
-      "00112: chưa gán key riêng giữa các bản trùng tên xác tàu và chân nhắc HUD; tin nhắn không được tính là thoại đã xác minh. Cuối clip dưới nước, đối chiếu đầu 00113."
+      "00113: các bản lặp trong cuộc gọi Andy chưa khóa. Không suy danh tính người nói qua ASR nếu cảnh trên tàu không hiện miệng.",
+      "00114: thoại nền chồng tiếng và đoạn cuối cạnh hàng rào chưa QA từng câu; kiểm nối 00115."
     ],
     "corrections": [
       {
-        "file": 111,
-        "patch": 806,
-        "key": "0x2ABAA2A3",
-        "commit": "d682a7e3b3d408fb2a949e3eb55e1e193a1e9607",
-        "report": "context/gameplay_qa/v2_00111-00112_verified_fixes.tsv"
+        "file": 113,
+        "patch": 1092,
+        "key": "0xF036D225",
+        "commit": "a300480e94bbee46673b07785ca52d855ed62010",
+        "report": "context/gameplay_qa/v2_00113-00114_verified_fixes.tsv"
       },
       {
-        "file": 111,
-        "patch": 806,
-        "key": "0x927DB4F5",
-        "commit": "d682a7e3b3d408fb2a949e3eb55e1e193a1e9607",
-        "report": "context/gameplay_qa/v2_00111-00112_verified_fixes.tsv"
+        "file": 113,
+        "patch": 1097,
+        "key": "0xD4673928",
+        "commit": "2b4094f1c5f8141ab18aa406ed85c7f4dce7e931",
+        "report": "context/gameplay_qa/v2_00113-00114_verified_fixes.tsv"
       },
       {
-        "file": 111,
-        "patch": 806,
-        "key": "0x00AB8FF3",
-        "commit": "d682a7e3b3d408fb2a949e3eb55e1e193a1e9607",
-        "report": "context/gameplay_qa/v2_00111-00112_verified_fixes.tsv"
+        "file": 113,
+        "patch": 792,
+        "key": "0x26F95E75",
+        "commit": "274fb8f146e0ddacf7c7c675e21cd67c5f9de9f6",
+        "report": "context/gameplay_qa/v2_00113-00114_verified_fixes.tsv"
       },
       {
-        "file": 111,
-        "patch": 868,
-        "key": "0x270F765C",
-        "commit": "17ce49c4537b9dcffea108e303ccc7f6733139bb",
-        "report": "context/gameplay_qa/v2_00111-00112_verified_fixes.tsv"
+        "file": 114,
+        "patch": 810,
+        "key": "0x56768B68",
+        "commit": "6c2d006a428d59619fe0621234bea8fe5cfd680c",
+        "report": "context/gameplay_qa/v2_00113-00114_verified_fixes.tsv"
+      },
+      {
+        "file": 114,
+        "patch": 811,
+        "key": "0x150C9BE1",
+        "commit": "f79bc6657377c1ab9836d07dcc7eb504f9b384b4",
+        "report": "context/gameplay_qa/v2_00113-00114_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
