@@ -1029,3 +1029,5 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00176 · 09:04–09:15 | 0xEAD34B50; 0xA118B7D8; 0x12931ACF | Tách lời khách về tấm ảnh khỏi lời nhân viên đưa dừa cho cả Jason và Lucia. Câu đáp mờ ở cue kép là lượt khác. |
 | 00176 · 10:40 | 0xDCAA9C46; 0x600962D7 | Jason nói với Lucia về việc đón Tommy nếu cần rời đi. Phương án có điều kiện, không phải đã quyết định. Hai bản cùng lời nguồn, chưa khóa biến thể. |
 | 00176 · 12:00–15:05 | 0x47B781BE; 0x196709E7 | Nút nắm tay và màn hình Reminders là UI. Cuối clip hai người ở lối đi cây cọ; kiểm nối đầu 00177. |
+| 00176 · 08:50 | — | Thẻ TWO WEEKS LATER xác nhận bước nhảy thời gian giữa hai cảnh này (bến → hồ bơi); không dùng để dựng trục thời gian chung cho các đoạn gameplay khác. |
+| 00176 · 14:30–14:55 | — | HUD hiện cuộc gọi nhóm Abe với Jason; Lucia cầm điện thoại. Tách tiếng người gọi và lời đáp, chỉ dùng HUD để nhận diện cuộc gọi. |
