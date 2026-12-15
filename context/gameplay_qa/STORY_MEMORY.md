@@ -968,3 +968,15 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00168 · 15:20–16:10 | 0xDC1AA936; 0x3365D8F7 | Tách lời trong đoạn phim trên laptop khỏi lời nhóm tại bến. Raul nói về thứ có nhiều người nhòm ngó; chuyện người mua là lời của nhân vật. |
 | 00168 · 16:56–17:00 | 0xAB417066; 0x18F7CC0D | Jason tưởng Lucia nhắc ca sĩ khác với chính trị gia; Lucia đính chính là cùng một người. SQLite khớp chiều Jason→Lucia rồi Lucia→Jason. |
 | 00168 · 17:21 | 0x44BDDD48 | Lucia nhận ra chi nhánh Fleeca mà họ đang tới. Không hiểu ‘our’ là nhóm sở hữu ngân hàng; kiểm cầu nối đầu 00169. |
+
+### 00169–00170 · Kordell, Lucia và Andre
+
+| Mốc | Mã câu nếu khớp | Ngữ cảnh và lưu ý |
+|---|---|---|
+| 00169 · 00:00 | — | Mở đầu nối cảnh xe Pfister sáng màu cuối 00168. |
+| 00169 · 02:30–02:43 | 0x66017254 | Lucia nói không thích giao du; Kordell đáp mỉa, không thực sự hỏi ý cô. Hai vai được SQLite hỗ trợ. |
+| 00169 · 03:35–03:53 | 0x962FB274 | Kordell nhấn lợi ích của việc quen biết rộng; đây là lời khuyên của nhân vật, không phải hệ thống nói. |
+| 00169 · 20:17 → 00170 00:00 | — | Lucia mặc áo lưới đi qua cùng hành lang cạnh quầy bar; nối được bằng khung hình. |
+| 00170 · 00:42–01:39 | 0xFE44FE56; 0xC821503F | Phân biệt lời tán chuyện, tên thể loại nhạc và lời mời ghé penthouse. Không lấy giờ báo thức trong lời nói làm giờ sự kiện. |
+| 00170 · 01:58–02:04 | 0xDAF8575E; 0x53FC0A55 | Nút I'M A TEN là lựa chọn của Lucia khi tương tác với Andre. Andre đáp rằng cô còn tám điểm; giữ nhịp đùa đối đáp. |
+| 00170 · 18:54 | — | Cuối clip chuyển sang cảnh Pfister sáng màu trên đường lớn; kiểm cầu nối đầu 00171. |
