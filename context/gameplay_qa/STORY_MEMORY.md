@@ -668,3 +668,12 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **00111 · 15:20–17:09:** Chuyển sang Jason; đến khu bến rồi rời bờ bằng tàu mui xanh.
 - **00112 · 00:00–07:20:** Jason trên cùng tàu. HUD dưới nước cho thấy Urca de Santa Sierra và trạng thái Complete; giữ nguyên tên riêng, không gán một key UI từ hình đơn lẻ.
 - **00112 · 08:10–13:39:** Trở lại tàu, có giao diện tin nhắn riêng, rồi lặn lần nữa; cuối clip vẫn dưới nước. Không tính nhận dạng âm thanh thưa là kiểm hết chữ HUD.
+
+### Gameplay v2 · 00113–00114
+- **00113 · 02:02–02:19:** HUD Andy; hỏi nhóm đọc sách đã nhận hàng thế nào rồi nhờ Lucia giúp thêm. Không gộp với câu Jason nói ngoài cuộc gọi.
+- **00113 · 08:41–10:36:** Jason và Lucia trên tàu nhắc nhà cũ, cũi Tommy và chuyện Mattia; tưởng tượng sống trên thuyền và dạy Tommy câu cá. Không coi đó là kế hoạch đã thực hiện.
+- **00113 · 12:14–13:13:** Lucia tự giới thiệu với Kenton tại Island Dreams. Kenton nhận đồ tìm được, rồi kể chuyện quái vật biển; Lucia đáp trêu, không khẳng định chuyện kể là thật.
+- **00114 · 00:24–01:10:** Lucia nói với Jason trên đường cạnh quán, sau đó hai người tách việc. Không suy từ hai bản trùng để chọn định danh.
+- **00114 · 04:45–05:55:** Màn hình ốp điện thoại là UI; cuộc gọi có tên Mia, hẹn Lucia gặp ở nhà.
+- **00114 · 07:50–10:55:** Lucia tìm mẹ, gọi họ tên Mia lúc lo và bực. Sau đó nói chuyện trực tiếp với Mia; giữ quan hệ mẹ–con trong cảnh này.
+- **00114 · 11:00–13:04:** Cảnh cạnh hàng rào; đối thoại về khu dân cư được phân cấp để phát triển đô thị. Giữ đó là lời nhân vật, không xác nhận đã giải phóng mặt bằng. Kiểm điểm nối 00115.
