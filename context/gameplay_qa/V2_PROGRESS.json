@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 174,
+  "completed_sample_pass_count": 176,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 175,
+  "next_file_index": 177,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -308,7 +308,10 @@
     "context/gameplay_qa/v2_00171-00172_verified_fixes.tsv",
     "context/gameplay_qa/v2_00173-00174_pass01.tsv",
     "context/gameplay_qa/v2_00173-00174_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00173-00174_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00173-00174_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00175-00176_pass01.tsv",
+    "context/gameplay_qa/v2_00175-00176_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00175-00176_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -486,59 +489,47 @@
     "00171: thoại chồng và lời vang lại giữa các cảnh; không gán cho người đang hiện hình nếu chưa phân biệt được giọng.",
     "00172: lời khách và nhân viên VYB trùng ngữ cảnh, ASR có thể nghe nhầm tên/đơn vị; chưa khóa từng biến thể, không lấy thẻ khách làm phụ đề.",
     "00173: lời sân khấu hoặc nhạc nền chồng các câu của nhóm tại VYB; phản hồi hai dòng không tự gán.",
-    "00174: phân biệt thoại qua điện thoại và trong phòng, tên xưng Patrick trong cảnh Janice và người nói thực. Một số câu ngắn hoặc lặp cần đối chiếu biến thể."
+    "00174: phân biệt thoại qua điện thoại và trong phòng, tên xưng Patrick trong cảnh Janice và người nói thực. Một số câu ngắn hoặc lặp cần đối chiếu biến thể.",
+    "00175: thoại chồng, giọng qua thiết bị, chuyển góc và cue tiếng Tây Ban Nha; không khóa tên từ ASR.",
+    "00176: biến thể câu Jason nhắc đón Tommy và lời qua cuộc gọi nhóm cuối clip cần đối chiếu thêm; thời gian hiển thị là cục bộ."
   ],
-  "updated": "2026-12-15T20:55:11.039Z",
+  "updated": "2026-12-15T21:26:38.766Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T20:51:20+00:00",
-    "first_file": 173,
-    "last_file": 174,
+    "scheduled_for": "2026-12-15T21:21:20+00:00",
+    "first_file": 175,
+    "last_file": 176,
     "clip_count": 2,
-    "source_seconds": 2255.202,
-    "elapsed_seconds_to_checkpoint_write": 231,
-    "work_elapsed_seconds_to_checkpoint_write": 199,
-    "batch_size_decision": "Hai clip tổng 37:35; không thêm clip thứ ba vì cảnh nhóm VYB, cuộc gọi và nhiều vai tại sân bay.",
+    "source_seconds": 2404.817,
+    "elapsed_seconds_to_checkpoint_write": 319,
+    "work_elapsed_seconds_to_checkpoint_write": 189,
+    "batch_size_decision": "Hai clip tổng 40:05; clip 175 dài gần 25 phút và nhiều đoạn đổi góc, không thêm clip thứ ba.",
     "open_cue_categories": [
       "thoại chồng",
-      "lời trên mic và nhạc nền",
-      "tên dùng trong cảnh",
-      "thẻ UI và biến thể"
+      "giọng qua thiết bị",
+      "cue tiếng Tây Ban Nha",
+      "biến thể thoại quanh Tommy"
     ],
     "corrections": [
       {
-        "file": 173,
-        "patch": 750,
-        "key": "0x3DA6A90E",
-        "commit": "eba2e0f04f16940aa8675cf4d84b24cc14deeb76",
-        "report": "context/gameplay_qa/v2_00173-00174_verified_fixes.tsv"
+        "file": 175,
+        "patch": 664,
+        "key": "0x9101E29A",
+        "commit": "4ff37459ec3d7f1da8d3923a0c018fabe70adc05",
+        "report": "context/gameplay_qa/v2_00175-00176_verified_fixes.tsv"
       },
       {
-        "file": 173,
-        "patch": 751,
-        "key": "0xF567F98E",
-        "commit": "9f3ea66ba4f03069c9ace59b26ca815964b1a98a",
-        "report": "context/gameplay_qa/v2_00173-00174_verified_fixes.tsv"
+        "file": 176,
+        "patch": 664,
+        "key": "0x12931ACF",
+        "commit": "4ff37459ec3d7f1da8d3923a0c018fabe70adc05",
+        "report": "context/gameplay_qa/v2_00175-00176_verified_fixes.tsv"
       },
       {
-        "file": 174,
-        "patch": 750,
-        "key": "0x487E2303",
-        "commit": "eba2e0f04f16940aa8675cf4d84b24cc14deeb76",
-        "report": "context/gameplay_qa/v2_00173-00174_verified_fixes.tsv"
-      },
-      {
-        "file": 174,
-        "patch": 751,
-        "key": "0x902174EB",
-        "commit": "510137061eb544c1e4b3b43ca3c1187869f3e8a3",
-        "report": "context/gameplay_qa/v2_00173-00174_verified_fixes.tsv"
-      },
-      {
-        "file": 174,
-        "patch": 663,
-        "key": "0xF03BC354",
-        "commit": "060f1da762638c5f5c78242e05ed0fed9e8f666e",
-        "report": "context/gameplay_qa/v2_00173-00174_verified_fixes.tsv"
+        "file": 176,
+        "patch": 665,
+        "key": "0xA118B7D8",
+        "commit": "d8937b4da8224a189ceab66bc267fc06474d67d7",
+        "report": "context/gameplay_qa/v2_00175-00176_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
