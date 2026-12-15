@@ -605,3 +605,15 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 06:26–07:11 | HUD xác nhận Lorena gọi Lucia. Lorena biết ơn phần giúp đỡ, kể chú Diego có thêm vài ca và Tommy được chơi với các trẻ khác. Lucia nhờ dì hôn Tommy hộ. | Dì–con trong nhóm c0585. “A few” là vài ca làm; người luôn cười là Tommy. Không gán chuyện vợ chồng qua quảng cáo cho gia đình này. |
 | 07:30–17:32 | Lucia thử đồ ở Suburban; sau đó gặp Jason trong sảnh SNB. | Nhãn áo/màu là UI, không phải tên người hay lời nói. Nhiều lượt nói song song ở sảnh còn chờ xác minh. |
 | 17:40–19:36 | Cặp đôi trong xe vàng, sau đó xuống ở khu dân cư. Cuối clip Lucia ở gần cửa. | Nối hình ở đầu 00099 trước khi gom các lượt thoại; số thứ tự clip không phải thời tuyến thế giới mở. |
+
+## File 00099
+
+| Mốc | Ngữ cảnh và quan hệ | Hệ quả cho bản dịch |
+|---|---|---|
+| 00:00–02:35 | Nối từ căn nhà cuối 00098; Lucia nói chuyện với Nicole Park, người phản ứng vì bị bất ngờ. | Tên Nicole có trong thoại và mục tiêu. Câu đầu phòng có biến thể gần nhau; không tự chốt bằng một bản ASR. |
+| 03:14–04:34 | Jason và Lucia nói riêng trong xe vàng về lòng tin rồi nhắc mốc Tommy đi mẫu giáo. | Lời dè dặt vì từng tin nhầm; mốc gia đình là điều hai người hẹn nhau, không phải việc đã xảy ra. |
+| 05:08–07:55 | Nicole nói chuyện với nhóm; lời nhận xét tóc muối tiêu nhắm vào người trước mặt. Câu ‘I like breathing’ là lời đáp khô về giữ mạng. | Giữ giọng Nicole sắc nhưng không mặc định thân mật; tách thoại ngoài khung. |
+| 08:10–13:25 | Sau cuộc gặp, có bản đồ/mạng xã hội và hội thoại trên xe. Câu về Hank’s Waffles là hồi tưởng của cặp đôi. | Không gán lời của Jason/Lucia cho video hay bài đăng mở trên điện thoại. |
+| 13:40–15:42 | Cuộc gọi Raul, rồi Jason gặp người áo ba lỗ ở quán. | Hai nguồn thoại riêng. |
+| 16:10–19:45 | Trò chuyện về đua xe, vào Euroform Automotive và xem xe đã đổi ngoại hình. | ‘Looks’ nói về tem và kiểu xe; phân biệt màn hình cấu hình xe với lời thoại. |
+| 20:32–22:56 | Người đi cùng kể đã mất hai anh em, sau đó có một khoản tiền; cuối clip đang đua. | Giữ lời kể theo nhân vật, không nói rõ nguồn tiền hay thứ bậc anh em; nối 00100 từ cuộc đua nếu hình đầu xác nhận. |
