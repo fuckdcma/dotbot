@@ -640,3 +640,9 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **00105 · 20:16–21:13 | Kenton gọi:** HUD và phụ đề xác nhận Kenton gọi cảm ơn Jason rồi mời ghé tiệm (819:0x058A3853). Clip kết ở xe mui trần trắng lúc chạng vạng và 00106 nối đúng cảnh đó.
 - **00106 · 01:25–02:54 | Nicole với Jason và Lucia:** Trong chỗ làm việc, Nicole nhận xét về việc quen chỗ mới, không phải hòa nhập một cộng đồng (694:0x6D464B44). Đoạn Jason/Lucia trêu nhau sau đó ở trong xe; không áp xưng hô sang thoại của Nicole hay Kareem.
 - **00106 · 09:18–12:36 | Liza và đoàn quay cạnh hồ bơi:** Câu hỏi ban đầu nghe như hỏi người trông hồ bơi; sau đó Jason đứng trong cảnh quay (694:0xB1AE1370, 0x6F5788FF). Samantha và Rodney là tên trong phần diễn, không tự gán sang người ngoài cảnh quay. Đoạn kết Jason vẫn cạnh hồ bơi; đối chiếu đầu 00107.
+
+### Gameplay v2 · 00107–00108
+- **00107 · 00:00–03:14 | Đoàn quay cạnh hồ bơi:** Nối 00106. Lời chỉ đạo máy quay và diễn xuất không phải lời của vai diễn (694:0x5DA80767, 0xCEEF4AFB; 695:0x293DA9E9).
+- **00107 · 08:28–13:26 | Nicole:** Câu hỏi chen lời hướng tới Gil trên điện thoại, không phải Jason đang ở cạnh (695:0xFE3DA8E2). Khi gọi xong Nicole mới nói trực tiếp với Lucia.
+- **00107 · 15:46–16:28 | Lorena và Lucia:** HUD Lorena, không phải Mia. Dùng dì–con khi nói về tiền gửi, cuộc gọi của ngân hàng và lời nhắn thương thằng bé (865:0x8D62167C, 0xA4C61A3B; 868:0x7E7A78AD). Không lấy “trúng số” trong lời Lorena kể làm sự kiện đã kiểm chứng trong cốt truyện.
+- **00108 | Từ cửa hàng tới buổi quay đêm:** Nối cửa hàng quần áo 00107; sau Clip & Fade, đổi sang Jason. Ở điểm hẹn, lời “be a fan” là vế chế giễu đối phương (758:0xC277026C). Khi giao diện phát trực tiếp xuất hiện, tách bình luận khỏi thoại nhóm và phụ đề. Cuối clip nhóm đứng gần xe trong đêm; đối chiếu đầu 00109.
