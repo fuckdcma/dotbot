@@ -621,3 +621,10 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 ### Gameplay v2 · 00100
 - **00:00–07:08 | Cuộc đua và lời sau cuộc đua:** Mở đúng từ xe đua có tem và đèn gầm cuối 00099. Người đi cùng kể về hai anh em và nói đua xe giúp mình có việc làm. Khi đã đứng cạnh xe, anh ta coi một lần phối hợp ăn ý là gắn bó cả đời; Jason nhắc mới quen. Câu “slow down” là bảo bớt làm quá, không phải bảo giảm tốc (813:0x3909CAB8; 812:0xA1BFA1C6).
 - **13:50–19:40 | Jason và Kirk:** Kirk áo đỏ nói về Mr. Mangrove (một Skunk Ape, theo lời Kirk), rồi cùng Jason vào rừng tìm dấu vết. Jason kể đã thấy thứ gì đó ăn thịt hươu sống bên đường; câu không xác nhận con hươu còn sống (826:0x098A9A86). Đừng xem các giả thuyết của Kirk là sự kiện đã kiểm chứng. Cuối clip cả hai còn ở cạnh cây có dấu hiệu; đối chiếu đầu 00101.
+
+### Gameplay v2 · 00101–00102
+- **00101 · 00:00–03:00 | Jason và Kirk:** Nối đúng cảnh trong rừng. Kirk gọi Jason tỉnh lại rồi nói cần trấn tĩnh, nghĩ lại và sẽ liên lạc (826:0x4B74AC40). Lời về Mr. Mangrove vẫn là lời nhân vật kể.
+- **00101 · 06:54–08:24 | Skeeter’s:** Brian nói với cả Jason và Lucia. Chi tiết ly mojito không cồn là câu đáp mỉa; Brian nói mình đã đứng ra giúp cả hai rồi tự chuốc rắc rối (685:0x5C57A3F7 và 0xDC2E239E). Brian nhắc Raul và Pilot Pete. Cảnh sau ở sân bay có nhiều giọng chồng, không gán chỉ từ vị trí dòng.
+- **00101 cuối → 00102 · 00:04 | Lucia và Felipe:** Nối cảnh gara cạnh xe. Felipe tự giới thiệu là tài xế; cách nói “baby” không đủ để xác định quan hệ. Giữ phân biệt với cuộc gọi Raul sau đó.
+- **00102 · 02:37–04:16 | Lucia gọi Raul:** HUD hiện tên Raul. Lucia hỏi phần cho cả hai; Raul nói 15%, không phải 50% như một lượt nhận dạng tự động. Nhiều dòng nguồn trùng nhau, chưa cập nhật xưng hô hàng loạt.
+- **00102 · 12:10–18:16 | Jason ở điểm đua:** “New route” là cung đường đua mới; “rides you can use, not for free” là xe cho dùng có phí (655:0xEAD767AB, 0x7B4FB426). Cuối clip xe cam sọc đen ra bãi cỏ, kiểm điểm nối 00103.
