@@ -634,3 +634,9 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - **00103 · 07:40 | Cửa nhà:** Người ở trong nhà thấy Jason không mặc đồng phục Sahara nên nghi anh giả làm người giao hàng (946:0x002C3850). Lời nói về tần suất qua nhà là lời nhân vật kể, không phải quy luật của trò chơi. 00104 mở tiếp ở sân căn nhà tường vàng khác, nơi Jason dừng cuối 00103.
 - **00104 · 02:25–03:34 | Giao hàng xong:** Nhân viên gọi cảm ơn vì ảnh cuối giúp giữ việc. “Saved my ass” là thoát nguy cơ bị sa thải, không phải được cứu mạng. Các dòng c0023/c0024 trùng lời nên chưa gán một key riêng.
 - **00104 · 07:46–08:52 | Boobie gọi Jason:** HUD xác nhận Boobie, không phải người ngoài cửa hàng. Họ nói về tiền và công việc; “real money” là kiếm được khoản đáng kể (870:0xA637BDF0). Cuối clip Jason đi bộ gần bờ nước, đối chiếu đầu 00105.
+
+### Gameplay v2 · 00105–00106
+- **00105 · 00:00–02:40 | Tiệm đồ lặn và trên thuyền:** Jason hỏi Kenton. Đoạn kẹo gừng đặt ngay trước lời giải thích thấy nôn nao, không phải mất thăng bằng vật lý. Cameron hỏi trợ cấp thôi việc; người kia nhắc đến di sản, rồi có câu đùa lấy di sản trả tiền nhà (819:0xDE0E0547, 0xFEF74719, 0x05B27AF9; 820:0xA2A30E72).
+- **00105 · 20:16–21:13 | Kenton gọi:** HUD và phụ đề xác nhận Kenton gọi cảm ơn Jason rồi mời ghé tiệm (819:0x058A3853). Clip kết ở xe mui trần trắng lúc chạng vạng và 00106 nối đúng cảnh đó.
+- **00106 · 01:25–02:54 | Nicole với Jason và Lucia:** Trong chỗ làm việc, Nicole nhận xét về việc quen chỗ mới, không phải hòa nhập một cộng đồng (694:0x6D464B44). Đoạn Jason/Lucia trêu nhau sau đó ở trong xe; không áp xưng hô sang thoại của Nicole hay Kareem.
+- **00106 · 09:18–12:36 | Liza và đoàn quay cạnh hồ bơi:** Câu hỏi ban đầu nghe như hỏi người trông hồ bơi; sau đó Jason đứng trong cảnh quay (694:0xB1AE1370, 0x6F5788FF). Samantha và Rodney là tên trong phần diễn, không tự gán sang người ngoài cảnh quay. Đoạn kết Jason vẫn cạnh hồ bơi; đối chiếu đầu 00107.
