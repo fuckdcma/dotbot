@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 170,
+  "completed_sample_pass_count": 172,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 171,
+  "next_file_index": 173,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -302,7 +302,10 @@
     "context/gameplay_qa/v2_00167-00168_verified_fixes.tsv",
     "context/gameplay_qa/v2_00169-00170_pass01.tsv",
     "context/gameplay_qa/v2_00169-00170_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00169-00170_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00169-00170_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00171-00172_pass01.tsv",
+    "context/gameplay_qa/v2_00171-00172_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00171-00172_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -476,44 +479,54 @@
     "00167: lời nhân viên, HUD và nội dung mạng xã hội là nguồn riêng; cần đối chiếu thêm các cue mờ hoặc không có phụ đề.",
     "00168: còn thoại chồng, camera và lời trong video trên laptop chưa xác minh hết từng người. Đầu 00169 nối cảnh Fleeca.",
     "00169: lời chồng ở Riverbank, lời thuật lại qua điện thoại và giọng nền; không gán tự động theo một context hash.",
-    "00170: tách lựa chọn UI và các câu khác nhánh; biệt ngữ ‘boogie shuggie’ và lời chen Celine/Andre cần xác minh kỹ, chưa thay hàng loạt."
+    "00170: tách lựa chọn UI và các câu khác nhánh; biệt ngữ ‘boogie shuggie’ và lời chen Celine/Andre cần xác minh kỹ, chưa thay hàng loạt.",
+    "00171: thoại chồng và lời vang lại giữa các cảnh; không gán cho người đang hiện hình nếu chưa phân biệt được giọng.",
+    "00172: lời khách và nhân viên VYB trùng ngữ cảnh, ASR có thể nghe nhầm tên/đơn vị; chưa khóa từng biến thể, không lấy thẻ khách làm phụ đề."
   ],
-  "updated": "2026-12-15T19:56:20.876Z",
+  "updated": "2026-12-15T20:25:24.922Z",
   "last_batch": {
-    "scheduled_for": "2026-12-15T19:51:20+00:00",
-    "first_file": 169,
-    "last_file": 170,
+    "scheduled_for": "2026-12-15T20:21:20+00:00",
+    "first_file": 171,
+    "last_file": 172,
     "clip_count": 2,
-    "source_seconds": 2355.871,
-    "elapsed_seconds_to_checkpoint_write": 301,
-    "work_elapsed_seconds_to_checkpoint_write": 185,
-    "batch_size_decision": "Hai clip tổng 39:16; đủ thời gian đối chiếu, không thêm clip thứ ba.",
+    "source_seconds": 2050.862,
+    "elapsed_seconds_to_checkpoint_write": 245,
+    "work_elapsed_seconds_to_checkpoint_write": 177,
+    "batch_size_decision": "Hai clip tổng 34:11; không thêm clip thứ ba do nhiều nhân vật và lượt thoại chồng tại VYB.",
     "open_cue_categories": [
-      "thoại chồng",
-      "tách UI và thoại",
-      "biệt ngữ chưa xác nhận"
+      "giọng vang lại",
+      "thoại nhóm hoặc nhạc nền",
+      "thẻ khách và phụ đề",
+      "tên riêng và biến thể"
     ],
     "corrections": [
       {
-        "file": 169,
-        "patch": 668,
-        "key": "0x66017254",
-        "commit": "cdec5f403c94b08a9d58db8ccc074da2d43414ae",
-        "report": "context/gameplay_qa/v2_00169-00170_verified_fixes.tsv"
+        "file": 171,
+        "patch": 662,
+        "key": "0x34FE64DD",
+        "commit": "587e798e516657e904bb42a9fea42bbcb327e532",
+        "report": "context/gameplay_qa/v2_00171-00172_verified_fixes.tsv"
       },
       {
-        "file": 170,
-        "patch": 736,
-        "key": "0xDAF8575E",
-        "commit": "ce51d50700002d544774eb92013e6a38f00b946c",
-        "report": "context/gameplay_qa/v2_00169-00170_verified_fixes.tsv"
+        "file": 172,
+        "patch": 748,
+        "key": "0xC1D8066D",
+        "commit": "c1b3fd42e2c3726d3a71b93a122257997fee6716",
+        "report": "context/gameplay_qa/v2_00171-00172_verified_fixes.tsv"
       },
       {
-        "file": 170,
-        "patch": 736,
-        "key": "0x53FC0A55",
-        "commit": "ce51d50700002d544774eb92013e6a38f00b946c",
-        "report": "context/gameplay_qa/v2_00169-00170_verified_fixes.tsv"
+        "file": 172,
+        "patch": 750,
+        "key": "0x735EE978",
+        "commit": "14a43549394e8ef9b809a9af901f843d1636dc02",
+        "report": "context/gameplay_qa/v2_00171-00172_verified_fixes.tsv"
+      },
+      {
+        "file": 172,
+        "patch": 751,
+        "key": "0xFCBA77FD",
+        "commit": "299aed710a501ef0843b3b31a0da505e4e569423",
+        "report": "context/gameplay_qa/v2_00171-00172_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete"
