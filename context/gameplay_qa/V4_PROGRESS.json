@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:03:05.504Z",
+  "updated_at": "2026-12-16T15:03:44.643Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 210,
+  "new_tag_rows_count": 214,
   "translation_edit_count": 22,
   "files_sample_reviewed": [
     {
@@ -4374,11 +4374,72 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00073.mp4",
+      "source_sha256": "83550ceff38489e76d7bf08dd76ebd882beaed476315a4733c29e6697555f018",
+      "duration_s": 45.600667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 730,
+          "key": "0x6123651D",
+          "record_id": "story000:187:128",
+          "en": "Shirley",
+          "vi": "Shirley",
+          "timecode_s": 5
+        },
+        {
+          "patch": 730,
+          "key": "0x87495185",
+          "record_id": "story000:187:42",
+          "en": "Shirley",
+          "vi": "Shirley",
+          "timecode_s": 13
+        },
+        {
+          "patch": 731,
+          "key": "0xEA316EB8",
+          "record_id": "story000:187:388",
+          "en": "Shirley",
+          "vi": "Shirley",
+          "timecode_s": 21
+        },
+        {
+          "patch": 731,
+          "key": "0x76AE0AF7",
+          "record_id": "story000:187:273",
+          "en": "Shirley",
+          "vi": "Shirley",
+          "timecode_s": 37
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Nối đoạn 00072: Shirley nhờ Jason lấy chiếc xe điện. Chốt đúng biến thể có 'I mean she doesn't even need it.'; ba nút hỏi/nhận/từ chối là lựa chọn chứ không phải các lượt thoại nối tiếp."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 730,
+          "commit": "462ed3eb239eaecefba38c8aaec6f4cb653f5126",
+          "n": 2
+        },
+        {
+          "patch": 731,
+          "commit": "8680e89b31afb1acfaca4e9a537f8ba420faf29e",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00073.mp4"
+    "part_00074.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
