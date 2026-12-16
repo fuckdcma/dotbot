@@ -612,3 +612,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 
 ### V4 01042–01046: Tomás/Tommy và câu đáp mờ
 - 01043/394s Lucia hỏi về tên Tomás/Tommy; 01044/58s Lucia khen hình. Hai hàng đều có phần đáp mờ, không gán cho Lucia dù cô nói câu sáng. Mẫu hình xăm và địa danh thuộc giao diện. 01045 các cue Lucia lúc lái tách khỏi các câu chửi quá ngắn chưa chọn đúng key.
+
+### V4 01047–01051: gara và đường phố
+- 01048/322s Dropped Stance thuộc dáng xe; dự kiến ‘Dáng xe hạ thấp’ ở patch 593, chưa sửa vì không có bản đối chiếu song song trong lượt này.
+- 01050/322s ba tag sáng Local, Lucia, Driver cùng hiện. Không gộp thành một người hay gán theo vị trí. Patch 118 giữ giọng khinh miệt và nhịp ngắt; patch 223 là lời riêng của Driver.
