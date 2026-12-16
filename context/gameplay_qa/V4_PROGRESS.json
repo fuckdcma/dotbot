@@ -2,18 +2,16 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:47:03.305Z",
+  "updated_at": "2026-12-16T15:47:36Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 558,
+    "visible_video_count": 627,
     "observed_range": [
       0,
-      560
+      627
     ],
     "missing_within_observed_range": [
-      1,
-      544,
-      554
+      1
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
@@ -8173,7 +8171,8 @@
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00141.mp4"
+    "part_00141.mp4",
+    "part_00142.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -8182,20 +8181,20 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-16T14:51:20Z",
-    "started_at": "2026-12-16T14:50:40.175858+00:00",
-    "recorded_at": "2026-12-16T15:16:32Z",
-    "run_wall_seconds": 1552,
-    "seconds_from_schedule": 1512,
-    "source_seconds": 12444.681,
-    "clips_sampled": 42,
-    "new_exported_tag_rows": 97,
-    "translation_edits": 11,
+    "scheduled_for": "2026-12-16T15:21:20Z",
+    "started_at": "2026-12-16T15:22:09.135287+00:00",
+    "recorded_at": "2026-12-16T15:47:36Z",
+    "run_wall_seconds": 1527,
+    "seconds_from_schedule": 1576,
+    "source_seconds": 13372.583,
+    "clips_sampled": 44,
+    "new_exported_tag_rows": 131,
+    "translation_edits": 10,
     "prefetched": [
-      "part_00097.mp4",
-      "part_00098.mp4"
+      "part_00141.mp4",
+      "part_00142.mp4"
     ],
-    "next_scheduled_for": "2026-12-16T15:21:20Z",
+    "next_scheduled_for": "2026-12-16T15:51:20Z",
     "end_reason": "Verified staging and repo readback before the next run with at least a two-minute buffer.",
     "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
   },
@@ -8217,6 +8216,24 @@
       "next_scheduled_for": "2026-12-16T14:21:20Z",
       "end_reason": "Preserve the two-minute non-overlap buffer; next group needs room for reviewing, committing and verifying, beyond the time remaining after evidence and cache readback.",
       "limits": "Sampled images and subtitles plus local ASR for navigation; not complete listening or line-by-line QA."
+    },
+    {
+      "scheduled_for": "2026-12-16T14:51:20Z",
+      "started_at": "2026-12-16T14:50:40.175858+00:00",
+      "recorded_at": "2026-12-16T15:16:32Z",
+      "run_wall_seconds": 1552,
+      "seconds_from_schedule": 1512,
+      "source_seconds": 12444.681,
+      "clips_sampled": 42,
+      "new_exported_tag_rows": 97,
+      "translation_edits": 11,
+      "prefetched": [
+        "part_00097.mp4",
+        "part_00098.mp4"
+      ],
+      "next_scheduled_for": "2026-12-16T15:21:20Z",
+      "end_reason": "Verified staging and repo readback before the next run with at least a two-minute buffer.",
+      "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
     }
   ]
 }
