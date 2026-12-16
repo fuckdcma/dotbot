@@ -609,3 +609,6 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01032–01041: chào tạm biệt, lời cảnh sát và đoạn ở nhà
 - 01032/34s Swamp Witch nói lời tạm biệt, nhãn không quay lại Stranger. 01036/226s Cop có dấu ba chấm, khớp bản ambient thay vì câu cùng chữ có dấu chấm.
 - 01037 Jason/Lucia đùa và tập động tác trong phòng, không gán UI radio cho một người. 01039/106s là Jason gọi; phần sau và 01040–01041 chủ yếu menu tủ đồ.
+
+### V4 01042–01046: Tomás/Tommy và câu đáp mờ
+- 01043/394s Lucia hỏi về tên Tomás/Tommy; 01044/58s Lucia khen hình. Hai hàng đều có phần đáp mờ, không gán cho Lucia dù cô nói câu sáng. Mẫu hình xăm và địa danh thuộc giao diện. 01045 các cue Lucia lúc lái tách khỏi các câu chửi quá ngắn chưa chọn đúng key.
