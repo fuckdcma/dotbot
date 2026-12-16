@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:16:33.479Z",
+  "updated_at": "2026-12-16T18:17:41.958Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1164,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 975,
-  "translation_edit_count": 160,
+  "new_tag_rows_count": 979,
+  "translation_edit_count": 161,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -20586,11 +20586,129 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00352.mp4",
+      "source_sha256": "6c5caf0a08495b2572e6e6ce37b25ee546aaa99af900efd4d98fe377b38f3ac4",
+      "source_drive_id": "1KQLh6iD6q3CLynu_dHsV1cznUOERzmm4",
+      "duration_s": 398.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 281,
+          "key": "0x4EB7F997",
+          "record_id": "final:350:257",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 298
+        },
+        {
+          "patch": 1007,
+          "key": "0xFC23FFE8",
+          "record_id": "story000:849:15193",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 34
+        },
+        {
+          "patch": 53,
+          "key": "0xAF0E098A",
+          "record_id": "final:44:257",
+          "en": "Cops",
+          "vi": "Cảnh sát",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1097,
+          "key": "0x72036B6F",
+          "record_id": "story000:1017:202",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        }
+      ],
+      "observations": [
+        "10s Jason đáp lại chuyện hội viên với Lucia, nói mỉa về thói coi thường người khác. 130s có hai lượt Cops cùng hiện, chỉ xác minh khóa của câu dài hơn. 298s Staff Member và Jason là hai lời xuất hiện đồng thời."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 281,
+          "commit": "d8e9818e346b62acab22f47810b5382e2a9043bc",
+          "n": 1
+        },
+        {
+          "patch": 1007,
+          "commit": "c5b857883370ec50620afa8f1360f1b27d15d5c7",
+          "n": 1
+        },
+        {
+          "patch": 53,
+          "commit": "b8357d71513adaa565b0a8a636213e02e3b1cbb5",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00353.mp4",
+      "source_sha256": "5f6f7a73a6d40762018115bbdc1f70ef715eeb1fed9e30affa9d241afb373d3f",
+      "source_drive_id": "10rPm_IA6PzsiskcqVS430BGyx35vuptN",
+      "duration_s": 338.612667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 291,
+          "key": "0x0242499E",
+          "record_id": "final:361:225",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Tourist nói đùa về hồn ma, Cop báo tình trạng trong lượt khác. Cảnh sau chủ yếu lái xe và bản đồ."
+      ],
+      "pending_records": [
+        "Suspect is now in a car! có hai bản ghi độc lập đúng nguyên văn và một bản dài hơn, chưa chọn key."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "291",
+          "key": "0x0242499E",
+          "rec": "final/361/225",
+          "en": "You don't wanna... The ghosts round here are gonna be real mad if I join 'em!",
+          "old": "Đừng làm vậy... Đám ma quanh đây sẽ nổi điên nếu tao nhập bọn với họ!",
+          "vi": "Đừng làm vậy... Lũ hồn ma quanh đây sẽ nổi điên nếu có thêm tôi đấy!",
+          "timecode_s": 10,
+          "why": "Du khách nói đùa trong lời xin đừng làm hại mình; ghosts là hồn ma, không phải đám tang. Không gộp với lời cảnh sát chồng phụ đề.",
+          "commits": [
+            "7e67994361016e6ced335c1f90474304bb5f82f3",
+            "ad5d2e7207d80e70bd6b7ac8ae302272816fb15d"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 291,
+          "commit": "dbd28706d19b64b78969744b3e2e65c7058b671a",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00352.mp4"
+    "part_00354.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
