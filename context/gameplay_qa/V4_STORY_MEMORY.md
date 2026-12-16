@@ -120,3 +120,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00200/01:39–01:50: Lucia chỉ ra tiệm cầm đồ và khu bowling được nhóm buôn thuốc sử dụng; không phải họ đến chơi bowling. Phương án trên màn hình là lựa chọn, không phải việc đã làm. Về cuối, cuộc gọi Dre’Quan và lời Jason kể về người quen là hai lượt riêng.
 - 00201–00202: không chọn trong bốn biến thể câu Lucia nếu chỉ trùng chữ. Hai cue có tên Kolt & Associates mang mã giọng khác nhau; giữ nguyên tên nhóm hiển thị. “Poppin’ off” ở 00202 là tình hình đang căng lên.
 - 00203/03:22 Lucia đứng bên xe mắc bùn khi nói; người địa phương cũng có dòng riêng. Linda nói qua điện thoại về dọn phòng. 00204–00206: Stranger trong cảnh đường đua nói riêng với Lucia, còn tên xe và trạng thái đăng ký là UI.
+
+## V4 00207–00214: cuộc nói chuyện trên xe, cuộc gọi Dunk và Dick
+- 00207/01:10–01:26: Jason lo chuyện có người dọn phòng; Lucia trấn an rồi nói cả hai nên lo rời đi. Không điền danh tính hay đồ vật vào phần lời không nêu rõ. 00208: lời Moses cảm ơn tại xưởng và cuộc gọi sau đó là hai lượt khác nhau.
+- 00209/03:46–04:10: Dunk gọi khen Lucia, dùng cụm 'one-woman PG money machine'; giữ PG trong lời thoại. Sau đó Lucia bảo Dunk có tin cho cả hai. Các khung kiểu tóc không phải lời dẫn. 00210/04:10 Jason nói đã lấy đủ, chữ mục tiêu tìm thuốc thuộc HUD.
+- 00213–00214: Staff Member và Clerk là tag gốc khác nhau, bản Việt nhất quán 'Nhân viên'. Giữ Dick là tên người được gọi. Tin nhắn có tên Jason ở 00214/02:58 không phải phụ đề thoại.
