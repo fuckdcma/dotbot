@@ -89,3 +89,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - Vicki nhắc Scampi Night ở Delights; Dunk nói về Gellhorn bằng lối ví von. Tại chỗ Dunk, Vicki hỏi anh ấy có nuôi mèo không, có câu đáp của Dunk tách riêng; không gọi người nghe là “cô”. Không lấy dòng mờ làm tag Vicki.
 - Lucia đến Watkins Auto Parts nói chuyện với Moses. Phí Moses miễn là **đăng ký xe lần này**, không phải tặng xe; xác minh bằng lời trước đó trong cùng cảnh. Cuộc gọi Lucia cho Jason và các thông báo của Linda/Cal không phải lời Moses.
 - Thợ làm tóc và Nhân viên là hai nhãn thoại khác nhau; màn hình trang điểm/quần áo, thông số xe và bản đồ là giao diện.
+
+## V4 00163–00168: Zach, Lorena, Wyman và Kyle
+- Kolt & Associates là tag nhóm. Zach ở motel nói về cái khóa. Đoạn chuyện với Lorena có dấu nói bằng tiếng Tây Ban Nha; cuộc gọi Dunk diễn ra riêng, không suy họ ở cùng chỗ.
+- Wyman nói về chiếc xe như một người; “gas” trong cảnh là nhấn ga. Ở công trường, Guard dùng “for the low” cho giá vật liệu rẻ. Sau đó Moses nói về xe khác với Lucia; chọn biến thể Lucia theo nhân vật trên hình, không gắn cho nhánh Jason.
+- Người lạ tự giới thiệu Kyle McKittrick, sau mới hiện tag Kyle. Trái cây và giá dâu là lời kể của Kyle; “cần câu cơm” trong cảnh là chiếc máy bay, không phải số tiền hay trang trại.
