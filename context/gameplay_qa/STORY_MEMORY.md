@@ -1466,3 +1466,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00091 · 00:45 | 0x410C47E2 | Lucia trêu Jason trong xe. HUD và tiếng ngoài xe không phải lời cô. |
 | 00092 · 01:05–01:57 | 0x2925F0C8 | Tách câu hỏi về niềm tin giữa Jason và Lucia khỏi cuộc gọi sau có tag Vicki. Câu ngắn trùng chưa gắn nếu chưa khớp key. |
 | 00092 · 05:25–07:48 | 0x881C2536 | Jason đáp Lucia trong cảnh trong nhà, sau đó đổi cảnh ra xe. Tiếp 00093. |
+
+## Gameplay v3 · 93–97
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00093 · 00:12 | 0x57512855 | Dre'Quan nói với Jason qua điện thoại; quan hệ đối tác là với người làm ở câu lạc bộ, không phải Jason. |
+| 00093 · 00:58–07:00 | — | Câu Lucia nói về tiền có ba key với lời lân cận gần như trùng; giữ chờ. Cảnh sang phần chơi trong công trình. |
+| 00094 · 00:00–00:48 | — | Nối cùng không gian. Phần lớn là tiếng nền và chỉ dẫn trên màn hình; chưa gán biến thể cho lượt ngắn. |
+| 00095 · 03:01 | 0xDC820D44 | Linda gọi Lucia, tự giới thiệu bên Starlet và nhắc tình trạng Jason. Không phải lời Jason. |
+| 00096 · 00:00–01:24 | — | Tiếp sang tiệm cầm đồ; người điều khiển, tiếng ngoài khung và HUD tách riêng. |
+| 00097 · 03:47–05:57 | 0xFB4A49CB;0x0B9CC6D7 | Wyman gọi, sau đó Lucia nói về trang phục, rồi Wyman xuất hiện ở cuộc gặp. Lượt đáp mờ sau Lucia không tự gán. Nối 00098. |
