@@ -2,22 +2,52 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:17:00Z",
+  "updated_at": "2026-12-16T14:24:26.206Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 192,
+    "visible_video_count": 241,
     "observed_range": [
       0,
-      192
+      271
     ],
     "missing_within_observed_range": [
-      1
+      1,
+      193,
+      195,
+      232,
+      234,
+      236,
+      237,
+      238,
+      242,
+      247,
+      248,
+      249,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 90,
+  "new_tag_rows_count": 97,
   "translation_edit_count": 10,
   "files_sample_reviewed": [
     {
@@ -1651,11 +1681,98 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00019.mkv",
+      "source_sha256": "46803aa0ebc75775092c77ef699f65229100aa4070171b8b156c41f1f3376dfa",
+      "duration_s": 81.088,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 818,
+          "key": "0x749C759C",
+          "record_id": "story000:404:416",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 5
+        },
+        {
+          "patch": 818,
+          "key": "0x18DAF352",
+          "record_id": "story000:404:379",
+          "en": "Jeremy",
+          "vi": "Jeremy",
+          "timecode_s": 13
+        },
+        {
+          "patch": 818,
+          "key": "0x6D054A7C",
+          "record_id": "story000:404:205",
+          "en": "Dobbs",
+          "vi": "Dobbs",
+          "timecode_s": 61
+        },
+        {
+          "patch": 818,
+          "key": "0x5F43AEF9",
+          "record_id": "story000:404:286",
+          "en": "Jeremy",
+          "vi": "Jeremy",
+          "timecode_s": 61
+        },
+        {
+          "patch": 818,
+          "key": "0x903C10E9",
+          "record_id": "story000:404:331",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 69
+        },
+        {
+          "patch": 818,
+          "key": "0xF56E0ED3",
+          "record_id": "story000:404:287",
+          "en": "Dobbs",
+          "vi": "Dobbs",
+          "timecode_s": 77
+        },
+        {
+          "patch": 819,
+          "key": "0x370D9BBA",
+          "record_id": "story000:404:519",
+          "en": "Dobbs",
+          "vi": "Dobbs",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Diving-group scene continues from the previous file. Kyle's comment at 5s and Jeremy at 13s refer to the jellyfish, not to a person.",
+        "At 61s two simultaneous captions have independent color and name tags (Dobbs, Jeremy). The wreck is the referent of there she is in this sequence.",
+        "Jason addresses the group through dialogue about comms; dive controls and signal objective are HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 818,
+          "commit": "3b7c8654198bc99a0c622b0a05654d7001d44d8d",
+          "n": 6
+        },
+        {
+          "patch": 819,
+          "commit": "9056cc7c6610ead8651d961c5b169f352b0f9ffd",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00019.mkv"
+    "part_00020.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
