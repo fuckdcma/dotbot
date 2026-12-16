@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:35:36.009Z",
+  "updated_at": "2026-12-16T17:37:15.786Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 920,
@@ -41,7 +41,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 786,
+  "new_tag_rows_count": 788,
   "translation_edit_count": 122,
   "files_sample_reviewed": [
     {
@@ -16369,11 +16369,117 @@
           "n": 5
         }
       ]
+    },
+    {
+      "filename": "part_00274.mp4",
+      "source_sha256": "66d8c2a957b26a26e2ce06aabffc4a9c2f523944af0096a78385f37eaaa61b46",
+      "source_drive_id": "1pNf4ew_UFKyeOzi--YprBXnpH07Gbi0f",
+      "duration_s": 55.734,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:29–00:45 điện thoại hiện Jason nhắc Vogel từ nhóm Marauders, rồi có tin nhắn Lucia. Đây là nội dung tin nhắn; không gán nhãn phụ đề và không dùng đoạn bị che để suy lời trả lời đầy đủ."
+      ],
+      "pending_records": [
+        "Để QA tin nhắn riêng với record 0x3AEB6EBA."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00275.mp4",
+      "source_sha256": "8bdb2f4777e3d19d2a569cace2fdc8d398f8c0555b96bf052444cd1276850f4c",
+      "source_drive_id": "1XwLZrN1gUHhqD6Fr3pb-C1hwMaDgWGPG",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 414,
+          "key": "0x4611BF8F",
+          "record_id": "final:522:390",
+          "en": "Driver",
+          "vi": "Tài xế",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:10 tin về chiếc xe đang nói là tin nhắn. 03:22–03:46 có giao diện Paradise Taxi và câu chào riêng của Driver. Nút chọn trong taxi, bản đồ và tin nhắn là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 414,
+          "commit": "f2fa05f6e3106bd852471f106aa2b9a972045a06",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00276.mp4",
+      "source_sha256": "6cf4651f86b17ddbf0c36c94d8aaddacef9d4554f71e7342645fcffe0add707d",
+      "source_drive_id": "1dUEFHZsBeG8cIe8v14ogyDStW1YejNrE",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mẫu gồm điện thoại với dòng tin in hoa, bản đồ các hạt và lái xe; không ghi nhận tag thoại từ các khung đã rà."
+      ],
+      "pending_records": [
+        "Phần ASR nhiều cụm lặp không dùng để suy người nói."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00277.mp4",
+      "source_sha256": "2a01be784f9c6f2203a9f9bb25797b9e9d36ed149987c31cfc3b26580fad3232",
+      "source_drive_id": "1w_tqki9ciY69SyMm7zkGKF6jzMfmzdOT",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 792,
+          "key": "0x9F8FA07C",
+          "record_id": "story000:359:2",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "05:46 Moses nói có việc để bận tại xưởng. Bản đồ, nhãn sở hữu xe Lucia và các thông số giao diện không phải lời của cô."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 792,
+          "commit": "1fcaaceefda700057f6c9e1ac58530f52c6280da",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00274.mp4"
+    "part_00278.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
