@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:39:17.280Z",
+  "updated_at": "2026-12-16T21:40:32.799Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1622,
-  "translation_edit_count": 281,
+  "new_tag_rows_count": 1627,
+  "translation_edit_count": 282,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -15808,10 +15808,197 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00785.mp4",
+      "source_sha256": "8a891a8b08ce0500407186dc830ef9767115af0a39ed2c84af956b7e44f14a09",
+      "source_drive_id": "1lsc5cfKH9cQck4H1xd4_ffCh1Pqzpuw9",
+      "duration_s": 329.34,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 676,
+          "key": "0xCA464599",
+          "record_id": "story000:88:85",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s và 202s Lucia nói ngắn; 274s Local nói ở lượt khác. 322s Jason nhắc tượng mèo rồi câu bị ngắt."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 676,
+          "commit": "d43e4093a7523a65dd7cd6fe3e76ae005b092b91",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00786.mp4",
+      "source_sha256": "770224fc6afb7aabe1695b689861f008405c5b9ded2eb97cda51601fa3e55107",
+      "source_drive_id": "1Qu1xT6iQDWLTfBDHYUrivA74lEaN0rKA",
+      "duration_s": 45.600667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 677,
+          "key": "0xB35196D4",
+          "record_id": "story000:88:395",
+          "en": "Evelyn",
+          "vi": "Evelyn",
+          "timecode_s": 21
+        }
+      ],
+      "observations": [
+        "21s Evelyn là tag của câu sáng về Venus; câu đáp cùng mục nhưng chữ mờ không tự gán cho Evelyn. 37s là khả năng lấy lại đồ, chưa xảy ra."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00787.mp4",
+      "source_sha256": "eefdaafd53fae4dd3039669b363351b07c967a8fc23a781f54ee7e879525ac26",
+      "source_drive_id": "1wuHpEoLrrJ5_a1WHGoXFuNC5qKO2dxDk",
+      "duration_s": 314.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 677,
+          "key": "0x260DD801",
+          "record_id": "story000:88:432",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Evelyn thở dài; 58s Lucia gọi một người là ‘snake’, ‘loaded’ = giàu. 178s Chase Halifax là HUD, không phải lời Jason."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "677",
+          "key": "0x260DD801",
+          "rec": "story000/88/432",
+          "en": "~sl:0:1.22~Of course it is.~sl:0.25~That snake's not gonna hang around anyone who isn't loaded.",
+          "old": "~sl:0:1.22~Tất nhiên rồi.~sl:0.25~Con rắn đó không quanh quẩn với ai không giàu sụ đâu.",
+          "vi": "~sl:0:1.22~Tất nhiên rồi.~sl:0.25~Cái đồ rắn độc ấy chỉ giao du với người giàu sụ thôi.",
+          "timecode_s": 58,
+          "why": "Lucia đang nói khinh về một người, còn ‘loaded’ ám chỉ giàu có.",
+          "commits": [
+            "1695acb30cb92681176be88e39c9e248edeea32c",
+            "3de2c9fdb5d00527a05099edcde00594b01575ce"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 677,
+          "commit": "080c29f48363a46597e5ae21f8523c763bd579a2",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00788.mp4",
+      "source_sha256": "da57f79caa4c9abd445563a6896cfd6558d867a48ed8ef254b3e1c176b1575ae",
+      "source_drive_id": "1DW59lfqEI_nPEgODY-HKZ_Zn4sR8JeKE",
+      "duration_s": 60.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 676,
+          "key": "0x0C9F45B2",
+          "record_id": "story000:88:87",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 21
+        },
+        {
+          "patch": 677,
+          "key": "0xFDDE2830",
+          "record_id": "story000:88:140",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 21
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13–21s Jason và Lucia cùng hiện các nhãn sáng riêng; 21s giữ hai người nói khác nhau. 53s nhãn Halifax khác chỉ dẫn truy đuổi."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 676,
+          "commit": "4d560fe6d8c4f7fba4352b06193cd859d430f6d6",
+          "n": 1
+        },
+        {
+          "patch": 677,
+          "commit": "0957ee5d5738519c9215bb1641d4451b0a283428",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00789.mp4",
+      "source_sha256": "e14a60263ba62d4688ff57d06190a684c567b014864a56f5cbdeb46cb1f1714a",
+      "source_drive_id": "1-W7CuOENHPZ81IFup_rSccu7JL7-j6cx",
+      "duration_s": 378.033333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 677,
+          "key": "0xF897706B",
+          "record_id": "story000:88:276",
+          "en": "Halifax",
+          "vi": "Halifax",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Local và Staff Member có tag sáng riêng; 34s Patron nói câu khác. 130s Halifax mắng cả hai người, không suy nhận diện riêng từ áp lực cảnh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 677,
+          "commit": "70b9187971634f3a254e848be43c75fb491c40ae",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00785.mp4"
+    "part_00790.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -16089,6 +16276,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 785,
-  "last_sequential_clip": 784
+  "files_sample_reviewed_count": 790,
+  "last_sequential_clip": 789
 }
