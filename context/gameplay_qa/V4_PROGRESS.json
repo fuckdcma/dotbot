@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:40:02.031Z",
+  "updated_at": "2026-12-16T14:40:05.432Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 175,
+  "new_tag_rows_count": 179,
   "translation_edit_count": 17,
   "files_sample_reviewed": [
     {
@@ -3279,11 +3279,97 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00042.mp4",
+      "source_sha256": "f85e0683811c65a4cf9193fc2b0e43b04c025c5ce5b2b0708aa5216194e0fa64",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 968,
+          "key": "0x6B678B8A",
+          "record_id": "story000:842:272",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 82
+        },
+        {
+          "patch": 969,
+          "key": "0xF1A61DA5",
+          "record_id": "story000:842:709",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        },
+        {
+          "patch": 969,
+          "key": "0x7B1BA07A",
+          "record_id": "story000:842:768",
+          "en": "Kat",
+          "vi": "Kat",
+          "timecode_s": 298
+        },
+        {
+          "patch": 970,
+          "key": "0xA05FB3DD",
+          "record_id": "story000:842:1224",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 971,
+          "key": "0xE251BC64",
+          "record_id": "story000:842:1403",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 154
+        }
+      ],
+      "observations": [
+        "58s Lumia/Brian overlays are two game speakers; Lucia addressing Cal about the woman's age is not a literal family relationship.",
+        "226s Mattia tag belongs only to the bright span; Can I get a picture? is a dim separate voice. At 298s Kat's grazie remains Italian."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 322,
+          "reason": "Two colored Aviator tags confirm multiple possible speakers using this label, not one person."
+        },
+        {
+          "timecode_s": 370,
+          "key": "0x41714534",
+          "reason": "Game displays Aviator group-style label; interpretation of the tag itself deferred."
+        }
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 968,
+          "commit": "6e63cc2684bacc82ae0967265ac7be0218ad2d88",
+          "n": 1
+        },
+        {
+          "patch": 969,
+          "commit": "97724bab13b541f0a399ebbdbae051352f4268b2",
+          "n": 2
+        },
+        {
+          "patch": 970,
+          "commit": "8b7f896a7d23f48042a2d7696e74d925e3910c03",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00042.mp4"
+    "part_00043.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
