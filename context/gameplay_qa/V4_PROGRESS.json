@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:57:50.123Z",
+  "updated_at": "2026-12-16T15:58:31.818Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 462,
+  "new_tag_rows_count": 465,
   "translation_edit_count": 46,
   "files_sample_reviewed": [
     {
@@ -8932,11 +8932,64 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00151.mp4",
+      "source_sha256": "1d50cd553fc97cfed60608e4f10a9f73932effeddadbb75887cedcd0c54caafc",
+      "duration_s": 127.833333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 738,
+          "key": "0x797CB19F",
+          "record_id": "story000:244:23",
+          "en": "Danny",
+          "vi": "Danny",
+          "timecode_s": 117
+        },
+        {
+          "patch": 739,
+          "key": "0xA7E296FD",
+          "record_id": "story000:249:118",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 101
+        },
+        {
+          "patch": 739,
+          "key": "0xF68E463A",
+          "record_id": "story000:249:110",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 125
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đường về motel, HUD hỏi thuốc cho Jason. Danny nói về thứ có mùi; người trước cửa vẫn có tag Stranger ở hai câu mặc dù nguồn đặt tên Zach. Không nhập lời Danny vào người lạ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 738,
+          "commit": "7f0d7270cf481dd9715e6644dfdb613047ce4def",
+          "n": 1
+        },
+        {
+          "patch": 739,
+          "commit": "772b5790b36b0773b1bd368e622d818ebc3c0020",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00151.mp4"
+    "part_00152.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
