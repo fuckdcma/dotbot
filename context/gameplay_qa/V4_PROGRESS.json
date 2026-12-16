@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:35:31.835Z",
+  "updated_at": "2026-12-16T14:37:29.189Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 149,
+  "new_tag_rows_count": 152,
   "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
@@ -2783,11 +2783,75 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00037.mp4",
+      "source_sha256": "1191132a768248f9fd3437472070c8b3446f3312a4e092d8b20157cb659a3f85",
+      "duration_s": 387.634,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 969,
+          "key": "0x0D8D11E5",
+          "record_id": "story000:842:428",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        },
+        {
+          "patch": 970,
+          "key": "0x9CA7369E",
+          "record_id": "story000:842:1288",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 226
+        },
+        {
+          "patch": 974,
+          "key": "0x88ABFBE5",
+          "record_id": "story000:842:2884",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "An early custody objective is UI. At 250s Prison Recording is explicitly automated and separate from Lucia's actual speech. The matching generic recorded call has duplicate records.",
+        "Cal's weather claim at 226s is character dialogue; the perspective cuts to Lucia/Jason without making the claim documentary. Kept the verified tag scoped to its full subtitle."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 250,
+          "reason": "Generic recording repeated in several source records; exact variant not selected."
+        }
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 969,
+          "commit": "b31c4d46a8895a429dd33927f8892401e57b5346",
+          "n": 1
+        },
+        {
+          "patch": 970,
+          "commit": "d0fcfaa21044b278dc7a1a4db9280e548d8a5444",
+          "n": 1
+        },
+        {
+          "patch": 974,
+          "commit": "1903fa9b581965d4a0c356d40e646bf3629df4ef",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00037.mp4"
+    "part_00038.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
