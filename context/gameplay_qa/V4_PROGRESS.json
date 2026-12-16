@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:32:59.378Z",
+  "updated_at": "2026-12-16T15:34:30.080Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 343,
+  "new_tag_rows_count": 345,
   "translation_edit_count": 35,
   "files_sample_reviewed": [
     {
@@ -6760,11 +6760,58 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00115.mp4",
+      "source_sha256": "8340ac7ddb7f8b8410f6101d956d46463e6555534c1e014c55c41b8e2ebd7861",
+      "duration_s": 389.9,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 702,
+          "key": "0x47B85B06",
+          "record_id": "story000:120:588",
+          "en": "Kat",
+          "vi": "Kat",
+          "timecode_s": 370
+        },
+        {
+          "patch": 703,
+          "key": "0x322B7002",
+          "record_id": "story000:120:1025",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Từ xuồng sang du thuyền; Mattia có một dòng tag sáng và câu đáp mờ gọi tên anh, không quy cả hai cho Mattia. Kat chúc vui sau đoạn chuẩn bị đồ; màu/kiểu váy là UI."
+      ],
+      "pending_records": [
+        "Câu chỉ qua phải có hai record cùng nguyên văn, chưa chọn nhánh."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 702,
+          "commit": "31373dad2706292a96a3578baf846485af9ceaa4",
+          "n": 1
+        },
+        {
+          "patch": 703,
+          "commit": "9b29ef5b689e21ffba7f0f6df57f908fd5d207f0",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00115.mp4"
+    "part_00116.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
