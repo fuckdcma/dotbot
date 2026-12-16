@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:24:11.511Z",
+  "updated_at": "2026-12-16T23:26:01.688Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1957,
-  "translation_edit_count": 311,
+  "new_tag_rows_count": 1969,
+  "translation_edit_count": 312,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -9538,10 +9538,273 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01072.mp4",
+      "source_sha256": "c1beae8bc3de4436918da47873472fdb0829168c77080f86988154799b505f72",
+      "source_drive_id": "1o5k0iv9e9DbSZq-uf1jR93NZK7DoKOHE",
+      "duration_s": 404.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Chuyển qua khu Banner Hotel & Spa. Tin nhắn 106s và tên địa điểm là UI, không có tag thoại ở các khung đã rà."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01073.mp4",
+      "source_sha256": "b167eb0ae0f4d4752404504a861d49637595e9cfd5340ef3ce39c9a4d2fd6603",
+      "source_drive_id": "13wnrZ1qExaoGr7Kl1cJnQOQHKtvsHm94",
+      "duration_s": 399.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 410,
+          "key": "0x305C9A76",
+          "record_id": "final:517:263",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 58
+        },
+        {
+          "patch": 755,
+          "key": "0x7952809F",
+          "record_id": "story000:277:12",
+          "en": "Boobie",
+          "vi": "Boobie",
+          "timecode_s": 394
+        },
+        {
+          "patch": 1112,
+          "key": "0xA9DCE17B",
+          "record_id": "story000:1053:21",
+          "en": "Marv",
+          "vi": "Marv",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 994,
+          "key": "0x0FC2423C",
+          "record_id": "story000:849:8633",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 34
+        }
+      ],
+      "observations": [
+        "Jason gợi ý về căn hộ; RydeMe là dịch vụ xe trong game. Marv 106s nói về cặp đôi; Boobie 394s là lời riêng và phần đáp mờ không thuộc tag Boobie."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 410,
+          "commit": "7005185eaa59cc46194079247d6ed45cdaacd364",
+          "n": 1
+        },
+        {
+          "patch": 755,
+          "commit": "d72cc0e3e53c7996965f5fa5c86170eaa7f8bcaf",
+          "n": 1
+        },
+        {
+          "patch": 1112,
+          "commit": "75ccd5e362324b9f29c87f0b0508828a5e3f7d11",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01074.mp4",
+      "source_sha256": "7d2b0965c8dc438269ab268d0f324244e731553284b7b460743ff85cfd8c7537",
+      "source_drive_id": "1Z66HqeHa6X-oIj5da830Ad9QAxiGRYMe",
+      "duration_s": 403.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 756,
+          "key": "0xC47816E9",
+          "record_id": "story000:277:381",
+          "en": "Boobie",
+          "vi": "Boobie",
+          "timecode_s": 10
+        },
+        {
+          "patch": 756,
+          "key": "0x694AD942",
+          "record_id": "story000:277:429",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        },
+        {
+          "patch": 757,
+          "key": "0x9E647463",
+          "record_id": "story000:277:884",
+          "en": "San4San",
+          "vi": "San4San",
+          "timecode_s": 394
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Boobie nhắc Dimez, Jason muốn tránh gây chuyện và San4San nói về trạng thái của mình; tách tag và không lấy lời kể làm xác nhận ngoài cảnh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 756,
+          "commit": "1405a883d226f678fbee7d18a29420e2f6253195",
+          "n": 2
+        },
+        {
+          "patch": 757,
+          "commit": "ba7c2238d0f20b6a39bd5ec79e288f616b7acbc0",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01075.mp4",
+      "source_sha256": "8b6cb3f9d521d351b942723ee6448b16a6989910e747f76c58f803d9b02ec480",
+      "source_drive_id": "1qTnC46JMBOMXCyalfutrw3JMGohilnuw",
+      "duration_s": 400,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 756,
+          "key": "0x29428A21",
+          "record_id": "story000:277:184",
+          "en": "San4San",
+          "vi": "San4San",
+          "timecode_s": 10
+        },
+        {
+          "patch": 756,
+          "key": "0x156088C1",
+          "record_id": "story000:277:150",
+          "en": "Ernesto",
+          "vi": "Ernesto",
+          "timecode_s": 82
+        },
+        {
+          "patch": 756,
+          "key": "0x7C59D346",
+          "record_id": "story000:277:329",
+          "en": "Ernesto",
+          "vi": "Ernesto",
+          "timecode_s": 106
+        },
+        {
+          "patch": 757,
+          "key": "0x204AE3B6",
+          "record_id": "story000:277:609",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s San4San và Lucia cùng có tag sáng. 82–106s Ernesto, giữ chỉ dẫn Tây Ban Nha và không gán dòng mờ sau câu gọi Raymond cho câu sáng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 756,
+          "commit": "f21d5546a1e427b73241d6251820271a8e65bb3d",
+          "n": 3
+        },
+        {
+          "patch": 757,
+          "commit": "dabeb9f14e2c2052e4886cee68bafd9d69f8ed4f",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01076.mp4",
+      "source_sha256": "eb58df12c298f2f751fdb253bc552a103197234406c954f5c5fdf6dcd90e50da",
+      "source_drive_id": "1jl4wadMqZx4lMxOzXFCPi9leQdrewTqR",
+      "duration_s": 354.612667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 756,
+          "key": "0x360654C5",
+          "record_id": "story000:277:358",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 154
+        },
+        {
+          "patch": 757,
+          "key": "0xA85CA7AE",
+          "record_id": "story000:277:677",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s Local than máy lạnh, Raymond là người được gọi. 346s Jason nói suýt chạm mặt Méndez; sửa để không hiểu thành va chạm."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "757",
+          "key": "0xA85CA7AE",
+          "rec": "story000/277/677",
+          "en": "Almost fucking ran right into Méndez.",
+          "old": "Suýt đụng mẹ vào Méndez.",
+          "vi": "Mẹ kiếp, suýt chạm mặt Méndez.",
+          "timecode_s": 346,
+          "why": "Jason nhắc nguy cơ gặp Méndez ở căn hộ vừa rời, không phải suýt va xe hay tông vào người.",
+          "commits": [
+            "21769d5ae0ed1765a3ff8281bd0804ada1d89279",
+            "789a62669eb53e2c50f35057712912c39362c8db"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 756,
+          "commit": "6d9b918f42c13a2fbbc150c9bcf2da444db6f16d",
+          "n": 1
+        },
+        {
+          "patch": 757,
+          "commit": "b7c0185d7727dc5fc7302ea5fdc688601fbfa1f7",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01072.mp4"
+    "part_01077.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -9899,6 +10162,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1072,
-  "last_sequential_clip": 1071
+  "files_sample_reviewed_count": 1077,
+  "last_sequential_clip": 1076
 }
