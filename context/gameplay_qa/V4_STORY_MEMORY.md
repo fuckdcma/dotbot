@@ -438,3 +438,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00715–00719: bộ đồ và nhãn Stranger
 - 00715/274s VC Heights Apts là địa điểm; 394s Remove from trunk là thao tác. 00716–00719 Wearing/Not wearing nói món có đang được mặc, khác Owned/Not owned (đã sở hữu hay chưa). Tên hãng Eris, Adorn, Bigness nằm trên tệp hình/mục trang phục, không phải tag thoại.
 - 00717/298s và 322s tag trên màn hình đều là Stranger; hồ sơ ứng viên riêng là Marv. Giữ biệt danh/mối quan hệ đã xác minh theo từng câu, không thay hàng loạt nhãn Người lạ.
+
+### V4 00720–00729: đua xe, hồi tưởng và Evelyn
+- 00720–00721 Score, Cardio Workout và Reps là UI phòng tập. 00724/154s câu ‘good side’ nằm trong cảnh camera; giữ cách đọc có thể là lời châm biếm về góc quay. 00724/178s hai tag Cop sáng xen lượt, không đủ để coi cùng người.
+- 00726/58s Randy chơi chữ Gauntlet Hellfire/hell khi thấy xe; gạch khỏi danh sách là đã có chiếc xe. 00727/202s Lucia nhớ căn nhà chung ở vùng Keys, ‘coffee table’ là bàn trà. 00727/226s Mattia là người được giới thiệu.
+- 00728/13s Jason gọi Lu. 00729/130s Evelyn đang nói tới bức tượng theo câu trước trong hồ sơ, nhưng có hai mục nguồn giống hệt; không xuất tag khi chưa khớp. 00729/226s Jason's House là nhãn địa điểm.
