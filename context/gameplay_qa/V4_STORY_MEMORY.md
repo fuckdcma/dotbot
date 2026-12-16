@@ -180,3 +180,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00274–00275: tin Jason về Vogel/Marauders và thao tác gọi Paradise Taxi khác với câu chào của tài xế. 00281/03:41–03:47 Moses chào khách tại Watkins Auto Parts, hỏi hôm nay cần làm gì cho xe; các nút dịch vụ không thuộc lời thoại.
 - 00282: Beefslap dùng biệt danh “Jay and Spray” với Jason, khác biến thể gọi Lu. Anh bực vì người kia khoái giành hết hào quang. 00283: giữ Apple Shot là tên trò, Beefie là biệt danh, và tách lời loa khỏi HUD tên thử thách.
 - 00284: Lucia hỏi nên rời nơi ở vì có thể người ta không còn muốn tiếp; chưa phải quyết định. 00285: Tootsie là bò thi sắc đẹp trong lời của người nuôi bò sữa. Lời kể có người trả tiền xem nó tắm bùn là lời của nhân vật trong cảnh, không suy hình thức hay địa điểm khác.
+
+## V4 00288–00293: Kyle và lời thoại ở các điểm dừng
+- 00288: lời dân địa phương bình luận quần áo và câu nhân viên đề nghị giúp là hai nguồn ngoài menu. 00289: Kyle chào qua điện thoại, có nhiều record trùng. Final Chapter giữ nguyên làm tên nhóm hiển thị.
+- 00290–00291: biến thể Jason gọi Kyle khác biến thể Lucia. Kyle đùa hoặc khoe về dâu tây và một kỷ lục; chỉ lưu là lời của Kyle, không xác nhận thực tế. Câu cảm ơn tại 00291/04:58 là Jason, không phải bản ghi cùng câu của Lucia.
+- 00292–00293: các mục trang bị và chọn kiểu là UI. 00293/04:58 tag SWAT nói rõ vật là cát vệ sinh mèo; Local ở sau nói cần đi nằm nghỉ. Tên địa điểm và nút ảnh không phải người nói.
