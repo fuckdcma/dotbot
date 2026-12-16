@@ -349,3 +349,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00572–00579: Nhãn nhóm và chuyển ngôn ngữ
 - 00572/10s Kolt & Associates là tên nhóm, không dịch thành tên người. 00574 và 00576 phô ra các nhãn Cops, Cop, Workers và Lucia theo từng lượt riêng.
 - 00578/298s và 00579/82s Criminal có chú thích tiếng Tây Ban Nha. 00579/82s Jason có tag riêng trên dòng kia; hai tag sáng là hai lượt, không gán chung.
+
+### 00580–00582: Cha của Jason, và Clerk/Yago có lượt riêng
+- 00580/202–226s khớp CONV_515_0084. Jason kể với Lucia về cha Jack Duval (Jackie), không phải chú Sean. Người cha cố dựng vẻ hòa thuận; Jason nói anh đã vui thật trước khi tình hình xấu đi.
+- 00581/34s ba tag sáng ở cùng khung là ba lượt riêng của Guardia Brothers, Lucia và Jason.
+- 00582/321–323s Clerk nói sẽ kiểm tra rồi Jason đáp cảm ơn với tag sáng riêng. CONV_228_0120 xác nhận bản tách 813:0x105DBE16 và 813:0xFB17938A, không gán vào bản gộp 813:0xBA702A1E. 346s Yago nói riêng.
