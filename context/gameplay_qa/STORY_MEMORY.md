@@ -1707,3 +1707,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00185 · 00:12 | 0x5796FA21 | Lucia chuyển sang tự xưng mẹ khi nói với con. Không lấy cặp xưng hô từ cuộc gọi trước. |
 | 00186 · 01:45 | 0xF12489E1 | Người địa phương nói với Jason bên quầy. Sau đó Jason và Lucia ở hồ bơi. |
 | 00187 · 01:31 | 0x08A5EE5A | Lucia hỏi Valentina về thu xếp gặp luật sư; outro là của người đăng, không phải cốt truyện. |
+
+## Gameplay v3 · 188–193
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00188 · 05:21 | 0xEECCC4A9;0xA563B0FC | Abe nói với hai người trong phòng. Sandy ở quầy sau đó nhắc đến Valentina. |
+| 00189 · 06:14 | 0xFF6DD82D;0x0370E033 | Raul gọi chuyện của họ là nhỏ; Lucia phản bác theo góc nhìn của mình. Mami là lời mờ. |
+| 00190 · 00:26 | 0x59FD8B13 | Karim nói trên thuyền, tách khỏi lượt Raul trước đó. |
+| 00191 · 05:21 | 0xCE9203E7 | J-Wang giới thiệu phòng làm rám da cho Jason; biệt danh hiển thị khác tên SQLite. |
+| 00192 · 05:21 | 0xFECB78FD | Nate nói trong phòng tập. Jason hiện tên trong tin nhắn, không phải người nói. |
+| 00193 · 00:13 | — | Lucia nói về việc đã giữ vật quá lâu trên xe; qua cảnh mới ở sảnh, thang máy rồi cuộc gặp khác. |
