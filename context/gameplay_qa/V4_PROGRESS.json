@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:56:49.528Z",
+  "updated_at": "2026-12-16T15:57:03.436Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 454,
+  "new_tag_rows_count": 459,
   "translation_edit_count": 46,
   "files_sample_reviewed": [
     {
@@ -8781,11 +8781,85 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00148.mp4",
+      "source_sha256": "e176c19a605df82e46dedcdeb44bcfa0c886155f62db6e81411ba6bff9da83e7",
+      "duration_s": 444,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1069,
+          "key": "0x0E2DAA0E",
+          "record_id": "story000:894:44",
+          "en": "Méndez",
+          "vi": "Méndez",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1069,
+          "key": "0x4CCAE2BD",
+          "record_id": "story000:894:54",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1070,
+          "key": "0xC97EF50E",
+          "record_id": "story000:894:107",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 178
+        },
+        {
+          "patch": 1136,
+          "key": "0x691AA972",
+          "record_id": "story000:1178:21",
+          "en": "Chester",
+          "vi": "Chester",
+          "timecode_s": 394
+        },
+        {
+          "patch": 1136,
+          "key": "0x68674730",
+          "record_id": "story000:1178:106",
+          "en": "Linda",
+          "vi": "Linda",
+          "timecode_s": 442
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Méndez phát biểu qua bản tin, không nói trực tiếp với Jason. Cảnh Jason và Lucia bàn về laptop, đồ ăn và quần áo độc lập với thoại Chester–Linda về hầm trú và chuyện lục đồ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1069,
+          "commit": "128b97f785521fe404af72e4445a8494c9f6e1bf",
+          "n": 2
+        },
+        {
+          "patch": 1070,
+          "commit": "3f1b6ceedf42023f7fd851e89c1b1ce4a08fb8d6",
+          "n": 1
+        },
+        {
+          "patch": 1136,
+          "commit": "76b436c41e677653030cff7f78fa42e3911813a3",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00148.mp4"
+    "part_00149.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
