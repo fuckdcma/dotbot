@@ -490,3 +490,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00860–00869: biệt danh, lời đề nghị và nhãn Marv
 - 00861/298–322s Yasmani dùng ‘papo’ và ‘Perfecto’. ‘papo’ không tự chứng minh quan hệ gia đình; các bản ghi gần/trùng đang chờ. 00862/202s Lucia hỏi Yasmani có đáng tin không, chưa xác nhận.
 - 00863/154s ‘get some ink together’ là rủ đi xăm cùng nhau. 00866/130s và 154s tag Marv thay vì Stranger đã thấy ở 00778/130s và 00717/298s, giữ chứng cứ hai cách hiển thị. 00869/322s Leg Extensions là bài duỗi gối trong UI.
+
+### V4 00870–00884: tập luyện, đối đáp và đua xe
+- 00870/154s Y Relax Spa là tên địa điểm. 00871/58s Lucia nói đùa trực tiếp với Jason; ‘Excuse me?’ thể hiện sửng sốt, không xin lỗi. 00872–00875 điểm và đồng hồ thuộc từng lần thử, không tính gộp.
+- 00877/82s hiện Colby dạng ngắn, 322s Colby Carter dạng đầy đủ. ‘Don't doubt me’ là không nên coi thường khả năng đua, tái xác nhận 00881/10s. 00878/106s Silas Price ‘LFG’ là hô hào. 00883/34s và 202s Colby hô vượt lên trong cuộc đua; mốc phần trăm và hạng chỉ là tức thời.
