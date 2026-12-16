@@ -333,3 +333,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00548/250s mami là cách xưng hô ở lời trêu của Tourists. 00549/298s Douchebag tự khen theo giọng phát triển bản thân; không hiểu là lên hạng. 00554/10s ba lời hiện cùng nhãn Tourists nhưng ba màu và ba record, không gộp người nói.
 - 00551/21–29s Lucia nói quá về diễu hành/quà sinh nhật; Jason đáp lại. Không rút ra sự kiện thực tế từ lời nói quá.
 - 00557/202s Lucia vào bài tập, bản ACGYM có người nghe Jason theo SQLite; record ambient cùng giọng không mặc định có cùng người nghe.
+
+### 00558–00562: Jason thuật lại lời Brian về Raul
+- 00560/226s khớp SFH_CH3_MISC và CONV_557_0111: Lucia hỏi lời Brian nói về Raul; Jason trả lời Brian lâu rồi chưa gặp Raul, không phải Jason lâu rồi chưa gặp. 154s lời trước đó hiện Stranger dù SQLite ghi giọng Marv.
+- 00561/346s có chữ VOLUME/CHANNELS khi nghe lời dẫn quảng cáo TV; không gán câu phát trên TV cho nhân vật trong căn hộ.
