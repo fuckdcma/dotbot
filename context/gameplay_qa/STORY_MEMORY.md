@@ -1755,3 +1755,17 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00205 · 06:12 | 0x3397A140 | Omar nói về biên bản kỷ luật khi hướng dẫn công việc. |
 | 00206 · 03:38 | 0x6F8B5735 | Nhân viên quầy nhận xét chiếc đồng hồ. Đoạn sau Dre'Quan nói với Jason riêng. |
 | 00207 · 04:23 | 0x378D9A34 | KD đổi người nghe từ DQ sang Jason ngay trong một cue; nói về ngành giải trí về đêm. |
+
+## Gameplay v3 · 208–214
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00208 · 01:12 | 0x6BECC500 | Royce gọi Brianna, lời đáp mờ chưa khóa. |
+| 00209 · 07:04 | 0xB474C8E1 | Cuộc gọi Nate với Lucia nêu Muscle Sands ở Ocean Beach; không phải hai địa điểm. |
+| 00210 · 01:38 | 0xD8FBEB33 | Nate phân biệt động cơ về lòng tự trọng với chuyện tiền; câu chửi là sắc thái. |
+| 00211 · 01:06 | 0xE32B1FE8 | Nate nói với Lucia và dùng biệt danh Juice, phần quy kết là lời Nate. |
+| 00212 · 01:56 | 0xAF9DBE91 | Nate rời bàn vì cuộc gọi KG; giữ người gọi và người đang phát biểu riêng. |
+| 00213 · 02:56 | — | Damien và Francisco nói ở đoạn di chuyển, có phần chữ bị che trong nguồn; không khôi phục bằng suy đoán. |
+| 00214 · 01:13 | 0x6434F564 | Nate nói qua điện thoại với Lucia. Absent father ở đây là cách ví KG mất liên lạc. |
