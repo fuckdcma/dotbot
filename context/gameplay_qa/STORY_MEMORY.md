@@ -1374,3 +1374,17 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00059 · 03:00–06:22 | — | Đổi cảnh sang di chuyển ban đêm; không coi HUD là lời nói. |
 | 00060 · 01:35–02:17 | 0xA81C8A77;0xD6B89792 | Mattia nói ở lối vào; Jason về sau nói riêng với Lucia trong cảnh bên nước. Không gộp hai đoạn. |
 | 00060 · 02:59–06:20 | 0x06FE7C8C | Jason hỏi Lucia về điều cô lo; sau đó chuyển sang lời qua điện thoại và một cuộc gặp khác. Nối 00061. |
+
+## Gameplay v3 · 61–65
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00061 · 00:53–02:17 | 0xB3326A80;0x2FCE9992 | Lori nói với Jason rồi chuyển sang hỏi Brian; hai người nghe khác nhau. Daddy bear là biệt danh thân mật trong cảnh. |
+| 00061 · 03:42–03:45 | 0xB37204AA | Jason nói với Brian rằng cần việc lớn hơn; hai cue cùng một người nói. |
+| 00062 · 00:10–03:42 | 0xAB963213 | Từ lúc Jason tới khu trại đến lời Brian. Có Doug và các giọng nền, không gộp toàn bộ vào nhãn Brian. |
+| 00063 · 03:49–04:26 | 0xD30C4C9F | Jason, Lori và Brian ở cùng đoạn cuối cảnh. Ghi lời Brian nói về Donnie như lời nhân vật. |
+| 00064 · 00:13 | 0xE8A18F35 | Lucia hỏi Jason khi hai người đứng bên cửa sổ. Không nhân rộng cách gọi cho cảnh ngoài. |
+| 00065 · 01:34 | 0x49B4327F | Lucia nói phải đi làm khi đang ở hiên với Jason, tách khỏi cuộc gọi sau. |
+| 00065 · 03:40–06:17 | 0xC93A99AC | Aviator là nhãn hiện hình. Không suy tên thật, tiếng nền và chỉ dẫn gameplay không phải lời của một người. Tiếp 00066. |
