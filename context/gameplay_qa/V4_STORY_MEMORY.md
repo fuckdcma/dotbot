@@ -602,3 +602,6 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 
 ### V4 01022–01026: Boobie và các nhãn giao diện
 - 01023/274s ‘under yo’ wing’ là đỡ đầu trong câu Boobie; không dịch từng chữ. 01022 tên loài rái cá và cá sấu trên HUD, các thông báo Tyler, Jason và Bret Vogel không là tag thoại.
+
+### V4 01027–01031: Swamp Witch đổi nhãn trong khi nói
+- Các nhãn loài ở 01027–01030 thuộc HUD. 01031/106–130s tag là Stranger, 154s trở đi hiện Swamp Witch. SQLite có thể xác định người nói nhưng không được dùng để thay tag hiển thị. 202s khoe tự lo/tự làm, sửa ‘self-sufficient’ ở patch 742. Đối thoại về hệ vi sinh/tảo là lời hư cấu của nhân vật.
