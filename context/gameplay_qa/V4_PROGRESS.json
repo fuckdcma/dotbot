@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:35:08.941Z",
+  "updated_at": "2026-12-16T15:35:18.040Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 356,
+  "new_tag_rows_count": 358,
   "translation_edit_count": 36,
   "files_sample_reviewed": [
     {
@@ -6975,11 +6975,58 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00118.mp4",
+      "source_sha256": "29c5e0237be0ffd807f78ec522ac2f406a29fb6f7f520d8eb1b67e8a3e88d5ae",
+      "duration_s": 391.166667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 702,
+          "key": "0x8DF79D5C",
+          "record_id": "story000:120:633",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 34
+        },
+        {
+          "patch": 703,
+          "key": "0x5B482759",
+          "record_id": "story000:120:837",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Local dẫn khách vào bàn VIP; Mattia hát với ký hiệu nhạc. Tách mục tiêu Find Jason khỏi lúc Lucia gọi Jay; phần bị banner stream che chưa xác minh."
+      ],
+      "pending_records": [
+        "'Jay?' là câu quá ngắn, chưa gán key từ hình mẫu."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 702,
+          "commit": "61cf7699175ed119c86274297fe2e2919ad276fd",
+          "n": 1
+        },
+        {
+          "patch": 703,
+          "commit": "4d218e2ff80ae73d6d8cf0d64eded99f6aafcb70",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00118.mp4"
+    "part_00119.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
