@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 165,
+  "completed_clip_count": 170,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 165,
+  "next_file_index": 170,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T07:09:52.421Z",
+  "updated": "2026-12-16T07:13:07.154Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -255,7 +255,15 @@
     "context/gameplay_qa/v3_00159-00164_scene_anchors.tsv",
     "context/gameplay_qa/v3_00159-00164_tag_evidence.tsv",
     "context/gameplay_qa/v3_00159-00164_verified_fixes.tsv",
-    "translated_tagged/american_bot_ready_patch_694.tsv"
+    "translated_tagged/american_bot_ready_patch_694.tsv",
+    "context/gameplay_qa/v3_00165-00169_pass01.tsv",
+    "context/gameplay_qa/v3_00165-00169_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00165-00169_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00165-00169_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_758.tsv",
+    "translated_tagged/american_bot_ready_patch_683.tsv",
+    "translated_tagged/american_bot_ready_patch_684.tsv",
+    "translated_tagged/american_bot_ready_patch_810.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -268,7 +276,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 265,
+    "verified_english_exact": 273,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -276,12 +284,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T06:51:20+00:00",
     "first_file": 138,
-    "last_file": 164,
-    "clip_count": 27,
-    "source_seconds": 8355.734977,
-    "verified_tags": 32,
-    "total_verified_tags": 265,
-    "verified_translation_fixes": 8,
+    "last_file": 169,
+    "clip_count": 32,
+    "source_seconds": 10382.402976,
+    "verified_tags": 40,
+    "total_verified_tags": 273,
+    "verified_translation_fixes": 10,
     "corrections": [
       {
         "file": 139,
@@ -338,11 +346,25 @@
         "patch": 694,
         "key": "0xC040C8DE",
         "commit": "9305649d3416ed040b249776c669e1cce5b3be9e"
+      },
+      {
+        "file": 166,
+        "time_s": 58.5,
+        "patch": 683,
+        "key": "0x5E051F5B",
+        "commit": "ecc8a17afd727cc795a11fa9f159b76bc3e7b6a0"
+      },
+      {
+        "file": 169,
+        "time_s": 277.5,
+        "patch": 810,
+        "key": "0xDD212C0B",
+        "commit": "cb076b7643c1583a83d7d48b3bca764a239a6429"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1112,
-    "work_elapsed_seconds_to_checkpoint_write": 808,
-    "batch_size_decision": "Nhóm 6 nhờ hai clip ngắn; kiểm tách lời đồng thời có tag độc lập khỏi dòng đáp mờ.",
+    "elapsed_seconds_to_checkpoint_write": 1307,
+    "work_elapsed_seconds_to_checkpoint_write": 1003,
+    "batch_size_decision": "Nhóm 5 clip dài; tách giọng trên livestream, mốc chuyển caption và lời mờ trước khi ghi.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -384,10 +406,11 @@
     "144:315.8 lời Dre'Quan còn nhiều key giống hệt trong 754; chưa gán tag cho biến thể thiếu căn cứ.",
     "152:284 có ba key trùng lời; không suy key chỉ vì HUD ghi Randy. 150:10 chưa xác minh người nói dòng mờ.",
     "156:56.3 hai biến thể về đi tàu du lịch trùng chữ; chưa khóa. 158 chưa gán người nói đoạn mờ.",
-    "159 câu phần trăm có cụm trùng; 160 Nicole và 164 hai cụm khác cũng trùng nhiều key. Không gán chưa đủ căn cứ."
+    "159 câu phần trăm có cụm trùng; 160 Nicole và 164 hai cụm khác cũng trùng nhiều key. Không gán chưa đủ căn cứ.",
+    "168:338.8 mới có giữa cue Jason 0x7B2BFB68, chưa dùng làm căn cứ đổi xưng hô cả hàng."
   ],
   "prefetch_next": [
-    165,
-    166
+    170,
+    171
   ]
 }
