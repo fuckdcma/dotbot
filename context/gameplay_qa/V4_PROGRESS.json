@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:54:57.140Z",
+  "updated_at": "2026-12-16T17:56:45.309Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1108,
@@ -41,8 +41,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 836,
-  "translation_edit_count": 133,
+  "new_tag_rows_count": 852,
+  "translation_edit_count": 136,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -17640,11 +17640,306 @@
           "n": 5
         }
       ]
+    },
+    {
+      "filename": "part_00301.mp4",
+      "source_sha256": "3ef2d2d123a126e6d247d8447b3128d81c73db7be783731f36301b0526b4dd88",
+      "source_drive_id": "1H3MqnofGoemtD7tyU0jYb9Q9oHwPo6lk",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 922,
+          "key": "0xF8955367",
+          "record_id": "story000:711:62",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 130
+        },
+        {
+          "patch": 922,
+          "key": "0x7A9C00F5",
+          "record_id": "story000:711:9",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 154
+        },
+        {
+          "patch": 922,
+          "key": "0x90A62D09",
+          "record_id": "story000:711:269",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 158
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s Jason báo giúp xong, khác biến thể Lucia. 146–154s tag Stranger mắng Ronny; 158s mắng về bát sữa, không suy người nghe. Tin Moses ở 298s là điện thoại."
+      ],
+      "pending_records": [
+        "81–83s lời Stranger về nơi câu cá trùng 2 bản ghi; không chọn một chỉ theo nhãn.",
+        "133s lời lấy thông tin liên lạc có hai bản ghi giống nhau."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "922",
+          "key": "0x7A9C00F5",
+          "rec": "story000/711/9",
+          "en": "\"You hear me up there, Ronny? All trussed up against the pearly gates! You're a stupid fucker, that's what you are!\"",
+          "old": "Trên đó nghe em nói không, Ronny? Bị trói gô trên cổng thiên đường ấy! Anh đúng là thằng ngu, thế đấy!",
+          "vi": "Trên đó nghe em nói không, Ronny? Bị trói gô ngay trước cổng thiên đường ấy! Anh đúng là thằng ngu, thế đấy!",
+          "timecode_s": 154,
+          "why": "Wendy đang nói với Ronny trong lời mắng; ‘against the pearly gates’ không phải ở trên cánh cổng.",
+          "commits": [
+            "f17dde44f7e13197eaa820ff4957efac0cf1ddeb",
+            "ed8d5eba7256d28e62251569bc47420cc848cb00"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 922,
+          "commit": "af857eda4ec65ad5075ec1735ce462817bbd3b0b",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_00302.mp4",
+      "source_sha256": "d032f23d32774c37f08bde743d451daef7bc94e0ae705197f4bf3935fbb0bd4a",
+      "source_drive_id": "1TavA8n9KOIT6rcu9UNEpIUNCFRU-kMwm",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 705,
+          "key": "0xD908A49F",
+          "record_id": "story000:123:68",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        },
+        {
+          "patch": 705,
+          "key": "0x8F453079",
+          "record_id": "story000:123:253",
+          "en": "Mobster",
+          "vi": "Tay xã hội đen",
+          "timecode_s": 136
+        },
+        {
+          "patch": 705,
+          "key": "0x4145103F",
+          "record_id": "story000:123:262",
+          "en": "Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 178
+        },
+        {
+          "patch": 705,
+          "key": "0x5D6913F4",
+          "record_id": "story000:123:301",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 224
+        },
+        {
+          "patch": 706,
+          "key": "0xB2FC78FF",
+          "record_id": "story000:123:371",
+          "en": "Chester",
+          "vi": "Chester",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Lucia hỏi về chiếc va li, Yep ở dòng mờ; 130s Chester hỏi, Get off of me! thuộc lượt khác. 136s Mobster hỏi về cặp đôi, câu chối dưới cùng không phải lời của Mobster. 224s Jason và 226s Lucia là hai lượt nối nhau."
+      ],
+      "pending_records": [
+        "54s lời Jason về liên lạc chưa được trùng hai bản ghi; 226s Fuck these guys! trùng nhiều biến thể Lucia."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "705",
+          "key": "0x8F453079",
+          "rec": "story000/123/253",
+          "en": "\"Listen to me. The couple, where are they?~n~~m~I don't know, man!\"",
+          "old": "Nghe tao. Cặp đó đâu?~n~~m~Tôi không biết, ông bạn!",
+          "vi": "Nghe đây. Cặp đó đâu?~n~~m~Tôi không biết mà!",
+          "timecode_s": 136,
+          "why": "Người hỏi gây sức ép, dòng mờ là lời chối của một người khác, không phải lời gọi thân tình ‘ông bạn’; không suy tên từ phụ đề.",
+          "commits": [
+            "a0ee5605dea80b3e1eb5b52e94e2d931f67e8e72",
+            "2bb7e21572d2e4db9606455a883eb7543aaca0ab"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 705,
+          "commit": "50dfb5ebf57756e06216b07696ac30417c6a7300",
+          "n": 4
+        },
+        {
+          "patch": 706,
+          "commit": "be17110eebf9c33f44f7af7d8fe6b7db7f6e0e20",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00303.mp4",
+      "source_sha256": "fff8cf6a36fa92fdc1f922e7cb0ad024fb07181f998ffe43a58d6b89143f24e3",
+      "source_drive_id": "1O44jeFf7uBbZS5hWooVntDK3pe6UOW6s",
+      "duration_s": 334.406,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 170,
+          "key": "0x77A90570",
+          "record_id": "final:205:68",
+          "en": "Workers",
+          "vi": "Công nhân",
+          "timecode_s": 250
+        },
+        {
+          "patch": 488,
+          "key": "0xBCBE24A0",
+          "record_id": "final:645:5",
+          "en": "Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 154
+        },
+        {
+          "patch": 705,
+          "key": "0x964F05BF",
+          "record_id": "story000:123:91",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 106
+        },
+        {
+          "patch": 705,
+          "key": "0x26BF896C",
+          "record_id": "story000:123:145",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 705,
+          "key": "0xE26EA198",
+          "record_id": "story000:123:23",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 178
+        },
+        {
+          "patch": 705,
+          "key": "0xCB0C8567",
+          "record_id": "story000:123:79",
+          "en": "Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 274
+        },
+        {
+          "patch": 705,
+          "key": "0xB19B74E3",
+          "record_id": "story000:123:318",
+          "en": "Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Jason nói đối phương chưa quên họ; 130s/178s Lucia gọi Jay và hỏi có chạy không. Guard và Workers là các nhãn khác nhau. Các lời Follow Lucia/Escape with Lucia là mục tiêu trên HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "705",
+          "key": "0xE26EA198",
+          "rec": "story000/123/23",
+          "en": "You wanna make a run?",
+          "old": "Chạy thử không?",
+          "vi": "Anh muốn chạy luôn không?",
+          "timecode_s": 178,
+          "why": "Lucia rủ Jason chạy khỏi chỗ đang đứng (HUD kế bên yêu cầu theo Lucia), không đề nghị chạy thử.",
+          "commits": [
+            "5baa58f07dc4a72433f23da51e967824228b856e",
+            "4fb379cb62fbca7d6afde75e24be27a2c8134b1d"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 170,
+          "commit": "275a1ba10b397ce70f0e9e70c3cc2edb2ed6863d",
+          "n": 1
+        },
+        {
+          "patch": 488,
+          "commit": "7d872761c1d8d71c3c32de0b3f91fcc39189c08e",
+          "n": 1
+        },
+        {
+          "patch": 705,
+          "commit": "a9f4deb642e69674f5d5a888848ac460142e3e98",
+          "n": 5
+        }
+      ]
+    },
+    {
+      "filename": "part_00304.mp4",
+      "source_sha256": "3c69f78db95d09fb3a3bca4a788ede05116d3a7f490be26b56b89df1acaf2475",
+      "source_drive_id": "1EM-kCmKZDwyb9VNriH6fZ3t3rTo3KMFw",
+      "duration_s": 50.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 706,
+          "key": "0x87EBF736",
+          "record_id": "story000:123:351",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 45
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s Jason hỏi Lucia xem Dunk có mách không; đây là nghi vấn chứ không phải xác nhận. 45s khớp bản ghi có cả phần Pull over up there, không lấy bản ghi chỉ có câu đầu."
+      ],
+      "pending_records": [
+        "5s hai bản ghi Dunk của Jason cùng nguyên văn, không chọn chỉ theo lời hiển thị."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 706,
+          "commit": "f66c6ab3bdac1511ccdbf0da928176bb9839e22a",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00301.mp4"
+    "part_00305.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
