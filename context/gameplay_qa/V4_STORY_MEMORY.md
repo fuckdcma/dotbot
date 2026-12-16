@@ -629,3 +629,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01067–01076: Yasmani, Marv và cuộc gặp Méndez
 - 01067–01069 tách lời Yasmani, Raul và Lucia, không coi câu kể là tình tiết đã chốt. 01073 Marv và Boobie là các lượt riêng; dòng đáp mờ sau Boobie không mang tag sáng.
 - 01074–01076 Boobie, San4San, Lucia, Ernesto, Jason và Local tách theo cue; giữ chỉ dấu Tây Ban Nha. Jason 01076/346s nói suýt chạm mặt Méndez, không phải suýt va xe. Đã sửa đúng bản ghi Jason chứ không áp cho variant Lucia.
+
+### V4 01077–01081: Dimez và sự kiện Sprunk
+- 01077 Lucia nhắc lời Raymond, không phải Raymond đang nói. Boobie gọi đồ của mình ‘my babies’; không suy quan hệ gia đình. Contact trong 01078 có variant trùng.
+- 01079–01080 Announcer, Tourists và Security Guard là ba loại cue riêng quanh sự kiện quả trứng trong game; hashtag phải giữ nguyên. 01081 Local xin để yên cùng lúc Tourists phản ứng, hai tag sáng tách riêng.
