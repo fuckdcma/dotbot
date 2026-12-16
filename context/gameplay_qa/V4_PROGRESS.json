@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:01:32.296Z",
+  "updated_at": "2026-12-16T16:02:48.964Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 480,
-  "translation_edit_count": 48,
+  "new_tag_rows_count": 485,
+  "translation_edit_count": 49,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -9284,11 +9284,95 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00157.mp4",
+      "source_sha256": "03d311401b0eb3e6cc45fceca37f2af40f9f45139eb93324364f3a7d979390fb",
+      "duration_s": 51.333333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1065,
+          "key": "0x1FA32B54",
+          "record_id": "story000:888:257",
+          "en": "Vicki",
+          "vi": "Vicki",
+          "timecode_s": 5
+        },
+        {
+          "patch": 1065,
+          "key": "0x2E4F40CB",
+          "record_id": "story000:888:11",
+          "en": "Vicki",
+          "vi": "Vicki",
+          "timecode_s": 21
+        },
+        {
+          "patch": 1065,
+          "key": "0x4095E580",
+          "record_id": "story000:888:135",
+          "en": "Vicki",
+          "vi": "Vicki",
+          "timecode_s": 9
+        },
+        {
+          "patch": 1065,
+          "key": "0x24092C3F",
+          "record_id": "story000:888:288",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 22
+        },
+        {
+          "patch": 1066,
+          "key": "0x74EDDC93",
+          "record_id": "story000:888:653",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 37
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Vicki hỏi Dunk có nuôi mèo không; Dunk đáp 'No, why?' rồi Vicki hỏi tiếp về thuốc. Lucia nói chen sau đó. Vế 'Okay' ở dòng mờ không tính vào tag Vicki."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1065",
+          "key": "0x1FA32B54",
+          "rec": "story000/888/257",
+          "en": "\"Urgh, did you get a cat?\"",
+          "old": "Ời, cô nuôi mèo à?",
+          "vi": "Ối, anh nuôi mèo à?",
+          "timecode_s": 5,
+          "why": "Vicki nhìn về phía Dunk; ở 00:07 Dunk có tag và đáp 'No, why?', xác nhận cô hỏi Dunk chứ không hỏi Lucia.",
+          "commits": [
+            "7cacd7f468cf0b37fd317c524bcd346549453ba4",
+            "2d5d97d626713fb4f8aba1d0c5ceb3668a4bb45f"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1065,
+          "commit": "11b850acf757d2e149c4b23d6c4d3d3099e83231",
+          "n": 4
+        },
+        {
+          "patch": 1066,
+          "commit": "8fe33842569ad546262cfa6233ba97cc3f349f64",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00157.mp4"
+    "part_00158.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
