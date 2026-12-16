@@ -1636,3 +1636,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00156 · 04:40 | 0xDC2E239E | Brian nói với hai người, thành ngữ làm ơn mắc oán. |
 | 00157 · 00:56 | 0x00693994 | Pete chào Brian như bạn cũ; Brian đùa về huyết áp, Pete đáp thân tình. |
 | 00158 · 05:26 | 0xEFB06D4B | Dòng Pete sáng và tiếng đáp mờ hiển thị chung. Không gán Pete cho người đáp. |
+
+## Gameplay v3 · 159–164
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00159 · 00:06 | 0x5E4E54D3 | Felipe nói trực tiếp. Đoạn gọi Raul và outro về sau là hai lớp riêng. |
+| 00160 · 01:30 | 0x6EFCCD0D | Xe xuất hiện ngay sau cuộc trao đổi xác nhận truck là bán tải. |
+| 00161 · 00:49 | 0xC7A3D55A;0xC9C2C248 | Lời Gil chỉ đạo diễn xuất và lời Jason bình luận có hai tag riêng cùng lúc. |
+| 00162 · 04:57 | 0xD2E50AB4 | Lucia gọi tắt Jay; câu xuống địa ngục là lời than phóng đại. |
+| 00163 · 00:24 | 0xC040C8DE | Jason nói rẽ trái, chuyển câu tả vị trí thành câu hô đúng cảnh. |
+| 00164 · 01:45 | — | Nicole nói ở cạnh thiết bị; qua cảnh garage rồi cảnh xe ở thành phố, các biến thể ngắn giữ chờ. |
