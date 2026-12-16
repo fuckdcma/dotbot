@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:03:44.643Z",
+  "updated_at": "2026-12-16T15:03:54.369Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 214,
+  "new_tag_rows_count": 218,
   "translation_edit_count": 22,
   "files_sample_reviewed": [
     {
@@ -4435,11 +4435,72 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00074.mp4",
+      "source_sha256": "587be555d651f67a960b000765b21dd317cfba584d36e8688f46a6437936b6b2",
+      "duration_s": 395.200667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 731,
+          "key": "0xC4C70B31",
+          "record_id": "story000:187:295",
+          "en": "Shirley",
+          "vi": "Shirley",
+          "timecode_s": 10
+        },
+        {
+          "patch": 731,
+          "key": "0x32446E19",
+          "record_id": "story000:187:373",
+          "en": "Peggy",
+          "vi": "Peggy",
+          "timecode_s": 130
+        },
+        {
+          "patch": 731,
+          "key": "0x9AC97F14",
+          "record_id": "story000:187:402",
+          "en": "Shirley",
+          "vi": "Shirley",
+          "timecode_s": 178
+        },
+        {
+          "patch": 978,
+          "key": "0xC7342CF7",
+          "record_id": "story000:849:628",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Xác nhận người Shirley nhắc là Peggy, chủ chiếc xe điện; Peggy đối đáp khi Jason lấy xe, Shirley bảo đưa xe vào chỗ cất. Jason gọi Arugula là công chúa nhỏ, không mang cách gọi sang thoại với Lucia. Màn hình hình xăm là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 731,
+          "commit": "1f6054fbd519b6c4c4e1034f0e6c57a1552122ba",
+          "n": 3
+        },
+        {
+          "patch": 978,
+          "commit": "4c3bb3c28b093b20a97f4c94eebb3609e56aff4e",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00074.mp4"
+    "part_00075.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
