@@ -1,47 +1,23 @@
 {
   "phase": "v4",
   "sample_pass_status": "in_progress",
-  "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T19:34:37.885Z",
+  "source_upload_confirmed_complete": true,
+  "updated_at": "2026-12-16T19:36:33.984Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 1575,
+    "visible_video_count": 1652,
     "observed_range": [
       0,
-      1599
+      1652
     ],
     "missing_within_observed_range": [
-      1,
-      1522,
-      1532,
-      1542,
-      1543,
-      1563,
-      1564,
-      1569,
-      1570,
-      1572,
-      1573,
-      1579,
-      1581,
-      1582,
-      1586,
-      1588,
-      1589,
-      1590,
-      1591,
-      1592,
-      1593,
-      1594,
-      1595,
-      1596,
-      1597
+      1
     ],
     "duplicates": [],
-    "note": "Upload completion not yet confirmed; this is not a final denominator."
+    "note": "User confirmed the V4 upload is complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1257,
+  "new_tag_rows_count": 1261,
   "translation_edit_count": 219,
   "files_sample_reviewed": [
     {"filename":"part_00000.mkv","source_sha256":"c095a273dfe91e65cdbd9f964ed4d5a9dfee0de2c0d2377d19ce1be6b90d8658","duration_s":785.348,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline plus subtitle crops","audio_evidence":"whole-file local ASR for navigation only; no direct listening claimed","new_exported_tags":[{"patch":863,"key":"0xA401803B","record_id":"story000:564:5","en":"Stranger","vi":"Người lạ","timecode_s":260},{"patch":863,"key":"0xAA4D882B","record_id":"story000:564:7","en":"Stranger","vi":"Người lạ","timecode_s":181},{"patch":863,"key":"0x01F554C1","record_id":"story000:564:12","en":"Lucia","vi":"Lucia","timecode_s":300},{"patch":864,"key":"0x930A6091","record_id":"story000:564:19","en":"Cop","vi":"Cảnh sát","timecode_s":214},{"patch":864,"key":"0x71DA9CBA","record_id":"story000:564:21","en":"Stranger","vi":"Người lạ","timecode_s":194},{"patch":864,"key":"0x4A4AF9DD","record_id":"story000:564:40","en":"Lucia","vi":"Lucia","timecode_s":340},{"patch":974,"key":"0x44CC2269","record_id":"story000:843:50","en":"Tera","vi":"Tera","timecode_s":640},{"patch":975,"key":"0x635F5F8F","record_id":"story000:843:793","en":"Ronda","vi":"Ronda","timecode_s":640},{"patch":975,"key":"0xBA42B3EF","record_id":"story000:843:495","en":"CO Wilson","vi":"Quản giáo Wilson","timecode_s":690},{"patch":975,"key":"0xE58E3687","record_id":"story000:843:586","en":"Lucia","vi":"Lucia","timecode_s":590}],"existing_tags_reconfirmed":[{"key":"0xDCA56CDA","tag":"Cop","timecode_s":155},{"key":"0xF686E937","tag":"Stefanie","timecode_s":740}],"observations":["Settings shows Speaker Names On separately from Closed Captions. Overlay avatar belongs to the stream, not to game cast.","At 155s Cop is the bright line only; identity of the dim response comes from Tung's scene explanation, not a direct audio confirmation here.","The two Stranger label colors were observed at 181/194 vs 260s; do not merge their identities.","At 640s Ronda and Tera are independently tagged simultaneously; at 690s CO Wilson is explicit. SQLite runtime guard/prisoner role is not a substitute for those display tags.","ASR diverged from subtitles and repeated phrases, so it was not used to assign overlapping speakers or to edit dialogue."],"translation_edits":0,"tag_commits":[{"patch":863,"commit":"6073e64ec0ff2e67fa6e80801fc17b31f35ab68e","verified":true,"n":3},{"patch":864,"commit":"87ace3ffbeb874a5597516cf731fb2fcf7fadecd","verified":true,"n":3},{"patch":974,"commit":"77d30f848f0d7e14541614e3162e5917483fb853","verified":true,"n":1},{"patch":975,"commit":"080bd9b0517bedabaf8cab951f4683dc0e6b19db","verified":true,"n":3}]},
@@ -547,11 +523,16 @@
     {"filename":"part_00501.mp4","source_sha256":"799422accd44353e0a9113c0ab577a00ccddbf25a9fc4c368646324362df2ec2","source_drive_id":"1zpgKJH8cddw0YWsj2dpbjLKhJoY2YR7R","duration_s":70.934,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[{"patch":1144,"key":"0x464C3CBC","record_id":"story000:1192:117","en":"Luis","vi":"Luis","timecode_s":29},{"patch":1144,"key":"0x368D4E58","record_id":"story000:1192:158","en":"Luis","vi":"Luis","timecode_s":53}],"existing_tag_reconfirmed":[],"observations":["29s Luis thúc cuộc đua tiếp tục; 53s nói vòng cuối. ‘Race to the finish line’ là chỉ dẫn HUD riêng."],"pending_records":[],"translation_edits":0,"translation_changes":[],"tag_commits":[{"patch":1144,"commit":"b1c6d4adc9f7fa689b6c28c8df21e4f3ab30c03d","n":2}]},
     {"filename":"part_00502.mp4","source_sha256":"4208434007d2366b19f95628e59306a6a5724e6dbb040d54bdd01bcf50a3ad1c","source_drive_id":"1wfxMtMos2L3moatQbeOFZq9vfXAUZjcw","duration_s":344.533333,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[{"patch":1143,"key":"0x47EBDA08","record_id":"story000:1192:57","en":"Luis","vi":"Luis","timecode_s":322},{"patch":1144,"key":"0x29849D12","record_id":"story000:1192:135","en":"Luis","vi":"Luis","timecode_s":106}],"existing_tag_reconfirmed":[],"observations":["106s Luis nói thẳng luật: cuối mỗi vòng người ở cuối phải về. Lời ‘cọ nhà vệ sinh’ 322s là câu đùa của bình luận viên, không phải mục tiêu HUD."],"pending_records":[],"translation_edits":1,"translation_changes":[{"patch":"1144","key":"0x29849D12","rec":"story000/1192/135","en":"\"In Spanish: Ladies and gentlemen, this is an Elimination Race. Each lap, to the last drivers we say “go home”.\"","old":"Nói tiếng Tây Ban Nha: Thưa quý vị, đây là Cuộc Đua Loại Trực Tiếp. Mỗi vòng, ta sẽ bảo mấy tay cuối bảng “về nhà đi”.","vi":"Nói tiếng Tây Ban Nha: Thưa quý vị, đây là đua loại dần. Hết mỗi vòng, mấy tay cuối bảng nghe đúng một câu: “Về nhà đi!”","timecode_s":106,"why":"Thể thức được Luis định nghĩa trong chính câu, không phải giải đấu cặp loại trực tiếp.","commits":["a4cac49c0b386e5585d9a521fa95149e935d5c3c","58c86555dfe268c0ee31315715ffc62023561c37"]}],"tag_commits":[{"patch":1143,"commit":"54fccd59c32fae53093b5a188aa4d5ec3cfee352","n":1},{"patch":1144,"commit":"9083aa0a14d7d3c823749dadb8bd4786af483050","n":1}]},
     {"filename":"part_00503.mp4","source_sha256":"891a6b72cb1de2c2458c44df659223360f9b51ce9a739f50b9a7ea613c6fff40","source_drive_id":"1G9pbAhmyoRsEdJjC_TVYxWQ9wi4Xo2pb","duration_s":40.533333,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[{"patch":1143,"key":"0xCC450088","record_id":"story000:1192:20","en":"Luis","vi":"Luis","timecode_s":37},{"patch":1144,"key":"0xBCB64203","record_id":"story000:1192:85","en":"Luis","vi":"Luis","timecode_s":13},{"patch":1144,"key":"0x569CF76A","record_id":"story000:1192:187","en":"Luis","vi":"Luis","timecode_s":21}],"existing_tag_reconfirmed":[],"observations":["13s Luis mời chờ lượt đua kế tiếp, không phải ‘nội dung tiếp theo’ chung chung; 21s khuyên người đã bị loại; 37s quảng cáo Ramon's Groceries."],"pending_records":[],"translation_edits":1,"translation_changes":[{"patch":"1144","key":"0xBCB64203","rec":"story000/1192/85","en":"\"In Spanish: Ladies and gentlemen, the next event will begin in a few moments. Prepare your insults.\"","old":"Nói tiếng Tây Ban Nha: Thưa quý vị, nội dung tiếp theo sẽ bắt đầu trong chốc lát. Chuẩn bị câu chửi đi.","vi":"Nói tiếng Tây Ban Nha: Thưa quý vị, lượt đua tiếp theo sắp bắt đầu. Chuẩn bị câu chửi đi!","timecode_s":13,"why":"Luis đang dẫn vào lượt đua mới, không phải giới thiệu một ‘nội dung’ chung chung.","commits":["628b8639675aa2da2492a22153dceec915d70eee","7ea6a284316818872b1c5ce1a1f07814b80fe983"]}],"tag_commits":[{"patch":1143,"commit":"82af0dfad842e5dcaa1f7f67bad1a9b251608863","n":1},{"patch":1144,"commit":"0de81ba62abce9432bbd32b37e406f3a85bc75f7","n":2}]},
-    {"filename":"part_00504.mp4","source_sha256":"fc85b0617e0d12f9ab1fb9a8cd5a9fc860fbd6a41038457369f1ad221b4c84b2","source_drive_id":"1yT-An7Zzk0JnEVO-FyM5AItVdCe-7zHX","duration_s":234.216667,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[{"patch":250,"key":"0x4B32E245","record_id":"final:315:45","en":"Locals","vi":"Dân địa phương","timecode_s":178},{"patch":1144,"key":"0x396D447F","record_id":"story000:1192:101","en":"Luis","vi":"Luis","timecode_s":58},{"patch":1144,"key":"0x48B47EF7","record_id":"story000:1192:169","en":"Luis","vi":"Luis","timecode_s":106}],"existing_tag_reconfirmed":[],"observations":["58 và 106s là lời dẫn/chấm dứt cuộc đua; 178s Locals nói chuyện khác ngoài đường. Không kết luận ‘the program’ là chương trình đua."],"pending_records":[],"translation_edits":0,"translation_changes":[],"tag_commits":[{"patch":250,"commit":"2367c0f34730064768caf28d6f78ed97832bac48","n":1},{"patch":1144,"commit":"bf5dbe88cd0e11a789b3fe67ea85c2598baaf522","n":2}]}
+    {"filename":"part_00504.mp4","source_sha256":"fc85b0617e0d12f9ab1fb9a8cd5a9fc860fbd6a41038457369f1ad221b4c84b2","source_drive_id":"1yT-An7Zzk0JnEVO-FyM5AItVdCe-7zHX","duration_s":234.216667,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[{"patch":250,"key":"0x4B32E245","record_id":"final:315:45","en":"Locals","vi":"Dân địa phương","timecode_s":178},{"patch":1144,"key":"0x396D447F","record_id":"story000:1192:101","en":"Luis","vi":"Luis","timecode_s":58},{"patch":1144,"key":"0x48B47EF7","record_id":"story000:1192:169","en":"Luis","vi":"Luis","timecode_s":106}],"existing_tag_reconfirmed":[],"observations":["58 và 106s là lời dẫn/chấm dứt cuộc đua; 178s Locals nói chuyện khác ngoài đường. Không kết luận ‘the program’ là chương trình đua."],"pending_records":[],"translation_edits":0,"translation_changes":[],"tag_commits":[{"patch":250,"commit":"2367c0f34730064768caf28d6f78ed97832bac48","n":1},{"patch":1144,"commit":"bf5dbe88cd0e11a789b3fe67ea85c2598baaf522","n":2}]},
+    {"filename":"part_00505.mp4","source_sha256":"84aed8765d7a4c722943507fb861f799ff478055540efcd7315e061f81e394f5","source_drive_id":"1hjhoB6jfDKnTFKOeK4TtGN1yKdS9zO0L","duration_s":369.866667,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[{"patch":1098,"key":"0x5C53DDE8","record_id":"story000:1018:118","en":"Lucia","vi":"Lucia","timecode_s":154}],"existing_tag_reconfirmed":[],"observations":["154s Lucia thuật lại nhận xét của mẹ về khu phố, không phải lời mẹ nói trực tiếp. Grassrivers xuất hiện trên HUD về sau."],"pending_records":[],"translation_edits":0,"translation_changes":[],"tag_commits":[{"patch":1098,"commit":"b5c0eeaacbf0ebde8a7e3e4bb3e3384a96684aa6","n":1}]},
+    {"filename":"part_00506.mp4","source_sha256":"f785dba54c3cbc7198a9946adf423b425b1c6f9ec992f9c2203d7fd36e3437fb","source_drive_id":"1Gd9oLWt2HNDNmfGaFajBvUhCSsXoVHWo","duration_s":369.866667,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[{"patch":261,"key":"0x8EF99D2B","record_id":"final:326:430","en":"Kingfishers","vi":"Kingfishers","timecode_s":250}],"existing_tag_reconfirmed":[],"observations":["Kingfishers nói ở 226s và 250s, Jason nói riêng ở 322s. Câu ngắn chưa đủ phân biệt các biến thể không được gán tag mới."],"pending_records":[],"translation_edits":0,"translation_changes":[],"tag_commits":[{"patch":261,"commit":"b8886705cb94a31d46d3597197cf40f64a11cba7","n":1}]},
+    {"filename":"part_00507.mp4","source_sha256":"ec99e864193b61961b4f572bb4ffbb52cd7c482c3283bc22966dade585681d7b","source_drive_id":"1F6UJbqlNtX6ZtmPhiudp-Nemkmyrd5M4","duration_s":369.867333,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[],"existing_tag_reconfirmed":[],"observations":["Các khung mẫu đều ở Photo Studio, chữ trên màn hình là giao diện chụp ảnh và lớp phủ stream; chưa có bằng chứng sửa câu thoại."],"pending_records":[],"translation_edits":0,"translation_changes":[],"tag_commits":[]},
+    {"filename":"part_00508.mp4","source_sha256":"26535a4b34fe2ea0443ffedb894ccef30b9d96130233a8a883adb2b4c8af69b5","source_drive_id":"1SGWNAoSG3j7G-RMkicsvhxogEivBH7iN","duration_s":369.866667,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[{"patch":418,"key":"0xD389F700","record_id":"final:526:336","en":"Kingfishers","vi":"Kingfishers","timecode_s":82},{"patch":980,"key":"0xAD647907","record_id":"story000:849:1808","en":"Jason","vi":"Jason","timecode_s":58}],"existing_tag_reconfirmed":[],"observations":["58s Jason nhận ra két, 82s tag là Kingfishers. Nhãn vật phẩm cạnh phụ đề không phải tên người nói. Câu Jason rất ngắn ở 178s chưa đủ chốt biến thể."],"pending_records":[],"translation_edits":0,"translation_changes":[],"tag_commits":[{"patch":418,"commit":"e0098844ce5fc78024c9ba4fe18151d1265b47a6","n":1},{"patch":980,"commit":"7a6d2b8c3a037759110b9c10e4f3f9c588472a01","n":1}]},
+    {"filename":"part_00509.mp4","source_sha256":"e286b962f00ef06f3a55304fe1ae6d1beedf2a29785fc6c13e01b6b0b942e8c4","source_drive_id":"1EXa033Wrl1bD23LrmFHfGVv4kss4lGwY","duration_s":369.866667,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[],"existing_tag_reconfirmed":[],"observations":["Di chuyển ban đêm, bản đồ và menu; chưa thấy phụ đề có đủ căn cứ đối chiếu tại các khung mẫu."],"pending_records":[],"translation_edits":0,"translation_changes":[],"tag_commits":[]}
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00505.mp4"
+    "part_00510.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -740,5 +721,10 @@
       "end_reason": "Đã chốt các nhóm 00354–00412 và tải sẵn 00413–00414. Không mở nhóm tiếp vì cần giữ đệm xác minh trước lượt sau; V4 vẫn đang có thêm tệp và chưa có xác nhận tải đủ.",
       "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
     }
-  ]
+  ],
+  "source_upload_confirmation": {
+    "recorded_on": "2026-12-17",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "catalog_count": 1652
+  }
 }
