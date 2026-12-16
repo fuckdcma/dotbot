@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 42,
+  "completed_clip_count": 46,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 42,
+  "next_file_index": 46,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T05:43:55.727Z",
+  "updated": "2026-12-16T05:49:05.702Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -92,7 +92,12 @@
     "translated_tagged/american_bot_ready_patch_973.tsv",
     "translated_tagged/american_bot_ready_patch_972.tsv",
     "translated_tagged/american_bot_ready_patch_970.tsv",
-    "translated_tagged/american_bot_ready_patch_968.tsv"
+    "translated_tagged/american_bot_ready_patch_968.tsv",
+    "context/gameplay_qa/v3_00042-00045_pass01.tsv",
+    "context/gameplay_qa/v3_00042-00045_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00042-00045_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00042-00045_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_836.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -105,7 +110,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 113,
+    "verified_english_exact": 116,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -113,12 +118,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T05:21:20+00:00",
     "first_file": 17,
-    "last_file": 41,
-    "clip_count": 25,
-    "source_seconds": 8844.036,
-    "verified_tags": 43,
-    "total_verified_tags": 113,
-    "verified_translation_fixes": 10,
+    "last_file": 45,
+    "clip_count": 29,
+    "source_seconds": 9982.109667,
+    "verified_tags": 46,
+    "total_verified_tags": 116,
+    "verified_translation_fixes": 11,
     "corrections": [
       {
         "file": 17,
@@ -189,11 +194,18 @@
         "patch": 970,
         "key": "0x29683557",
         "commit": "85c1e8e73bc8b6f3aceaf768ba4ac211a4149022"
+      },
+      {
+        "file": 44,
+        "time_s": 6,
+        "patch": 836,
+        "key": "0xA02BDA50",
+        "commit": "9a670968b94304e58755f1dd5b04ead0c955cc06"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1356,
-    "work_elapsed_seconds_to_checkpoint_write": 1244,
-    "batch_size_decision": "Nhóm 5: năm clip nhiều thoại. Lượt ASR song song bị chậm; đã chạy lại đơn luồng, xác nhận đủ cửa sổ và lưu tiếp.",
+    "elapsed_seconds_to_checkpoint_write": 1666,
+    "work_elapsed_seconds_to_checkpoint_write": 1554,
+    "batch_size_decision": "Nhóm cuối: thêm bốn clip sau nhóm nhiều thoại; ASR tách riêng để hoàn tất. Dừng trước lịch kế vì không thể chốt clip tiếp theo trong đệm còn lại.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -209,10 +221,11 @@
     "00022–00026: NPC nền chưa đủ chứng cứ; tên Juliana trong cuộc nói chuyện Kenton chưa chốt đối tượng; giữ riêng lời mờ sau Jeremy. Tiếp 00027.",
     "00027–00031: nhánh của Kyle đã tách bằng câu trước; các câu ngắn ngoài khung chưa gán. Tách Zoe của minigame và Zoey trong cốt truyện; nối 00032.",
     "00032–00036: giữ chờ biến thể của một số câu quầy hoa, salon và thông tin sản phẩm không gắn khẳng định. Nối 00037 tại trại giam.",
-    "00037–00041: lời chồng ở quán và trước cửa chưa gắn hết. Cảnh chuyển và trang phục không xác định trật tự toàn game. Tiếp 00042."
+    "00037–00041: lời chồng ở quán và trước cửa chưa gắn hết. Cảnh chuyển và trang phục không xác định trật tự toàn game. Tiếp 00042.",
+    "00042–00045: giữ các cue nhóm, ngoài khung và vài câu qua điện thoại chưa khớp biến thể. Tiếp 00046."
   ],
   "prefetch_next": [
-    42,
-    43
+    46,
+    47
   ]
 }
