@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:42:30.312Z",
+  "updated_at": "2026-12-16T15:42:38.882Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 399,
+  "new_tag_rows_count": 402,
   "translation_edit_count": 39,
   "files_sample_reviewed": [
     {
@@ -7742,11 +7742,64 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00130.mp4",
+      "source_sha256": "d53b6e13845987fc683cd00712d434d6709d59763d9fd9f0913fe91dccf1a8e9",
+      "duration_s": 392.333333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 887,
+          "key": "0x434BA111",
+          "record_id": "story000:606:28",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        },
+        {
+          "patch": 888,
+          "key": "0xFA147A84",
+          "record_id": "story000:606:693",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        },
+        {
+          "patch": 888,
+          "key": "0xCE1916AD",
+          "record_id": "story000:606:606",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia trêu Jason đã thành dân Key Lento; chuyện người được so với Cal là một so sánh. Jason kể lại điều anh đã nói với người khác về cái chết của Donnie; lời kể máy bay hỏng là bản anh thuật, không nâng thành dữ kiện độc lập."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 887,
+          "commit": "b7e44d731cb19c0a2cf4fae607fed33edceb2fe8",
+          "n": 1
+        },
+        {
+          "patch": 888,
+          "commit": "d113e2243c68dc8b1c03e0b7265c62460e221791",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00130.mp4"
+    "part_00131.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
