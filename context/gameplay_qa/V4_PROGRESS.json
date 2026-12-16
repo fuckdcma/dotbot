@@ -2,49 +2,49 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:46:25.266Z",
+  "updated_at": "2026-12-16T17:47:34.118Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 1039,
+    "visible_video_count": 1062,
     "observed_range": [
       0,
-      1065
+      1088
     ],
     "missing_within_observed_range": [
       1,
       992,
-      1003,
       1009,
-      1011,
-      1017,
-      1018,
       1019,
-      1021,
-      1024,
-      1027,
-      1029,
       1031,
-      1034,
       1036,
-      1037,
-      1042,
       1044,
       1045,
-      1047,
       1048,
-      1049,
       1051,
       1052,
       1059,
       1060,
-      1063
+      1063,
+      1066,
+      1070,
+      1071,
+      1073,
+      1074,
+      1075,
+      1077,
+      1078,
+      1081,
+      1082,
+      1083,
+      1084,
+      1086
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 818,
-  "translation_edit_count": 129,
+  "new_tag_rows_count": 821,
+  "translation_edit_count": 130,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -17244,11 +17244,100 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00294.mp4",
+      "source_sha256": "60902d4edec7d3f27ada108ca0bebe4455aa03534fba3ae0db6772bb8aca7ed5",
+      "source_drive_id": "16I_Oy0wRTg9OhYd5k2HC8-QYIlAlXopp",
+      "duration_s": 390.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mẫu nhân vật di chuyển giữa các khu ngoài và trong nhà; có đoạn sáng trắng và nút UI. Không xác nhận tag thoại trong hình đã rà."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00295.mp4",
+      "source_sha256": "5c2405390f062ede522b303cd714b152a2902b1ea2a7ba32000c0b6a408283bc",
+      "source_drive_id": "1PDZTWurkwPbayYHANFkj3WM-7I-J-azz",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 482,
+          "key": "0x9A879EE1",
+          "record_id": "final:634:442",
+          "en": "Final Chapter",
+          "vi": "Final Chapter",
+          "timecode_s": 154
+        },
+        {
+          "patch": 760,
+          "key": "0xD66BD2A3",
+          "record_id": "story000:287:45",
+          "en": "Final Chapter",
+          "vi": "Final Chapter",
+          "timecode_s": 106
+        },
+        {
+          "patch": 760,
+          "key": "0x8BB582F3",
+          "record_id": "story000:287:51",
+          "en": "Final Chapter",
+          "vi": "Final Chapter",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:46–02:34 các câu nhãn nhóm Final Chapter khớp nhưng đến từ hai mã giọng. Lời mỉa 20/20 nhắm vào người có thị lực tốt mà vẫn không tìm ra; giữ nguyên con số. 05:46–06:10 có tag Tractor Driver tách khỏi chuyện nhóm."
+      ],
+      "pending_records": [
+        "Hai cue Tractor Driver ở cuối cùng nguyên văn với các variant khác; không gán một bản ghi khi chưa phân nhánh."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "482",
+          "key": "0x9A879EE1",
+          "rec": "final/634/442",
+          "en": "\"20/20 vision, but you can't find this fucker? What a waste.\"",
+          "old": "Mắt 20/20 mà không tìm ra thằng khốn này à? Phí thật.",
+          "vi": "Thị lực 20/20 mà không tìm ra thằng khốn này à? Phí cả đôi mắt.",
+          "timecode_s": 154,
+          "why": "Lời mỉa về thị lực mà vẫn không tìm ra người. Giữ con số 20/20 và làm rõ đối tượng bị chê là đôi mắt.",
+          "commits": [
+            "a5a25ed766cd88824b8dbc98fe92ac92ea2d4bb8",
+            "c945defdadd37f0d9a6aac2eafd0e7f384a343e6"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 482,
+          "commit": "3f9e99beb6e4e3170c34fdd43cf6fbf25ec6cda2",
+          "n": 1
+        },
+        {
+          "patch": 760,
+          "commit": "0b2a0e492443374cc44e347227f608ceff2ff4c7",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00294.mp4"
+    "part_00296.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
