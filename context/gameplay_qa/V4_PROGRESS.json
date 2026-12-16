@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:36:45.993Z",
+  "updated_at": "2026-12-16T18:39:27.907Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1175,
@@ -45,8 +45,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1046,
-  "translation_edit_count": 178,
+  "new_tag_rows_count": 1060,
+  "translation_edit_count": 182,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -22464,11 +22464,321 @@
           "n": 4
         }
       ]
+    },
+    {
+      "filename": "part_00391.mp4",
+      "source_sha256": "ccd3ac29ea46cc084a5c94e22f15d072987a7d48cd211bbffe71e83396b50144",
+      "source_drive_id": "1K7dw9I-WeGfJDmZvAivR1jmkQmKf_rYe",
+      "duration_s": 39.067333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 812,
+          "key": "0x5E0C0322",
+          "record_id": "story000:394:74",
+          "en": "Yago",
+          "vi": "Yago",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29s Yago bảo nhìn đường trong hồi đua; tỷ lệ/hạng bên cạnh là HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 812,
+          "commit": "23ecca4b14b662e7223f62393b14c5c94dc3128a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00392.mp4",
+      "source_sha256": "651c631e3a0b08757aca6b72db77d478836556c56028e45e58dcfa711df34c1a",
+      "source_drive_id": "1HdENrGYADuh9waFMt2MyUsOvMp5a8_ys",
+      "duration_s": 382.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 812,
+          "key": "0xA25CC06D",
+          "record_id": "story000:394:2",
+          "en": "Marta \"Bebé\"",
+          "vi": "Marta \"Bebé\"",
+          "timecode_s": 130
+        },
+        {
+          "patch": 812,
+          "key": "0xEB02C6BF",
+          "record_id": "story000:393:45",
+          "en": "Yago",
+          "vi": "Yago",
+          "timecode_s": 298
+        },
+        {
+          "patch": 812,
+          "key": "0x61F2B379",
+          "record_id": "story000:393:58",
+          "en": "Yago",
+          "vi": "Yago",
+          "timecode_s": 322
+        },
+        {
+          "patch": 812,
+          "key": "0x54BE6E18",
+          "record_id": "story000:393:32",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        },
+        {
+          "patch": 812,
+          "key": "0x476FCCDB",
+          "record_id": "story000:393:10",
+          "en": "Yago",
+          "vi": "Yago",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s Marta “Bebé” nói xen tiếng Tây Ban Nha, key này có ~t~. 298s Yago nói dòng sáng, Thanks, man là câu khác. 322–370s Yago và Jason trao đáp về đua, va quệt và người quen."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "812",
+          "key": "0x54BE6E18",
+          "rec": "story000/393/32",
+          "en": "\"It looks like you hit shit way before that, bro.\"",
+          "old": "Trông như cậu đâm vào đồ từ trước đó lâu rồi.",
+          "vi": "Trông như cậu đã va quệt từ lâu trước vụ đó rồi.",
+          "timecode_s": 346,
+          "why": "Mạch đối thoại sau lượt đua, Jason nhận xét có dấu hiệu va quệt trước đó; không khẳng định đã đâm vào món nào.",
+          "commits": [
+            "ed3698e25aec65affcc691f10df26fa03e45fd28",
+            "23e8ee0eeb3addf044eb3ede5dee5a14a55403b4"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 812,
+          "commit": "9301c16e3233f2112cfc31ef83e4a717ceb37d16",
+          "n": 5
+        }
+      ]
+    },
+    {
+      "filename": "part_00393.mp4",
+      "source_sha256": "bca5a9a6cbb9a0e489f84332b93b660bb6be07e3f0274df1136503fc86091dcc",
+      "source_drive_id": "144_0W9FbJEmkAsbk7GmlO5l7MtQl6sBn",
+      "duration_s": 381.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 938,
+          "key": "0xA68343E7",
+          "record_id": "story000:754:88",
+          "en": "Fox",
+          "vi": "Cáo",
+          "timecode_s": 298
+        },
+        {
+          "patch": 939,
+          "key": "0xDEDB20F4",
+          "record_id": "story000:755:25",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 130
+        },
+        {
+          "patch": 939,
+          "key": "0x4C27A007",
+          "record_id": "story000:755:11",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s Cop phát thông báo châm biếm về furry trong khu vực; 202/226s nhiều lượt Cop và Fox, không gộp. 250s Fox nói về luật trong game, còn 298s ‘put down’ nối cách nói về thú cưng/an tử trong cảnh."
+      ],
+      "pending_records": [
+        "250s hai key trùng nguyên văn từ cùng mã giọng; chưa khóa nhánh."
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "939",
+          "key": "0xDEDB20F4",
+          "rec": "story000/755/25",
+          "en": "\"I repeat, a furry is loose in the area! Check that your pets have not been replaced by an impostor!\"",
+          "old": "Nhắc lại, có furry đang chạy ngoài khu vực! Kiểm tra xem thú cưng có bị tráo bằng kẻ giả mạo không!",
+          "vi": "Nhắc lại, có một furry đang chạy rông trong khu vực! Kiểm tra xem thú cưng nhà mình có bị kẻ giả mạo đánh tráo không!",
+          "timecode_s": 130,
+          "why": "‘In the area’ là trong khu vực, không phải ngoài phạm vi. Giữ cách nói châm biếm và thuật ngữ furry.",
+          "commits": [
+            "be34ff12cadd0da3eec818b19eb91e4f71d3cab1",
+            "54861a5fb990bbfad9da147bb0f022ae6ae5d30a"
+          ]
+        },
+        {
+          "patch": "938",
+          "key": "0xA68343E7",
+          "rec": "story000/754/88",
+          "en": "\"Oh shit, more people trying to put us down!\"",
+          "old": "Đụ má, lại có thêm người muốn hạ tụi tôi!",
+          "vi": "Đụ má, lại có thêm người muốn ‘an tử’ tụi tôi!",
+          "timecode_s": 298,
+          "why": "Cảnh dùng lặp cách nói về thú cưng/an tử; giữ lối chơi chữ ‘put down’ trong mạch này thay vì chỉ ‘hạ’.",
+          "commits": [
+            "e1fdd22a46992f0ec87f7d16ab82b9ad7a5ec5ab",
+            "d25148d7ad6c7bf8d422ee08ca0b0f975f88aa14"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 938,
+          "commit": "37a132b4523db936ed528d7e0098a43f940619a7",
+          "n": 1
+        },
+        {
+          "patch": 939,
+          "commit": "6f8dd189b04dd8053bca8bf2e2e33ff64474952f",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00394.mp4",
+      "source_sha256": "3ce97126c1f810d7fea2c02123d06f979dafa194b8edc16adf14239bed407291",
+      "source_drive_id": "1ktvGPrDwAWD6zFkaY-aiaQwNRvFAxWj9",
+      "duration_s": 381.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 939,
+          "key": "0x7A786EDF",
+          "record_id": "story000:755:245",
+          "en": "Apex",
+          "vi": "Apex",
+          "timecode_s": 130
+        },
+        {
+          "patch": 939,
+          "key": "0x6C0C5207",
+          "record_id": "story000:755:329",
+          "en": "Chase",
+          "vi": "Chase",
+          "timecode_s": 127
+        },
+        {
+          "patch": 939,
+          "key": "0xEA7F2B95",
+          "record_id": "story000:755:203",
+          "en": "Chase",
+          "vi": "Chase",
+          "timecode_s": 274
+        },
+        {
+          "patch": 940,
+          "key": "0x23461D22",
+          "record_id": "story000:755:511",
+          "en": "Apex",
+          "vi": "Apex",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "127s Chase hỏi về Shadow, 130s Apex nói ‘he’ chỉ Shadow. 226–230s ‘she’ chỉ Skinny, xác định biến thể nữ; 240s gọi trực tiếp Skinny như biệt danh. 274s Chase đoán cô thuộc nhóm chứ chưa khẳng định."
+      ],
+      "pending_records": [
+        "240s lời hỏi Skinny có hai bản ghi giống nhau; chờ kiểm nhánh và thống nhất cách viết biệt danh."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "940",
+          "key": "0x23461D22",
+          "rec": "story000/755/511",
+          "en": "~sl:0:2.86~Okay. I admit it. I'm impressed with Skinny.~sl:0.2~You sure she's not one of us? Maybe she's with...",
+          "old": "~sl:0:2.86~Rồi. Tôi công nhận. Đồ gầy nhom làm tôi ấn tượng.~sl:0.2~Chắc cô ấy không phải người phe mình chứ? Có khi cô ấy theo...",
+          "vi": "~sl:0:2.86~Rồi, tôi công nhận. Skinny làm tôi ấn tượng thật.~sl:0.2~Chắc cô ấy không thuộc phe mình chứ? Có khi cô ấy theo...",
+          "timecode_s": 226,
+          "why": "Ở 240s Chase gọi thẳng Skinny như biệt danh. 228s she xác định biến thể nữ, không chọn bản he. 127/130s he nói về Shadow, người khác.",
+          "commits": [
+            "07670789df358548b8786359eda8a15e369576b0",
+            "e8023a79eb9ee8f1931edb497724582297789368"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 939,
+          "commit": "cbb0f4e66025baa00d37cd4d21bd242e4d762065",
+          "n": 3
+        },
+        {
+          "patch": 940,
+          "commit": "567ab4163c6b63aa9e52bce98181bfabd9dd2fae",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00395.mp4",
+      "source_sha256": "f11a5096c12b060cc1d9169b5567670fab379f199db787daa2683ebda0611a6f",
+      "source_drive_id": "1WstzzFLrQQwhMmJbsyJlhvZkbrxeTr8j",
+      "duration_s": 381,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 939,
+          "key": "0xDE9075A1",
+          "record_id": "story000:755:387",
+          "en": "Spirit",
+          "vi": "Spirit",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Chase đưa lựa chọn trong lời thoại; 58s Spirit bảo xe chắc còn y như cũ, không cam kết tuyệt đối. Giao diện và bản đồ về sau không phải lời nhân vật."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 939,
+          "commit": "e8a33e1d32e79f8221aa9a0e6dac375b13efb203",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00391.mp4"
+    "part_00396.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
