@@ -345,3 +345,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00568–00571: Kyle, Đặc vụ và lời phỏng đoán về Mutandis
 - 00570 McKittrick Farm: Agent gọi tên Kyle ở 58s, Kyle nói ở 154s. Nhãn Talk to Kyle là mục tiêu HUD, không gán cho câu của đặc vụ.
 - 00571/226s: hội thoại CONV_515_0106 cho thấy Kyle là người Jason nói Mutandis có thể tiếp tục truy tìm; đó vẫn là phỏng đoán trong lời thoại với Lucia.
+
+### 00572–00579: Nhãn nhóm và chuyển ngôn ngữ
+- 00572/10s Kolt & Associates là tên nhóm, không dịch thành tên người. 00574 và 00576 phô ra các nhãn Cops, Cop, Workers và Lucia theo từng lượt riêng.
+- 00578/298s và 00579/82s Criminal có chú thích tiếng Tây Ban Nha. 00579/82s Jason có tag riêng trên dòng kia; hai tag sáng là hai lượt, không gán chung.
