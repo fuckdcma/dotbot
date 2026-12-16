@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:16:16.248Z",
+  "updated_at": "2026-12-16T16:17:23.741Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 538,
+  "new_tag_rows_count": 541,
   "translation_edit_count": 55,
   "files_sample_reviewed": [
     {
@@ -10505,11 +10505,64 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00183.mp4",
+      "source_sha256": "32db91974d22f87cbd192e5acbabc7349f32a5c17876bee8b82c0d9328cbba00",
+      "duration_s": 352.906,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 952,
+          "key": "0xD0DEB9B8",
+          "record_id": "story000:794:210",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 154
+        },
+        {
+          "patch": 1069,
+          "key": "0x9C8B851B",
+          "record_id": "story000:893:72",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 274
+        },
+        {
+          "patch": 1069,
+          "key": "0x02B6A541",
+          "record_id": "story000:893:81",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lượt chơi quay lại đoạn gặp Dunk và lời kể về bác sĩ B. Không đếm lại các câu lặp đã có; lời Kolt & Associates trước đó độc lập với trao đổi Dunk–Lucia."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 952,
+          "commit": "619b608cd95250bbf51c6525790b190153813f26",
+          "n": 1
+        },
+        {
+          "patch": 1069,
+          "commit": "25c65fe2f9466a5f31f29d1e626433490e4103f2",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00183.mp4"
+    "part_00184.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
