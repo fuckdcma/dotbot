@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:38:12.927Z",
+  "updated_at": "2026-12-16T23:40:02.042Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2021,
-  "translation_edit_count": 317,
+  "new_tag_rows_count": 2033,
+  "translation_edit_count": 318,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -11178,10 +11178,261 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01112.mp4",
+      "source_sha256": "c7eec348555da5f74c892d8185812fdb129dd9f7f3f6005495a33fb80a03f346",
+      "source_drive_id": "1PhOZdndU2d8vo9IC5KdPjhK8ZIbsiV02",
+      "duration_s": 377.1,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1050,
+          "key": "0x14D54148",
+          "record_id": "story000:877:33",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1051,
+          "key": "0xAE92BBB6",
+          "record_id": "story000:877:703",
+          "en": "Rob",
+          "vi": "Rob",
+          "timecode_s": 10
+        },
+        {
+          "patch": 1051,
+          "key": "0x6DC912F5",
+          "record_id": "story000:877:474",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Rob giới thiệu xe, Jason/Lucia trêu nhau khi chạy. 298s Lucia đáp lại người gọi cô là Lu, dùng anh–em trong cảnh. Không gán lời Rhonda cho người trong xe."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1051",
+          "key": "0x6DC912F5",
+          "rec": "story000/877/474",
+          "en": "Shh. You ain't getting into my head.",
+          "old": "Suỵt. Đừng hòng làm tôi rối trí.",
+          "vi": "Suỵt. Anh đừng hòng làm em rối trí.",
+          "timecode_s": 298,
+          "why": "Jason gọi Lu và chọc lúc chạy xe ở ngay đoạn này; Lucia đáp lại Jay, dùng anh–em theo cảnh.",
+          "commits": [
+            "de9d1362821816f51a57437ce7ef15447b02a3a0",
+            "4173c1c54a0de980af645f877b193cb7ce1687af"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1050,
+          "commit": "e6f444a7b297578b73d1ee188ec5d91405c7cc6f",
+          "n": 1
+        },
+        {
+          "patch": 1051,
+          "commit": "6c6da8ae47af086ee403a16f67941655cb9c9741",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01113.mp4",
+      "source_sha256": "8a63bd0b9b90d9895b369daee3873a1cfb41c2d3022e27ef70af484a08dee652",
+      "source_drive_id": "19KUdsU1nOtWezJf9KX0FPV42fMI-_yRB",
+      "duration_s": 381.834,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 933,
+          "key": "0x7B578452",
+          "record_id": "story000:740:3",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 226
+        },
+        {
+          "patch": 934,
+          "key": "0x2122C758",
+          "record_id": "story000:740:78",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1051,
+          "key": "0x3DDE2B77",
+          "record_id": "story000:877:289",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia hỏi đã thu dọn chưa, Valentina hiện trong thông báo. 226s Stranger hỏi valet, 250s Jason nhận xét xe riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 933,
+          "commit": "454707547ab4caa6f45888cf85b97eba7c81ce91",
+          "n": 1
+        },
+        {
+          "patch": 934,
+          "commit": "5d5bda0565d54bf45f591960491420b93e8945f9",
+          "n": 1
+        },
+        {
+          "patch": 1051,
+          "commit": "4f8443736e64ab734882eb791a24c2700414eea9",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01114.mp4",
+      "source_sha256": "2c3f4cb246648b0aa73de680e86ae2dc40291cf6941b9f9c2bfdb55d38d36fd9",
+      "source_drive_id": "15uHa__VOpC0GDvMflGE0InUf0dAjPa50",
+      "duration_s": 381.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 234,
+          "key": "0xDB26C8E4",
+          "record_id": "final:294:200",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "178s Stranger than không có thời gian hay bảo hiểm, tách khỏi menu gara về sau."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 234,
+          "commit": "90242f9dd6eecd35df2408af2f3e791be396f44c",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01115.mp4",
+      "source_sha256": "9def6625f68177c8263e6dc0b67b1c1d60f3a5c111f24882aa5c625d6a5d2051",
+      "source_drive_id": "1h-wXOXKMDeyz-zkCuZjHeeyWvNQKiNC9",
+      "duration_s": 374.034,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 798,
+          "key": "0xF84EA411",
+          "record_id": "story000:371:86",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 154
+        },
+        {
+          "patch": 798,
+          "key": "0xBA481361",
+          "record_id": "story000:371:62",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 178
+        },
+        {
+          "patch": 798,
+          "key": "0x989B9840",
+          "record_id": "story000:371:6",
+          "en": "Abe",
+          "vi": "Abe",
+          "timecode_s": 298
+        },
+        {
+          "patch": 798,
+          "key": "0x5E211848",
+          "record_id": "story000:371:3",
+          "en": "Abe",
+          "vi": "Abe",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason có hẹn Abraham Gonzalez và nhắc là bạn Valentina. Abe nói mình thông cảm và nêu điều kiện, không coi đề nghị đã chốt."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 798,
+          "commit": "a126bb08fd14186996e7cb57450c28adfd4a231f",
+          "n": 4
+        }
+      ]
+    },
+    {
+      "filename": "part_01116.mp4",
+      "source_sha256": "e5234fc808249e2b5380c75dd1fc85cf865d4bdbf9084cb98402a54a3971872b",
+      "source_drive_id": "1Dd2MLduVv4fqYUJnWKrun3LSLEEwM1bK",
+      "duration_s": 337.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 798,
+          "key": "0x270C3453",
+          "record_id": "story000:371:82",
+          "en": "Sandy",
+          "vi": "Sandy",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Sandy 34s nhắc hợp đồng Megamundo. Câu Jason về người ra vào phòng có hai variant, chưa chọn; không biến nghi ngờ thành việc đã xác minh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 798,
+          "commit": "e496b4a7d1cc68c9cc4b4110841282c8226c0905",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01112.mp4"
+    "part_01117.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -11539,6 +11790,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1112,
-  "last_sequential_clip": 1111
+  "files_sample_reviewed_count": 1117,
+  "last_sequential_clip": 1116
 }
