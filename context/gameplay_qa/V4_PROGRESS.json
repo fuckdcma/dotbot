@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:27:16.262Z",
+  "updated_at": "2026-12-16T15:27:19.628Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,8 +19,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 288,
-  "translation_edit_count": 31,
+  "new_tag_rows_count": 294,
+  "translation_edit_count": 33,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -5936,11 +5936,122 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00104.mp4",
+      "source_sha256": "284b217837b7f2b8693c80bb20140af458475752a63d00f56ffd8efe783787ad",
+      "duration_s": 392.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 995,
+          "key": "0x136E587D",
+          "record_id": "story000:849:8937",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        },
+        {
+          "patch": 1115,
+          "key": "0x4FD0C4CB",
+          "record_id": "story000:1080:117",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 85
+        },
+        {
+          "patch": 1115,
+          "key": "0xBDB107E5",
+          "record_id": "story000:1080:207",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 121
+        },
+        {
+          "patch": 1115,
+          "key": "0xEB79E376",
+          "record_id": "story000:1080:82",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 124
+        },
+        {
+          "patch": 1116,
+          "key": "0x2B567BD7",
+          "record_id": "story000:1080:715",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1116,
+          "key": "0x89101EE0",
+          "record_id": "story000:1080:804",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia nói về nhà khi Jason đang tập ở hiên. Cụm hai câu khớp cùng nhóm c0070. Jason nhận ra sợi dây chuyền anh tặng, Lucia nhắc con chung rồi hai người hình dung chuyện đón con; đây là dự tính. Tách lời Jason nhắc cho Dolores ăn khỏi nhãn nhiệm vụ cùng cụm chữ."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1115",
+          "key": "0xBDB107E5",
+          "rec": "story000/1080/207",
+          "en": "\"Oh, nice. You're wearing the necklace I got ya.\"",
+          "old": "Ồ, đẹp. Đeo dây chuyền tôi tặng rồi kìa.",
+          "vi": "Ồ, đẹp quá. Em đeo sợi dây chuyền anh tặng kìa.",
+          "timecode_s": 121,
+          "why": "Jason nói trực tiếp với Lucia; cô nhắc con chung ngay sau câu này, dùng anh–em trong cảnh.",
+          "commits": [
+            "7c5c2747a522e1cc03b6f1dacef819e40af6bdaa",
+            "9e786912a7b1d960f8d9bea351e43441fa07f56f"
+          ]
+        },
+        {
+          "patch": "1116",
+          "key": "0x89101EE0",
+          "rec": "story000/1080/804",
+          "en": "\"~sl:0:1.99~Just a little reminder till we get him back.~sl:0.54:1.21~Head up to Liberty State,~sl:0.24~pop little man in a booster seat and... and just drive.\"",
+          "old": "~sl:0:1.99~Một lời nhắc nhỏ cho tới khi đón được thằng bé về.~sl:0.54:1.21~Lên bang Liberty,~sl:0.24~đặt thằng bé vào ghế nâng rồi... rồi cứ lái thôi.",
+          "vi": "~sl:0:1.99~Một lời nhắc nhỏ cho đến ngày mình đón con về.~sl:0.54:1.21~Lên bang Liberty,~sl:0.24~cho thằng bé ngồi ghế nâng trẻ em rồi... rồi cứ lái đi.",
+          "timecode_s": 130,
+          "why": "Booster seat là ghế nâng trẻ em trên xe; cảnh xác nhận Jason đang nói về con chung với Lucia và đây mới là dự tính.",
+          "commits": [
+            "620886bc71dd6f6f50d20375f0d53afffa199435",
+            "11d89d7dba9832b239edc778f2949cfbc97fa865"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 995,
+          "commit": "2d443584903901e7d7a9c4732f54bf8afb33f42e",
+          "n": 1
+        },
+        {
+          "patch": 1115,
+          "commit": "7c2f079cf6350b3c4667c25cbc3e690064f714f2",
+          "n": 3
+        },
+        {
+          "patch": 1116,
+          "commit": "2e4dc896e7db6a652fe33602180da2dea796e416",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00104.mp4"
+    "part_00105.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
