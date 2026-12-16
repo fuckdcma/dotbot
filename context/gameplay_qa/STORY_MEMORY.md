@@ -1519,3 +1519,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00111 · 01:50 | 0xAC442223 | Cal nói Brian biết người được nhắc, còn mình chưa gặp. Không tự chốt danh tính từ riêng câu. |
 | 00111 · 05:53–07:17 | — | Lucia nói dự tính trên xe; không coi điều kiện bán được đồ là đã thành. |
 | 00112 · 03:24 | 0xB346DF0A | Halifax nhận xét Capri ở dòng sáng. Lượt đáp mờ không tự gán Halifax. Cuối clip có cảnh cầu thang; nối 00113. |
+
+## Gameplay v3 · 113–117
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00113 · 06:37–06:42 | 0x72036B6F | Jason đùa với Lucia về thái độ khi có tiền. Đổi nghĩa đen 'nhìn từ trên xuống' thành lời trêu. |
+| 00114 · 03:27 | 0x90F97D4D | Cal nói qua điện thoại, không phải lời Jason trên màn hình. |
+| 00114 · 06:41 | 0xA9B80531 | Mia nhắc ảnh dì Lorena gửi. Giữ mẹ–con cho lượt Mia nói với Lucia. |
+| 00115 · 06:41 | 0xB3AA9E75 | Lucia phản ứng trong nhà; nội dung phát nền và HUD không phải lời cô. |
+| 00116 · 00:12–00:18 | 0x80A5AF33 | Mia trông đợi vụ bán nhà để lo văn phòng. Đó là điều cô nói, không xác nhận giao dịch. |
+| 00117 · 02:38–04:16 | 0x89D43E1C;0x609E42E8 | Lucia hỏi mẹ về tiền thuê văn phòng rồi có cuộc gọi riêng với dì Lorena. Giữ hai mối quan hệ khác nhau. Nối 00118. |
