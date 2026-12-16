@@ -2,45 +2,47 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:47:05.712Z",
+  "updated_at": "2026-12-16T18:48:09.964Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 1262,
+    "visible_video_count": 1312,
     "observed_range": [
       0,
-      1285
+      1337
     ],
     "missing_within_observed_range": [
       1,
-      1231,
-      1235,
       1237,
-      1238,
-      1240,
-      1241,
-      1244,
-      1246,
-      1248,
-      1250,
       1255,
-      1269,
-      1270,
-      1271,
       1275,
-      1277,
-      1278,
-      1279,
       1280,
-      1281,
-      1282,
-      1283,
-      1284
+      1288,
+      1302,
+      1307,
+      1308,
+      1309,
+      1310,
+      1311,
+      1317,
+      1318,
+      1319,
+      1320,
+      1321,
+      1322,
+      1323,
+      1324,
+      1329,
+      1331,
+      1333,
+      1334,
+      1335,
+      1336
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1086,
+  "new_tag_rows_count": 1087,
   "translation_edit_count": 189,
   "files_sample_reviewed": [
     {
@@ -23467,11 +23469,62 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00411.mp4",
+      "source_sha256": "4bd7f16da4a5307c37ae7988aeb53f147383895d38bb43f61c98db89b71a5e7a",
+      "source_drive_id": "1YSLSY_vIHtnzrgw9qhnZMfGe4v-1_0r4",
+      "duration_s": 384.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10–130s bảng trang điểm và mẫu móng; 202/322s bản đồ, 370s số lần tập. Không có phụ đề thoại rõ để gán trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00412.mp4",
+      "source_sha256": "bbdfcbcecca5df2cfdeb89597b24e098d55f5913fcd37fee0cb8d9c2979eaffb",
+      "source_drive_id": "1DKLPJJs7U-XU2t7ct_Se5oGgrEtmuhla",
+      "duration_s": 382.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 30,
+          "key": "0x0AC63E41",
+          "record_id": "final:18:536",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Locals chê những người ở đây hẹp hòi, đúng bản ghi ambient phản ứng; 106s Jason’s Emerus là bảng xe. 250–322s tùy chọn tóc/râu là menu, không phải lời nhân viên."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 30,
+          "commit": "fe946e1c08a362bccfcbe39d186c9be8a3f26aa0",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00411.mp4"
+    "part_00413.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
