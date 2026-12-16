@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:53:20.231Z",
+  "updated_at": "2026-12-16T15:53:41.220Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 423,
-  "translation_edit_count": 41,
+  "new_tag_rows_count": 425,
+  "translation_edit_count": 43,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -8254,11 +8254,85 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00142.mp4",
+      "source_sha256": "720136ed0d002730e5eddc22ab6499d63a072fa733d85d86e4f9ee4ea989a1da",
+      "duration_s": 58.934,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 707,
+          "key": "0xE53ECE91",
+          "record_id": "story000:125:281",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 21
+        },
+        {
+          "patch": 708,
+          "key": "0xC89A1548",
+          "record_id": "story000:125:393",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 13
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason nói trực tiếp với Lucia ở Visitor Center. Locker là tủ gửi đồ, không phải tủ quần áo. 'Probation' ở cảnh Lucia đã ra tù chỉ tình trạng đang bị giám sát, không réo sang 'án treo'."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "707",
+          "key": "0xE53ECE91",
+          "rec": "story000/125/281",
+          "en": "\"~sl:0:1.83~Yeah, I don't know who they're afraid of.~sl:0.14~But you're on probation, if it's cops, don't pull your gun.\"",
+          "old": "~sl:0:1.83~Ừ, tôi không biết họ sợ ai.~sl:0.14~Nhưng cậu đang chịu án treo, gặp cảnh sát thì đừng rút súng.",
+          "vi": "~sl:0:1.83~Ừ, anh không biết họ sợ ai.~sl:0.14~Nhưng em vẫn đang bị giám sát. Nếu là cảnh sát thì đừng rút súng.",
+          "timecode_s": 21,
+          "why": "Jason nói với Lucia, người vừa ra tù và còn bị giám sát; không phải án tù cho hưởng án treo.",
+          "commits": [
+            "3a421a0956382e1e3a96effccc2310f095f80821",
+            "4d3d6cdd5779bae7f8385181d7545919f7e07813"
+          ]
+        },
+        {
+          "patch": "708",
+          "key": "0xC89A1548",
+          "rec": "story000/125/393",
+          "en": "And I don't want you touching the bag. I'll take it out of the locker.",
+          "old": "Tôi không muốn cậu động vào cái túi. Để tôi lấy trong tủ đồ.",
+          "vi": "Và anh không muốn em đụng vào cái túi. Để anh lấy nó ra khỏi tủ gửi đồ.",
+          "timecode_s": 13,
+          "why": "Jason trực tiếp dặn Lucia, cảnh/HUD xác nhận locker tại trung tâm đón khách.",
+          "commits": [
+            "c9a63e4a387658c100c20fee44e0da0a89e9821f",
+            "ef36bf5e3ecb46376f0fa3e260f6bafc631031f8"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 707,
+          "commit": "8d5365c784137a6d59ba0ddbfbfcdd40346d8822",
+          "n": 1
+        },
+        {
+          "patch": 708,
+          "commit": "04b9139dcb5989c65d95e67d5b0313a6b12a0106",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00142.mp4"
+    "part_00143.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
