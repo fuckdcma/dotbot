@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:06:03.765Z",
+  "updated_at": "2026-12-16T15:06:48.156Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,8 +18,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 222,
-  "translation_edit_count": 22,
+  "new_tag_rows_count": 225,
+  "translation_edit_count": 23,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -4614,11 +4614,83 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00079.mp4",
+      "source_sha256": "a1dcc62423ea2f69ab1cf917f21754e6abb06720f5a581e5199d1c0de87a054e",
+      "duration_s": 315.96,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 836,
+          "key": "0x47BFA979",
+          "record_id": "story000:451:17",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 18
+        },
+        {
+          "patch": 836,
+          "key": "0xAEF1F7DC",
+          "record_id": "story000:451:129",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 30
+        },
+        {
+          "patch": 836,
+          "key": "0x82E89FCA",
+          "record_id": "story000:451:128",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 36
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 836,
+          "key": "0xA02BDA50",
+          "record_id": "story000:451:38",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 21
+        }
+      ],
+      "observations": [
+        "Jason gọi điện sau khi tìm được gói hàng; Donnie hướng dẫn mang tới nhà di động, HUD xác nhận đích đến; cú 'cảm ơn' là Jason nói mỉa Donnie."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "836",
+          "key": "0xAEF1F7DC",
+          "rec": "story000/451/129",
+          "en": "\"~sl:0:2.55~maybe you oughta tell me to stop. Huh? Huh?~sl:0.02:1.88~Bring that shit over to the trailer and remember,~sl:0~if the flag ain't flying, Donnie is.\"",
+          "old": "~sl:0:2.55~có khi anh nên bảo tôi dừng. Hả? Hả?~sl:0.02:1.88~Mang đồ qua nhà kéo, và nhớ,~sl:0~cờ không bay thì Donnie đang bay.",
+          "vi": "~sl:0:2.55~có khi anh nên bảo tôi dừng. Hả? Hả?~sl:0.02:1.88~Mang đống đó qua nhà di động, nhớ nhé,~sl:0~cờ không bay thì Donnie đang bay.",
+          "timecode_s": 30,
+          "why": "Phụ đề Donnie và HUD nhiệm vụ cùng xác nhận trailer là chỗ giao hàng của Donnie; dùng nhà di động, giữ lối chơi chữ 'bay'.",
+          "commits": [
+            "ae8d6b5956ac654cc00780142832da502def0023",
+            "fdec1ca725e6c7864c32baab7acc7cf3a25a91dc"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 836,
+          "commit": "84ec167cbfdc73d1651b43a1c4ecd43621394f7f",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00079.mp4"
+    "part_00080.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
