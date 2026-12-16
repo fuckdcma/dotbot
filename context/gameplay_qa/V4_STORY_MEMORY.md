@@ -314,3 +314,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00515/154s Jason nói về xe cơ bắp Mỹ và chiếc Rebel, không nói về thể hình. 00518/10s Lucia rủ Jason vào bài tập trong ACGYM; record 650/0xE18FB6A6 khớp cảnh, bản chung 0x93BD76BE trùng âm nhưng chưa đủ để lan tag.
 - 00522/82s Spin On This là tên tiệm giặt Jason nhắc trong điện thoại.
 - 00524/154–322s quảng cáo AudaCity, người đứng xem, Jason, Papa Audacity và Local là các lượt khác nhau. 178s Bystander chỉ nói phần sáng “I'm in, take my money”; chưa định danh câu chê mờ phía dưới.
+
+### 00525–00529: Cảnh quảng bá, lời ngoài đường và tag đồng thời
+- 00525/82s người nói có tag AudaCity Engineer, còn Jason xuất hiện trong tin nhắn HUD. Hai câu Người lạ ở 202/250s không được gộp vào kỹ sư.
+- 00526/322s hai câu hoảng hốt có hai tag sáng riêng, Tourists và Locals; không áp dụng quy tắc dòng mờ một cách máy móc khi phụ đề thực sự có hai tag.
+- 00529/202s lời Lucia bực vì người kia còn ở đó; dùng mức văng tục của nguồn mà không chuyển thành xúc phạm gia đình.
+- Chốt glossary “Elimination Race” là “đua loại dần” theo luật thể hiện ở 00495/45s và 00502/106s. Các nhãn UI cùng thuật ngữ cần rà nhất quán ở lượt đối chiếu tổng thể.
