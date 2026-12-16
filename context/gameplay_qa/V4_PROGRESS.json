@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:30:45.321Z",
+  "updated_at": "2026-12-16T14:31:56.566Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 131,
+  "new_tag_rows_count": 134,
   "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
@@ -2380,11 +2380,60 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00029.mkv",
+      "source_sha256": "413b695853b78020e91a12bdc2840be82fb5c6f3e9db11b1767f2a73e4875779",
+      "duration_s": 780.281,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 820,
+          "key": "0xBA311010",
+          "record_id": "story000:406:4",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 706
+        },
+        {
+          "patch": 820,
+          "key": "0xB6991683",
+          "record_id": "story000:406:46",
+          "en": "Todd",
+          "vi": "Todd",
+          "timecode_s": 754
+        },
+        {
+          "patch": 820,
+          "key": "0xC674363D",
+          "record_id": "story000:406:38",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 778
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Most of the sampled span is underwater, map, transit or dial screen. At 706–778s the relevant dialogue is Kenton/Todd in a new conversation.",
+        "Todd's turned-over wreck means a wreck already searched thoroughly, consistent with current Vietnamese. At 730s Nobody is too generic to assign exact key."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 820,
+          "commit": "3138a194206195be9f755c0067c0fe166b6a1835",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00028.mkv"
+    "part_00030.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
