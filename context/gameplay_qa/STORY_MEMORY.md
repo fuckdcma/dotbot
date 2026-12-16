@@ -1579,3 +1579,11 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00134 · 00:07 | 0x9782097D | Lucia đáp Jason tại bàn. Cuối clip xuất hiện outro của kênh, không tính là nội dung truyện. |
 | 00135 · 01:41 | 0x72F6D514 | Video nối sang cụm cảnh mới, Raul nói với Lucia ở bàn; Karim ở cảnh kế tiếp. |
 | 00136 · 04:53 | 0xB140DA18 | Jason hỏi Lucia đã tỉnh táo hơn chưa; so câu ngắn với SQLite, không gán biến thể có Lucia nói. |
+
+## Gameplay v3 · 137–137
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00137 · 01:09 | 0x0BF9D01E | Lucia lên tiếng khi ở trên xuồng. Giữ thoại từng người tách biệt, không chọn biến thể chỉ theo cụm chữ giống. |
