@@ -2,47 +2,53 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:37:15.786Z",
+  "updated_at": "2026-12-16T17:39:58.588Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 920,
+    "visible_video_count": 984,
     "observed_range": [
       0,
-      944
+      1014
     ],
     "missing_within_observed_range": [
       1,
-      866,
-      871,
-      901,
-      906,
-      914,
-      916,
-      918,
-      921,
-      922,
-      924,
-      925,
-      926,
-      927,
-      928,
-      929,
-      930,
-      931,
-      933,
-      934,
-      937,
-      938,
-      939,
-      942,
-      943
+      971,
+      972,
+      973,
+      974,
+      975,
+      977,
+      978,
+      979,
+      980,
+      981,
+      982,
+      983,
+      984,
+      985,
+      987,
+      989,
+      991,
+      992,
+      993,
+      994,
+      995,
+      996,
+      997,
+      998,
+      999,
+      1000,
+      1001,
+      1003,
+      1009,
+      1011
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 788,
-  "translation_edit_count": 122,
+  "new_tag_rows_count": 792,
+  "translation_edit_count": 123,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -16475,11 +16481,162 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00278.mp4",
+      "source_sha256": "e415284d00a3c7948c9d52eee7e7b380bd918cda291f455e97a8b206364597ed",
+      "source_drive_id": "1HCGjqXh0QR305CuLiBvR6g6WDCH_MGtp",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mẫu cho thấy hai xe và các bảng trạng thái phụ, sau đó mở bản đồ South Kelly County/Leonida và lái xe. Không xác nhận tag game trong các khung đã rà."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00279.mp4",
+      "source_sha256": "5e58813cfc8c7657cbbbd68259b1ba06718b6665045e4e11dd8002687e097175",
+      "source_drive_id": "1kx_wZ8OzTgFTUlBbWroXoh8PFejvCID6",
+      "duration_s": 319.212667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 728,
+          "key": "0x8E5367CF",
+          "record_id": "story000:173:135",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "02:34 Dunk hỏi đã bỏ lỡ chuyện gì trong đoạn đi cạnh xe; kiểm thêm khung gần đó xác nhận tag Dunk. Không đủ hình để chốt người nghe. Phần nút tương tác và các ô vật phẩm là UI."
+      ],
+      "pending_records": [
+        "02:44 'Damn...' chưa đủ chọn record."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 728,
+          "commit": "a71045b406ac993570dcb3b4d36f66a6418dc168",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00280.mp4",
+      "source_sha256": "dd2f76b99e60f118581e3bcf58dc965239bb519e15c913ad9da430eaa24c8f74",
+      "source_drive_id": "1xXCAVo20Xq3_97Izd0ZeX-afhNGyBaLL",
+      "duration_s": 70.933333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 860,
+          "key": "0xA50EEA34",
+          "record_id": "story000:545:239",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 45
+        },
+        {
+          "patch": 860,
+          "key": "0x41832FB0",
+          "record_id": "story000:545:372",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 53
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:45 và 00:53 hai phản ứng hiện Dunk, đối chiếu được bản ghi giống chữ và đúng speaker Dunk trong SQLite. Không dùng kết quả của các giọng ambient khác."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 860,
+          "commit": "e5f6588f876890df6258a8f8b9c620156a254d5e",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00281.mp4",
+      "source_sha256": "ba9d9ac7072557616e3d4b22d02e9c2d65f56861089841078c67ad62a55f2cde",
+      "source_drive_id": "1zMb08TfAYp4U_dpLIU0cDUbqQEDjUQ8E",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 793,
+          "key": "0x4B5CD7CD",
+          "record_id": "story000:359:399",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 227
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 793,
+          "key": "0x5379BED8",
+          "record_id": "story000:359:543",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 221
+        }
+      ],
+      "observations": [
+        "03:41 Moses bảo chờ một lát và 03:47 Moses hỏi khách cần làm gì cho xe ở Watkins Auto Parts. Menu Services hiện cùng khung nhưng là UI. Sửa câu chào dịch vụ không mang nghĩa tổng kết đã làm được việc gì."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "793",
+          "key": "0x4B5CD7CD",
+          "rec": "story000/359/399",
+          "en": "What we gettin' done today?",
+          "old": "Hôm nay làm được việc gì đây?",
+          "vi": "Hôm nay cần làm gì cho xe?",
+          "timecode_s": 227,
+          "why": "Moses hỏi ở quầy Watkins Auto Parts khi menu Services xuất hiện: hỏi khách cần làm gì, không hỏi đã đạt được việc gì.",
+          "commits": [
+            "bac796e773ed2e4e4f39aa216350d26ab779e424",
+            "602faf9555c5ab99bd3efdcfc4a7b01346e19eb7"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 793,
+          "commit": "900646a21fc314c25aa15efef5393bd52e2638af",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00278.mp4"
+    "part_00282.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
