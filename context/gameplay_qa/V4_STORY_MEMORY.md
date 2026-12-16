@@ -94,3 +94,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - Kolt & Associates là tag nhóm. Zach ở motel nói về cái khóa. Đoạn chuyện với Lorena có dấu nói bằng tiếng Tây Ban Nha; cuộc gọi Dunk diễn ra riêng, không suy họ ở cùng chỗ.
 - Wyman nói về chiếc xe như một người; “gas” trong cảnh là nhấn ga. Ở công trường, Guard dùng “for the low” cho giá vật liệu rẻ. Sau đó Moses nói về xe khác với Lucia; chọn biến thể Lucia theo nhân vật trên hình, không gắn cho nhánh Jason.
 - Người lạ tự giới thiệu Kyle McKittrick, sau mới hiện tag Kyle. Trái cây và giá dâu là lời kể của Kyle; “cần câu cơm” trong cảnh là chiếc máy bay, không phải số tiền hay trang trại.
+
+## V4 00169–00178: đường về motel và cự đà
+- Từ McKittrick Farm qua Frogswater, các tên khu vực và chỉ dẫn đường là HUD. Ở đoạn an ninh, Security Guard và Cop có thể cùng hiện, không gán cả hai cho một diễn viên. Resident nói với Chester có thể khớp Shanese trong dữ liệu nhưng tag cần giữ Resident.
+- Sau cuộc gọi Dunk–Lucia, lời loa DJ là nguồn khác. Đừng coi menu kiểu tóc hay tin bị QR che là bằng chứng tag.
+- 00177: mục tiêu và câu sau xác nhận lũ “little shits” được nhắc là cự đà. Đã sửa nghĩa đối tượng, không bỏ giọng bực của nhân vật. 00178 trở lại xưởng; lời Moses hẹn chờ, còn câu ngắn “Nice” chưa đủ chọn record.
