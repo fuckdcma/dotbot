@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:16:38.339Z",
+  "updated_at": "2026-12-16T21:27:40.263Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1593,
-  "translation_edit_count": 278,
+  "new_tag_rows_count": 1600,
+  "translation_edit_count": 279,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -14435,11 +14435,220 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00735.mp4",
+      "source_sha256": "6eac808972e18fa03ec299d30c17d9af7d803c2ee49518a19a86635367340988",
+      "source_drive_id": "1_a-D9W9GjCzlPVm654DeId3Eha22wdyF",
+      "duration_s": 359.74,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 819,
+          "key": "0xD97EF9D7",
+          "record_id": "story000:405:236",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 34
+        },
+        {
+          "patch": 819,
+          "key": "0x45BF8804",
+          "record_id": "story000:405:199",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Kenton bị mắc kẹt khi nước vào; không khẳng định riêng chân bị ghìm. 322s Kenton nói tàu đang chìm, 346s Jason nói một thứ bị kẹt, tách người gọi và vật thể."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "819",
+          "key": "0xD97EF9D7",
+          "rec": "story000/405/236",
+          "en": "\"But listen, water's coming in, and I'm pinned down. Need some help.\"",
+          "old": "Nhưng nghe này, nước đang tràn vào và tôi bị ghìm chân. Cần giúp.",
+          "vi": "Nhưng nghe này, nước đang tràn vào, tôi bị kẹt rồi. Giúp tôi với.",
+          "timecode_s": 34,
+          "why": "Kenton bị mắc kẹt khi nước tràn vào, không có căn cứ rằng riêng chân bị ghìm.",
+          "commits": [
+            "5628cefb23329ebabc8accf6d12661892a9a2f8f",
+            "4fb89c13c19bf16e7bbe89938f36fd93ab9cd0b5"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 819,
+          "commit": "805e060a5a8c0bdc9aac2364a27184503d225dc6",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00736.mp4",
+      "source_sha256": "5ba35eb07a140737caee8218ea30c84205603e8efe93dd188f29d3b5eaaac60c",
+      "source_drive_id": "1oBGNoybnulppMaGS9Rs8Gb2g2KxoV_ZV",
+      "duration_s": 38.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 819,
+          "key": "0x7458B9C7",
+          "record_id": "story000:405:230",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 37
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s Swim to the surface là HUD; 37s Kenton nói sau khi nổi lên, tiếng thở giữ trong marker."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 819,
+          "commit": "6fbb183936662aca9ef61ffa93fb9451bace9ca1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00737.mp4",
+      "source_sha256": "cd3182be4f56bfe7d8dfd55e01a4a0e753c570612f958a594e9c3e8ef9901627",
+      "source_drive_id": "1g_9m79Q2e8M-xJSPudR_dGoua6zZNrus",
+      "duration_s": 396.966667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 148,
+          "key": "0x226FAB13",
+          "record_id": "final:180:301",
+          "en": "Tourists",
+          "vi": "Khách du lịch",
+          "timecode_s": 250
+        },
+        {
+          "patch": 819,
+          "key": "0x57B1DC9D",
+          "record_id": "story000:405:303",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Jason hỏi thăm Kenton; 154s tin nhắn cho Lu ở lớp riêng. 250s Tourists nói tiếng Tây Ban Nha, không nhập với dòng trước; cuối clip UI đồ mặc."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 148,
+          "commit": "a9fabd3b274c9975573994cfb1877f900a22794f",
+          "n": 1
+        },
+        {
+          "patch": 819,
+          "commit": "7ddf59851d8eb6aabfa6a5584cbf718035b89c09",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00738.mp4",
+      "source_sha256": "6772195c000cf3698d0da6b07dcca0a0d83a2368fdc8f2be458a83b36cf30842",
+      "source_drive_id": "1Po4__a5-jKH_OkRGHPQDgWhSANuQcvs6",
+      "duration_s": 400.267333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 101,
+          "key": "0xA9B9B499",
+          "record_id": "final:116:128",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1029,
+          "key": "0xC751B82D",
+          "record_id": "story000:867:6434",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        }
+      ],
+      "observations": [
+        "178s Staff Member và Jason hiện hai tag sáng; 202s nhân viên hỏi nước ngọt, 274s Lucia nói ‘heat’ chỉ cảnh sát trong cảnh này."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 101,
+          "commit": "bdc188cd6ec91f86c16601c75ed8a068edbc0580",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00739.mp4",
+      "source_sha256": "e3fc371ace5113027e21959903fe29705b8541b048f5c27700bd968e28fd1352",
+      "source_drive_id": "1fcmC3ihvHUIo0v97ym-pYXfky97Ukjyj",
+      "duration_s": 250.683333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 784,
+          "key": "0xB0DB48DD",
+          "record_id": "story000:355:142",
+          "en": "Yasmani",
+          "vi": "Yasmani",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "202s Yasmani chuyển mã ‘Gracias’ và ‘tío’, đề cập người thân; không áp cách gọi sang cảnh khác. Trước đó chủ yếu HUD đường."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 784,
+          "commit": "d01c224274d3e1becd2ca8aeb196927558c63687",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00735.mp4",
-    "part_00736.mp4"
+    "part_00740.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -14717,6 +14926,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 735,
-  "last_sequential_clip": 734
+  "files_sample_reviewed_count": 740,
+  "last_sequential_clip": 739
 }
