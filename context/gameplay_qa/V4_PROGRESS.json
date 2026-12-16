@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:32:55.854Z",
+  "updated_at": "2026-12-16T15:32:59.378Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,8 +19,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 338,
-  "translation_edit_count": 34,
+  "new_tag_rows_count": 343,
+  "translation_edit_count": 35,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -6671,11 +6671,100 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00114.mp4",
+      "source_sha256": "9feffc7e527e789fb5c04e3eefe5f379a7369e1809a77d32ff9134b7ca436e53",
+      "duration_s": 70.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 702,
+          "key": "0x4463D594",
+          "record_id": "story000:120:474",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 29
+        },
+        {
+          "patch": 702,
+          "key": "0xEC9C8EE4",
+          "record_id": "story000:120:342",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 53
+        },
+        {
+          "patch": 703,
+          "key": "0x335D2536",
+          "record_id": "story000:120:798",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 37
+        },
+        {
+          "patch": 703,
+          "key": "0xBAA12AE6",
+          "record_id": "story000:120:907",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 61
+        },
+        {
+          "patch": 704,
+          "key": "0x480CBFB6",
+          "record_id": "story000:120:1350",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 5
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mattia chỉ hướng và nhắc FLAM khi đi thuyền; mấy con gấu là tác phẩm trưng bày. Giữ 'In Italian' và mã chuyển giọng. Jason trầm trồ về chiếc thuyền ở 01:01."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "703",
+          "key": "0xBAA12AE6",
+          "rec": "story000/120/907",
+          "en": "That's some boat.",
+          "old": "Thuyền dữ dội thật.",
+          "vi": "Chiếc thuyền xịn thật.",
+          "timecode_s": 61,
+          "why": "Jason vừa nhìn thấy chiếc thuyền Mattia chỉ; câu cảm thán là lời trầm trồ, không miêu tả nó di chuyển dữ dội.",
+          "commits": [
+            "5d6c5fdcbbf141b995b2ad6cdaf8ad276f4d159d",
+            "f6f0b1cda82276deeb0b130155eaced6b6c5925f"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 702,
+          "commit": "5cd7b8edad933c8b28551e812c95640963d02d75",
+          "n": 2
+        },
+        {
+          "patch": 703,
+          "commit": "d79d33e57b05d24bd15baac362682b03933dfcda",
+          "n": 2
+        },
+        {
+          "patch": 704,
+          "commit": "db49e17c963a575fcccdc7c7867e9729ff3a393c",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00114.mp4"
+    "part_00115.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
