@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:36:29.125Z",
+  "updated_at": "2026-12-16T15:37:54.851Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,8 +19,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 364,
-  "translation_edit_count": 37,
+  "new_tag_rows_count": 371,
+  "translation_edit_count": 38,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -7138,11 +7138,111 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00120.mp4",
+      "source_sha256": "9901fa38156f3d6c0bae5782f8be0a161464c63c95afa13948c980d7b15b9e85",
+      "duration_s": 328.772667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 963,
+          "key": "0xD043A4A2",
+          "record_id": "story000:838:124",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 10
+        },
+        {
+          "patch": 963,
+          "key": "0xE8F70BE4",
+          "record_id": "story000:838:319",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 154
+        },
+        {
+          "patch": 963,
+          "key": "0x38A72467",
+          "record_id": "story000:838:122",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 222
+        },
+        {
+          "patch": 963,
+          "key": "0x7F90323C",
+          "record_id": "story000:838:486",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 226
+        },
+        {
+          "patch": 963,
+          "key": "0x5D51EDBC",
+          "record_id": "story000:838:361",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 232
+        },
+        {
+          "patch": 963,
+          "key": "0x31F4CA67",
+          "record_id": "story000:838:283",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 322
+        },
+        {
+          "patch": 964,
+          "key": "0xFC2B961C",
+          "record_id": "story000:838:602",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Brian và Jason nói trên xe; Brian ví Donnie với đứa trẻ bị bắt quả tang thò tay vào lọ bánh rồi nhờ ‘bố’ nói với ‘mẹ’, không nói về người thân thật. Local ngoài xe là lượt riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "963",
+          "key": "0x7F90323C",
+          "rec": "story000/838/486",
+          "en": "~sl:0:2.83~he wants daddy to tell mommy that he's sorry~sl:0~and it won't ever happen again. That's not smart!",
+          "old": "~sl:0:2.83~nó muốn daddy nói với mommy rằng nó xin lỗi~sl:0~và sẽ không bao giờ làm nữa. Thế không khôn!",
+          "vi": "~sl:0:2.83~nó muốn nhờ “bố” nói với “mẹ” là nó xin lỗi~sl:0~và sẽ không bao giờ tái phạm. Làm thế chẳng khôn chút nào!",
+          "timecode_s": 226,
+          "why": "Brian dùng chuyện đứa trẻ bị bắt thò tay vào lọ bánh để mỉa Donnie. Bố/mẹ là vai trong phép ví, không xác nhận quan hệ gia đình.",
+          "commits": [
+            "9eea60bc73a8c12c1179f715be832b75e37cd0bf",
+            "9f12a042c1fc64242356d082bdf1997bb7339e33"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 963,
+          "commit": "bf65a866fdafd31d97ca1426d7cb71a742dd62b8",
+          "n": 6
+        },
+        {
+          "patch": 964,
+          "commit": "814b19d33290d74b4e7fd64db834f91002889093",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00120.mp4"
+    "part_00121.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
