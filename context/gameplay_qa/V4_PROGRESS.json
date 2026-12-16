@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:12:07.138Z",
+  "updated_at": "2026-12-16T15:12:25.943Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,8 +18,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 268,
-  "translation_edit_count": 29,
+  "new_tag_rows_count": 273,
+  "translation_edit_count": 30,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -5427,11 +5427,109 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00090.mp4",
+      "source_sha256": "da9a4357f3dee21df4088c3239bf26d47d17ad37de5ae074f0f7a1869f5988a6",
+      "duration_s": 388.25,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 867,
+          "key": "0x1C604EA8",
+          "record_id": "story000:567:1232",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 322
+        },
+        {
+          "patch": 885,
+          "key": "0x71E85137",
+          "record_id": "story000:603:27",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 886,
+          "key": "0xCACF7EB2",
+          "record_id": "story000:603:162",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 106
+        },
+        {
+          "patch": 886,
+          "key": "0x84417FC3",
+          "record_id": "story000:603:178",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 202
+        },
+        {
+          "patch": 886,
+          "key": "0x3B006D42",
+          "record_id": "story000:603:119",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 885,
+          "key": "0x0A9748DA",
+          "record_id": "story000:603:15",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        }
+      ],
+      "observations": [
+        "Jason mời Lucia đi cùng, cô trêu sẽ uống mimosa với bạn và nói về anh. Trên đường hai người nói riêng về Brian, Donnie và việc xin phép. Donnie gọi điện xác nhận Dodo đang sửa tại Sherwin Boatworks, Southwind; tên cơ sở không phải tag."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "885",
+          "key": "0x71E85137",
+          "rec": "story000/603/27",
+          "en": "\"Then... I don't know, guess me and the girls will get some mimosas and talk about you.\"",
+          "old": "Rồi... không biết nữa, chắc đi uống mimosa với mấy cô bạn rồi ngồi nói chuyện về ông đó.",
+          "vi": "Rồi... em cũng chưa biết. Chắc em đi uống mimosa với mấy cô bạn rồi ngồi nói chuyện về anh.",
+          "timecode_s": 130,
+          "why": "Lúc còn trong nhà Lucia nói trực tiếp với Jason, không gọi anh ở ngôi ba.",
+          "commits": [
+            "7715b7873d8f5cfb2e63a1011038a77707cd3527",
+            "3d0b815a8ba76a5063add772f988d3b627f821f3"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 867,
+          "commit": "5df1e7068da2296b8045fa29636bd957856a4d2d",
+          "n": 1
+        },
+        {
+          "patch": 885,
+          "commit": "305a26b778b54e61cc21ab89605441669c352460",
+          "n": 1
+        },
+        {
+          "patch": 886,
+          "commit": "abd3a79eaeb56862684b71ad8325685c95dd3a5d",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00090.mp4"
+    "part_00091.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
