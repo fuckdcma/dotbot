@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:28:33.316Z",
+  "updated_at": "2026-12-16T14:29:29.475Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -2262,11 +2262,28 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00025.mkv",
+      "source_sha256": "7e4b298a85f3e226e5b829aa8bdbf8fae169834420fb09a60f62510515c64690",
+      "duration_s": 96.274,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "The sampled short transition around the beach and watercraft contains Cal's text notification at 29s, not a speaker subtitle. Matched final:898:8398 and retained the existing rest/fishing reading."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00025.mkv"
+    "part_00026.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
