@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:15:59.408Z",
+  "updated_at": "2026-12-16T14:17:00Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -1662,5 +1662,23 @@
     "Audio, voices and branches not attributable with the current evidence remain open.",
     "Do not begin final line QA before confirmed upload completion, catalog reconciliation and V4 sample review."
   ],
-  "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md"
+  "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
+  "last_run": {
+    "scheduled_for": "2026-12-16T13:51:20Z",
+    "started_at": "2026-12-16T13:51:37.339733Z",
+    "recorded_at": "2026-12-16T14:17:00Z",
+    "run_wall_seconds": 1523,
+    "seconds_from_schedule": 1540,
+    "source_seconds": 10113.331,
+    "clips_sampled": 18,
+    "new_exported_tag_rows": 90,
+    "translation_edits": 10,
+    "prefetched": [
+      "part_00019.mkv",
+      "part_00020.mkv"
+    ],
+    "next_scheduled_for": "2026-12-16T14:21:20Z",
+    "end_reason": "Preserve the two-minute non-overlap buffer; next group needs room for reviewing, committing and verifying, beyond the time remaining after evidence and cache readback.",
+    "limits": "Sampled images and subtitles plus local ASR for navigation; not complete listening or line-by-line QA."
+  }
 }
