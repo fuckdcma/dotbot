@@ -661,3 +661,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01117–01121: dự tính, J-Wang và lời của Jason về Mattia
 - 01117 những lời Jason là dự tính có điều kiện. 01118 giữ dòng mờ riêng, không đổi câu Lucia khi bản đang xuất đã tự nhiên.
 - 01119–01120 Receptionist/J-Wang đổi nhãn theo từng khung dù nguồn biết Jalen. Jason ‘I got made’ là bị nhận ra. 01121 Lucia muốn Nate mắng cô ở quầy, không chỉ báo cho biết; Jason nói Mattia Tauro là người Ý sống ở đây, không phải Mattia trực tiếp nói.
+
+### V4 01122–01126: Kordell, ổ cứng và Kyle
+- 01122 Jason thuật lại lời về Kordell trước khi chính Kordell có cue. Lucia nêu khả năng tiếp cận; 01123 cô nói chưa rõ ổ cứng có gì. Không chuyển giả thuyết thành kết luận.
+- 01124/202s lời gọi Kyle mang tag Jason; bản ghi Lucia trùng English giữ riêng. Lectro/Stanier là tên xe, không phải tag giọng.
