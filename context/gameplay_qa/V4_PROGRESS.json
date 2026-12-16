@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:11:47.148Z",
+  "updated_at": "2026-12-16T23:13:05.756Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1921,
-  "translation_edit_count": 307,
+  "new_tag_rows_count": 1923,
+  "translation_edit_count": 308,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -8561,10 +8561,154 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01047.mp4",
+      "source_sha256": "eff09c5fd0216721bd82fa6ab7af4b74a13ab0802d368cf954f2b65ec8686863",
+      "source_drive_id": "19Bs-uDE-NUFI8D1E_x8KS7O-0-jEkv4y",
+      "duration_s": 401.467333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Chủ yếu gara/đi đường rồi menu hình xăm Signature, Standard và Mementos. Không thấy tag trong các khung mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01048.mp4",
+      "source_sha256": "5bbc0e231bc5ecf8128d07034cee91ddb0bbafff43e6c920e53d8bdbe92ea044",
+      "source_drive_id": "1rpxW9fDNrhp7UoDW7UbsQvwryOCTQ4or",
+      "duration_s": 399.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 989,
+          "key": "0xF0A5A95B",
+          "record_id": "story000:849:6323",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        }
+      ],
+      "observations": [
+        "274s Jason nói về xe ở tiệm; 322s Dropped Stance thuộc mục dáng xe. Hàng UI chưa có bản tagged song song, chưa sửa."
+      ],
+      "pending_records": [
+        "Patch 593/0x2928480D: gợi ý ‘Dáng xe hạ thấp’ cho lượt thuật ngữ; không đánh dấu đã sửa."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01049.mp4",
+      "source_sha256": "e9898eef6216f20e73f34574ec94cc52a9408639997e79451eeeaf407d372549",
+      "source_drive_id": "1ns-tdcWKGUoaygPXvDLbNj3cPsTSh1yq",
+      "duration_s": 404.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Toàn cảnh tùy chỉnh màu, mẫu, biển số và phụ kiện. Không gán các mục này cho người nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01050.mp4",
+      "source_sha256": "513052fdd512b7b11d274dc744c410753cd8092c8a71378dcb538a8ad284dbb4",
+      "source_drive_id": "1ta3t5KlRS7c2OP-I1N8WiUB7xP3ipu_A",
+      "duration_s": 400.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 118,
+          "key": "0x05D63149",
+          "record_id": "final:142:21",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 322
+        },
+        {
+          "patch": 223,
+          "key": "0x8CE513CE",
+          "record_id": "final:280:81",
+          "en": "Driver",
+          "vi": "Tài xế",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "322s Local, Lucia và Driver có ba tag sáng; câu chửi Local là riêng, không trộn với Driver. Sửa giọng khinh người và dấu ngắt; Lucia thốt ngắn không đủ chọn key."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "118",
+          "key": "0x05D63149",
+          "rec": "final/142/21",
+          "en": "What... the... hell... is wrong with you? Fucking peasant!",
+          "old": "Mày... Bị cái... Quái... Gì vậy? Đồ dân đen chết tiệt!",
+          "vi": "Mày... bị... cái quái gì vậy? Đồ nhà quê khốn kiếp!",
+          "timecode_s": 322,
+          "why": "Lời Local khinh bỉ người đi đường; giữ nhịp ngắt và sắc thái khinh người, không dùng cách gọi như phân tầng phong kiến.",
+          "commits": [
+            "363f53ba734faf081793c51e2844563e7ff2dd21",
+            "d0707120f2f7756f0ac94240677a90c5a69ad8b3"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 118,
+          "commit": "c6977e8be2f349f670885b4e88cae1484c1b75f3",
+          "n": 1
+        },
+        {
+          "patch": 223,
+          "commit": "c02e0ff3c02e1e3338c1f37fee67fc830aef4ab3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01051.mp4",
+      "source_sha256": "2518185907b9ea63acb3c54d34cb3fadf82cff4e3d8441a44f93f4de05fe9ad4",
+      "source_drive_id": "1C7ExEP-B1C5FVo4pNva6AGn6TXwaHpW1",
+      "duration_s": 402.366667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Sinh hoạt, lái xe rồi qua salon. 322s Barber hỏi còn cần gì, câu tổng quát chưa tách variant; không nhập với nhãn màu tóc."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01047.mp4"
+    "part_01052.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -8904,6 +9048,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1047,
-  "last_sequential_clip": 1046
+  "files_sample_reviewed_count": 1052,
+  "last_sequential_clip": 1051
 }
