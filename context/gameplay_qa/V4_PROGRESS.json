@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:42:38.882Z",
+  "updated_at": "2026-12-16T15:44:15.486Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,8 +19,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 402,
-  "translation_edit_count": 39,
+  "new_tag_rows_count": 409,
+  "translation_edit_count": 40,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -7795,11 +7795,111 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00131.mp4",
+      "source_sha256": "d64bcc71ff955706e79f2831eedd94ceac3542ad00ca7d07e682f60ccc6f6e77",
+      "duration_s": 390.366667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 887,
+          "key": "0xE70B2574",
+          "record_id": "story000:606:141",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        },
+        {
+          "patch": 887,
+          "key": "0x01160A80",
+          "record_id": "story000:606:272",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 154
+        },
+        {
+          "patch": 887,
+          "key": "0x2AA44A74",
+          "record_id": "story000:606:260",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 226
+        },
+        {
+          "patch": 887,
+          "key": "0x58AF27A5",
+          "record_id": "story000:606:202",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        },
+        {
+          "patch": 888,
+          "key": "0x8B9FD406",
+          "record_id": "story000:606:530",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        },
+        {
+          "patch": 888,
+          "key": "0xCED6B73D",
+          "record_id": "story000:606:595",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 250
+        },
+        {
+          "patch": 888,
+          "key": "0xFBF4CCCC",
+          "record_id": "story000:606:316",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cal chưa tin chuyện Donnie và nói chưa có đám tang. Sau khi bảo hai người đưa mình ra chỗ không ai nghe, Cal nghi họ thông đồng với Donnie; câu tiếp gọi Donnie là kẻ chủ mưu. 'In it with' không có nghĩa nằm chung."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "888",
+          "key": "0xFBF4CCCC",
+          "rec": "story000/606/316",
+          "en": "and you might be in it with Donnie!",
+          "old": "rồi có khi nằm chung với Donnie luôn!",
+          "vi": "rồi có khi hai người cũng thông đồng với Donnie!",
+          "timecode_s": 322,
+          "why": "Cal vừa bảo 'you guys got me out here' và ngay sau đó hỏi Donnie có phải kẻ chủ mưu không; đây là nghi ngờ đồng lõa, không phải nằm chung.",
+          "commits": [
+            "3687823589d66fedcc5ddf17926e32da37a02e01",
+            "3f93f189b4c540356f5187274c371e3a60203230"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 887,
+          "commit": "b4941d9101dec70561a410d070a1701b976817b0",
+          "n": 4
+        },
+        {
+          "patch": 888,
+          "commit": "c77e465cd4689ead8e7bcade73cd03d52dd9b34e",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00131.mp4"
+    "part_00132.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
