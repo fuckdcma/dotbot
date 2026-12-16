@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 32,
+  "completed_clip_count": 37,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 32,
+  "next_file_index": 37,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T05:32:11.884Z",
+  "updated": "2026-12-16T05:35:03.968Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -78,7 +78,13 @@
     "context/gameplay_qa/v3_00027-00031_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_819.tsv",
     "translated_tagged/american_bot_ready_patch_780.tsv",
-    "translated_tagged/american_bot_ready_patch_1158.tsv"
+    "translated_tagged/american_bot_ready_patch_1158.tsv",
+    "context/gameplay_qa/v3_00032-00036_pass01.tsv",
+    "context/gameplay_qa/v3_00032-00036_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00032-00036_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00032-00036_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_779.tsv",
+    "translated_tagged/american_bot_ready_patch_971.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -91,7 +97,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 91,
+    "verified_english_exact": 98,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -99,12 +105,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T05:21:20+00:00",
     "first_file": 17,
-    "last_file": 31,
-    "clip_count": 15,
-    "source_seconds": 4656.03,
-    "verified_tags": 21,
-    "total_verified_tags": 91,
-    "verified_translation_fixes": 4,
+    "last_file": 36,
+    "clip_count": 20,
+    "source_seconds": 6515.8193329999995,
+    "verified_tags": 28,
+    "total_verified_tags": 98,
+    "verified_translation_fixes": 7,
     "corrections": [
       {
         "file": 17,
@@ -133,11 +139,32 @@
         "patch": 1158,
         "key": "0x2A141699",
         "commit": "e8425e31133e43de96e7a78e215ecbfcc8e1af9a"
+      },
+      {
+        "file": 32,
+        "time_s": 450,
+        "patch": 866,
+        "key": "0x18B62B84",
+        "commit": "4dd8128540c980d7ba0a4d503bc45cae1489db05"
+      },
+      {
+        "file": 32,
+        "time_s": 68.5,
+        "patch": 780,
+        "key": "0xD8DE315E",
+        "commit": "7eaa915a2762b8eac29111f94ae712d472eb689a"
+      },
+      {
+        "file": 32,
+        "time_s": 81.35,
+        "patch": 780,
+        "key": "0x0D8D9ABC",
+        "commit": "7eaa915a2762b8eac29111f94ae712d472eb689a"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 652,
-    "work_elapsed_seconds_to_checkpoint_write": 540,
-    "batch_size_decision": "Nhóm 3: đạt 15 clip trong lượt; tiếp tục thêm vì còn ngân sách, không coi 15 là trần.",
+    "elapsed_seconds_to_checkpoint_write": 824,
+    "work_elapsed_seconds_to_checkpoint_write": 712,
+    "batch_size_decision": "Nhóm 4: đã chốt 20 clip, tiếp tục nếu kịp trước hạn; không dùng 16–18 làm trần.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -151,10 +178,11 @@
     "00014–00016: còn biến thể câu chào tổng đài Taxi, lời hỏi Joey và lời Bert về bồn rửa. Không gán theo đúng một câu trùng; Mandy nói với Bert không đồng nhất với nhân vật đang hiện. Nối 00017 trong nhà; chưa QA từng dòng.",
     "00017–00021: lượt mờ sau dòng Brian, giọng nền ở cảnh chuyển và một số cuộc gọi chưa khớp key; nối 00022.",
     "00022–00026: NPC nền chưa đủ chứng cứ; tên Juliana trong cuộc nói chuyện Kenton chưa chốt đối tượng; giữ riêng lời mờ sau Jeremy. Tiếp 00027.",
-    "00027–00031: nhánh của Kyle đã tách bằng câu trước; các câu ngắn ngoài khung chưa gán. Tách Zoe của minigame và Zoey trong cốt truyện; nối 00032."
+    "00027–00031: nhánh của Kyle đã tách bằng câu trước; các câu ngắn ngoài khung chưa gán. Tách Zoe của minigame và Zoey trong cốt truyện; nối 00032.",
+    "00032–00036: giữ chờ biến thể của một số câu quầy hoa, salon và thông tin sản phẩm không gắn khẳng định. Nối 00037 tại trại giam."
   ],
   "prefetch_next": [
-    32,
-    33
+    37,
+    38
   ]
 }
