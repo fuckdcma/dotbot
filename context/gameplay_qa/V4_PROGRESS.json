@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:54:04.797Z",
+  "updated_at": "2026-12-16T14:54:08.344Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,8 +18,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 193,
-  "translation_edit_count": 20,
+  "new_tag_rows_count": 197,
+  "translation_edit_count": 21,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -3869,11 +3869,88 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00058.mp4",
+      "source_sha256": "cd6ae24fbb8b017b3a255fc818e61a0887c32df575f572cd1130aff481083a80",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1115,
+          "key": "0x6B126FCA",
+          "record_id": "story000:1080:409",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 162
+        },
+        {
+          "patch": 1115,
+          "key": "0x9E26AB75",
+          "record_id": "story000:1080:301",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 177
+        },
+        {
+          "patch": 1115,
+          "key": "0xABCDC6C3",
+          "record_id": "story000:1080:176",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 178
+        },
+        {
+          "patch": 1116,
+          "key": "0xC2DF1F6A",
+          "record_id": "story000:1080:817",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 168
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Around 162–178s Lucia and Jason are having a private conversation about the group and Donnie. Preserve the deadpan chest joke while keeping scene-specific terms of address.",
+        "Later workout, sleep and item prompts are HUD; brief wording at 298s is insufficient to assign an exact source key."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 1116,
+          "key": "0xC2DF1F6A",
+          "rec": "story000/1080/817",
+          "en": "\"Yeah, he talked at my tits for a while.\"",
+          "old": "Ừ, ông ta nói chuyện với hai bầu ngực tôi một hồi.",
+          "vi": "Ừ, ông ta nói chuyện với ngực em được cả một hồi.",
+          "timecode_s": 168,
+          "why": "Lucia nói riêng với Jason về Donnie. Giữ câu mỉa nói với ngực thay vì cô ấy và không đột ngột đổi sang tôi trong chính đoạn với Jason.",
+          "commits": [
+            "409d4f548ab8c7551bd691c212e95c8d5c4f46c1",
+            "41ef43b364063b2715f49d45e5c1323c3967e727"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1115,
+          "commit": "9df1c421f64e55d49af10b8b3d362f6dff2a2125",
+          "n": 3
+        },
+        {
+          "patch": 1116,
+          "commit": "34625082f0f510d12e61d880f1cb9f87be49db18",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00058.mp4"
+    "part_00059.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
