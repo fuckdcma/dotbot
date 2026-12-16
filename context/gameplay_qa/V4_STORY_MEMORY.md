@@ -204,3 +204,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ## V4 00310 và 00313: cuộc gọi sau khi dọn chỗ ở, hai người lạ tại Bayside
 - 00310/00:34–00:54: Lucia và Jason gọi nhau ở phòng tập, nói về D và việc lo ổn chỗ ở trước khi nhận việc khác. Sáu câu cùng nhóm hội thoại FLOW_S000_CH3LUCIA dù nằm ở nhiều patch (865–871); dùng anh–em trong hai câu đã sửa, không gán diễn biến này cho các biến thể chào tương tự. “Yes, ma'am” là cách đáp riêng của đoạn.
 - 00313/02:56–03:25: hai lượt cùng mang nhãn Stranger, dữ liệu gắn Jaylah hỏi chuyện đi cùng nhóm Frank và Marv đáp rồi nhận xét Clint. “304” là số phòng nói tới trong mạch này. Giữ giọng giễu của Marv; lời kể về Clint không phải diễn biến đã được độc lập xác nhận.
+
+## V4 00321–00322: hồi thoại ở Bayside và nhãn luật sư đổi khi tương tác
+- 00321/00:49–01:03: câu gọi Jaylah và đuôi câu felony/couch nối với lời Marv ở 00313/02:58; giữ Kitty Litter là tên được nói trong cảnh. Jason nối lại chuyện với Lucia ở 04:34 rồi nhắc khoản để dành cho Tommy ở 04:45; câu “what was I saying?” thuộc bản ghi dùng chung nên lược đại từ thay vì áp “anh” toàn bộ.
+- 00322/00:34–02:00: mở đầu hiện Dumpster Man, sau khi bắt chuyện hiện Dumpster Lawyer. Cùng mã giọng REA, vẫn giữ hai nhãn đúng từng cue. Ông tự xưng luật sư, nói về thông tin mật và một công tố viên ở Las Venturas. Đó là lời nhân vật, không xác nhận những điều ông kể. 01:14–01:19 lặp hình ảnh táo thối; “from here on out” chỉ từ giờ trở đi.
