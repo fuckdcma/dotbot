@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:38:19.257Z",
+  "updated_at": "2026-12-16T14:40:02.031Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,8 +47,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 169,
-  "translation_edit_count": 15,
+  "new_tag_rows_count": 175,
+  "translation_edit_count": 17,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -3148,11 +3148,142 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00041.mp4",
+      "source_sha256": "68aa09d47917216987193c608167a6376772d84986a820b69cbcb6ca3721df24",
+      "duration_s": 395.200667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 968,
+          "key": "0x1F4F0A7D",
+          "record_id": "story000:842:230",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        },
+        {
+          "patch": 969,
+          "key": "0x7BF90E0B",
+          "record_id": "story000:842:337",
+          "en": "Kat",
+          "vi": "Kat",
+          "timecode_s": 274
+        },
+        {
+          "patch": 969,
+          "key": "0x9100174F",
+          "record_id": "story000:842:558",
+          "en": "Andy",
+          "vi": "Andy",
+          "timecode_s": 370
+        },
+        {
+          "patch": 971,
+          "key": "0x66E3C3B6",
+          "record_id": "story000:842:1586",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 130
+        },
+        {
+          "patch": 972,
+          "key": "0xEC164F59",
+          "record_id": "story000:842:1852",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 974,
+          "key": "0x7BBAFE44",
+          "record_id": "story000:842:2950",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "At 10s Lucia calls her nine months a government job in banter after release. Two equivalent English variants get the same deadpan wording, but neither gets an exact variant tag from this span.",
+        "Kat and Lucia's dialogue around 274–298s concerns the baby moving, not dancing on the floor despite the main scene's dance prompt. At 394s Lori, Lucia and Andy have three independently displayed subtitle labels."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 10,
+          "keys": [
+            "0x83B0181C",
+            "0xF95DE5FA"
+          ],
+          "reason": "Both are same joking wording; exact displayed variant unresolved and tag unchanged."
+        }
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": 969,
+          "key": "0x83B0181C",
+          "rec": "story000/842/576",
+          "en": "\"Yeah, a nine month government job.\"",
+          "old": "Ừ, việc chính phủ giao trong chín tháng.",
+          "vi": "Ừ, làm việc cho nhà nước chín tháng liền.",
+          "timecode_s": 10,
+          "why": "Lucia vừa ra trại và nói đùa về thời gian thụ án như một công việc nhà nước. Giữ lối nói tỉnh bơ ở cả hai biến thể, không biến thành nhiệm vụ do chính phủ giao.",
+          "commits": [
+            "1e1f0af04430abc863b8851924bcb21737146eb0",
+            "ee19da051ff5061a3fd71dd743422a9c840896d2"
+          ]
+        },
+        {
+          "patch": 973,
+          "key": "0xF95DE5FA",
+          "rec": "story000/842/2356",
+          "en": "\"Yeah, a nine month government job.\"",
+          "old": "Ừ, việc chính phủ giao trong chín tháng.",
+          "vi": "Ừ, làm việc cho nhà nước chín tháng liền.",
+          "timecode_s": 10,
+          "why": "Lucia vừa ra trại và nói đùa về thời gian thụ án như một công việc nhà nước. Giữ lối nói tỉnh bơ ở cả hai biến thể, không biến thành nhiệm vụ do chính phủ giao.",
+          "commits": [
+            "eb9409ac978422781734784054fdbfa877c8833b",
+            "bb8c13ca1cd2650b20e51d9d4195e19484b09fc3"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 968,
+          "commit": "e97f084f2ca5840ab393f2dcd85ad59ff2a7e653",
+          "n": 1
+        },
+        {
+          "patch": 969,
+          "commit": "248fdb6321ba363fad928e1068395a7c1688b8e1",
+          "n": 2
+        },
+        {
+          "patch": 971,
+          "commit": "da8a52a80105939212a3bba153971ced1db55dce",
+          "n": 1
+        },
+        {
+          "patch": 972,
+          "commit": "92d468054f88ab35e5922527ba532284362e0c4f",
+          "n": 1
+        },
+        {
+          "patch": 974,
+          "commit": "a488a7681feb40f4b319aa6e4e3ee6131dba17a0",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00041.mp4"
+    "part_00042.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
