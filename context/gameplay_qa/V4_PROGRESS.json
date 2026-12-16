@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:43:52.015Z",
+  "updated_at": "2026-12-16T16:47:31.485Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 634,
-  "translation_edit_count": 73,
+  "new_tag_rows_count": 644,
+  "translation_edit_count": 78,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -12624,11 +12624,295 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00217.mp4",
+      "source_sha256": "928126bf94e5669e630d262c6d160a215d08c262b796765a7a4b90266f98db3e",
+      "source_drive_id": "1JHyfZSs_mlPKnpF0nRsnppIwIms4l0tp",
+      "duration_s": 394.267333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 457,
+          "key": "0x7B429714",
+          "record_id": "final:586:341",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 34
+        },
+        {
+          "patch": 978,
+          "key": "0xF06C205E",
+          "record_id": "story000:849:442",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1044,
+          "key": "0x9637A5CA",
+          "record_id": "story000:867:13702",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1096,
+          "key": "0xF5E2668D",
+          "record_id": "story000:1016:961",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:34 Jason và nhân viên có hai lượt được gắn tag riêng trong tiệm; ngăn tiền thuộc quầy, không phải két sắt. 01:22 có Local, Lucia và Staff Member cùng hiện nhưng khác lượt. 06:10 Lucia hỏi thăm vết thương của Jason, khớp bản bắt đầu 'So...'."
+      ],
+      "pending_records": [
+        "01:22 câu chửi rất ngắn, không chọn bản ghi chỉ từ lời và tag nhóm."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "978",
+          "key": "0xF06C205E",
+          "rec": "story000/849/442",
+          "en": "\"Alright let's empty those registers, let's go!\"",
+          "old": "Rồi, vét hết mấy két tiền, làm thôi!",
+          "vi": "Rồi, vét hết tiền trong mấy ngăn ở quầy, nào!",
+          "timecode_s": 34,
+          "why": "Jason nói về ngăn tiền ở quầy trong tiệm; Lucia cũng gọi đúng vật đó ngay sau. 'Registers' không phải két sắt.",
+          "commits": [
+            "9ee6d1de948f8df226d46805e528944f44c7cafb",
+            "df0a96f5ee5d1cc7f43044227f443b25b3960b6c"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 457,
+          "commit": "45519d9dfe58ccfccbe8e1251b17c0bc0099c5e0",
+          "n": 1
+        },
+        {
+          "patch": 978,
+          "commit": "52e522d8a50b6c3ba2c1a0dd7cf3b52e4f0c2dff",
+          "n": 1
+        },
+        {
+          "patch": 1044,
+          "commit": "0c1bbe2420ab893da41317e0087e589d0806ccdc",
+          "n": 1
+        },
+        {
+          "patch": 1096,
+          "commit": "c728271425cb0d49f1547824544a56b5e8fc31ef",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00218.mp4",
+      "source_sha256": "cbe75e8bb030434532774fbb207b97127ffb26d616e67ab6c34c7208e7b0edae",
+      "source_drive_id": "1lzk6IObQf03drYbQRa2uFk_AL9VtdOcX",
+      "duration_s": 395.400667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 144,
+          "key": "0x5F418D54",
+          "record_id": "final:175:350",
+          "en": "Hostage",
+          "vi": "Con tin",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1017,
+          "key": "0xD2580536",
+          "record_id": "story000:867:78",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        },
+        {
+          "patch": 58,
+          "key": "0x3EB4550B",
+          "record_id": "final:52:101",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:34 Lucia nhắc chuyện Jason từng ở quân đội, không nhầm người được nói đến. 01:46 dòng Locals tách khỏi câu Lucia nói sẽ dừng. 02:10 Hostage dùng giả định có thai và nuôi chó, không xác nhận sự kiện."
+      ],
+      "pending_records": [
+        "00:34 hai bản trùng 'selling liquor to locals' và 04:34 câu ngắn 'Might be worth it'; chưa chọn được biến thể."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1017",
+          "key": "0xD2580536",
+          "rec": "story000/867/78",
+          "en": "\"Whoa okay, relax. I'm done.\"",
+          "old": "Úi được rồi, bình tĩnh. Tôi chịu.",
+          "vi": "Này, được rồi, bình tĩnh. Tôi dừng đây.",
+          "timecode_s": 106,
+          "why": "Lucia đáp riêng sau khi người trong tiệm kêu để họ yên, nghĩa là cô dừng việc đang làm, không phải 'tôi chịu'.",
+          "commits": [
+            "51b519c630d4a5aec3ed16967b909f19786ab2c4",
+            "3d1727db44a1967e796cd2b12e9bc3d393f0a622"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 144,
+          "commit": "d67787c27a9ba9b467a2e4e680aa4d27ad0a1673",
+          "n": 1
+        },
+        {
+          "patch": 1017,
+          "commit": "66173b35feae1d3d2c9e85dbe4d40c895a9f2682",
+          "n": 1
+        },
+        {
+          "patch": 58,
+          "commit": "4e8ac0228e1bc056148b5018662ca913912bb355",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00219.mp4",
+      "source_sha256": "e67ee02d289f29c2f6e8634b38c6618585fc042ee396a0b8e786a834741bd51f",
+      "source_drive_id": "1X2NoSBhfN5l-KEBjrdna0D7Oiyy-9NgS",
+      "duration_s": 399.45,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 864,
+          "key": "0x6DF105B2",
+          "record_id": "story000:567:100",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 171
+        },
+        {
+          "patch": 866,
+          "key": "0xC49832FF",
+          "record_id": "story000:567:808",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 178
+        },
+        {
+          "patch": 866,
+          "key": "0xCFA54919",
+          "record_id": "story000:567:1145",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 180
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:20–01:51 cuộc gọi nhóm; Vicki trực tiếp gọi Lucia ở một câu nhưng cũng đề cập cả nhóm. 02:51–03:00 Jason hỏi Jordy, Lucia nói Jordy là con gái Vicki và nhận xét về chính Vicki. Câu tiếp Jason hỏi Lucia về Delights; giữ anh–em."
+      ],
+      "pending_records": [
+        "Các bản ghi của lời Vicki về Frankie và số tiền có nhiều biến thể dùng chung câu hiện trên hình; không gán hàng loạt."
+      ],
+      "translation_edits": 3,
+      "translation_changes": [
+        {
+          "patch": "864",
+          "key": "0x6DF105B2",
+          "rec": "story000/567/100",
+          "en": "\"Hm... You would know, I guess. Who's Jordy?\"",
+          "old": "Hừm... Chắc cậu biết rõ. Jordy là ai?",
+          "vi": "Ừm... Chắc em biết rõ hơn. Jordy là ai?",
+          "timecode_s": 171,
+          "why": "Jason hỏi Lucia về Jordy sau cuộc gọi nhóm của Vicki; cô đáp ở lời ngay sau.",
+          "commits": [
+            "c706209d3a78044a81216253dcc525af77366aa5",
+            "90422599642ec5d0c828f5af1fcaa15c7daf0b8d"
+          ]
+        },
+        {
+          "patch": "866",
+          "key": "0xC49832FF",
+          "rec": "story000/567/808",
+          "en": "\"Her daughter. She's kinda in the same boat as us, so... I think she's serious... about money, at least.\"",
+          "old": "Con gái của Vicki. Cô ấy cũng cùng cảnh với mình, nên... em nghĩ cô ấy nghiêm túc... ít nhất là chuyện tiền.",
+          "vi": "Con gái Vicki. Vicki cũng lâm cảnh như mình, nên... em nghĩ cô ấy nói nghiêm túc... ít nhất là chuyện tiền.",
+          "timecode_s": 178,
+          "why": "Câu hỏi trước là Jordy là ai; Jordy là con gái Vicki. Người nói nghiêm túc về tiền là Vicki trong cuộc gọi, không phải Jordy.",
+          "commits": [
+            "813cc53c311bf09358f00b47753ee6885e1d2e77",
+            "786579ff2a41f1833400d321181c4dd008a3dbd3"
+          ]
+        },
+        {
+          "patch": "866",
+          "key": "0xCFA54919",
+          "rec": "story000/567/1145",
+          "en": "\"Well, you've been to Delight's. You think we can handle it?\"",
+          "old": "Chà, cậu từng tới Delight's rồi. Nghĩ mình lo được chứ?",
+          "vi": "Em từng tới Delights rồi mà. Em nghĩ mình lo được không?",
+          "timecode_s": 180,
+          "why": "Cùng lượt trao đổi Jason–Lucia; thống nhất anh–em, dùng cách ghi Delights đã dùng trong cảnh Vicki.",
+          "commits": [
+            "813cc53c311bf09358f00b47753ee6885e1d2e77",
+            "786579ff2a41f1833400d321181c4dd008a3dbd3"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 864,
+          "commit": "6d6f052df466f2763cae25ba062065923496b80f",
+          "n": 1
+        },
+        {
+          "patch": 866,
+          "commit": "6782e7aaa9d3afd42df328fa68f869ff5d12f00c",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00220.mp4",
+      "source_sha256": "41a4d6fefc3507e057f904253d9acac5cfed3ab4f1468de1f253a429aa1f538f",
+      "source_drive_id": "1v-SX08TKoLapP455_RbnCOoC_y1y-1UN",
+      "duration_s": 394.016667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Menu quần áo từ đầu đến cuối các mốc đã rà; các từ Wear Style, Not owned, Added/Removed from trunk mô tả thao tác hoặc trạng thái, không phải thoại trong tiệm."
+      ],
+      "pending_records": [
+        "ASR có nhiều câu lặp không gắn được với hình hoặc phụ đề; không dùng để sửa lời thoại."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00217.mp4"
+    "part_00221.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
