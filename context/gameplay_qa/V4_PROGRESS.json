@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:28:50.534Z",
+  "updated_at": "2026-12-16T15:29:13.515Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 301,
+  "new_tag_rows_count": 312,
   "translation_edit_count": 33,
   "files_sample_reviewed": [
     {
@@ -6156,11 +6156,128 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00107.mp4",
+      "source_sha256": "5c6d8008634ace9a27269d33f40fb04c49617658a8f8b0e55b1c7f7e04e4a93e",
+      "duration_s": 391.633333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 967,
+          "key": "0x214D9172",
+          "record_id": "story000:841:323",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 34
+        },
+        {
+          "patch": 967,
+          "key": "0xC391AAC4",
+          "record_id": "story000:841:194",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 82
+        },
+        {
+          "patch": 967,
+          "key": "0x79B216AA",
+          "record_id": "story000:841:423",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 106
+        },
+        {
+          "patch": 967,
+          "key": "0x99D0D5FF",
+          "record_id": "story000:841:402",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 130
+        },
+        {
+          "patch": 967,
+          "key": "0xE0A40831",
+          "record_id": "story000:841:150",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 202
+        },
+        {
+          "patch": 967,
+          "key": "0x2E186052",
+          "record_id": "story000:841:11",
+          "en": "Dispatcher",
+          "vi": "Kiểm soát viên không lưu",
+          "timecode_s": 298
+        },
+        {
+          "patch": 967,
+          "key": "0xC57AD2E2",
+          "record_id": "story000:841:369",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 322
+        },
+        {
+          "patch": 967,
+          "key": "0xD15384EF",
+          "record_id": "story000:841:85",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 346
+        },
+        {
+          "patch": 968,
+          "key": "0x27F97922",
+          "record_id": "story000:841:474",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 58
+        },
+        {
+          "patch": 968,
+          "key": "0xBD9B78CC",
+          "record_id": "story000:841:471",
+          "en": "Pilot Pete",
+          "vi": "Phi công Pete",
+          "timecode_s": 250
+        },
+        {
+          "patch": 968,
+          "key": "0x8A64FE43",
+          "record_id": "story000:841:579",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Brian nói có người phàn nàn số hàng bị thiếu; không biến lời thuật lại thành xác nhận. Trên máy bay, Pilot Pete và Dispatcher là hai giọng/kênh khác nhau; giữ nguyên NL74573. Sau đó Donnie bảo Jason tiếp tục bay khi Pete hạ cánh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 967,
+          "commit": "c8d0fc3198caefd88459c01f37210de82f24eaeb",
+          "n": 8
+        },
+        {
+          "patch": 968,
+          "commit": "00a571f95bf3a0f8327547d65a0a82fc2038a8c6",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00107.mp4"
+    "part_00108.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
