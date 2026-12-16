@@ -1695,3 +1695,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00180 · 00:49 | 0xB65E8BD6 | Hai phụ đề có nhãn Stranger và Lucia cùng khung, không gộp. |
 | 00181 · 01:45 | — | Raul lên tiếng trong cảnh có Nicole; hai bản câu ngắn giống hệt chưa đủ phân biệt. |
 | 00182 · 04:52 | 0x7316457C | Lucia nói với Jason ở bàn; Boobie chỉ được nhắc tới. Cuộc gọi Raul trước đó riêng. |
+
+## Gameplay v3 · 183–187
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00183 · 02:31 | 0x771495FF;0x127060DD | Lucia cảm ơn Valentina đã thu xếp; cuộc nói chuyện cả hai nhân vật có mặt. |
+| 00184 · 06:25 | 0x105B527C | Lucia gọi mẹ Mia về hóa đơn điện. Lời máy ở trước dùng nhãn Automated Voice. |
+| 00185 · 00:12 | 0x5796FA21 | Lucia chuyển sang tự xưng mẹ khi nói với con. Không lấy cặp xưng hô từ cuộc gọi trước. |
+| 00186 · 01:45 | 0xF12489E1 | Người địa phương nói với Jason bên quầy. Sau đó Jason và Lucia ở hồ bơi. |
+| 00187 · 01:31 | 0x08A5EE5A | Lucia hỏi Valentina về thu xếp gặp luật sư; outro là của người đăng, không phải cốt truyện. |
