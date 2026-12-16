@@ -486,3 +486,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00840/370s Jason bàn đường giá coin; 00841/298s Lucia nói có lẽ không chuyển đến AudaCity. 00843/34s nhãn Voicemail là lời ghi âm quảng bá; 250s Jason gọi Lucia ‘mami’ thân mật.
 - 00845/10–34s Lucia và Cal qua điện thoại; 00849/250s Jason nêu giả định về Tommy, không phải đã quyết. 298s Valentina tự giới thiệu và 370s Lucia chọc Jason bằng họ tên đầy đủ.
 - 00850/322s tái xác nhận nhãn Stranger ở lời than nước nóng. 00853/34s lời mờ sau Jason không do tag xác định; 82s ba dòng sáng tách cue. 00854/29s Big House Storage là tên chỗ cho thuê từng ô kho, không phải cả nhà kho.
+
+### V4 00860–00869: biệt danh, lời đề nghị và nhãn Marv
+- 00861/298–322s Yasmani dùng ‘papo’ và ‘Perfecto’. ‘papo’ không tự chứng minh quan hệ gia đình; các bản ghi gần/trùng đang chờ. 00862/202s Lucia hỏi Yasmani có đáng tin không, chưa xác nhận.
+- 00863/154s ‘get some ink together’ là rủ đi xăm cùng nhau. 00866/130s và 154s tag Marv thay vì Stranger đã thấy ở 00778/130s và 00717/298s, giữ chứng cứ hai cách hiển thị. 00869/322s Leg Extensions là bài duỗi gối trong UI.
