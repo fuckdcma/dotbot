@@ -254,3 +254,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00406/03:14–03:46 Mia khoe vụ bán nhà, rủ Lucia xem buổi mở cửa và muốn giúp con có chỗ đứng. Không hiểu “set you up” là mai mối. 06:10 Caminos Associates là ý tưởng hai mẹ con của Mia.
 - 00408/00:10 Caller báo Lucia vắng buổi lao động; chưa xác minh danh tính người gọi. 00409/00:13–01:01 Mia muốn về văn phòng vì có khách, Lucia nhắc M7 và cấm mẹ quay lại căn nhà; việc Gary cố ý là suy đoán của Mia. Các biến thể cùng lời giữ chờ.
 - 00410/00:25–00:34 Mia tìm đồ trang điểm và nói mẹ có; Not on me ở dòng mờ là lượt khác. 01:46 Lorena không đưa Tomás ra nghe máy vì bọn trẻ đang ở với Diego; không dịch như Lorena chỉ nói ‘tôi không tiện’ và không gộp với tin nhắn sau đó.
+
+## V4 00413–00417: chuyện Lucia kể về mẹ
+- 00413/04:46–05:10: mạch PTFR_CHAT_MIA_POST. Lucia nói mình có thể đã bảo mẹ là Jason không muốn có con rồi lại nói đã gọi anh. Giữ “hình như/có khi” của lời kể; đây không phải ý Jason tự xác nhận. “She” nối về mẹ Lucia.
+- 00413/01:22–01:27 Stranger tìm thấy đồ và phàn nàn màn hình nứt. 00415/04:10 Stranger tự xưng Caden O, đó là thông tin trong lời thoại, không ghi đè Tagname_EN hiển thị. 00417/01:22 “out for a minute” nghĩa là ở ngoài khá lâu, không phải đúng một phút.
