@@ -130,3 +130,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00215/05:22: Lucia mời Jason xem cùng; khung sau cho thấy cả hai ngồi chung trước TV. Chương trình TV và nội dung điện thoại không phải lời của hai người. 00216/01:20–01:22: Jason bảo ra ngoài một lát, Lucia đáp tạm biệt. Tại 04:34, chính Jason hỏi Lucia có muốn ra ngoài không.
 - 00216/01:46: nhãn Shanese hiển thị trực tiếp, khác cảnh trước có nhãn Resident. Không thay thế chung mọi nhãn bằng tên riêng.
 - 00217–00218: các nhãn Local/Locals, Hostage, Staff Member, Lucia và Jason có lúc xuất hiện cùng màn hình; không gộp câu. Jason nhắc ngăn đựng tiền ở quầy, không phải két sắt. Câu giả định của con tin vẫn là giả định; không coi có thai là tình tiết đã xảy ra.
+
+## V4 00219: Vicki, Jordy và Delights
+- 01:20–01:51: Vicki nói với cả Jason và Lucia qua cuộc gọi nhóm. Câu gọi tên Lucia phân biệt với phiên bản Vicki trực tiếp gọi Jason; các biến thể cùng chữ còn chờ đối chiếu tiếp. Kế hoạch kiếm tiền và đưa Jordy ra khỏi nơi ở hiện tại là đề xuất của Vicki, chưa phải việc đã xảy ra.
+- 02:51–03:00: Jason hỏi Jordy là ai; Lucia trả lời là con gái Vicki và nói tiếp về sự nghiêm túc của Vicki khi bàn chuyện tiền. Không gộp hai người thành một đối tượng đại từ. Jason hỏi Lucia về Delights ngay sau đó; giữ anh–em trong cảnh này.
