@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 81,
+  "completed_clip_count": 86,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 81,
+  "next_file_index": 86,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T06:10:50.510Z",
+  "updated": "2026-12-16T06:13:55.597Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -142,7 +142,13 @@
     "context/gameplay_qa/v3_00076-00080_tag_evidence.tsv",
     "context/gameplay_qa/v3_00076-00080_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_1070.tsv",
-    "translated_tagged/american_bot_ready_patch_1065.tsv"
+    "translated_tagged/american_bot_ready_patch_1065.tsv",
+    "context/gameplay_qa/v3_00081-00085_pass01.tsv",
+    "context/gameplay_qa/v3_00081-00085_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00081-00085_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00081-00085_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_1063.tsv",
+    "translated_tagged/american_bot_ready_patch_1069.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -155,7 +161,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 162,
+    "verified_english_exact": 171,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -163,12 +169,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T05:51:20+00:00",
     "first_file": 46,
-    "last_file": 80,
-    "clip_count": 35,
-    "source_seconds": 12166.601000999999,
-    "verified_tags": 46,
-    "total_verified_tags": 162,
-    "verified_translation_fixes": 12,
+    "last_file": 85,
+    "clip_count": 40,
+    "source_seconds": 14447.997001,
+    "verified_tags": 55,
+    "total_verified_tags": 171,
+    "verified_translation_fixes": 15,
     "corrections": [
       {
         "file": 46,
@@ -253,11 +259,32 @@
         "patch": 1065,
         "key": "0xC03F6E81",
         "commit": "65f81231d768fb2f4f4c5f0a470ae39b47904191"
+      },
+      {
+        "file": 77,
+        "time_s": 65,
+        "patch": 1070,
+        "key": "0x87A14496",
+        "commit": "68909f599bb84423482939afc68502d0911e9060"
+      },
+      {
+        "file": 79,
+        "time_s": 117,
+        "patch": 1065,
+        "key": "0xC03F6E81",
+        "commit": "65f81231d768fb2f4f4c5f0a470ae39b47904191"
+      },
+      {
+        "file": 83,
+        "time_s": 377,
+        "patch": 1063,
+        "key": "0x7B4B12B5",
+        "commit": "92e8e8a6655908ae4e25151a41c30d18715a8b70"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1171,
-    "work_elapsed_seconds_to_checkpoint_write": 1093,
-    "batch_size_decision": "Nhóm 7: thêm năm clip, tiếp tục nếu phần kế chốt được trước mốc đệm.",
+    "elapsed_seconds_to_checkpoint_write": 1356,
+    "work_elapsed_seconds_to_checkpoint_write": 1278,
+    "batch_size_decision": "Nhóm 8: thêm năm clip, tách lời qua điện thoại, thoại trực tiếp và lời mờ.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -281,10 +308,11 @@
     "00061–00065: phần giọng chồng ở trại và vai Aviator không gán danh tính khi chưa đủ nguồn. Tiếp 00066.",
     "00066–00070: câu về chị Cal có nhiều biến thể ở đầu 00066 nên chưa chọn. Giữ người được nhắc tách khỏi người đang nói. Nối 00071.",
     "00071–00075: giữ các biến thể trùng của Cal và Galecki. Không gán tên cá nhân cho Cop/Local. Nối 00076.",
-    "00076–00080: hai key lời Linda với Chester giống nhau, chưa chọn. Frankie nói tiếng Pháp có biến thể lặp. Nối 00081."
+    "00076–00080: hai key lời Linda với Chester giống nhau, chưa chọn. Frankie nói tiếng Pháp có biến thể lặp. Nối 00081.",
+    "00081–00085: các tin thoại trùng của Lucia và lời đáp mờ sau Dr. Bill chưa chọn người/biến thể. Nối 00086."
   ],
   "prefetch_next": [
-    81,
-    82
+    86,
+    87
   ]
 }
