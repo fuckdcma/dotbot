@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T20:56:36.810Z",
+  "updated_at": "2026-12-16T20:57:52.177Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1508,
-  "translation_edit_count": 268,
+  "new_tag_rows_count": 1512,
+  "translation_edit_count": 269,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -11523,10 +11523,173 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00650.mp4",
+      "source_sha256": "e5bcb87a9220d17bac5a0b84a6a572e7e8afadd58e3b2ea240705123f33f9029",
+      "source_drive_id": "1nEOiZcMEYtBNAoqJsmIp4QMOcmgsq6Zq",
+      "duration_s": 32.833333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–29s HUD tăng 27% lên 35%, giữ 1/6 trong các khung mẫu; không có kết quả chung cuộc."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00651.mp4",
+      "source_sha256": "666382bb68bb5f2c8051b0922787d3907ff515b898b1554bfe6f1abed78ac5df",
+      "source_drive_id": "1nQSBa9bDpmLDH6XBaJUqanKq-mDZXKhJ",
+      "duration_s": 319.172688,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s 38% rồi 58s 6%; lại 7% ở 298s, phân biệt các lượt. 82s Access, Security, Tracker và Sell Value là bảng thông tin xe."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00652.mp4",
+      "source_sha256": "c8c3862408bffc84a27a4cbc50496f897e4a72022672d6cba73225fd35bc8166",
+      "source_drive_id": "1eLpq4DmbM2tEdSl1qHmR2205QQRUmMVL",
+      "duration_s": 32.233333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1147,
+          "key": "0x93FEB570",
+          "record_id": "story000:1203:146",
+          "en": "Marta \"Bebé\"",
+          "vi": "Marta \"Bebé\"",
+          "timecode_s": 21
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "21s hiện đầy đủ Marta ‘Bebé’ và câu trêu người nghe ít ra còn sống; 2/6 là vị trí lúc đó."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1147,
+          "commit": "a9da0e0bce5e12e4054416e02793a09e3adb1828",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00653.mp4",
+      "source_sha256": "ec2f0b1296b777ad2940f515eea81521bcd726df5e2ed70b2e63eab364e87557",
+      "source_drive_id": "1t6UkeZ8dglIAOZwH4wIqQygQSuzIW6F1",
+      "duration_s": 314.772688,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 357,
+          "key": "0xDCF2561C",
+          "record_id": "final:452:165",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1147,
+          "key": "0xD31B0012",
+          "record_id": "story000:1203:4",
+          "en": "Ricky \"Big Rick\"",
+          "vi": "Ricky \"Big Rick\"",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s Ricky ‘Big Rick’ dùng ‘twelve’ như tiếng lóng chỉ cảnh sát; 250s Cop nói câu khác. Không nối hai người thành một lượt."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 357,
+          "commit": "e5566533b80fd7ec03a02835b2bd792686129de8",
+          "n": 1
+        },
+        {
+          "patch": 1147,
+          "commit": "cbd91e653bed2fbc4eaae787f92cd0117fda1969",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00654.mp4",
+      "source_sha256": "cb49e50745d2dd1b5ebd792ca256ce1e37f486ad4f6bc3b0e41c33bd6c0b9eb4",
+      "source_drive_id": "1QkNyKN68BMCsPS-vxmwjXM3rRubANMfT",
+      "duration_s": 43,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1146,
+          "key": "0x0EC15CC6",
+          "record_id": "story000:1198:361",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29s Jason tự đắc trong ngữ cảnh đua; nhóm câu đua story000:1198 khác nhóm thoại chung story000:849. 64% và 3/6 chỉ là trạng thái trong cuộc."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1146",
+          "key": "0x0EC15CC6",
+          "rec": "story000/1198/361",
+          "en": "Can't believe you doubted me.",
+          "old": "Không tin nổi lại nghi ngờ tôi.",
+          "vi": "Thế mà còn không tin tôi cơ đấy.",
+          "timecode_s": 29,
+          "why": "Jason nói kiểu tự đắc ở giữa cuộc đua; không suy người nghe từ mã thoại tổng quát trùng câu.",
+          "commits": [
+            "e1f51bf7961c7c6998edbdfd0a6a8c7ba269a626",
+            "b8ab88429fa96120e92e317fcdef5b724b19fb7a"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1146,
+          "commit": "a9c258e7648be1629169fd83b9288369bd021c6a",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00650.mp4"
+    "part_00655.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -11786,6 +11949,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 650,
-  "last_sequential_clip": 649
+  "files_sample_reviewed_count": 655,
+  "last_sequential_clip": 654
 }
