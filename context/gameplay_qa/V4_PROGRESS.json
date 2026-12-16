@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:28:52.672Z",
+  "updated_at": "2026-12-16T16:32:18.805Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 571,
-  "translation_edit_count": 61,
+  "new_tag_rows_count": 588,
+  "translation_edit_count": 62,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -11238,11 +11238,308 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00195.mp4",
+      "source_sha256": "4545bae44f96cc3b6ea741361e7aa8ae9a922f42c6f9e84c2cdefc15ff1c14f0",
+      "source_drive_id": "118_ywSmwOPPqx3yHPgdW4R-ly-XrNJl7",
+      "duration_s": 396.1,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 287,
+          "key": "0xD7B8B8FC",
+          "record_id": "final:357:217",
+          "en": "Worker",
+          "vi": "Công nhân",
+          "timecode_s": 373
+        },
+        {
+          "patch": 53,
+          "key": "0xC60184B7",
+          "record_id": "final:45:99",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 367
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "03:10 ở xưởng và 03:22 qua điện thoại đều hiện Moses; không gán nút giao diện cho Moses. 06:07 là Local, 06:13 là Worker, hai phản ứng ven đường không chung người."
+      ],
+      "pending_records": [
+        "'Right…' và 'Go to hell!' chưa đủ dữ liệu chọn record."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 287,
+          "commit": "4ace79e4a95f5bc9cbb584218fa25b641e14d936",
+          "n": 1
+        },
+        {
+          "patch": 53,
+          "commit": "9c7e349dd69ec3baeeded58e37be4ab1a8f357d9",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00196.mp4",
+      "source_sha256": "d4bf60ceace2ec3afba13143df210778fe6c2215cb4288cbc3bf5257059fe319",
+      "source_drive_id": "1WWHPb4_LKIhJlcteA-E3zCcJlsq_ocgs",
+      "duration_s": 397.267333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1067,
+          "key": "0xD8EC6B3C",
+          "record_id": "story000:891:181",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1067,
+          "key": "0x99004D05",
+          "record_id": "story000:891:208",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 178
+        },
+        {
+          "patch": 1067,
+          "key": "0x586CB021",
+          "record_id": "story000:891:261",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        },
+        {
+          "patch": 1068,
+          "key": "0xABD6F1D2",
+          "record_id": "story000:891:289",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        },
+        {
+          "patch": 1068,
+          "key": "0xCE6C560B",
+          "record_id": "story000:891:379",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        },
+        {
+          "patch": 1068,
+          "key": "0x0CABF171",
+          "record_id": "story000:891:286",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1068,
+          "key": "0xE9C27D1C",
+          "record_id": "story000:891:491",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        },
+        {
+          "patch": 164,
+          "key": "0x1B97D0B1",
+          "record_id": "final:199:17",
+          "en": "Hostage",
+          "vi": "Con tin",
+          "timecode_s": 394
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:22 Lucia dỗ Jason nằm lại. 02:58 dòng sáng Lucia và dòng mờ đáp ngắn; không gán cả hai cho Lucia. 03:22 hai người trêu nhau cạnh xe; 04:10 Lucia nhắc Dunk với Jason. 06:34 nhãn Hostage trong cảnh khác."
+      ],
+      "pending_records": [
+        "Không đưa tag Lucia vào lời đáp mờ sau ~n~~m~."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1068",
+          "key": "0x0CABF171",
+          "rec": "story000/891/286",
+          "en": "\"~sl:0:3.38~I told you about Dunk, right? Robbed these pill dealers once...~sl:0.34~twice wouldn't be a problem.\"",
+          "old": "~sl:0:3.38~Tôi kể chuyện Dunk rồi, đúng không? Từng cướp mấy tay bán thuốc này một lần...~sl:0.34~Làm lần nữa cũng chẳng sao.",
+          "vi": "~sl:0:3.38~Em kể anh nghe về Dunk rồi, đúng không? Từng cướp của bọn bán thuốc này một lần rồi...~sl:0.34~Thêm lần nữa chắc không sao.",
+          "timecode_s": 250,
+          "why": "Jason hỏi trước và đáp sau lời Lucia trong cùng chuyến xe. Giữ anh–em của cảnh, làm rõ lấy đồ của bọn buôn thuốc chứ không cướp người.",
+          "commits": [
+            "a91419cbf8dffada675e2b045b0afe0cf7bd6066",
+            "6446f5453495e2aee136f246aa34d03c86f63ae9"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1067,
+          "commit": "6f0b565cf7fc027703db422b338cf43958e09399",
+          "n": 3
+        },
+        {
+          "patch": 1068,
+          "commit": "52c51e0dff978ddabe1d402eea9a5ebf12d645eb",
+          "n": 4
+        },
+        {
+          "patch": 164,
+          "commit": "3e7e3459398969b831ebffae1e5a47c540370b2e",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00197.mp4",
+      "source_sha256": "ee6a611c54aa344b1ba5321dc8e1b12b408fd5b45f9a86bfe8852237bdbf7b08",
+      "source_drive_id": "1F8cAGmDuTrIP2q7PkjPnnCCeBHyl3Gaw",
+      "duration_s": 330.800666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 281,
+          "key": "0xB5D0DABB",
+          "record_id": "final:350:283",
+          "en": "Hostage",
+          "vi": "Con tin",
+          "timecode_s": 130
+        },
+        {
+          "patch": 359,
+          "key": "0x36813036",
+          "record_id": "final:455:5",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 322
+        },
+        {
+          "patch": 1067,
+          "key": "0xD8F4C94D",
+          "record_id": "story000:891:144",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:22 nhãn Staff Member; 02:10 là Hostage ở cửa hàng khác. 03:22 Jason nói trực tiếp trong cảnh; HUD chỉ mục tiêu. 05:22 nhãn Cop và mục tiêu màu trắng là hai lớp riêng."
+      ],
+      "pending_records": [
+        "'Hold your horses' có cả bản ambient và bản story trùng nguyên văn và mã nhóm; chưa đủ để chọn."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 281,
+          "commit": "37d3a92835af4190f7cb1320cc95580623a2f036",
+          "n": 1
+        },
+        {
+          "patch": 359,
+          "commit": "7ddc08aa9fcf2065be2a1f8e272379fec14b0a68",
+          "n": 1
+        },
+        {
+          "patch": 1067,
+          "commit": "9ffc483e2ba938bec03aff9f2905eefc7e89cd6e",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00198.mp4",
+      "source_sha256": "1f371c5141647167603f2b86ede6e1ce4368341fab8077d099cd4b87f5ed71b3",
+      "source_drive_id": "1WwQe7vHoqxMp9mRPvB0-JnBks8aOIbDM",
+      "duration_s": 66.200667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 160,
+          "key": "0x04352C31",
+          "record_id": "final:193:308",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 61
+        },
+        {
+          "patch": 163,
+          "key": "0xD347F45A",
+          "record_id": "final:197:77",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 61
+        },
+        {
+          "patch": 1067,
+          "key": "0xF275AAB6",
+          "record_id": "story000:891:177",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 13
+        },
+        {
+          "patch": 1068,
+          "key": "0xC7FE5BBD",
+          "record_id": "story000:891:466",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:13 Jason trấn an Lucia về nhà rồi sẽ đỡ, 00:29 Lucia hỏi Jason chỗ có thể trốn. Cảnh kết có hai nhãn Cop song song; hai mã giọng và hai mục đích câu khác nhau."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 160,
+          "commit": "067b3e0d5c1471f1b86404e8aeab851d58cccd0d",
+          "n": 1
+        },
+        {
+          "patch": 163,
+          "commit": "68e61e8ee899a25bbc37f8ba5ed7ee093d6afbcf",
+          "n": 1
+        },
+        {
+          "patch": 1067,
+          "commit": "39d3aadd37264d9f153966d53976e008fa1cd91d",
+          "n": 1
+        },
+        {
+          "patch": 1068,
+          "commit": "2250b16d06a3c5f7a59aab2295620b611278f02a",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00195.mp4"
+    "part_00199.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
