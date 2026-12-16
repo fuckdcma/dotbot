@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:00:54.303Z",
+  "updated_at": "2026-12-16T18:02:21.940Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1108,
@@ -41,8 +41,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 880,
-  "translation_edit_count": 142,
+  "new_tag_rows_count": 882,
+  "translation_edit_count": 143,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -18495,11 +18495,128 @@
           "n": 4
         }
       ]
+    },
+    {
+      "filename": "part_00314.mp4",
+      "source_sha256": "5b50a4966f9bb4da8ecfd17fa58d80c2c20a210bc39ca524f29c039f517ddcfc",
+      "source_drive_id": "1Rco_5403uhi7ZxotsWxZSNZlNJ9h5P0n",
+      "duration_s": 393.833333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s thông báo Outfit not saved thuộc menu quần áo; 298s Select a bus stop là HUD bản đồ. Không thấy phụ đề đủ để gán câu thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00315.mp4",
+      "source_sha256": "302b69711580b650de175ae36967b62948161e21bc9994e45b7ac336b76ec3ec",
+      "source_drive_id": "1Zz05cddhaYnCJOjDFkZBazjVkDaxEnOk",
+      "duration_s": 396.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 123,
+          "key": "0xCB2D74D0",
+          "record_id": "final:149:105",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 58
+        },
+        {
+          "patch": 22,
+          "key": "0x783049F4",
+          "record_id": "final:10:223",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Local chọc chuyện bồ nhí, lời hỏi cuối không khẳng định chuyện đã xảy ra. 298s Staff Member nói khi đang chọn đồ; bảng Register/Respray và các màu ở 82–130s/322s là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 123,
+          "commit": "7efe19c504d7e7c18187c1bfda48c1c74090346f",
+          "n": 1
+        },
+        {
+          "patch": 22,
+          "commit": "e5654e51793f04b05bcb6dd241e4b06ab98553fd",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00316.mp4",
+      "source_sha256": "0f6c4db32986239b381f5f45812c68c8f8498c1cdb8713d33c7e925ddb03ba49",
+      "source_drive_id": "1hrdAtdy1F6omTuRuHZA-bcRCBetwsumq",
+      "duration_s": 394.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–106s tủ đồ. 130s bìa Children of Wizard Wang hiện Brenton Marshall và dòng giới thiệu xếp hạng sách; Show Text là nút riêng. 154s Stockyard là tên khu vực trên HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "506",
+          "key": "0xABC05EE2",
+          "rec": "final/898/1669",
+          "en": "Brenton Marshall~n~Leonida Echo Bestselling Author",
+          "old": "Brenton Marshall~n~Tác giả bán chạy theo Leonida Echo",
+          "vi": "Brenton Marshall~n~Tác giả có sách bán chạy theo Leonida Echo",
+          "timecode_s": 130,
+          "why": "Tên và lời giới thiệu hiện trên bìa Children of Wizard Wang. Bestseller mô tả sách của tác giả, không phải tác giả là thứ được bán; giữ đơn vị hiển thị và ~n~.",
+          "commits": [
+            "c59b49d635d62b443786e155416dc5b78a1127ca"
+          ],
+          "scope": "canonical_only_no_tagged_export_exists"
+        }
+      ],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00317.mp4",
+      "source_sha256": "08ae6cd0efef011a090deeb21d6c49536f861883fa4a4418547cdcb34c2eb13b",
+      "source_drive_id": "1qmdn0SOAjHZHHb-1dI3ooGpwAUNz6KCG",
+      "duration_s": 395.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–58s Photo Studio là mục menu, không phải lời thoại. 106–322s chủ yếu là bản đồ đang mở, không biến âm nói trong overlay thành thoại game."
+      ],
+      "pending_records": [
+        "Có hai record Photo Studio khác key ở 527/551; chưa phân biệt lượt render để sửa."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00314.mp4"
+    "part_00318.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
