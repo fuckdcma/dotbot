@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:08:34.377Z",
+  "updated_at": "2026-12-16T18:10:34.440Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1108,
@@ -41,8 +41,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 921,
-  "translation_edit_count": 150,
+  "new_tag_rows_count": 929,
+  "translation_edit_count": 152,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -19491,11 +19491,233 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00333.mp4",
+      "source_sha256": "8d2260b24428c1a498fc9f22e2889d4a7fa264518c560543f5e2b09a8dc9ab71",
+      "source_drive_id": "1WLay0FRDi7sbspRrUt_Em-CZeTZ7CoHj",
+      "duration_s": 340.64,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 223,
+          "key": "0x93BB86E6",
+          "record_id": "final:280:151",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 130
+        },
+        {
+          "patch": 349,
+          "key": "0x20DC6A8C",
+          "record_id": "final:442:273",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 130
+        },
+        {
+          "patch": 956,
+          "key": "0xCD55D311",
+          "record_id": "story000:806:53",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 202
+        },
+        {
+          "patch": 956,
+          "key": "0x0BD5AC54",
+          "record_id": "story000:806:81",
+          "en": "Burned Man",
+          "vi": "Người đàn ông bị bỏng",
+          "timecode_s": 274
+        },
+        {
+          "patch": 956,
+          "key": "0xD2650C7A",
+          "record_id": "story000:806:75",
+          "en": "Emergency Responder",
+          "vi": "Nhân viên ứng cứu",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s hai lời Locals chồng nhưng khác mã giọng. 202s Local nhắc con số bồi thường chỉ là lời ông nói, 274s nhãn Burned Man xin người chơi làm chứng và 322s Emergency Responder mời kiểm tra; không gộp các nhãn hoặc xem con số là kết quả pháp lý."
+      ],
+      "pending_records": [
+        "202s với 274s cùng mã REA nhưng tag hiển thị thay đổi theo cue."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "956",
+          "key": "0x0BD5AC54",
+          "rec": "story000/806/81",
+          "en": "\"I could be dead right now! You're gonna back me up, right?\"",
+          "old": "Giờ tôi có thể chết rồi đấy! Cậu sẽ làm chứng cho tôi, đúng không?",
+          "vi": "Tôi đã có thể chết vì vụ này đấy! Cậu sẽ làm chứng cho tôi, đúng không?",
+          "timecode_s": 274,
+          "why": "Ông đang đứng trước người chơi, nói về kết cục có thể đã xảy ra và mong người chơi xác nhận sự việc, không nói mình đang chết.",
+          "commits": [
+            "2d339de23e0c8c3462d8a131998e5f23f4db86f9",
+            "d753a16f871c68a2ac5309efa328ed8958acce7f"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 223,
+          "commit": "dfe66d74616fc7a5d95c0591a3db5cbf17f12f41",
+          "n": 1
+        },
+        {
+          "patch": 349,
+          "commit": "b5fd65b4a95e4348cd8ff6071dab21f61ef832c9",
+          "n": 1
+        },
+        {
+          "patch": 956,
+          "commit": "47ab797d22608931d5400deaec650ff85f4383f4",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_00334.mp4",
+      "source_sha256": "a689cee4c7bec1f4f8af7187247e4cfe29811ee53f75c2eb38fcbd07e97db802",
+      "source_drive_id": "1Y-ejI0hw_2IYUYpmAaL6JKHDjm2mkZyv",
+      "duration_s": 51.933333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s nút Talk và 21–29s bản đồ; các mốc còn lại là lái xe, không có phụ đề đủ căn cứ trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00335.mp4",
+      "source_sha256": "6a44408df576211bcf37ff84c53749bc567c705bcee6883c58fb569e2ede02d1",
+      "source_drive_id": "1Dfh0SRnh3jLMWlsg0z8WG9btRxZF695g",
+      "duration_s": 355.446,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 140,
+          "key": "0xF704DF66",
+          "record_id": "final:169:337",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 82
+        },
+        {
+          "patch": 282,
+          "key": "0xA8123F3E",
+          "record_id": "final:350:404",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 58
+        },
+        {
+          "patch": 337,
+          "key": "0xED20B0CB",
+          "record_id": "final:425:20",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Staff Member và Locals là hai lời; 58s hai nhãn Staff Member cùng hiện, chỉ khớp dòng tips on your swing; 82s Locals bực và giục làm gì đó. 202s tin nhắn không phải thoại."
+      ],
+      "pending_records": [
+        "10s Shut that shit up có nhiều bản ghi giống; 58s Stop that shit now chưa khóa key."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "140",
+          "key": "0xF704DF66",
+          "rec": "final/169/337",
+          "en": "\"God, you better fucking do something!\"",
+          "old": "\"Lạy Chúa, làm cái gì đi chứ, đụ má!\"",
+          "vi": "\"Trời ơi, làm cái gì đi chứ, đụ má!\"",
+          "timecode_s": 82,
+          "why": "Locals thốt bực và giục ai đó làm gì, không cầu nguyện; giữ lực tục.",
+          "commits": [
+            "7c813a867cd951c93e982bc71a907cecf0a11e14",
+            "c0e586aa032610a72e609cb1fbe9e21f9336466a"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 140,
+          "commit": "7e73612669105feaa37363a224b3d8b214f551e2",
+          "n": 1
+        },
+        {
+          "patch": 282,
+          "commit": "eb58c0748c9c6d0fe79af05acc1a2542543720be",
+          "n": 1
+        },
+        {
+          "patch": 337,
+          "commit": "5516e2867ce6463639409d15cf8f6653e8fa55c8",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00336.mp4",
+      "source_sha256": "04b541a44beb016b0a7d96340d706ca2a045f42877f4c90ba2763ae460a22da3",
+      "source_drive_id": "1yrsvkEyZZ6Ffn3eF0pYHKvPuSGh-NzTL",
+      "duration_s": 43.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13–37s mở điện thoại với Reminders, không phải phụ đề. Mẫu không có câu thoại game xác minh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00337.mp4",
+      "source_sha256": "62c6b2a3dc81dce12aa60f834bd76e761ee1bf2afc8075174287841aa4346134",
+      "source_drive_id": "1nAdtQk8dwP1HdRnSlnmkN0e_URWmc4Qh",
+      "duration_s": 331.84,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Các mốc 178s/274s cho thấy Pristine và Whitetail Buck là nhãn giao diện chất lượng và loài; nhiều key trùng tên nhưng bản Việt tương đương. 298s nút hành động là HUD, không phải lời nhân vật."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00333.mp4"
+    "part_00338.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
