@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:57:34.636Z",
+  "updated_at": "2026-12-16T17:01:25.580Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 662,
-  "translation_edit_count": 80,
+  "new_tag_rows_count": 674,
+  "translation_edit_count": 85,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -13325,11 +13325,314 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00229.mp4",
+      "source_sha256": "77f9c356598fb071f2494e75de5d5fd39efba0da8d9303fc2b80acd2dcafec9f",
+      "source_drive_id": "1ec9GeyGrxG_Wi_WTskZlHzg7BXclL-FJ",
+      "duration_s": 59.333333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Các mốc 00:05–00:53 là lái xe và chỉ đường. Không có tag thoại trong hình đã rà; ASR lặp không được tính là thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00230.mp4",
+      "source_sha256": "0253b0580d87406156e06b1f91a3efb44e95916705c472ee7b3033df27d79b12",
+      "source_drive_id": "1vHOrZvocMd4dl5gn1pKA4E2T1gqf98go",
+      "duration_s": 401.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 129,
+          "key": "0xE1A26498",
+          "record_id": "final:157:61",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 82
+        },
+        {
+          "patch": 866,
+          "key": "0x8C9749A7",
+          "record_id": "story000:567:1149",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 370
+        },
+        {
+          "patch": 867,
+          "key": "0x72375982",
+          "record_id": "story000:567:1387",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 394
+        },
+        {
+          "patch": 867,
+          "key": "0x2D244F59",
+          "record_id": "story000:567:1233",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 395
+        },
+        {
+          "patch": 868,
+          "key": "0x683180DC",
+          "record_id": "story000:567:2001",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 367
+        },
+        {
+          "patch": 871,
+          "key": "0xD1C6D3D9",
+          "record_id": "story000:567:3277",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 383
+        },
+        {
+          "patch": 2,
+          "key": "0x972FB080",
+          "record_id": "final:0:733",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 80
+        },
+        {
+          "patch": 3,
+          "key": "0x67D0CF32",
+          "record_id": "final:0:1170",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 83
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:20–01:26 có nhiều lượt Security Guard và Workers, không nhập chung. 05:57–06:37 đi qua cuộc gọi Jason–Lucia, có tên Lu trong lời và hình người gọi. Sửa cách xưng hô theo từng lượt, lựa chọn Accept/Decline là UI."
+      ],
+      "pending_records": [
+        "Chưa gán lời ngắn hoặc chồng tag chưa khớp đúng nguồn."
+      ],
+      "translation_edits": 3,
+      "translation_changes": [
+        {
+          "patch": "868",
+          "key": "0x683180DC",
+          "rec": "story000/567/2001",
+          "en": "\"~sl:0:2.69~Lu, tell me you didn't leave for Gellhorn without me.\"",
+          "old": "~sl:0:2.69~Lu, nói là cậu chưa đi Gellhorn mà không đợi tôi đi.",
+          "vi": "~sl:0:2.69~Lu, đừng nói là em tới Gellhorn mà không đợi anh nhé.",
+          "timecode_s": 367,
+          "why": "Cuộc gọi hiện Lucia và Jason gọi Lu ngay trong câu. Giữ giọng lo lắng, không dùng cậu–tôi.",
+          "commits": [
+            "cf5095fae2d59204fe3d8d191b2aad3c89aa659f",
+            "8e87345cabc1a919f45b1a457beec6669ffa73b7"
+          ]
+        },
+        {
+          "patch": "867",
+          "key": "0x72375982",
+          "rec": "story000/567/1387",
+          "en": "I'm gonna need time getting over there.",
+          "old": "Tôi cần chút thời gian để tới đó.",
+          "vi": "Anh phải mất một lúc mới tới đó được.",
+          "timecode_s": 394,
+          "why": "Jason nói với Lucia trong cùng cuộc gọi, cô đáp ngay sau đó.",
+          "commits": [
+            "583308a96c0e886a3ea755766c223fb66dbadac7",
+            "725ce89d266d199fdd2b4400cbaf99a3c31bc748"
+          ]
+        },
+        {
+          "patch": "867",
+          "key": "0x2D244F59",
+          "rec": "story000/567/1233",
+          "en": "\"Yes... okay, but don't take too long! I'm waiting.\"",
+          "old": "Ừ... được, nhưng đừng lâu quá! Tôi chờ.",
+          "vi": "Ừ... được rồi, nhưng anh đừng lâu quá nhé! Em chờ.",
+          "timecode_s": 395,
+          "why": "Lucia đáp Jason ngay khi anh nói cần thời gian qua; giữ anh–em và lời thúc.",
+          "commits": [
+            "583308a96c0e886a3ea755766c223fb66dbadac7",
+            "725ce89d266d199fdd2b4400cbaf99a3c31bc748"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 129,
+          "commit": "7d8b3b29cf80267b0a30889092d7af07a0219843",
+          "n": 1
+        },
+        {
+          "patch": 866,
+          "commit": "8c785d569762cb8170f3b01df700a5beba78fae3",
+          "n": 1
+        },
+        {
+          "patch": 867,
+          "commit": "0b208e0b7a075327ff55cf98334bc3496b7aa75a",
+          "n": 1
+        },
+        {
+          "patch": 867,
+          "commit": "b632a190ddfaea13b328358ad4bf8bdd848ecb33",
+          "n": 1
+        },
+        {
+          "patch": 868,
+          "commit": "1c1ec83894a013b156295547ea8d84e89f502554",
+          "n": 1
+        },
+        {
+          "patch": 871,
+          "commit": "81e49a54595096517d3402442a3ec5d2bf016b72",
+          "n": 1
+        },
+        {
+          "patch": 2,
+          "commit": "ee0ff2a7e0a04628a08548dde31e1ad91cd2ef1e",
+          "n": 1
+        },
+        {
+          "patch": 3,
+          "commit": "80bf794a3f27f1fdbfea56ea466326ba7843cba2",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00231.mp4",
+      "source_sha256": "7042fb1c9b2fff428e2dd02ce80c804824c9cdfd7558a243d95a9a6084d593b8",
+      "source_drive_id": "1i3eHJBaV0trdWfbon-tqBoDWH5Os7YQw",
+      "duration_s": 395.5,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 352,
+          "key": "0xDD724077",
+          "record_id": "final:446:4",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 178
+        },
+        {
+          "patch": 352,
+          "key": "0x53D0B980",
+          "record_id": "final:446:249",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "02:58 và 06:10 hai mệnh lệnh của Security Guard, khớp cùng mã giọng riêng; giữ câu lệnh ngắn. Vị trí mục tiêu ’85 Futo là HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "352",
+          "key": "0xDD724077",
+          "rec": "final/446/4",
+          "en": "Stop that vehicle! Do it now!",
+          "old": "Dừng chiếc xe đó! Làm ngay!",
+          "vi": "Dừng xe lại! Ngay!",
+          "timecode_s": 178,
+          "why": "Giữ hai nhịp mệnh lệnh nói trực tiếp; không dịch máy thành câu yêu cầu làm một việc khác.",
+          "commits": [
+            "fe168ebf0c69922402d1d4181852d7003da7fad2",
+            "d51ff6546ef7cdc13d79d295afbd2c844205229f"
+          ]
+        },
+        {
+          "patch": "352",
+          "key": "0x53D0B980",
+          "rec": "final/446/249",
+          "en": "Gimme your hands! Now!",
+          "old": "Đưa tay đây! Ngay!",
+          "vi": "Đưa tay ra! Ngay!",
+          "timecode_s": 370,
+          "why": "Nhân viên an ninh ra lệnh; không tự thêm tư thế giơ tay hoặc còng khi chưa thấy rõ.",
+          "commits": [
+            "fe168ebf0c69922402d1d4181852d7003da7fad2",
+            "d51ff6546ef7cdc13d79d295afbd2c844205229f"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 352,
+          "commit": "b0d946bf487532535d1bd4070f64ef388c03d357",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00232.mp4",
+      "source_sha256": "218b785aa9288e5ba41f6cfe866159d016affd219e67b6fe4a6f9e214456e401",
+      "source_drive_id": "1lGrWxEBqZ4gYYo14_PbnTVqeKMbrk6Pu",
+      "duration_s": 359.406,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 128,
+          "key": "0xB140C1C7",
+          "record_id": "final:155:22",
+          "en": "Cops",
+          "vi": "Cảnh sát",
+          "timecode_s": 106
+        },
+        {
+          "patch": 347,
+          "key": "0x67AD9E9B",
+          "record_id": "final:439:383",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:46 tag Cops đi với một câu bộ đàm, giữ mã gốc. 04:58 là một Security Guard khác với lời hạn chế khu vực; hai câu thuộc hồ sơ khác, không dùng tên người. Sau đó mở bản đồ; không nhầm thông số xe là phụ đề."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 128,
+          "commit": "9af06391f5197ce22ed554381b0ea6b5c726cb99",
+          "n": 1
+        },
+        {
+          "patch": 347,
+          "commit": "0878693ac471af7883dc41c54e482f59fef53b6f",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00229.mp4"
+    "part_00233.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
