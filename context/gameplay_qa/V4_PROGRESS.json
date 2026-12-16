@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:26:00.820Z",
+  "updated_at": "2026-12-16T18:27:51.568Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1175,
@@ -45,8 +45,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 993,
-  "translation_edit_count": 164,
+  "new_tag_rows_count": 1000,
+  "translation_edit_count": 168,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -21182,11 +21182,263 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00366.mp4",
+      "source_sha256": "ccdbd0b1fbe7d13ac2c5159976080656a0eca438e84b7b0f32668f7f3e331150",
+      "source_drive_id": "1-hY7-tfej2_EvMAM1CLieWs_hNlFDIwe",
+      "duration_s": 378.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106–346s phần lớn là menu trang phục, tên hãng/màu; không có lời thoại có thể khóa theo mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00367.mp4",
+      "source_sha256": "b1e71baa77d45879380e319cd39a58a6c80950d362c3f3c5fc82fbaf8ae53da6",
+      "source_drive_id": "1QnnHzv0j4qRqTW0rdUD3rt76iyr9QmxO",
+      "duration_s": 382.333333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 728,
+          "key": "0xD104C015",
+          "record_id": "story000:175:1",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 250
+        },
+        {
+          "patch": 728,
+          "key": "0xB5F109EE",
+          "record_id": "story000:175:148",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 274
+        },
+        {
+          "patch": 868,
+          "key": "0xC0497635",
+          "record_id": "story000:567:1831",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 298
+        },
+        {
+          "patch": 1001,
+          "key": "0xDB8B356F",
+          "record_id": "story000:849:12176",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 58
+        },
+        {
+          "patch": 1092,
+          "key": "0x99DA2523",
+          "record_id": "story000:1011:135",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1092,
+          "key": "0xA80CC188",
+          "record_id": "story000:1011:48",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 729,
+          "key": "0x4E41DA43",
+          "record_id": "story000:175:402",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 202
+        },
+        {
+          "patch": 729,
+          "key": "0xE8330E17",
+          "record_id": "story000:175:218",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 226
+        }
+      ],
+      "observations": [
+        "58s Jason đùa với Lu; 130s/202s là cuộc gọi Lucia–Jason. 202s và 226s lời Stranger xuất hiện riêng, hai câu đối chiếu mạch Jaylah/Marv. 250s Marv nhắc cho trẻ tiếp tục đi học. 298s Brian trong lượt điện thoại, Locals là màu/nguồn khác."
+      ],
+      "pending_records": [],
+      "translation_edits": 3,
+      "translation_changes": [
+        {
+          "patch": "1001",
+          "key": "0xDB8B356F",
+          "rec": "story000/849/12176",
+          "en": "\"Alright, Lu. Hey, no pole-dancing without me.\"",
+          "old": "Rồi, Lu. Này, không có tôi thì đừng múa cột nhé.",
+          "vi": "Rồi, Lu. Này, không có anh thì đừng múa cột nhé.",
+          "timecode_s": 58,
+          "why": "Jason nói đùa, gọi Lu trực tiếp trong căn hộ, không dùng tôi với Lucia ở đoạn này.",
+          "commits": [
+            "fd117be9d1334516d299a8969120f2f05957d19e",
+            "7fbee82db93c2ae7852034c1ea766505c8332854"
+          ]
+        },
+        {
+          "patch": "1092",
+          "key": "0xA80CC188",
+          "rec": "story000/1011/48",
+          "en": "\"~sl:0:1.66~Yeah, sure, I'm at the apartment.~sl:0.17~Give me a sec, I'll meet you downstairs.\"",
+          "old": "~sl:0:1.66~Ừ, được, tôi đang ở căn hộ.~sl:0.17~Chờ chút, gặp ở dưới nhà nhé.",
+          "vi": "~sl:0:1.66~Ừ, được, anh đang ở căn hộ.~sl:0.17~Chờ anh một chút, mình gặp ở dưới nhà nhé.",
+          "timecode_s": 202,
+          "why": "Jason đáp cuộc gọi của Lucia về việc gặp nhau. Không gộp lời của Stranger cùng xuất hiện.",
+          "commits": [
+            "bae6a0b576c3d79e6fd30669a89b7c527b56f256",
+            "5fa4928590a8091e982e89635a8ea0ad04b21ca6"
+          ]
+        },
+        {
+          "patch": "728",
+          "key": "0xD104C015",
+          "rec": "story000/175/1",
+          "en": "\"~sl:0:2.09~Gotta keep them lil' niggas in school, man.~sl:0.03~It's hard though, with them lil' PTT jits runnin' round.\"",
+          "old": "~sl:0:2.09~Phải giữ lũ nhóc ở lại trường, ông bạn.~sl:0.03~Nhưng khó lắm, đám nhóc PTT cứ lông nhông ngoài đường.",
+          "vi": "~sl:0:2.09~Phải lo cho lũ nhóc đi học tiếp chứ, ông bạn.~sl:0.03~Nhưng khó lắm, đám nhóc PTT cứ lông nhông ngoài đường.",
+          "timecode_s": 250,
+          "why": "Keep them in school là cho tụi trẻ tiếp tục đi học, không phải giữ chúng ở trường trong một buổi.",
+          "commits": [
+            "bde0dfcdc9d3b5dc629e65b14cb61b15f91cbc45",
+            "30ba75c8bf6ab1cabc30faeced900f18793d504b"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 728,
+          "commit": "62ce414a625a47f4582bfecf7671d53c8df2e307",
+          "n": 2
+        },
+        {
+          "patch": 868,
+          "commit": "c35e292c2f2f6049665ea4ad06b37cbcb3cb172b",
+          "n": 1
+        },
+        {
+          "patch": 1001,
+          "commit": "87b5087e2858da6de383099602d914bc09b75025",
+          "n": 1
+        },
+        {
+          "patch": 1092,
+          "commit": "a23d9657a6f455e5749cb46e7ca809762034f273",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00368.mp4",
+      "source_sha256": "bd82e76d758fd760f8807fe3bbda27ad76a29fd85ace4d81132f8f4af6d919b1",
+      "source_drive_id": "1_Hf8wj1zJJC-BsdhaRZZj5eRrOH9LAdf",
+      "duration_s": 382.966667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34/58s số lần tập; 82/130s điện thoại; 202–226s điểm bài tập. Không có phụ đề đủ căn cứ để gán lời."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00369.mp4",
+      "source_sha256": "fc01df1544f7b3173f0366c16dc4490f4c2b53fbd0a82bbf49360b8a6655ce14",
+      "source_drive_id": "1KC53vRlZh8YYjiBwzw_fqyiPALBcmEg3",
+      "duration_s": 322.046,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1093,
+          "key": "0xF4783226",
+          "record_id": "story000:1013:272",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Lucia nói muốn có một hòn đảo sang trọng khi đi cùng Jason. 274s Jason đề nghị thử gọi, không báo đã gọi."
+      ],
+      "pending_records": [
+        "0x3417D1A7 và 0x4FDDF21C trùng nguyên văn câu đề nghị gọi; chưa khóa nhánh."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1093",
+          "key": "0xF4783226",
+          "rec": "story000/1013/272",
+          "en": "\"I want one of them fancy islands, though.\"",
+          "old": "Nhưng tôi muốn một hòn đảo sang trọng cơ.",
+          "vi": "Nhưng em muốn một hòn đảo xịn như mấy chỗ kia cơ.",
+          "timecode_s": 106,
+          "why": "Lucia trò chuyện với Jason đang đi cạnh; giữ ước muốn và sắc thái đùa, không phải chốt chuyện mua đảo.",
+          "commits": [
+            "8797a4a6a08f068bc741e52361ae3c913f6a9b7d",
+            "93c522ea379a683dd247b2246c8167cf68fa935b"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1093,
+          "commit": "392e3c624bf5d4d4c265574173f98fcf43bacaf9",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00370.mp4",
+      "source_sha256": "391550efb28004bd9966b711db57f65149993e9f02d45b3f0454d610ae14e151",
+      "source_drive_id": "1xN_e3NcI5FWjBGrSD-0x1u_dqugMHZcM",
+      "duration_s": 59.2,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mẫu ngắn chủ yếu đi bộ qua xe và ngã đường; 37s bảng thông số là HUD. Không có cue thoại có tag rõ trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00366.mp4"
+    "part_00371.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
