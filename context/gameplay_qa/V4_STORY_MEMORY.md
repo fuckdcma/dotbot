@@ -195,3 +195,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00301/02:10 Jason báo đã giúp xong; đúng bản ghi Jason, không gộp với biến thể Lucia. 02:26–02:34 Stranger gọi Ronny trong lời mắng và nhắc cổng thiên đường. 02:38 câu về bát sữa không nhất thiết hướng tới Jason. Không đổi tag hiển thị Stranger thành Wendy; tên là dữ kiện riêng trong SQLite.
 - 00302/00:58 dòng sáng Lucia hỏi về va li; Yep là lượt đáp mờ. 02:10 Chester nói lượt sáng, Get off of me! thuộc giọng khác; 02:16 Mobster hỏi tung tích cặp đôi, dòng mờ là câu chối. Không chuyển tag qua dòng mờ.
 - 00303/02:58 Lucia rủ Jason chạy, không phải chạy thử; 00304/00:05 Jason hỏi ý Lucia về Dunk, không khẳng định Dunk đã mách. SQLite chỉ ra cảnh Checking Out có các nhánh BIL_MOTEL_CHASECONV và ALT trùng lời lẫn người nói; chưa đủ bằng chứng chọn câu Dunk giữa 705:0x29D9054E/0xBB064EF0. 00:45 chọn đúng câu có vế Pull over up there, không chọn bản ghi ngắn.
+
+## V4 00305–00307: Jack of Hearts, Bayside và chỗ ở
+- 00305/00:58: Dre'Quan mời đến văn phòng ở Jack of Hearts, Crosstown. 03:46 Stranger gọi Dre và nhắc Dimez; SQLite gắn Wax nhưng không đổi nhãn hiển thị. 06:10 Sam the Bookie hỏi móc là có tưởng mình ngây ngô không; DJ TipDollaz nói đồng thời về bài mới, không phải cùng chủ đề.
+- 00306/01:22 Dre'Quan chỉ nơi ở bên kia ranh giới, phía Bayside. 03:22 Lucia hỏi Jason liệu ở VC có yên và có bị theo tới không; câu hỏi không biến thành kết luận an toàn.
+- 00307/02:34 Lucia nhắc không thể trông cậy hết vào ổ cứng, chưa biết khi nào ra tiền. 05:22 nhận xét thành phố khắc nghiệt nếu không tự giành phần, nhất là lúc cháy túi. 05:46 là thông báo tin của Lucia, không phải lời đang nói.
