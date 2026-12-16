@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:58:31.818Z",
+  "updated_at": "2026-12-16T15:59:23.137Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 465,
-  "translation_edit_count": 46,
+  "new_tag_rows_count": 469,
+  "translation_edit_count": 48,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -8985,11 +8985,106 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00152.mp4",
+      "source_sha256": "7adad89fa8da8e3dad3542ef2a1870cff2ba48ef98e46a98f0a435b6ef6534f4",
+      "duration_s": 445.2,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 739,
+          "key": "0xCBE51472",
+          "record_id": "story000:249:71",
+          "en": "Zach",
+          "vi": "Zach",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1065,
+          "key": "0x9629CC00",
+          "record_id": "story000:888:294",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1066,
+          "key": "0x3A7F3FF3",
+          "record_id": "story000:888:740",
+          "en": "Vicki",
+          "vi": "Vicki",
+          "timecode_s": 226
+        },
+        {
+          "patch": 1066,
+          "key": "0x45689A91",
+          "record_id": "story000:888:615",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Tag Zach đã hiện khi anh chỉ phòng 10, không đổi các nhãn Stranger trước đó. Lucia hỏi Vicki về thuốc rồi nói rõ Jason là bạn trai mình; Vicki mới là người nghe. Hai record lời Vicki bàn hợp tác trùng nhau, chưa chọn nhánh."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1065",
+          "key": "0x9629CC00",
+          "rec": "story000/888/294",
+          "en": "~sl:0:1.68~Hey. I'll make this quick.~sl:0.42~I heard you're the one to see about some pain meds?",
+          "old": "~sl:0:1.68~Này. Tôi nói nhanh thôi.~sl:0.42~Nghe nói muốn kiếm thuốc giảm đau thì tìm anh à?",
+          "vi": "~sl:0:1.68~Chào cô. Tôi nói nhanh thôi.~sl:0.42~Tôi nghe nói muốn kiếm thuốc giảm đau thì tìm cô, đúng không?",
+          "timecode_s": 130,
+          "why": "Người nghe là Vicki ở cửa, khớp video và listener trong SQLite.",
+          "commits": [
+            "d54ed2f0706f4d1cbcb0ab3ac35e400753d2cca5",
+            "f5c9973cdf6211c9d86be1ead9e8fb42e4282665"
+          ]
+        },
+        {
+          "patch": "1066",
+          "key": "0x45689A91",
+          "rec": "story000/888/615",
+          "en": "\"~sl:0:2.36~Look, I'm not some fuckin' junkie looking for a fix.~sl:0.04:1.42~My boyfriend's actually hurt.~sl:0.08~And he needs more than that over-the-counter bullshit you fucking gave me!\"",
+          "old": "~sl:0:2.36~Nghe này, tôi đéo phải con nghiện đi tìm thuốc phê.~sl:0.04:1.42~Bạn trai tôi bị thương thật.~sl:0.08~Anh ấy cần thuốc mạnh hơn cái thứ bán không cần đơn chết tiệt mà anh đưa tôi!",
+          "vi": "~sl:0:2.36~Nghe này, tôi đéo phải con nghiện đi kiếm thuốc phê.~sl:0.04:1.42~Bạn trai tôi bị thương thật.~sl:0.08~Anh ấy cần thuốc mạnh hơn cái thứ bán không cần đơn chết tiệt mà cô đưa tôi!",
+          "timecode_s": 298,
+          "why": "Vẫn đang đối thoại với Vicki, không chuyển đại từ của người nghe sang nam. 'Anh ấy' là Jason, người khác.",
+          "commits": [
+            "08bbada98b4445386dab0b7b763c60a7be9c73e3",
+            "36effbc82a4bdf0d1f5b252ab95d63263564114c"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 739,
+          "commit": "55217710def8387f35a47694f2004d14510142f1",
+          "n": 1
+        },
+        {
+          "patch": 1065,
+          "commit": "10d5733fca320c00391fcfd4443daa232bfffa98",
+          "n": 1
+        },
+        {
+          "patch": 1066,
+          "commit": "4d5cdaf923aac362eb092327f009d8e6dee99956",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00152.mp4"
+    "part_00153.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
