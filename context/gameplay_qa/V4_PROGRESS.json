@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:06:03.985Z",
+  "updated_at": "2026-12-16T16:06:16.642Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 499,
+  "new_tag_rows_count": 502,
   "translation_edit_count": 50,
   "files_sample_reviewed": [
     {
@@ -9656,11 +9656,69 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00164.mp4",
+      "source_sha256": "8e946ff0a1bf2c44e8e2b80fb2a00690a504fb068d7c8d8c7906702e444d9b5d",
+      "duration_s": 408.633333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 866,
+          "key": "0xA37B4770",
+          "record_id": "story000:567:1116",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 202
+        },
+        {
+          "patch": 871,
+          "key": "0x6DFCDC74",
+          "record_id": "story000:567:3401",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 178
+        },
+        {
+          "patch": 1063,
+          "key": "0xBAB413C6",
+          "record_id": "story000:886:51",
+          "en": "Lorena",
+          "vi": "Lorena",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Tag Lorena gắn với câu nói tiếng Tây Ban Nha; giữ mã. Đoạn sau là cuộc gọi Lucia–Dunk về việc đang chờ, không mặc định họ cùng cảnh vật lý. Menu thay đồ và banner stream không phải lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 866,
+          "commit": "63749ecb61eb0a8513fd65fdb108eee9bc68b50c",
+          "n": 1
+        },
+        {
+          "patch": 871,
+          "commit": "8775ff49c6b3c0ecc16f40c965fe6afaa326d697",
+          "n": 1
+        },
+        {
+          "patch": 1063,
+          "commit": "4a042762ec1b9fcfdf32e9141a81ff22d6ac456a",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00164.mp4"
+    "part_00165.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
