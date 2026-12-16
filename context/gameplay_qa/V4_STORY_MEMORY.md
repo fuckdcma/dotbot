@@ -354,3 +354,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00580/202–226s khớp CONV_515_0084. Jason kể với Lucia về cha Jack Duval (Jackie), không phải chú Sean. Người cha cố dựng vẻ hòa thuận; Jason nói anh đã vui thật trước khi tình hình xấu đi.
 - 00581/34s ba tag sáng ở cùng khung là ba lượt riêng của Guardia Brothers, Lucia và Jason.
 - 00582/321–323s Clerk nói sẽ kiểm tra rồi Jason đáp cảm ơn với tag sáng riêng. CONV_228_0120 xác nhận bản tách 813:0x105DBE16 và 813:0xFB17938A, không gán vào bản gộp 813:0xBA702A1E. 346s Yago nói riêng.
+
+### 00583–00586: Yago và giọng trêu trong cuộc đua
+- 00583/58s Jason đùa sẽ tính phí truyền nghề. 274s cuộc thoại 396 làm rõ hai người là anh em Yago, và Guardia Brothers là nhóm họ từng thuộc về, không phải họ gia đình.
+- 00584/250s Affiliate và Santiago là hai tag sáng riêng; bằng chứng của câu Santiago “Ooh, I'm too nice!” nằm tại đây. 00585–00586 có nhiều lượt chạy lại, không ghép các thông số HUD thành một cuộc đua duy nhất.
+- 00586/106s “Señor Chauffeur” là cách Manuel gọi mỉa đối thủ. 250s Yago reo “Yes, baby!”, không có người được gọi là cưng.
