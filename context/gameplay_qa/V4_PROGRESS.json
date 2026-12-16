@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:55:40.023Z",
+  "updated_at": "2026-12-16T15:56:02.779Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 444,
-  "translation_edit_count": 44,
+  "new_tag_rows_count": 450,
+  "translation_edit_count": 45,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -8596,11 +8596,115 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00146.mp4",
+      "source_sha256": "fd440c1264bcafcbfbc7ad61dfab903d5a9bea366061a6c999633f7a50c175fe",
+      "duration_s": 444,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 487,
+          "key": "0x33098F9A",
+          "record_id": "final:641:72",
+          "en": "Gang Member",
+          "vi": "Thành viên băng nhóm",
+          "timecode_s": 442
+        },
+        {
+          "patch": 704,
+          "key": "0x31C24893",
+          "record_id": "story000:121:192",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        },
+        {
+          "patch": 714,
+          "key": "0xC6B645ED",
+          "record_id": "story000:129:113",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 106
+        },
+        {
+          "patch": 714,
+          "key": "0xC1F0D083",
+          "record_id": "story000:129:292",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 714,
+          "key": "0x46D4348D",
+          "record_id": "story000:129:367",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 202
+        },
+        {
+          "patch": 715,
+          "key": "0x0C481684",
+          "record_id": "story000:129:403",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Tách người lạ, nhân viên và Lucia trong cảnh bệnh viện. 'Staff Member' có hai mã giọng; không đặt tên người từ phòng 203. Lucia gọi Jason tỉnh lại; giữ nguyên phân đoạn mờ."
+      ],
+      "pending_records": [
+        "Các vế mờ 'They?', 'Shit' và lời đáp ngắn không gán theo tag dòng sáng."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "714",
+          "key": "0xC1F0D083",
+          "rec": "story000/129/292",
+          "en": "Baby! Wake up.~n~~m~Shit.",
+          "old": "Cưng! Tỉnh lại đi.~n~~m~Mẹ kiếp.",
+          "vi": "Anh ơi! Tỉnh lại đi.~n~~m~Mẹ kiếp.",
+          "timecode_s": 130,
+          "why": "Lucia gọi Jason đang bất tỉnh; lời tha thiết, không phải gọi đùa. Giữ vế mờ riêng.",
+          "commits": [
+            "47f25ae0f805aa2a1a10af75c2770dfa41a6bf23",
+            "0f0189f4f9b4f1ee6cdbf75356cbbe23d1d0bcbe"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 487,
+          "commit": "9fd16c03f96ae6349f876be6c12bc9d3b0e63cbf",
+          "n": 1
+        },
+        {
+          "patch": 704,
+          "commit": "840fd43265a3a6d9f6af12c3261cdb3e97dcd717",
+          "n": 1
+        },
+        {
+          "patch": 714,
+          "commit": "0f8959427ec217619688690da3744c57e039439f",
+          "n": 3
+        },
+        {
+          "patch": 715,
+          "commit": "c50e468ea873127e7ba059fd317b4f27161a28f6",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00146.mp4"
+    "part_00147.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
