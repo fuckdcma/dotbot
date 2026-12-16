@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:43:57.577Z",
+  "updated_at": "2026-12-16T23:45:30.603Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2052,
-  "translation_edit_count": 319,
+  "new_tag_rows_count": 2054,
+  "translation_edit_count": 320,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -11876,10 +11876,145 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01127.mp4",
+      "source_sha256": "2970287827e078e60756a7869655e47c7395e15642f8abfb79d8ff45029ae4dd",
+      "source_drive_id": "1ZMmo9SxJr-JQ7EpZvm-yBypqzEealymj",
+      "duration_s": 380.300667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1037,
+          "key": "0xF1AEC1DB",
+          "record_id": "story000:867:10330",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "370s Lucia tuyên bố trong cửa hàng; tag khớp duy nhất. Các mục trang bị/điều hướng là HUD, không dùng làm hướng dẫn thực tế."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1037,
+          "commit": "c6178915b3da12683913d8ace39bedd1e7ea8a1d",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01128.mp4",
+      "source_sha256": "fed4a96f0d1a95b2adacd0fec1b7fd9662c1a3a27cce2fd7ea672c921e348b4a",
+      "source_drive_id": "1-3qXOC4PY2l9o_Pvv-6yo6D37G6qNS6P",
+      "duration_s": 375.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 103,
+          "key": "0x88DD6DF0",
+          "record_id": "final:119:313",
+          "en": "Driver",
+          "vi": "Tài xế",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Lucia khen Jay có hai bản ghi trùng. 370s Driver mỉa người chắn đường, bỏ cách dịch literal ‘làm ông hứng’."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "103",
+          "key": "0x88DD6DF0",
+          "rec": "final/119/313",
+          "en": "What? Do you get off on getting hit by cars? Move!",
+          "old": "Gì? Bị xe tông làm ông hứng à? Tránh ra!",
+          "vi": "Gì? Khoái bị xe tông lắm à? Tránh ra!",
+          "timecode_s": 370,
+          "why": "Tài xế mắng người chắn xe bằng câu hỏi mỉa; không phải mô tả hưng phấn thật hay cần suy xưng ông.",
+          "commits": [
+            "66436a724e0d17285f75530cc99e2623c5dbafcc",
+            "6df75190a108efc1a66435a57a913456ee2069ae"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 103,
+          "commit": "608f3139f603514fc6925ba0386f965f465ebbab",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01129.mp4",
+      "source_sha256": "4de9a553a6b431644114f0130206a6cd76a11105720f83eef5b5cbee9192c961",
+      "source_drive_id": "1UmLPcDUM5OVrvNaIGePSjUtlbhZ2iy9l",
+      "duration_s": 329.706,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Chủ yếu bản đồ và xe; 178s lời ‘Yeah?’ của Lucia quá ngắn để ghép một key. Drop-offs là giao diện."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01130.mp4",
+      "source_sha256": "6e7086192793d22ea1185fa62db8e184996911c13665c237431f4d967fea43cf",
+      "source_drive_id": "15CIMCLzxTE2_-TjDzvgp0L_0CRFXyPfZ",
+      "duration_s": 52.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Clip ngắn ngoài đường. 45s Jason ngân âm; không ép tiếng đệm thành lời có nghĩa."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01131.mp4",
+      "source_sha256": "0bb02c285a1373287eed2814251720d5a514ccb092e619e7657bb920cc71b71a",
+      "source_drive_id": "15T1MglXtSSlxXT5zMzzir8Tdfmko_uJB",
+      "duration_s": 377.2,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia 226s tự quyết không nói cho mẹ; 250s nhắc luật sư với điều kiện, hai variant giống chữ nên chưa chọn. Giao diện bản đồ khác lượt thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01127.mp4"
+    "part_01132.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -12237,6 +12372,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1127,
-  "last_sequential_clip": 1126
+  "files_sample_reviewed_count": 1132,
+  "last_sequential_clip": 1131
 }
