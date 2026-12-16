@@ -200,3 +200,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00305/00:58: Dre'Quan mời đến văn phòng ở Jack of Hearts, Crosstown. 03:46 Stranger gọi Dre và nhắc Dimez; SQLite gắn Wax nhưng không đổi nhãn hiển thị. 06:10 Sam the Bookie hỏi móc là có tưởng mình ngây ngô không; DJ TipDollaz nói đồng thời về bài mới, không phải cùng chủ đề.
 - 00306/01:22 Dre'Quan chỉ nơi ở bên kia ranh giới, phía Bayside. 03:22 Lucia hỏi Jason liệu ở VC có yên và có bị theo tới không; câu hỏi không biến thành kết luận an toàn.
 - 00307/02:34 Lucia nhắc không thể trông cậy hết vào ổ cứng, chưa biết khi nào ra tiền. 05:22 nhận xét thành phố khắc nghiệt nếu không tự giành phần, nhất là lúc cháy túi. 05:46 là thông báo tin của Lucia, không phải lời đang nói.
+
+## V4 00310 và 00313: cuộc gọi sau khi dọn chỗ ở, hai người lạ tại Bayside
+- 00310/00:34–00:54: Lucia và Jason gọi nhau ở phòng tập, nói về D và việc lo ổn chỗ ở trước khi nhận việc khác. Sáu câu cùng nhóm hội thoại FLOW_S000_CH3LUCIA dù nằm ở nhiều patch (865–871); dùng anh–em trong hai câu đã sửa, không gán diễn biến này cho các biến thể chào tương tự. “Yes, ma'am” là cách đáp riêng của đoạn.
+- 00313/02:56–03:25: hai lượt cùng mang nhãn Stranger, dữ liệu gắn Jaylah hỏi chuyện đi cùng nhóm Frank và Marv đáp rồi nhận xét Clint. “304” là số phòng nói tới trong mạch này. Giữ giọng giễu của Marv; lời kể về Clint không phải diễn biến đã được độc lập xác nhận.
