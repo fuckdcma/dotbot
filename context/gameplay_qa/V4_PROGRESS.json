@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:32:35.471Z",
+  "updated_at": "2026-12-16T21:33:38.740Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1613,
+  "new_tag_rows_count": 1616,
   "translation_edit_count": 280,
   "files_sample_reviewed": [
     {
@@ -15224,10 +15224,143 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00760.mp4",
+      "source_sha256": "08c8dc135aa41633e2e94fc8960bf40e498bace7e8487334893fbc80797ac128",
+      "source_drive_id": "1pjzu0NDOyVdxWgMXIJ5f1oaD5hgjI4ya",
+      "duration_s": 55.734,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1022,
+          "key": "0xD09CCFC9",
+          "record_id": "story000:867:2984",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29s Lucia nói ‘I'm down’ là đồng ý trong cảnh đang đi thuyền, không phải ngã/gục."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1022,
+          "commit": "b3c7bb2b4a862a2a3a8a2ae5d5abb8f74e173315",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00761.mp4",
+      "source_sha256": "9e73caa6f2a92f75f6cb7980040a9e89a8cd9567ebaefdca4d61b93b4719328b",
+      "source_drive_id": "1ffEOLBPwV4pVFt8LQsKRscoXNrBxKGxo",
+      "duration_s": 329.333333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 791,
+          "key": "0x9B52C436",
+          "record_id": "story000:358:111",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 322
+        },
+        {
+          "patch": 792,
+          "key": "0x8D92DB64",
+          "record_id": "story000:358:289",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Catalan Bay địa danh; 106s Security Guards câu ngắn chưa khớp một record. 298s câu Jason và 322s Kenton kể mình bắt đầu lặn tự do."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 791,
+          "commit": "9a8b2a01ceed6ee17f7cf2a271f639eed89e0127",
+          "n": 1
+        },
+        {
+          "patch": 792,
+          "commit": "888bd73f8bb82ddd2dad59a2016984c248deb022",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00762.mp4",
+      "source_sha256": "5f4522c8bbd10ecddff09364902345cae3ce3f95d0835b24a8c0216c280477cb",
+      "source_drive_id": "1vFzLNpbpiYLWKzpJOqrV0UoVd9Zn3SBU",
+      "duration_s": 45.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "21s Papa Audacity nhắn về biển hiệu Vice City; không thuộc phụ đề. 37s vòng vật phẩm là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00763.mp4",
+      "source_sha256": "2a7fac7643ee806094438c627aee9e92cac86c978b960defe75723299c955f2a",
+      "source_drive_id": "1Dv3uO9xExk_ZMXhR06X5DRxe_S4X-ZPW",
+      "duration_s": 322.862667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Vice City Sign trong điện thoại; 58–298s thuyền đi theo đường HUD, không có cue thoại đọc rõ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00764.mp4",
+      "source_sha256": "516ed8e72e366143788bce8e2fa576ebc8a3a54395658de1fda0b0f9713bc329",
+      "source_drive_id": "138ICur_ug2-OLHKGoKbMJ7hl2yYreMaT",
+      "duration_s": 57.15,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–29s chuyển từ dưới nước lên cầu gỗ, khung cuối trong bóng. Không có nhãn đọc được trong ảnh mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00760.mp4"
+    "part_00765.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15505,6 +15638,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 760,
-  "last_sequential_clip": 759
+  "files_sample_reviewed_count": 765,
+  "last_sequential_clip": 764
 }
