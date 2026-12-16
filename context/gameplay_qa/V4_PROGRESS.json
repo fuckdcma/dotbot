@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:07:14.312Z",
+  "updated_at": "2026-12-16T16:07:28.613Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 505,
-  "translation_edit_count": 50,
+  "new_tag_rows_count": 508,
+  "translation_edit_count": 51,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -9762,11 +9762,79 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00166.mp4",
+      "source_sha256": "fa021560d9a5a67a38a6dcc1e628e0c11825e9e2343a02e95c1ce99b32e2b273",
+      "duration_s": 403.566667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 793,
+          "key": "0x2E05BC49",
+          "record_id": "story000:359:479",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 346
+        },
+        {
+          "patch": 835,
+          "key": "0x1D23714A",
+          "record_id": "story000:448:21",
+          "en": "Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 106
+        },
+        {
+          "patch": 835,
+          "key": "0x833C62F8",
+          "record_id": "story000:448:42",
+          "en": "Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Hai câu Guard cùng mã giọng trong đoạn công trường; 'for the low' là nói kiếm giá rẻ. Sau đó Moses nói có mối xe khác với Lucia; người chơi và listener là Lucia, không lấy biến thể Jason."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "835",
+          "key": "0x1D23714A",
+          "rec": "story000/448/21",
+          "en": "\"He s'posed to be gettin' some materials for the uh, for the low.\"",
+          "old": "Anh ấy đang đi kiếm ít vật liệu cho, ờ, để mua rẻ.",
+          "vi": "Anh ấy phải đi kiếm ít vật liệu, ờ... giá rẻ ấy.",
+          "timecode_s": 106,
+          "why": "Tiếng lóng 'for the low' bổ nghĩa cho giá tìm vật liệu; giữ ngập ngừng, không dịch thành 'vật liệu cho' hay hàm ý giao việc khác.",
+          "commits": [
+            "637eb35dbe2b66b9b7d2872bc971ce91b243c184",
+            "d6da9f17b8ab04ca338596805aed2c964b034029"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 793,
+          "commit": "d7d92418077b6f358f32acde86ed3168ef65c156",
+          "n": 1
+        },
+        {
+          "patch": 835,
+          "commit": "9f55385739f1694fb7db72136d59465d0f8a91ba",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00166.mp4"
+    "part_00167.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
