@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:44:15.486Z",
+  "updated_at": "2026-12-16T15:44:26.096Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 409,
+  "new_tag_rows_count": 412,
   "translation_edit_count": 40,
   "files_sample_reviewed": [
     {
@@ -7895,11 +7895,73 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00132.mp4",
+      "source_sha256": "850f940135dc2e9cfc5d5dec9a6925acfd92d0bad9e00b22ebbf6cbc48ba6f7d",
+      "duration_s": 392.733333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 887,
+          "key": "0x10C703FD",
+          "record_id": "story000:606:88",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 106
+        },
+        {
+          "patch": 888,
+          "key": "0xC95CDE4A",
+          "record_id": "story000:606:773",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 130
+        },
+        {
+          "patch": 888,
+          "key": "0x6E3FFD15",
+          "record_id": "story000:606:744",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 888,
+          "key": "0xCFB0ED7B",
+          "record_id": "story000:606:320",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 298
+        }
+      ],
+      "observations": [
+        "Trên thuyền, Cal hỏi Lucia ra tù thấy thế nào và nhờ Jason lái về nhóm bếp nướng. Sau cuộc gọi Cal nhắc người chị/em gái và chồng cô ấy; giữ mức chắc chắn, không chọn bừa thứ bậc tuổi."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 887,
+          "commit": "720f58a31ad6fb799df74ae9c85829e788309b82",
+          "n": 1
+        },
+        {
+          "patch": 888,
+          "commit": "05976a733d75487a665094ebeb940e042efd60b1",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00132.mp4"
+    "part_00133.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
