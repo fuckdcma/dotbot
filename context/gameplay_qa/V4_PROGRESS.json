@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:04:24.007Z",
+  "updated_at": "2026-12-16T14:05:50.927Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,8 +17,8 @@
     "note": "Uploading; no final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 32,
-  "translation_edit_count": 0,
+  "new_tag_rows_count": 43,
+  "translation_edit_count": 2,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -490,11 +490,188 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00005.mkv",
+      "source_sha256": "c57c7e14126a94868a49ac72ac34cd2031d2b647b40ad2219e89ee554a4d8142",
+      "duration_s": 694.148,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "29 timeline frames and cropped game subtitles",
+      "audio_evidence": "9 whole-file local ASR windows for navigation only",
+      "new_exported_tags": [
+        {
+          "patch": 178,
+          "key": "0x9CAE4397",
+          "record_id": "final:217:62",
+          "en": "Local",
+          "vi": "Người dân",
+          "timecode_s": 586
+        },
+        {
+          "patch": 350,
+          "key": "0xF7811A24",
+          "record_id": "final:443:259",
+          "en": "Cops",
+          "vi": "Cảnh sát",
+          "timecode_s": 82
+        },
+        {
+          "patch": 778,
+          "key": "0xB858AE44",
+          "record_id": "story000:340:168",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 610
+        },
+        {
+          "patch": 778,
+          "key": "0xB0249BE9",
+          "record_id": "story000:340:85",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 634
+        },
+        {
+          "patch": 778,
+          "key": "0xA28E708B",
+          "record_id": "story000:340:7",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 658
+        },
+        {
+          "patch": 778,
+          "key": "0x3D045D7C",
+          "record_id": "story000:340:129",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 682
+        },
+        {
+          "patch": 867,
+          "key": "0xDFE25665",
+          "record_id": "story000:567:1336",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 82
+        },
+        {
+          "patch": 869,
+          "key": "0x3C6E8F84",
+          "record_id": "story000:567:2214",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 58
+        },
+        {
+          "patch": 876,
+          "key": "0x786E9D59",
+          "record_id": "story000:584:202",
+          "en": "Joey",
+          "vi": "Joey",
+          "timecode_s": 226
+        },
+        {
+          "patch": 876,
+          "key": "0xCE226E8F",
+          "record_id": "story000:584:228",
+          "en": "Joey",
+          "vi": "Joey",
+          "timecode_s": 298
+        },
+        {
+          "patch": 876,
+          "key": "0xA4DC8E21",
+          "record_id": "story000:584:220",
+          "en": "Joey",
+          "vi": "Joey",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Jason on a call and Cops have separate game subtitles while phone HUD shows Donnie; wire three sources separately.",
+        "Joey speaks at repair shop and in its menu. At 298s the engine menu context supports the nonliteral translation of Smooth as butter.",
+        "At Artist Village/Moonstone, Local, Jason on the phone with Brian, and the clerk at the counter are separate. Retain Clerk as displayed title, not personal identity."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 250,
+          "reason": "Joey timing-line repeats in multiple records; insufficient choice evidence"
+        },
+        {
+          "timecode_s": 274,
+          "reason": "Joey discount line repeats; insufficient choice evidence"
+        }
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": 869,
+          "key": "0x3C6E8F84",
+          "rec": "story000/567/2214",
+          "timecode_s": 58,
+          "en": "\"Jason, my man, what can I do you for?\"",
+          "old": "Jason, ông bạn của tôi, cần tôi giúp gì?",
+          "vi": "Jason, ông bạn, cần tôi giúp gì nào?",
+          "why": "Donnie trả lời điện thoại của Jason; my man là tiếng gọi thân mật, không phải sở hữu.",
+          "commits": [
+            "dfcaeaad89161f748d169cd0a0c8b207cf0aef2d",
+            "9c0c118ab3625a82848ce7a6dc200d52b0748d6a"
+          ]
+        },
+        {
+          "patch": 876,
+          "key": "0xCE226E8F",
+          "rec": "story000/584/228",
+          "timecode_s": 298,
+          "en": "There ya go. Smooth as butter.",
+          "old": "Đây rồi. Êm như bơ.",
+          "vi": "Đấy, chạy êm ru.",
+          "why": "Joey nhận xét xe chạy êm sau thao tác trong menu động cơ; không dịch thành ngữ theo nghĩa đen.",
+          "commits": [
+            "e604c101da324c18aaf757b8a2f42cbdaef5137d",
+            "1423678a92d5c4a25ec5ef46be7d7cac7dafe261"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 178,
+          "commit": "5910b8e0758305995cda39df48e7c37e62bdfb1b",
+          "n": 1
+        },
+        {
+          "patch": 350,
+          "commit": "b8bc2beff4603def656280ccd2c390911615d583",
+          "n": 1
+        },
+        {
+          "patch": 778,
+          "commit": "224c44d21335cf615014e1b3ddf36096986d22df",
+          "n": 4
+        },
+        {
+          "patch": 867,
+          "commit": "01446c777df74b2a43894f0289973a1c5849f546",
+          "n": 1
+        },
+        {
+          "patch": 869,
+          "commit": "fee4f4705217e2417efe7cbb6ce700b207a818e2",
+          "n": 1
+        },
+        {
+          "patch": 876,
+          "commit": "e10b7234865f4f5fe23d97bf306986ed429754b3",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00005.mkv"
+    "part_00006.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
