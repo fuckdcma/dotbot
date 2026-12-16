@@ -1479,3 +1479,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00095 · 03:01 | 0xDC820D44 | Linda gọi Lucia, tự giới thiệu bên Starlet và nhắc tình trạng Jason. Không phải lời Jason. |
 | 00096 · 00:00–01:24 | — | Tiếp sang tiệm cầm đồ; người điều khiển, tiếng ngoài khung và HUD tách riêng. |
 | 00097 · 03:47–05:57 | 0xFB4A49CB;0x0B9CC6D7 | Wyman gọi, sau đó Lucia nói về trang phục, rồi Wyman xuất hiện ở cuộc gặp. Lượt đáp mờ sau Lucia không tự gán. Nối 00098. |
+
+## Gameplay v3 · 98–102
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00098 · 00:11 | — | Billy giới thiệu Jason và Lucia. Lời đáp mờ giữ riêng; hai dòng SQLite trùng nên chưa chọn. |
+| 00099 · 00:12–05:34 | 0x5F2ADD5A;0x1268EC15 | Lucia nói ở trường đua rồi hỏi Billy trong cảnh khác sau cuộc đua. HUD không phải lời nhân vật. |
+| 00100 · 00:44–00:47 | 0x21D36D25 | Billy nói với EJ trong chuyến đi, lượt EJ đáp riêng. |
+| 00101 · 06:14–06:21 | 0x07EF75B3 | Vicki gọi nhóm Lucia và Jason, nói về Delight's. Lời của Vicki là đề xuất, không phải kết quả chắc chắn. |
+| 00102 · 00:13–06:15 | — | Các đoạn ở quán, ngoài phố và cuộc gặp không gộp thành một lượt nói. |
+| 00102 · 07:07–07:09 | 0x7EBCB8E3 | Lucia nói với Jason chưa hiểu vì sao phải gặp ở đây. Không tự xác định động cơ. Nối 00103. |
