@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:36:01.512Z",
+  "updated_at": "2026-12-16T21:38:09.548Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1616,
-  "translation_edit_count": 280,
+  "new_tag_rows_count": 1619,
+  "translation_edit_count": 281,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -15537,10 +15537,151 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00775.mp4",
+      "source_sha256": "8324c9883ec9de4bd7d43602049dd07529ec4632f0d352c68f1aeec6dc3e4eb5",
+      "source_drive_id": "13TPXst1-vwus4OwKVLx1QD4khfWy_7T3",
+      "duration_s": 374.933333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đi bộ cảnh đêm; 346s Zoom/Filter là chế độ ảnh, không có phụ đề rõ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00776.mp4",
+      "source_sha256": "eade88548d897d086ed792a244b89c8d5550ecd3d54715fe189e14fa93a79eff",
+      "source_drive_id": "1DbPpsx9eE_Tr8EWAG7zFQzJF48DLGsZk",
+      "duration_s": 380,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s điện thoại; 250–346s Restore All và mục đếm ảnh thuộc UI, không hiểu như thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00777.mp4",
+      "source_sha256": "e31402128fc295f1d09ba029ecb0407fd118150bcc045e2f07cb0f1cd84faa15",
+      "source_drive_id": "1rhYQiaHCGpsvFUqDYh0opI3NxRMOvXf4",
+      "duration_s": 374.934,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Photo Studio, 58–130s bản đồ; 154–178s thuyền; 322s Trip complete là thông báo trạng thái."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00778.mp4",
+      "source_sha256": "6ce37ab850fe3877e032dfcd226856f98df72b1d3bdfcebb0b49b21941ec9fb7",
+      "source_drive_id": "1Lmkyyz_qBHkTMs1AwDjcttV9fZ2RJRcN",
+      "duration_s": 374.933333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 728,
+          "key": "0x3B8D47BA",
+          "record_id": "story000:175:108",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 130
+        },
+        {
+          "patch": 728,
+          "key": "0x7E65CD5E",
+          "record_id": "story000:175:196",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 154
+        },
+        {
+          "patch": 984,
+          "key": "0x2A10EA81",
+          "record_id": "story000:849:3506",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130–154s Stranger than cao ốc xung quanh và nhà ở xuống cấp, hồ sơ là Marv nhưng giữ tag hiển thị. 298s Jason muốn ghé xem chỗ này."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "728",
+          "key": "0x7E65CD5E",
+          "rec": "story000/175/196",
+          "en": "Shit. No hot water half the time... got rats runnin' round... trash pilin' up.",
+          "old": "Đệt. Nửa thời gian không có nước nóng... chuột chạy khắp nơi... rác chất đống.",
+          "vi": "Đệt. Cứ lúc có lúc không nước nóng... chuột chạy lung tung... rác chất đống.",
+          "timecode_s": 154,
+          "why": "Lời than về tình trạng sinh hoạt thất thường, không phải người nói đã tính một nửa chính xác.",
+          "commits": [
+            "c3b6edc9aed88bef40de4909f9deaaf0a145b232",
+            "76ecdfa4c2d6fcea6e227a795bc11efc3f421786"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 728,
+          "commit": "2a5bc7b4d018dc04924b4c4c772709b0be60ea45",
+          "n": 2
+        },
+        {
+          "patch": 984,
+          "commit": "4dbae40cd5207613cd9040b7bbdd9a39655ec70b",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00779.mp4",
+      "source_sha256": "06cb9681978d44276fce44f103f99b483c408dedb3437e1214382f8faa27cc6b",
+      "source_drive_id": "1TWV0MwmGasBqMQrsK8J9K2lL57DHnUek",
+      "duration_s": 334.162667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Zoom/Filter UI; rồi đi bộ và xe trong bóng tối, không có phụ đề đọc rõ trong ảnh lấy mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00775.mp4"
+    "part_00780.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15818,6 +15959,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 775,
-  "last_sequential_clip": 774
+  "files_sample_reviewed_count": 780,
+  "last_sequential_clip": 779
 }
