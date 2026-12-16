@@ -324,3 +324,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00538–00542: Nhãn Noah/Protester và lời giục tiếng Tây Ban Nha
 - 00539/32–40s: cùng khẩu hiệu tinh tinh hiện dưới Protester trước, rồi Noah. Đây là bằng chứng đổi nhãn hiển thị, không đủ tự chốt một record trong hai cue trùng, hoặc đặt tag Noah cho mọi Protester.
 - 00540/298s Tourist và Stranger có hai tag sáng riêng. 00540/322s và 00541/82s “dale” là từ giục/đệm của Người lạ trong cuộc thoại nối tiếp, không dùng như tên riêng. Giữ dấu chuyển tiếng ở những nhịp nguồn có đánh dấu.
+
+### 00543–00547: Jason–Lucia và cuộc nói chuyện với người đi xe đạp
+- 00544/82–106s và 00546/274–322s: Jason nói riêng với Lucia, gọi Lu. Dùng anh–em cho cuộc đối thoại này, kể cả khi họ nhắc lại chuyện cũ; không áp mặc định cho mọi cảnh của hai người.
+- 00547/106–226s: người đi xe đạp yêu cầu bên kia nói lời xin lỗi, rồi lên lớp và dọa hội sẽ liên hệ. Tag hiện lần lượt Local và Stranger; không gộp các nhãn hoặc coi lời đe dọa là việc đã xảy ra.
