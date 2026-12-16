@@ -434,3 +434,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00706/202s Dancer và Local hiện hai tag sáng. 00708/58s Drivers mắng vì cách lái; 322s Evelyn Andrews Antiques là địa điểm trên mục tiêu HUD.
 - 00709/13s Lucia mới nêu các khả năng. 00710/226s cô hỏi liệu người kia đứng sau việc này, chưa xác nhận. 00711/82s ‘Too many irons in the fire’ là ôm đồm; 154s Halifax nói trước khi Annabelle gọi Benny ở 178s. Không gán câu của Annabelle cho Halifax.
 - 00712/322s Tola Bay là địa danh bản đồ; 00713/322s Progen/Jason's Emerus là tên trên bảng xe.
+
+### V4 00715–00719: bộ đồ và nhãn Stranger
+- 00715/274s VC Heights Apts là địa điểm; 394s Remove from trunk là thao tác. 00716–00719 Wearing/Not wearing nói món có đang được mặc, khác Owned/Not owned (đã sở hữu hay chưa). Tên hãng Eris, Adorn, Bigness nằm trên tệp hình/mục trang phục, không phải tag thoại.
+- 00717/298s và 322s tag trên màn hình đều là Stranger; hồ sơ ứng viên riêng là Marv. Giữ biệt danh/mối quan hệ đã xác minh theo từng câu, không thay hàng loạt nhãn Người lạ.
