@@ -2,22 +2,49 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:17:31.108Z",
+  "updated_at": "2026-12-16T16:17:50Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 627,
+    "visible_video_count": 690,
     "observed_range": [
       0,
-      627
+      717
     ],
     "missing_within_observed_range": [
-      1
+      1,
+      632,
+      640,
+      646,
+      679,
+      683,
+      685,
+      686,
+      687,
+      689,
+      690,
+      691,
+      694,
+      696,
+      697,
+      698,
+      700,
+      701,
+      702,
+      706,
+      707,
+      708,
+      710,
+      711,
+      712,
+      713,
+      715,
+      716
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 542,
+  "new_tag_rows_count": 545,
   "translation_edit_count": 55,
   "files_sample_reviewed": [
     {
@@ -10092,7 +10119,32 @@
       "scope": "sample_pass_not_line_complete",
       "frame_evidence": "timeline frames and targeted subtitle crops",
       "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
-      "new_exported_tags": [],
+      "new_exported_tags": [
+        {
+          "patch": 796,
+          "key": "0x2A4820D0",
+          "record_id": "story000:367:15",
+          "en": "DJ",
+          "vi": "DJ",
+          "timecode_s": 322
+        },
+        {
+          "patch": 867,
+          "key": "0x41E35695",
+          "record_id": "story000:567:1347",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 226
+        },
+        {
+          "patch": 870,
+          "key": "0x7D40CD4B",
+          "record_id": "story000:567:3191",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 202
+        }
+      ],
       "existing_tag_reconfirmed": [],
       "observations": [
         "Cuộc gọi Dunk–Lucia tách khỏi loa DJ; quãng di chuyển đêm và nhãn đường không phải thoại."
@@ -10100,7 +10152,23 @@
       "pending_records": [],
       "translation_edits": 0,
       "translation_changes": [],
-      "tag_commits": []
+      "tag_commits": [
+        {
+          "patch": 796,
+          "commit": "b8f46921bff73055fc0c734b61376e87e76000aa",
+          "n": 1
+        },
+        {
+          "patch": 867,
+          "commit": "74ee320fdeb93cd8796a99c1b3a534bb328675b8",
+          "n": 1
+        },
+        {
+          "patch": 870,
+          "commit": "e4bcdeb7f7a39d9dccc877d23987de8ce5cb67a7",
+          "n": 1
+        }
+      ]
     },
     {
       "filename": "part_00175.mp4",
@@ -10594,7 +10662,8 @@
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00185.mp4"
+    "part_00185.mp4",
+    "part_00186.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -10603,20 +10672,20 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-16T15:21:20Z",
-    "started_at": "2026-12-16T15:22:09.135287+00:00",
-    "recorded_at": "2026-12-16T15:47:36Z",
-    "run_wall_seconds": 1527,
-    "seconds_from_schedule": 1576,
-    "source_seconds": 13372.583,
+    "scheduled_for": "2026-12-16T15:51:20Z",
+    "started_at": "2026-12-16T15:51:28.378606+00:00",
+    "recorded_at": "2026-12-16T16:17:50Z",
+    "run_wall_seconds": 1582,
+    "seconds_from_schedule": 1590,
+    "source_seconds": 14861.763,
     "clips_sampled": 44,
-    "new_exported_tag_rows": 131,
-    "translation_edits": 10,
+    "new_exported_tag_rows": 128,
+    "translation_edits": 14,
     "prefetched": [
-      "part_00141.mp4",
-      "part_00142.mp4"
+      "part_00185.mp4",
+      "part_00186.mp4"
     ],
-    "next_scheduled_for": "2026-12-16T15:51:20Z",
+    "next_scheduled_for": "2026-12-16T16:21:20Z",
     "end_reason": "Verified staging and repo readback before the next run with at least a two-minute buffer.",
     "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
   },
@@ -10654,6 +10723,24 @@
         "part_00098.mp4"
       ],
       "next_scheduled_for": "2026-12-16T15:21:20Z",
+      "end_reason": "Verified staging and repo readback before the next run with at least a two-minute buffer.",
+      "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
+    },
+    {
+      "scheduled_for": "2026-12-16T15:21:20Z",
+      "started_at": "2026-12-16T15:22:09.135287+00:00",
+      "recorded_at": "2026-12-16T15:47:36Z",
+      "run_wall_seconds": 1527,
+      "seconds_from_schedule": 1576,
+      "source_seconds": 13372.583,
+      "clips_sampled": 44,
+      "new_exported_tag_rows": 131,
+      "translation_edits": 10,
+      "prefetched": [
+        "part_00141.mp4",
+        "part_00142.mp4"
+      ],
+      "next_scheduled_for": "2026-12-16T15:51:20Z",
       "end_reason": "Verified staging and repo readback before the next run with at least a two-minute buffer.",
       "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
     }
