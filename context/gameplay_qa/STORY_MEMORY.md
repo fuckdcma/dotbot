@@ -1674,3 +1674,12 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00173 · 06:26 | 0xF60EB6D9 | Karim nhận xét hai người đã gắn bó lâu; tách câu khỏi hội thoại xe trước đó. |
 | 00174 · 05:37 | 0x573120F6 | Jason nói đùa thi chạy với Lucia qua điện thoại, HUD xác nhận đầu dây. |
 | 00175 · 05:38 | 0xFFF08CE1 | Boobie lên tiếng khi cả nhóm trong phòng; lời hỏi ngắn của Jason sau đó có nhiều biến thể. |
+
+## Gameplay v3 · 176–177
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00176 · 05:42 | 0xB35F4150;0x9C6ED632 | Raymond ghi đúng tag hiển thị; lời Jason khi nói chuyện trước đó không phải lời Raymond. |
+| 00177 · 04:04 | 0x57D728E2 | Local chuyển từ gọi một người sang cảnh cáo cả nhóm; giữ cùng nhãn gốc, làm rõ số nhiều trong câu sau. |
