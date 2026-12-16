@@ -34,3 +34,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00071–00072: BuckMe báo đạt mục tiêu Family Savings, tách với thoại; Brian nhắn Jason ra bến du thuyền. Lúc tập ở hiên, Lucia hỏi Jason có nhớ lúc ở một mình không; Jason nhắc căn nhà ban đầu chưa có mái. Chưa đủ căn cứ ở đoạn này để chốt người Lucia nói đến khi dặn báo trước lúc người kia về.
 - 00072–00074: lời than của Shirley ở cổng nối sang đề nghị lấy xe điện của Peggy. Shirley nghĩ Peggy bỏ bê cuộc sống từ khi có xe; đấy là nhận định của Shirley, không phải lời người kể. Hỏi, nhận, từ chối là các lựa chọn tương tác. Peggy nổi giận với Jason khi mất xe. Giữ cách gọi “công chúa nhỏ” ở tương tác với Arugula, không áp cho Lucia.
 - 00075–00076: cảnh di chuyển trên bộ và đường thủy gần Cannon Sound; không suy diễn thoại từ lời stream, tên khu vực hoặc HUD điều hướng.
+
+## V4 00077–00080: gói hàng ở Atlee River
+- 00077–00078: người câu cá chỉ cho Jason căn chòi phía hạ lưu, vốn là chỗ câu cũ của ông; giữ nhãn Stranger (Người lạ). Không gộp các biến thể ngắn/dài của lời chỉ đường. Tag Kingfishers là tên nhóm; câu cá sấu trắng dùng “hàng trắng” phù hợp với mục tiêu hiện trên HUD.
+- 00079–00080: Jason báo với Donnie đã lấy lại gói hàng; Donnie chỉ điểm giao là nhà di động, và Jason mỉa chuyện không được cảm ơn. Giữ câu chơi chữ về lá cờ và Donnie “bay”. Tin nhắn Lucia và Donnie là kênh riêng, không tính vào tag phụ đề.
