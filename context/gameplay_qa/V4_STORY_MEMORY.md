@@ -264,3 +264,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00439/03:22 Lucia nhận xét với Jason về người có trang Peekhole; khoản tiền chỉ là suy đoán. 00444/00:05 cô nhắc Jason dùng đồ bổ trợ trước tập, không chỉ loại cụ thể.
 - 00445/00:34–02:34 ở tab Gangs, Operation Goods Stolen là **giá trị** hiện bằng tiền theo băng nhóm; không phải nút hành động. Đã sửa 504:0xF698283F.
 - 00447/03:22 Lucia nhắc chuẩn bị bữa tối với Brian/Lori. 04:34–04:58 cô nghi dữ liệu trong ổ cứng chứa chuyện khuất tất; Jason đưa giả thuyết về tiền, chưa biết chắc. 05:46 thấy hai Stranger: mạch Marv nói về Clint và Jaylah đáp “Mm-hmm. If you say so,” nay đã khóa 728:0xB529A811.
+
+## V4 00453–00462: radio khi đua và phản ứng vượt hạng
+- 00453/01:46 tag chỉ hiện Marta; các lượt khác hiện Marta “Bebé”. Giữ đúng mỗi nhãn. Mốc Progress quay lại 0 nhiều lần, không xem đây là một vòng đua liền mạch.
+- 00457/00:21 hai nhãn cùng hiện: người địa phương nói xen tiếng Tây Ban Nha và Marta “Bebé” đáp ở cue radio. Khóa 1147:0xC0212140 bằng mã giọng đã thấy và ngữ cảnh bị vượt.
+- 00458/03:18–03:22 hạng đổi 4/4→3/4 trước khi Lucia reo. 00462/04:04–04:10 hạng đổi 4/4→2/4→1/4 trước About time!. Khớp hai key radio 1146:0x35F7ECCD/0xAED6DE51, không gán các biến thể ambient trùng lời. “Boom baby” là lời reo, không phải tiếng nổ.
