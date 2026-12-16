@@ -269,3 +269,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00453/01:46 tag chỉ hiện Marta; các lượt khác hiện Marta “Bebé”. Giữ đúng mỗi nhãn. Mốc Progress quay lại 0 nhiều lần, không xem đây là một vòng đua liền mạch.
 - 00457/00:21 hai nhãn cùng hiện: người địa phương nói xen tiếng Tây Ban Nha và Marta “Bebé” đáp ở cue radio. Khóa 1147:0xC0212140 bằng mã giọng đã thấy và ngữ cảnh bị vượt.
 - 00458/03:18–03:22 hạng đổi 4/4→3/4 trước khi Lucia reo. 00462/04:04–04:10 hạng đổi 4/4→2/4→1/4 trước About time!. Khớp hai key radio 1146:0x35F7ECCD/0xAED6DE51, không gán các biến thể ambient trùng lời. “Boom baby” là lời reo, không phải tiếng nổ.
+
+### V4 00463–00469: đua xe, chuẩn bị tới nhà hàng và cuộc nói chuyện riêng
+
+- 00463/21–37s, 00464/58s: Marta “Bebé” bình luận ở cuộc đua; lời của Local là lượt riêng. “Thoughts and prayers” là lời mỉa khi đua, không phải lời tưởng niệm.
+- 00468/29–35s: Lucia phàn nàn NOOSE được điều ra vì chuyện giao thông; Jason đáp đùa sẽ chuyển lời của cô. Không coi đó là lời hứa thật sẽ liên hệ NOOSE.
+- 00468/274–370s → 00469/82–322s: Lucia giục Jason lên đường tới nhà hàng rồi hỏi về người từng ở chung buồng giam với Brian. Họ tiếp tục trò chuyện trước khi thấy nhóm ở quầy bar; tin nhắn Brian trên HUD là nguồn riêng. Tại 00469/298–303s, lời Jason về việc phải dùng súng nằm trong cuộc trao đổi riêng với Lucia, người nhắc anh nói năng có duyên.
