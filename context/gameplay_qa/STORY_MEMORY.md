@@ -1568,3 +1568,14 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00130 · 03:27 | 0x9BDE2874 | Jason mở lời cảm ơn vì đối phương đã nhận lời gặp; không khẳng định họ tới địa điểm riêng. |
 | 00131 · 00:12 | 0xF1AA2781 | Raul hỏi Lucia, gọi thẳng tên. Một câu Lucia nói ở đoạn sau có nhiều biến thể trùng chữ. |
 | 00132 · 05:48 | 0xC6DC4C7D;0xE0836953 | Bae-Luxe hỏi Dre'Quan và nhân viên quầy hỏi Lucia; hai phụ đề hữu danh cùng khung, tách hai lượt. |
+
+## Gameplay v3 · 133–136
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00133 · 03:27 | 0x34C0872E | Jacki nói với Lucia; giữ nhãn hiện trên HUD. Đoạn bàn ngoài trời sau là Jason và Lucia, không phải cùng cảnh. |
+| 00134 · 00:07 | 0x9782097D | Lucia đáp Jason tại bàn. Cuối clip xuất hiện outro của kênh, không tính là nội dung truyện. |
+| 00135 · 01:41 | 0x72F6D514 | Video nối sang cụm cảnh mới, Raul nói với Lucia ở bàn; Karim ở cảnh kế tiếp. |
+| 00136 · 04:53 | 0xB140DA18 | Jason hỏi Lucia đã tỉnh táo hơn chưa; so câu ngắn với SQLite, không gán biến thể có Lucia nói. |
