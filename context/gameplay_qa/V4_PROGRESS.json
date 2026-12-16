@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:27:55.081Z",
+  "updated_at": "2026-12-16T15:28:50.534Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 295,
+  "new_tag_rows_count": 301,
   "translation_edit_count": 33,
   "files_sample_reviewed": [
     {
@@ -6079,11 +6079,88 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00106.mp4",
+      "source_sha256": "e8cba8408c4aae425a16bf45c3ad361ab96690f228dbc94dc5f93df7c82de35d",
+      "duration_s": 388.5,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 967,
+          "key": "0x35050136",
+          "record_id": "story000:841:19",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 371
+        },
+        {
+          "patch": 967,
+          "key": "0xA86167ED",
+          "record_id": "story000:841:135",
+          "en": "Patron",
+          "vi": "Khách",
+          "timecode_s": 377
+        },
+        {
+          "patch": 967,
+          "key": "0x8AD5ACD6",
+          "record_id": "story000:841:241",
+          "en": "Patron",
+          "vi": "Khách",
+          "timecode_s": 380
+        },
+        {
+          "patch": 968,
+          "key": "0xFEA8FCB6",
+          "record_id": "story000:841:540",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 359
+        },
+        {
+          "patch": 968,
+          "key": "0x63E1DEEF",
+          "record_id": "story000:841:584",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 362
+        },
+        {
+          "patch": 968,
+          "key": "0x52C63CB8",
+          "record_id": "story000:841:539",
+          "en": "Patron",
+          "vi": "Khách",
+          "timecode_s": 368
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Brian gọi đồ uống Bushwacker; khách ở quầy so với Bean Machine và tiếp lời. Tag hiển thị là Patron, không phải Aussie dù SQLite dùng Aussie. Tiếp tục cảnh ở clip sau."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 967,
+          "commit": "97dbb03f4daa9c5d19dea1af898dadf2a0ce4211",
+          "n": 3
+        },
+        {
+          "patch": 968,
+          "commit": "09346b62eceb01344799888c6131fa3d971ec6a9",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00106.mp4"
+    "part_00107.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
