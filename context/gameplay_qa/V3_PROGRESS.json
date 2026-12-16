@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 137,
+  "completed_clip_count": 138,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 137,
+  "next_file_index": 138,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T06:47:23.481Z",
+  "updated": "2026-12-16T06:48:24.438Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -219,7 +219,11 @@
     "context/gameplay_qa/v3_00133-00136_tag_evidence.tsv",
     "context/gameplay_qa/v3_00133-00136_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_1104.tsv",
-    "translated_tagged/american_bot_ready_patch_1103.tsv"
+    "translated_tagged/american_bot_ready_patch_1103.tsv",
+    "context/gameplay_qa/v3_00137-00137_pass01.tsv",
+    "context/gameplay_qa/v3_00137-00137_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00137-00137_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00137-00137_verified_fixes.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -232,7 +236,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 232,
+    "verified_english_exact": 233,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -240,11 +244,11 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T06:21:20+00:00",
     "first_file": 93,
-    "last_file": 136,
-    "clip_count": 44,
-    "source_seconds": 15812.933666000003,
-    "verified_tags": 52,
-    "total_verified_tags": 232,
+    "last_file": 137,
+    "clip_count": 45,
+    "source_seconds": 15899.066999000002,
+    "verified_tags": 53,
+    "total_verified_tags": 233,
     "verified_translation_fixes": 10,
     "corrections": [
       {
@@ -318,9 +322,9 @@
         "commit": "7d87c0ced62c34ec8f30b62c2099d69c9f056395"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1563,
-    "work_elapsed_seconds_to_checkpoint_write": 1502,
-    "batch_size_decision": "Nhóm cuối 4 clip: xử lý đến sát mốc 25–28 phút, để giãn cách cho lượt sau; giữ sẵn hai clip.",
+    "elapsed_seconds_to_checkpoint_write": 1624,
+    "work_elapsed_seconds_to_checkpoint_write": 1563,
+    "batch_size_decision": "Còn đủ thời gian cho clip ngắn 86 giây, xử lý thêm thay vì ngồi chờ.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -356,10 +360,11 @@
     "Giữ tên hiển thị ở đúng dòng. Không suy lời người nghe từ nhãn nhân vật đã chuyển cảnh.",
     "Yasmani ở 126:401.5 khớp nhiều biến thể SQLite, chưa gán key hoặc suy số người nghe từ HUD.",
     "128:156 lời Lucia gọi Andy trùng bốn key 866/868/872; 131:109.5 trùng hai key 1106. Chưa gán tag cho biến thể chưa khóa được.",
-    "133–134 nối cùng bàn, nhưng 134 có outro trước nguồn kế. Không suy lịch cố định hoặc gắn tag cho biến thể chưa xác minh."
+    "133–134 nối cùng bàn, nhưng 134 có outro trước nguồn kế. Không suy lịch cố định hoặc gắn tag cho biến thể chưa xác minh.",
+    "Không gộp thoại ngoài khung vào tag hiện trên phụ đề."
   ],
   "prefetch_next": [
-    137,
-    138
+    138,
+    139
   ]
 }
