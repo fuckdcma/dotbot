@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:10:26.773Z",
+  "updated_at": "2026-12-16T16:10:31.307Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 513,
-  "translation_edit_count": 51,
+  "new_tag_rows_count": 514,
+  "translation_edit_count": 52,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -9971,11 +9971,58 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00172.mp4",
+      "source_sha256": "204b35977b8fddd8b02e8f4352b50f0e54340fd2aa2906422f5efdb56882bcbc",
+      "duration_s": 403.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 119,
+          "key": "0xBDC79143",
+          "record_id": "final:143:13",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Một lời quở trách của Local khi Lucia đang di chuyển; khớp toàn câu standalone chứ không ghép vào câu dài về đồ ăn. Giữ ngôi Việt trung tính."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "119",
+          "key": "0xBDC79143",
+          "rec": "final/143/13",
+          "en": "You should be ashamed of yourself!",
+          "old": "Nên thấy xấu hổ về mình đi!",
+          "vi": "Phải biết xấu hổ chứ!",
+          "timecode_s": 226,
+          "why": "Lời quở trách trực tiếp của Local; sửa lối dịch sát chữ, để trung tính về giới tính.",
+          "commits": [
+            "c517f1ee91c6013c698d251a302809883acb79bd",
+            "51ef207f69715685098e38cf2ef725d49affecaf"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 119,
+          "commit": "219deec16a0e88d1ea5bd56e16484a7faae496b1",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00172.mp4"
+    "part_00173.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
