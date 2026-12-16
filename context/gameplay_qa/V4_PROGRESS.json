@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:44:24.263Z",
+  "updated_at": "2026-12-16T22:45:30.664Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1796,
-  "translation_edit_count": 299,
+  "new_tag_rows_count": 1802,
+  "translation_edit_count": 300,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -5607,10 +5607,194 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00974.mp4",
+      "source_sha256": "96865b3779f11b0dcd7fb1422e99c543dc375f633d80ee2c6cbffb50bbd65fda",
+      "source_drive_id": "1H8EDaZk4srU832x2_glCp5uf4y7q9P3R",
+      "duration_s": 354.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cảnh salon có menu tóc/móng rồi ra xe. Các mục Signature/Short Nails là lựa chọn, không thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00975.mp4",
+      "source_sha256": "a8c7d4bf84f4c76cbd9b553f1bc890e75afbc522d6565317ba1913d88f8f051d",
+      "source_drive_id": "1apfqPC4OB5c2sgnnaiIXOjNvlOmiaSBt",
+      "duration_s": 314.14,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 161,
+          "key": "0x49DFC8BA",
+          "record_id": "final:194:231",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 10
+        },
+        {
+          "patch": 1021,
+          "key": "0x09F4AAE4",
+          "record_id": "story000:867:2459",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Local nôn nóng vì sắp trễ hẹn mài da, câu đùa nếp nhăn trở lại. 298s Lucia nói câu ngắn riêng; không nhập với Local."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 161,
+          "commit": "c2c809756c43594100430a9728b38e517723d2d9",
+          "n": 1
+        },
+        {
+          "patch": 1021,
+          "commit": "ab11091501b56b61868e89a7c28257eef1a6ba3b",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00976.mp4",
+      "source_sha256": "e5d1bece1a7980109e83d444d803e602942e303240334f2639c4c29f90df7bd9",
+      "source_drive_id": "1dSJQFoFtBOfEDvvtDYVRglSwuve6DK8s",
+      "duration_s": 40.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Bản đồ và chuyển động ngoài trời; không ghi nhận tag tại các khung mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00977.mp4",
+      "source_sha256": "446c75b4c50d8d2801f668a01408095de9f3e4a45a7869163f84bd25257a8f5b",
+      "source_drive_id": "12xAuCT9tFsG-JkHnAUe8WoTTCeTw1Mp5",
+      "duration_s": 354.667333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 335,
+          "key": "0xB5883FD0",
+          "record_id": "final:421:294",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "250s Staff Member chào hỏi khách ở quầy; bỏ ‘đằng ấy’ không phù hợp. Các mục hàng hóa còn lại chỉ là giao diện."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "335",
+          "key": "0xB5883FD0",
+          "rec": "final/421/294",
+          "en": "What can I help ya with?",
+          "old": "Giúp gì được cho đằng ấy?",
+          "vi": "Cần tôi giúp gì không?",
+          "timecode_s": 250,
+          "why": "Nhân viên hỏi khách ở quầy. Giữ cách chào bình thường, không gán cách gọi ‘đằng ấy’ làm đổi sắc thái.",
+          "commits": [
+            "e03173ca6e969366a330cc42a675aef8e2dd1bad",
+            "217953028ebaf2da31b0a92a16d98128a7e31e9b"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 335,
+          "commit": "53a387f3a618b49a3de41382340fb0c7c9b613fb",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00978.mp4",
+      "source_sha256": "54956eb80738a120a12257ec12b3605c8fcaf0517c42d04e75fa2811208d84a1",
+      "source_drive_id": "1cQ0PJ8mpf1PbLkCtvI0hD8Ty4jjmnPbn",
+      "duration_s": 349.600667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 868,
+          "key": "0xC11A7652",
+          "record_id": "story000:567:1823",
+          "en": "Boobie",
+          "vi": "Boobie",
+          "timecode_s": 154
+        },
+        {
+          "patch": 868,
+          "key": "0xBF77706F",
+          "record_id": "story000:567:1730",
+          "en": "Boobie",
+          "vi": "Boobie",
+          "timecode_s": 202
+        },
+        {
+          "patch": 871,
+          "key": "0xAE0FD045",
+          "record_id": "story000:567:3224",
+          "en": "Boobie",
+          "vi": "Boobie",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154–202s Boobie trên cuộc gọi, nói đến Dre’Quan và tiền phải trả. Tách người đang được nhắc tới khỏi người đang nói; Red Fox 298s là HUD loài."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 868,
+          "commit": "02cc4301b817114eb6566ccdfb67eae0ef900926",
+          "n": 2
+        },
+        {
+          "patch": 871,
+          "commit": "bdfbf9c3be4be80059fa898e693fc99993d6b9b4",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00974.mp4"
+    "part_00979.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -5932,6 +6116,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 974,
-  "last_sequential_clip": 973
+  "files_sample_reviewed_count": 979,
+  "last_sequential_clip": 978
 }
