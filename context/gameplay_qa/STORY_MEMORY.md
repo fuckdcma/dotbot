@@ -1867,3 +1867,17 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00254 · 00:22 | 0x07C48652 | Jason đùa sắp hết món để gọi khi chờ ở hồ bơi; lời khách nhờ xóa ảnh ở đầu clip riêng. |
 | 00255 · 05:59 | 0x876436E5 | Santino gọi Jason báo có lời nhắn ở lễ tân, chưa tiết lộ nội dung. |
 | 00256 · 02:43 | 0x1B5CA010 | Jason nói với Lucia về việc đàn ông ít tâm sự; câu hỏi nhận lời nhắn trước đó là cảnh khác. |
+
+## Gameplay v3 · 257–263
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00257 · 01:00 | — | Đoạn di chuyển trong khu tối; không khóa key theo một câu rời hoặc mục tiêu HUD. |
+| 00258 · 07:04 | 0xE266F589 | Jason phản ứng khi xem điện thoại; lời lặp mờ thuộc lượt đáp riêng, chưa khóa. |
+| 00259 · 00:17 | 0xA0BD4ACE | Lucia nói công sức có thể thành công cốc; là tâm trạng trong cảnh. |
+| 00260 · 04:02 | — | Andrea nói với cả hai. Hai bản câu ngắn tương tự chưa đủ để chọn. |
+| 00261 · 01:17 | 0xD1891AB5 | Jason nói với Lucia, giữ đây là nhận định về lựa chọn của họ. |
+| 00262 · 03:06 | 0x06CE3944 | Giorgio nói có dấu chuyển tiếng Ý. |
+| 00263 · 04:58 | 0xE9D14E82;0x7914E84E | Mốc Chapter V tách cảnh Giorgio khỏi cuộc trao đổi của Vinny. Không coi chữ tiêu đề là câu thoại. |
