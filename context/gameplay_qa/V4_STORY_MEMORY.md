@@ -582,3 +582,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00997–01001: cuộc gọi và Rosebud
 - 00999/10s Jason nói với người trong cảnh riêng, 58s Staff Member yêu cầu lùi. 01000/154s Mia và 298s Shayna là cuộc gọi khác nhau; không dùng họa tiết HUD để suy người đối thoại.
 - 01000/346s ảnh rõ: ‘bonding batter’ là cách Rosebud gọi hỗn hợp mồi cá nồng. Bản 554 và 804/805 dùng cụm khác nhau, để QA thuật ngữ thống nhất khi đã phân được variant. 01001 Rosebud kể về orca theo niềm tin của cô; Lucia đáp và Security Guard tự nhận ăn chay, tách người nói và mức chắc.
+
+### V4 01002–01006: Rosebud, Shayna và Mia
+- 01002–01003 ‘Baby Dodo’ là cách gọi của Rosebud, dùng theo cảnh. Worker là nhãn khác ở 01002/322–346s. 01003/298s chỉ tag Lucia cho câu sáng; không nhập lời đáp mờ.
+- 01004/322s Raph khoe kiếm bộn tiền; sửa cấu trúc nhấn giọng, không tả tiền là ‘chó chết’. Những lời về việc bị đuổi là lời Shayna kể.
+- 01005/226s và 322–346s xác nhận Lucia gọi Mia là Ma, hỗ trợ mẹ–con riêng cảnh. 01006/82s ‘Lucia? Lucia!’ là Mia, không lấy bản ghi có thêm lời tự xưng của Shayna.
