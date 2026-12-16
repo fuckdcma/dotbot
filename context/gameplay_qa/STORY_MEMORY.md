@@ -1214,3 +1214,18 @@ Rà mẫu theo cửa sổ audio và khung hình; kiểm tag trực tiếp tại 
 | 00010 · 00:45–00:52 | 0x5AA40672 | Joey nói với Jason về tình trạng chiếc Ganado tại Coastal Auto Care. Câu nhìn bề ngoài khớp duy nhất; lời hỏi động cơ và câu trả lời có nhiều biến thể. |
 | 00010 · 05:50–06:02 | 0xA73BDB0B | Jason đòi thanh toán khi nói với nhân viên. Lời đáp xác nhận đó là tiền thuê, nên bỏ sắc thái 'hết giờ chơi' theo nghĩa đen. Không gộp lời Jason với tag Clerk. |
 | 00010 · 07:30–07:48 | — | Cuối clip hiện danh bạ ở cửa hàng; không dùng danh bạ để suy ra người nói. Kiểm điểm nối 00011. |
+
+## Gameplay v3 · 00011–00013
+
+Rà mẫu cửa sổ audio và khung hình. Tag chỉ lấy từ phụ đề đã kiểm tại mốc; thời gian dưới đây tính riêng theo từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh xác minh |
+|---|---|---|
+| 00011 · 00:00–00:20 | — | Jason đang trong cửa hàng thì nghe Brian qua điện thoại. Hai dòng nguồn nhắc cùng địa điểm chứa đồ; chưa gắn tag khi chưa khớp toàn câu. |
+| 00011 · 03:30 | 0x43062B31 | Brian nhờ Jason một việc; tên Brian trên cả phụ đề lẫn giao diện cuộc gọi. |
+| 00011 · 05:15–06:24 | 0x47AB5DA8 | Jason gặp Cal bên bờ rồi cả hai nói chuyện trên xe. Cuối clip Jason giải thích làm việc cho Brian; Cal đáp ở đầu clip 00012. |
+| 00012 · 00:01–00:38 | 0x4B62C47B;0x48C83F46;0x942C560D;0x7B4AA44A | Cal trêu Jason và hỏi dồn về Merryweather và IAA. Đây là suy đoán của Cal; Jason phủ nhận, không coi là hồ sơ nghề nghiệp đã xác nhận. |
+| 00012 · 00:50–01:08 | 0x0F594B55;0x6665F971 | Jason tự nói công việc bảo vệ từng có lương cao hơn và giải thích vì sao nghỉ. Cal đáp lại, rồi hiểu lệch ý về sự nổi tiếng. |
+| 00013 · 00:33–00:36 | 0x0AA049C5;0x1C61ED48 | Cal hỏi nửa đùa Jason có muốn mình nán lại không; Jason bảo không nên. Sửa câu đáp dựa trên đúng lượt trước, không áp cho biến thể khác. |
+| 00013 · 00:36–04:40 | — | Đoạn chơi và chỉ dẫn HUD tách khỏi lời hai người trong xe; giọng nền và các cue ngắn chưa gán. |
+| 00013 · 04:43–06:06 | — | Cuộc gọi khác Brian–Jason; tên người gọi có xác minh trên hình, chưa gán các dòng trùng. Cuối clip tiếp tục hành trình; nối clip 00014. |
