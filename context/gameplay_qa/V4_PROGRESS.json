@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:11:05.867Z",
+  "updated_at": "2026-12-16T15:11:46.751Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,8 +18,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 258,
-  "translation_edit_count": 28,
+  "new_tag_rows_count": 265,
+  "translation_edit_count": 29,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -5258,11 +5258,130 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00088.mp4",
+      "source_sha256": "6258b3c0697fd917155e49ae781713a5994096914d6d2db83c66018e127bb69b",
+      "duration_s": 395.2,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 775,
+          "key": "0xE20B01E3",
+          "record_id": "story000:338:32",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        },
+        {
+          "patch": 776,
+          "key": "0xA4BAB057",
+          "record_id": "story000:338:398",
+          "en": "Parole Officer",
+          "vi": "Cán bộ giám sát",
+          "timecode_s": 58
+        },
+        {
+          "patch": 777,
+          "key": "0x0A15D5B4",
+          "record_id": "story000:338:536",
+          "en": "Parole Officer",
+          "vi": "Cán bộ giám sát",
+          "timecode_s": 82
+        },
+        {
+          "patch": 777,
+          "key": "0x47B85614",
+          "record_id": "story000:338:546",
+          "en": "Parole Officer",
+          "vi": "Cán bộ giám sát",
+          "timecode_s": 130
+        },
+        {
+          "patch": 777,
+          "key": "0xA9BA1E21",
+          "record_id": "story000:338:739",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 202
+        },
+        {
+          "patch": 1116,
+          "key": "0x516F7BDA",
+          "record_id": "story000:1080:707",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        },
+        {
+          "patch": 1116,
+          "key": "0xE351BA97",
+          "record_id": "story000:1080:673",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 777,
+          "key": "0x69B17CF0",
+          "record_id": "story000:338:711",
+          "en": "Parole Officer",
+          "vi": "Cán bộ giám sát",
+          "timecode_s": 34
+        }
+      ],
+      "observations": [
+        "Cán bộ giám sát hỏi Jason liệu Lucia có ở cùng suốt thời gian đó; không coi mọi câu của cán bộ cùng người nghe. Sau chuyển cảnh ở nhà, Lucia nhắc Tommy, dì Lorena và chú Diego; chưa muốn liên lạc trước khi chuẩn bị được chỗ cho con, không phải đã quyết định đón ngay."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "777",
+          "key": "0x0A15D5B4",
+          "rec": "story000/338/536",
+          "en": "\"Think again. I can put in a good word, I can put in a bad word.\"",
+          "old": "Nghĩ lại đi. Tôi có thể nói đỡ, cũng có thể nói xấu.",
+          "vi": "Nghĩ lại đi. Tôi có thể nói đỡ cho cô, cũng có thể nói một câu khiến cô gặp rắc rối.",
+          "timecode_s": 82,
+          "why": "Đây là cán bộ giám sát tác động đến hồ sơ của Lucia, không phải nói xấu sau lưng trong sinh hoạt.",
+          "commits": [
+            "972bf2d634f01a5854c0003fc68395fc9ab68b8b",
+            "482525d47fc7fee5dc35d7af889aa651cc2385d1"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 775,
+          "commit": "ccd627e744370e284afe2c909cd362d5dad6c2b2",
+          "n": 1
+        },
+        {
+          "patch": 776,
+          "commit": "86cf28ca5d4839d6bd8a6f6eaf45667023cff9ba",
+          "n": 1
+        },
+        {
+          "patch": 777,
+          "commit": "5569c2601f07526a90cf6a25e2f4763c7aa8ef25",
+          "n": 3
+        },
+        {
+          "patch": 1116,
+          "commit": "933393d2795c9404a56bbb71de82bc33a6c68c90",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00088.mp4"
+    "part_00089.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
