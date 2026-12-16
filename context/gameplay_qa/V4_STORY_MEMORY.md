@@ -304,3 +304,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00495–00499: Đua loại dần ở Hamlet Boone
 - 00495/45s và 00497/45s: Luis giải thích cuối mỗi vòng người ở cuối bị loại; “elimination race” là đua loại dần, không phải giải loại trực tiếp theo cặp.
 - 00496–00499: Luis dẫn, quảng cáo và bình luận ở nhiều lượt đua khác nhau. Nội dung phần nói về tay đua chỉ là lời bình, không xác nhận điều đã xảy ra. Chỉ giữ ghi chú chuyển ngôn ngữ ở nhịp có trong nguồn; tách HUD vòng/thứ hạng khỏi lời thoại.
+
+### 00500–00514: Luật đua, màn chụp ảnh và cách xưng hô
+- 00502/106s xác nhận “Elimination Race” là đua loại dần sau từng vòng. Lời bình ở 00503 chỉ nói lượt đua kế tiếp; “Prepare your insults” là lời trêu của Luis.
+- 00505/154s Lucia thuật lại nhận xét của mẹ. 00506 và 00508 tách tag nhóm Kingfishers, lời Jason và các nhãn vật phẩm; không suy mọi câu cảnh đó cùng người nói.
+- 00512/178s Yasmani dùng mami; giữ cách gọi của nguyên thoại, không biến thành quan hệ mẹ/con. Chú thích chuyển ngôn ngữ được Việt hóa nhưng giữ nguyên mã ~t~.
