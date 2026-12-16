@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:47:47.098Z",
+  "updated_at": "2026-12-16T22:54:02.579Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1808,
+  "new_tag_rows_count": 1819,
   "translation_edit_count": 300,
   "files_sample_reviewed": [
     {
@@ -6021,11 +6021,245 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00987.mp4",
+      "source_sha256": "fc728d5487f8d03492a7a2c4b17c9b4a6f340d8139b9a7cb772f1f9322ebf967",
+      "source_drive_id": "1qL2X5eiKZp2MUB_bxy4rdy7zM-ocJQjW",
+      "duration_s": 354.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Di chuyển qua Little Cuba; Lucia 346s khẳng định bình tĩnh. Hai hàng nguồn giống hệt nên chưa chọn variant."
+      ],
+      "pending_records": [
+        "0x63274732/0x692858DE, cùng câu và tag Lucia nhưng hai bản ghi."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00988.mp4",
+      "source_sha256": "800c891d1f12bd4f0010e3d996d5a9f10c191b22441a7a0cf0d80920a087683d",
+      "source_drive_id": "1uNN6KkIFIznECf1WX0NsRRRvLe3St8lM",
+      "duration_s": 354.667333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 694,
+          "key": "0x93309BD0",
+          "record_id": "story000:108:569",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        },
+        {
+          "patch": 695,
+          "key": "0x9D576D65",
+          "record_id": "story000:108:949",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        },
+        {
+          "patch": 696,
+          "key": "0x868AFF91",
+          "record_id": "story000:108:1315",
+          "en": "Nicole",
+          "vi": "Nicole",
+          "timecode_s": 250
+        },
+        {
+          "patch": 696,
+          "key": "0x42DEFB4E",
+          "record_id": "story000:108:1237",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "202s Jason và lời đáp mờ khác người. Nicole 250s dự đoán có người tới; Lucia 298s và Jason 322/346s là các lượt độc lập. Câu tại 322s có bản Lucia giống chữ, khung xác nhận Jason."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 694,
+          "commit": "682ecce5f0f835eb22152c3ea01f5cd8b52644be",
+          "n": 1
+        },
+        {
+          "patch": 695,
+          "commit": "fec9f4384eb03319bb9475748cbf647bdf553107",
+          "n": 1
+        },
+        {
+          "patch": 696,
+          "commit": "ea7125682790e20f85eefbfc00f73d9acf6927b7",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00989.mp4",
+      "source_sha256": "3da734e8d8140a1abe1bd97beecf8c3fda1b6e2b9b0b16990a89a3e842203bae",
+      "source_drive_id": "1rN1hexG47T8rokIb-l60HtZ6KUpMEC5K",
+      "duration_s": 314.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 693,
+          "key": "0xB5B30069",
+          "record_id": "story000:108:8",
+          "en": "Karim",
+          "vi": "Karim",
+          "timecode_s": 106
+        },
+        {
+          "patch": 695,
+          "key": "0xA6A7A4FD",
+          "record_id": "story000:108:769",
+          "en": "Security",
+          "vi": "Bảo vệ",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Trên đường Jason và Lucia đùa, Karim gọi tiếp. 298s hai tag sáng Security và một Jason, không gộp; câu tua về đầu khớp hàng ngắn."
+      ],
+      "pending_records": [
+        "34s Lucia có hai bản ghi trùng chữ; giữ pending."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 693,
+          "commit": "e8431ace88b54d9cba9a61416ee40df2eab113c2",
+          "n": 1
+        },
+        {
+          "patch": 695,
+          "commit": "7a289ae31ca6a0430f06f9e1210a6b18c706a413",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00990.mp4",
+      "source_sha256": "86b2714a36250235bac3b5da5143905fe3d92dde88a71abc910191d62e2fb6fd",
+      "source_drive_id": "1mZiyLEN3nj8HQ3pXzsO4W8WyL94GOU4F",
+      "duration_s": 40.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 694,
+          "key": "0x26C7139F",
+          "record_id": "story000:108:384",
+          "en": "Director",
+          "vi": "Đạo diễn",
+          "timecode_s": 29
+        },
+        {
+          "patch": 695,
+          "key": "0xCD9B6155",
+          "record_id": "story000:108:692",
+          "en": "Gil",
+          "vi": "Gil",
+          "timecode_s": 13
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cảnh đoàn quay; Gil 13s và Director 29s là hai tag riêng. Không dùng HUD nhiệm vụ làm lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 694,
+          "commit": "5121cab9971aa0efab160ee8b581f3941d8a674f",
+          "n": 1
+        },
+        {
+          "patch": 695,
+          "commit": "845076a9aee3a5d2a8f1933bea99cb9c7c025853",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00991.mp4",
+      "source_sha256": "26006c078a5962f170bfdd2d799afe7913027d38eb3a69016e45c5ee1e589def",
+      "source_drive_id": "1CNxxsk8opHxYP03ikje25U_mJTELtDwE",
+      "duration_s": 354.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 694,
+          "key": "0x7DAF126D",
+          "record_id": "story000:108:352",
+          "en": "Makeup artist",
+          "vi": "Chuyên viên trang điểm",
+          "timecode_s": 82
+        },
+        {
+          "patch": 694,
+          "key": "0xC84F1338",
+          "record_id": "story000:108:374",
+          "en": "Sound Operator",
+          "vi": "Kỹ thuật viên âm thanh",
+          "timecode_s": 226
+        },
+        {
+          "patch": 696,
+          "key": "0x2743BBE5",
+          "record_id": "story000:108:1243",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Tại đoàn quay, 82s Makeup artist chỉ thuộc dòng sáng, 226s Sound Operator báo âm thanh, 298s Lucia lên tiếng. Cụm skim the pool là vớt rác hồ bơi, khác skim trong cảnh đọc sách."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 694,
+          "commit": "82d7c9ce2e53c32d7220722f599469efc8633fed",
+          "n": 2
+        },
+        {
+          "patch": 696,
+          "commit": "1c769fcba4c7c975e1ff1b15d870984742970594",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00987.mp4",
-    "part_00988.mp4"
+    "part_00992.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -6365,6 +6599,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 987,
-  "last_sequential_clip": 986
+  "files_sample_reviewed_count": 992,
+  "last_sequential_clip": 991
 }
