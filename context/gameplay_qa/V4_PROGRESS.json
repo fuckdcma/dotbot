@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:14:04.727Z",
+  "updated_at": "2026-12-16T14:14:19.243Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -1463,15 +1463,34 @@
           "n": 5
         }
       ]
+    },
+    {
+      "filename": "part_00017.mkv",
+      "source_sha256": "d175a770c5ac4dbf67384abaa5565329d560c6e138516f03d9141766bad1696a",
+      "duration_s": 136.814,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "At 5–21s Cardio Workout and Time to rest and recover are HUD notifications. The two exact UI records already read Buổi tập cardio and Đến lúc nghỉ ngơi hồi sức.",
+        "At 101–125s repeat the weight-training UI forms seen in clip 00012; no speaker tag or changes needed."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00017.mkv"
+    "part_00018.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
     "Audio, voices and branches not attributable with the current evidence remain open.",
     "Do not begin final line QA before confirmed upload completion, catalog reconciliation and V4 sample review."
-  ]
+  ],
+  "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md"
 }
