@@ -1661,3 +1661,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00167 · 00:12 | 0xB7EC6E59;0xF7B1917E | Phụ đề dùng Monterossa dù SQLite là Monty; về sau Andrea nói ở cảnh khác. |
 | 00168 · 06:28 | 0x6F09F335 | Lucia nhắc Mia không về nhà đó; tên Mia trên cuộc gọi và lời Mia hiện riêng, giữ quan hệ mẹ–con. |
 | 00169 · 04:38 | 0xDD212C0B | Mia hỏi về chuyện làm ăn của đối phương đang bị gây khó dễ; không gộp câu với lời Lucia trước đó. |
+
+## Gameplay v3 · 170–175
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00170 · 00:36 | 0x6B9C9FB6 | Mia chuyển sang tiếng Tây Ban Nha khi nói với nhóm; Lucia có lời riêng cùng khung. |
+| 00171 · 05:38 | 0x66F923A2 | Lucia hỏi riêng mẹ có thật tính bán nhà; câu khác của Mia là giọng nói với khách. |
+| 00172 · 03:19 | 0x7A53678C | Tag Viper xuất hiện trong cảnh trong nhà; không gán xưng hô mẹ–con theo các câu Mia trước. |
+| 00173 · 06:26 | 0xF60EB6D9 | Karim nhận xét hai người đã gắn bó lâu; tách câu khỏi hội thoại xe trước đó. |
+| 00174 · 05:37 | 0x573120F6 | Jason nói đùa thi chạy với Lucia qua điện thoại, HUD xác nhận đầu dây. |
+| 00175 · 05:38 | 0xFFF08CE1 | Boobie lên tiếng khi cả nhóm trong phòng; lời hỏi ngắn của Jason sau đó có nhiều biến thể. |
