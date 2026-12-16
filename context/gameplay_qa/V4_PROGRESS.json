@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:31:01.100Z",
+  "updated_at": "2026-12-16T22:32:10.659Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1734,
-  "translation_edit_count": 293,
+  "new_tag_rows_count": 1738,
+  "translation_edit_count": 294,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -20133,10 +20133,184 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00929.mp4",
+      "source_sha256": "b70737046e0d0f64dc2866ce56d0a2503d78b0adb9ac07797efc08b36af7aa7f",
+      "source_drive_id": "1A2bGbBRTWaRApEGd_n_tANwAapaSYJDt",
+      "duration_s": 370.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 262,
+          "key": "0x5EFD4640",
+          "record_id": "final:327:137",
+          "en": "Tourists",
+          "vi": "Khách du lịch",
+          "timecode_s": 298
+        },
+        {
+          "patch": 990,
+          "key": "0x38DDC226",
+          "record_id": "story000:849:6708",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "298s hai tag sáng riêng Tourists và Jason. Lời khách hốt hoảng khác lời Jason, không gán cùng người. Trước đó là tùy chỉnh ngoại hình."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 262,
+          "commit": "4e6116c24a4127be1b86a48e228bd5527b17330a",
+          "n": 1
+        },
+        {
+          "patch": 990,
+          "commit": "40a51791890ebfff82be48a47d6019d24ad59999",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00930.mp4",
+      "source_sha256": "e82e2fd875c8adbf0d011181062d98f25e57479ff24b199dae35253283cd8d9a",
+      "source_drive_id": "1KBn2JN0xdD6OXL4FmFz5362tNtwE45Yp",
+      "duration_s": 367.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 793,
+          "key": "0x8B024C95",
+          "record_id": "story000:361:233",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s Randy đánh dấu Dubsta đã xong, chê tên xe; chỉnh câu để không đọc như lệnh gạch khỏi danh sách."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "793",
+          "key": "0x8B024C95",
+          "rec": "story000/361/233",
+          "en": "\"And the Dubsta is marked off the list. You know, I always thought this was a dumb name for a car.\"",
+          "old": "Và gạch Dubsta khỏi danh sách. Biết không, tôi vẫn thấy tên đó ngu đối với một con xe.",
+          "vi": "Vậy là gạch được chiếc Dubsta khỏi danh sách. Biết không, tôi vẫn thấy cái tên đó đặt cho xe nghe ngớ ngẩn.",
+          "timecode_s": 154,
+          "why": "Randy xác nhận chiếc Dubsta đã xong trong danh sách xe; câu sau chê tên xe chứ không chê chiếc xe.",
+          "commits": [
+            "601c7a898154c356e974b59cbdf267e4eccc6401",
+            "ac43c4681d0b030d0d88b1e60203b73a5598c0cc"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 793,
+          "commit": "84506686ddf9676f72b98614f13f6079922a6782",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00931.mp4",
+      "source_sha256": "031774e5c084cdcc81d9d636bbc55d16e2a1588d8592944dabeb4697bdcfaed4",
+      "source_drive_id": "1tB1-E0byAkSC7IESrs5FRbZJkMIh7YwI",
+      "duration_s": 372.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1033,
+          "key": "0x6FC62598",
+          "record_id": "story000:867:8057",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        }
+      ],
+      "observations": [
+        "154s Lucia phát hiện két sắt; dạng có ’Ey! phân biệt được bản ghi tương tự không có lời gọi. Từ 250s chủ yếu bản đồ và lái đêm."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00932.mp4",
+      "source_sha256": "4e35e4af7c7c02fce41a7aeb8f25eca0b6cbf679120d9016fb149a08888c4515",
+      "source_drive_id": "1dZKlkkQ9Xu_J4aS99YL4QfEZEpUCRf9D",
+      "duration_s": 367.734,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 904,
+          "key": "0x847C6E97",
+          "record_id": "story000:650:164",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s Local và 178s hai lượt Stranger tách riêng. Khớp cue giục đứng dậy ở patch 904, không gán cue chửi ngắn cho cùng bản ghi."
+      ],
+      "pending_records": [
+        "154s Local và 178s Ah! Godammit! không đủ bằng chứng ghép key/nhánh."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 904,
+          "commit": "fd1bab409e08b8292d034a5641ad4a7b8ab294ee",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00933.mp4",
+      "source_sha256": "c0aabe5029662721ed4fcfce511c7e1d33d760081344015b3ba6ef22d9ca9d58",
+      "source_drive_id": "1ILnjjVd9_bIil5758JFZnAHPnjDXIk6_",
+      "duration_s": 371.166667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đầu clip các mục Skip Journey/Talk là tùy chọn giao diện; 154s cảnh báo lớp sơn và sau đó menu tùy chỉnh xe, không phải lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00929.mp4"
+    "part_00934.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -20450,6 +20624,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 929,
-  "last_sequential_clip": 928
+  "files_sample_reviewed_count": 934,
+  "last_sequential_clip": 933
 }
