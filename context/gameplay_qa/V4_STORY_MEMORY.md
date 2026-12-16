@@ -616,3 +616,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01047–01051: gara và đường phố
 - 01048/322s Dropped Stance thuộc dáng xe; dự kiến ‘Dáng xe hạ thấp’ ở patch 593, chưa sửa vì không có bản đối chiếu song song trong lượt này.
 - 01050/322s ba tag sáng Local, Lucia, Driver cùng hiện. Không gộp thành một người hay gán theo vị trí. Patch 118 giữ giọng khinh miệt và nhịp ngắt; patch 223 là lời riêng của Driver.
+
+### V4 01052–01061: Randy, Andrea và các lượt nói riêng
+- 01054/106s ‘Zero down’ là không trả trước, không phải còn 0 chiếc. Cùng cụm SQLite CON_SHOW_T_SUNPA_CMPLT có ‘Got it for zero down’ và nhắc Banshee; đã sửa và đọc lại patch 794.
+- 01055/13s Andrea tự giới thiệu tên khác trong lời thoại, nhưng tag vẫn Andrea. Các câu tiếng Tây Ban Nha do tag Stranger giữ riêng. 01056 Monty/Monterossa xuất hiện theo cue, không gộp dòng đáp mờ với Lucia.
+- 01057 các lượt Andrea/Lucia/Raul/Karim tách riêng. 01060–01061 Tyler, Jason, Steve và Worker có từng lượt; thông tin kỹ thuật trong cảnh và UI không được ghi như hướng dẫn thực tế.
