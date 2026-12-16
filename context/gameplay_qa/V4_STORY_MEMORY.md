@@ -591,3 +591,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01007–01011: Mia dẫn xem nhà và Shayna đối đáp Raph
 - 01007–01009 Mia nói với khách như người dẫn xem nhà, rồi nói với Lucia như mẹ. 01008/106s ‘Mami’, 01009/178s ‘Ma’ là căn cứ theo cue. Jason 01009/202s hỏi Lucia có cần đón, không nói với Mia.
 - 01010/346s tag Raph chỉ gắn lời trấn an dòng sáng; lời đáp mờ là lời chửi của người đối thoại. Patch 941 giữ mã `~n~~m~`, bỏ dịch literal ‘chó con’. Shayna kể về Raph và dự đoán bữa tiệc, không trình bày như sự việc chắc chắn.
+
+### V4 01012–01016: câu mỉa căng tin, Yasmani và nghĩa ở quầy
+- 01013/5–13s Jason hỏi Lucia từng sống ở đó, Lucia mỉa căng tin nhà tù năm sao; anh–em theo diễn biến, không phải lời khen thật.
+- 01014 Yasmani nhắc món trang sức trong tạp chí, hai variant lời nhớ tạp chí chưa phân được. 01015 Jason hỏi đói, Lucia chọc ‘big shot’. 01016/106s register là ngăn tiền tại quầy, không phải két sắt. 202s Locals chơi chữ pay attention; giữ giọng trêu và không gán xưng hô thân mật.
