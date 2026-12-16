@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:13:54.557Z",
+  "updated_at": "2026-12-16T16:13:58.984Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 523,
+  "new_tag_rows_count": 524,
   "translation_edit_count": 53,
   "files_sample_reviewed": [
     {
@@ -10226,11 +10226,43 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00178.mp4",
+      "source_sha256": "b7ff2747a88d1dc2a817de0df4d72a8505017a7640dcbe817925a7b9cc6169ee",
+      "duration_s": 78.500667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 793,
+          "key": "0x5379BED8",
+          "record_id": "story000:359:543",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 13
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Trở lại Watkins Auto Parts, Moses hẹn chờ một chút. Câu 'Nice' quá ngắn để gán key; menu và biển xưởng không phải thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 793,
+          "commit": "e47c6e81adac9873302a0f37c0db3485c42c8862",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00178.mp4"
+    "part_00179.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
