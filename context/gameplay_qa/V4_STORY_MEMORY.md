@@ -599,3 +599,6 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01017–01021: Noah, Jeremy và Kingfishers
 - 01017 Noah nói với Jeremy rồi Jason chào; Noah sửa cách gọi tinh tinh. 01018 ghi lời Noah về nơi tự xưng sanctuary là lời nhân vật; không xác nhận các suy đoán của anh ấy.
 - 01019/130s Handler và Noah có tag sáng riêng; 298s Noah nói đã cứu một mạng, 322s Jeremy phản đối đưa tinh tinh lên thuyền. 01020 Noah gọi Jeremy; Local là cue khác. 01021/130,154s cùng nhãn nhóm Kingfishers nhưng hai bản ghi ambient, không gộp thành một người.
+
+### V4 01022–01026: Boobie và các nhãn giao diện
+- 01023/274s ‘under yo’ wing’ là đỡ đầu trong câu Boobie; không dịch từng chữ. 01022 tên loài rái cá và cá sấu trên HUD, các thông báo Tyler, Jason và Bret Vogel không là tag thoại.
