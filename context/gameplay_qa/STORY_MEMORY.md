@@ -1401,3 +1401,17 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00068 · 00:42 | 0x1C38535B | Jason trấn an Cal; Lucia có mặt nhưng không phải người được gọi tên. |
 | 00069 · 01:20 | 0xD2DC1B31 | Cal nói lời tưởng niệm Donnie. Những chỉ dẫn câu cá trên HUD không phải thoại. |
 | 00070 · 00:16–00:22 | 0xCFB0ED7B | Cal kể về chị và chồng chị, rồi đề nghị cả hai tắt thứ đang phát. Sau đó là phần chơi quanh bếp nướng; nối 00071. |
+
+## Gameplay v3 · 71–75
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00071 · 00:09–01:25 | — | Nối cảnh Cal, Lucia và Jason bên bếp nướng. Lời Cal về đói có hai biến thể, chưa chọn chỉ vì chữ giống. |
+| 00071 · 02:03–05:11 | — | Sau đó Jason và Lucia rời đi; cuộc gọi kế ở nhà là một cảnh riêng. |
+| 00072 · 01:58 | 0xDF3DB6CF | Mattia nói giả định trong cảnh ở nhà. Về sau chuyển sang địa điểm khác và đối thoại với nhiều người; câu Galecki nhiều biến thể chưa định key. |
+| 00073 · 00:13–01:05 | 0x33F6B20E;0xE6349E5B | Galecki rồi Castro nói ở hai lượt riêng. Giọng Castro nhắc người thứ ba; không gán he theo người trong khung. |
+| 00073 · 01:57–07:48 | — | Đổi từ đối thoại sang phần chơi, rồi ra bến. Người điều khiển và giọng nói không đồng nhất. |
+| 00074 · 05:25–06:17 | 0x9D139A19;0x778BD5E0 | Tag Cop và Local ngoài khung ở các mốc khác nhau; thông báo Andy riêng với hai câu phụ đề. |
+| 00075 · 02:48 | 0xEA38CE49 | Jason phản ứng ngoài khung, rồi chuyển sang phần chơi trong công trình. Không lấy người trên hình làm người nói. Nối 00076. |
