@@ -508,3 +508,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00904–00908: đêm, tin nhắn và Local
 - 00906/10–106s: Jason hiện trong thông báo, tách khỏi phụ đề thoại. 346s là nhãn Local (patch 191/0x80CBFB94); người này bực vì bị câu giờ. Không gán thân phận hoặc dùng nhãn đó cho các cảnh tương tự.
 - 00907–00908: Junkyard T-Rex và phần trăm/thứ hạng đua là HUD. Không quy tiếng bình luận stream cho người lái.
+
+### V4 00909–00913: Colby Carter và Silas ở đường đua
+- 00909/29s: nhãn đầy đủ Colby Carter theo cue chế giễu giữa cuộc đua. Patch 1145/0x26D7AD68 bỏ cách dịch từng chữ ‘hóc cặp dái’, thay bằng câu chửi tự nhiên cùng mức tục.
+- 00910/10s: nhãn Silas ở câu chào “Hey! Nice to see ya!” (patch 654/0x706870C3); chào thân thiện, không phải lời khiêu khích. Nhãn và giọng hai cue không áp dụng ra ngoài cảnh.
