@@ -1287,3 +1287,19 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00030 · 01:10–07:30 | 0x3DEF0AAA;0x7AEDDFAB | Cal gợi ý hoa; hai người chơi/xem nội dung Tenebrae Lux. Phần đen trắng là nội dung trong game, không phải đoạn đời của Jason. |
 | 00031 · 02:05–03:00 | 0x2A141699;0xF3BB30A7 | Zoe là tag của giọng trong minigame lồng, không phải Zoey ở trại giam. Đối chiếu đúng pack minigame000. |
 | 00031 · 06:40–07:48 | 0x4336420D | Trở lại phòng khách; Jason nói với Cal, không phải thoại của minigame. Nối sang 00032. |
+
+## Gameplay v3 · 32–36
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00032 · 00:10–05:40 | — | Nối phòng khách, sang sinh hoạt trong nhà, sửa và sơn. Các menu và lời hệ thống không nhập vào hội thoại Cal–Jason. |
+| 00032 · 01:08–01:24 | 0xD8DE315E;0x0D8D9ABC | Lucia báo với Jason về ngày ra dự kiến và giới thiệu bạn Andy. Dùng em–anh trong cuộc gọi, không xem việc ra là đã xảy ra. |
+| 00032 · 07:30–07:40 | 0x18B62B84;0x5F6238DB | Andy chuẩn bị quần áo cho Lucia. Tên Andy xác minh từ lời gọi; HUD Unknown không phải tag. Không gọi Andy là người bán quần áo. |
+| 00033 · 00:10–06:42 | — | Minimart, đi đường, SMS và về nhà. Ghép tên người bằng hội thoại riêng, không coi đầu mối SMS là tag đang nói. |
+| 00034 · 00:05–01:00 | — | SMS Kenton và Jason tới quầy hoa; tên trên thông báo điện thoại không tự xác định người nói ở quầy. |
+| 00035 · 00:10–03:50 | — | Nói với người bán hoa, tiếp qua cửa hàng và salon. Một số lời ngắn của nhân viên chưa chọn key, tách khỏi UI. |
+| 00035 · 05:37–06:40 | 0xA35A7807 | Andy gặp Jason trực tiếp và nói về công việc khác. Lời giới thiệu sản phẩm là lời Andy, không xác nhận công dụng. |
+| 00036 · 00:10 | 0xFEE2E9BB | Shirley gọi Arugula trong khi điện thoại đang hiện SMS Andy; hai nguồn tách riêng. |
+| 00036 · 07:30 | 0x43FEBC21 | Jason hỏi về việc Lucia dự kiến được thả; dùng key câu hỏi, không lấy biến thể khẳng định. Tiếp 00037. |
