@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:26:38.653Z",
+  "updated_at": "2026-12-16T14:26:50.239Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,8 +47,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 111,
-  "translation_edit_count": 12,
+  "new_tag_rows_count": 120,
+  "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -1993,11 +1993,144 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00022.mkv",
+      "source_sha256": "9374146ed5ebafead4d573d6d59ce4b01c1d27efd9149ca81cf4daf23cc0f6cc",
+      "duration_s": 785.341,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 731,
+          "key": "0x7AF799F1",
+          "record_id": "story000:187:248",
+          "en": "Peggy",
+          "vi": "Peggy",
+          "timecode_s": 130
+        },
+        {
+          "patch": 780,
+          "key": "0x7016556F",
+          "record_id": "story000:347:101",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 274
+        },
+        {
+          "patch": 780,
+          "key": "0x84D533B3",
+          "record_id": "story000:347:74",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 298
+        },
+        {
+          "patch": 780,
+          "key": "0xACFE6E1E",
+          "record_id": "story000:347:268",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 322
+        },
+        {
+          "patch": 780,
+          "key": "0xB8EF2258",
+          "record_id": "story000:347:37",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 394
+        },
+        {
+          "patch": 780,
+          "key": "0x6B151153",
+          "record_id": "story000:347:18",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 466
+        },
+        {
+          "patch": 866,
+          "key": "0x3EAE41E9",
+          "record_id": "story000:567:1049",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 106
+        },
+        {
+          "patch": 868,
+          "key": "0xDAA579D9",
+          "record_id": "story000:567:1886",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1157,
+          "key": "0x46609EC2",
+          "record_id": "minigame000:1:388",
+          "en": "The Man",
+          "vi": "Người đàn ông",
+          "timecode_s": 778
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Call contact remains Kenton when Jason replies at 106s; assign speaker according to each caption. Peggy addresses Shirley at 130s, but the pronoun she is not resolved from this clip.",
+        "Feng Shui is the mission heading. Cal moves furniture and refers to interior circulation, not air. The show titles are in-world programs and kept as names.",
+        "After about 9:22 the inset/minigame begins. The Man caption at 778s is the minigame record, not Cal or a streamer; opening untagged minigame captions remain unassigned."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 780,
+          "key": "0xB8EF2258",
+          "rec": "story000/347/37",
+          "en": "\"~sl:0:2.42~Oh. Well, maybe it's not a~sl:0.04~good idea for us to orient the flow facing the door, then...\"",
+          "old": "~sl:0:2.42~Ồ. Vậy có lẽ~sl:0.04~không nên hướng luồng khí thẳng ra cửa...",
+          "vi": "~sl:0:2.42~Ồ. Vậy có lẽ~sl:0.04~không nên bố trí lối đi hướng thẳng ra cửa...",
+          "timecode_s": 394,
+          "why": "Cảnh Cal bố trí TV và ghế rồi mục tiêu Move the couch xuất hiện. Flow là lối di chuyển trong phòng, không phải luồng không khí.",
+          "commits": [
+            "522a9c5454522f942e78b443785eed55566bfa2f",
+            "5ac817d991fa7d6234a6bca1947158b06ca6dd9a"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 731,
+          "commit": "f13191de90b3f17ac9f0e73bc4bbb845ce4aa419",
+          "n": 1
+        },
+        {
+          "patch": 780,
+          "commit": "d3f7607212dd364052c22d14da80e10bb1604f6d",
+          "n": 5
+        },
+        {
+          "patch": 866,
+          "commit": "af9509f0c7917abbd9aa014eca4c6497f6924591",
+          "n": 1
+        },
+        {
+          "patch": 868,
+          "commit": "b4f22252e5e8007234bb9b3e9cc47e006c0af1ea",
+          "n": 1
+        },
+        {
+          "patch": 1157,
+          "commit": "360b630f66df58ff180c7a4602c8fc45063d4814",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00022.mkv"
+    "part_00023.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
