@@ -240,3 +240,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00381/01:46 Dook đáp “nhầm cửa” ở cue riêng, không gán cho Jason chỉ vì cùng chữ trong bản ghi ghép. 02:34 Kitty Litter là tên được Jason nói trong mạch với Tyrone. 03:22 lời Hairdresser có thể dùng “swimming” ẩn dụ, chưa đủ căn cứ ép một nghĩa.
 - 00382/00:34–02:10 Jason tìm Charles, Tyrone nhắc tiệm đồ cũ qua điện thoại. 00383/00:58–01:22 có nhiều bản ghi cùng chữ với giọng Jason/Tyrone; giữ phân biệt cuộc gọi này và thông báo chữ sau đó.
 - 00384/04:34 Dre'Quan ví vũ công với A&R (tìm tài năng); Boobie chen lời khác. Tip Dollaz là nhãn nhìn thấy, không chỉnh tên gốc từ clip khác. 00385/00:34 Boobie kể về William “Ducky” Brown và 02:34 nói dự định ghé Big Mike; không biến lời dự định thành giao dịch đã xong.
+
+## V4 00386–00395: Yasmani, vòng đua và Skinny
+- 00386/02:34–02:58 Boobie đưa Jason tới Tropik Haze và trêu Jay-son. 00387/05:46–06:10 Yasmani nói với Lucia và nhắc các món không trưng bày; lời khác chen vào và có nhiều key Yasmani trùng chữ, tránh chốt nhánh.
+- 00388–00392 các lượt đua có Yago, Manuel, Marta “Bebé”, Benicio “BB” và Guardia Brother. Không nối các khung có mức tiến độ quay về 0 thành cùng một lượt. 00392/04:58 Thanks, man ở dòng mờ, không phải Yago.
+- 00393/02:10–04:58 mạch furry trong game dùng từ nói về thú cưng theo kiểu châm biếm. Fox nói luật mới, không xác nhận quy định có thật bên ngoài game. 00394/02:07–02:10 he chỉ Shadow theo câu hỏi Chase, còn 03:46–03:50 she chỉ Skinny; 04:00 Chase gọi thẳng biệt danh. Chỉ sửa 940:0x23461D22 đã thấy biến thể nữ, giữ các bản khác chờ kiểm. 00395/00:58 Spirit nói xe chắc còn nguyên như lúc để lại.
