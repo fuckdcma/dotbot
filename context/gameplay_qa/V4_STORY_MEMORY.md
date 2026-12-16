@@ -221,3 +221,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00348/02:34–02:58: Lucia đoán tượng lấy từ mộ và bị nguyền; Jason đùa bán nó để ít ra còn có tiền. Không biến điều họ đoán thành nguồn gốc chính thức.
 - 00348/04:10 và 05:22: Halifax/Lucia nói dòng sáng; đáp mờ lần lượt là lời khác. 00349/00:21 Lucia gọi Benedict Halifax, 00:53 Halifax nêu Crowex Chronograph 1972. 00350/00:10 ông chưa xác nhận tượng thật, nói có thể làm giả rất khéo. SQLite tóm cảnh ở final:898:19020 phân biệt chủ tiệm Evelyn với Halifax.
 - 00351/02:58 Lucia nhắc máy đọc thẻ, một nhận xét về cửa hàng. 06:10 Jason trêu kiểu hội viên country club giàu có; không phải rủ về đồng quê.
+
+## V4 00356–00365: đổi diện mạo, cuộc gọi về bảo hiểm và graffiti
+- 00356/04:28–04:34 nhiều lượt cùng nhãn Kolt & Associates, không suy một người. 05:40–05:46 Jason báo người đang tới chứ không tả việc đã xong. 00358/00:13 đề nghị đổi diện mạo chỉ khi ở lại khu vực.
+- 00361/04:58 Lucia thắc mắc về bảo hiểm. Hai key 0xE3FE73C3 và 0x9F8769B0 giống câu, giọng và người nghe nhưng thuộc FLOW_S000_SPAM_CALL và PTFR_CHAT_SPAM_CALL; giữ chờ xác minh nhánh.
+- 00364/00:29–00:37 Lucia kể chuyện từng vẽ graffiti cho Jason; chỉ áp xưng hô theo mạch PTFR_LMK_STKYRD_WALLS. 01:01 Dynamix Fitness là tên phòng tập, không nhập vào đoạn thoại.
