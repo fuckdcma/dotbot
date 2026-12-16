@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:03:32.937Z",
+  "updated_at": "2026-12-16T14:04:24.007Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,7 +17,7 @@
     "note": "Uploading; no final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 29,
+  "new_tag_rows_count": 32,
   "translation_edit_count": 0,
   "files_sample_reviewed": [
     {
@@ -433,11 +433,68 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00004.mkv",
+      "source_sha256": "3198d9bed058aaa8b565262479d7a12c654c6ebe7eb242baabd2512f2517d59d",
+      "duration_s": 785.341,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "32 timeline frames and crop cue checks",
+      "audio_evidence": "10 whole-file local ASR windows, navigation only",
+      "new_exported_tags": [
+        {
+          "patch": 875,
+          "key": "0xD1274CCB",
+          "record_id": "story000:578:25",
+          "en": "Andrew",
+          "vi": "Andrew",
+          "timecode_s": 562
+        },
+        {
+          "patch": 875,
+          "key": "0x20528071",
+          "record_id": "story000:578:7",
+          "en": "Andrew",
+          "vi": "Andrew",
+          "timecode_s": 634
+        },
+        {
+          "patch": 875,
+          "key": "0x6BA44209",
+          "record_id": "story000:578:53",
+          "en": "Andrew",
+          "vi": "Andrew",
+          "timecode_s": 658
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Donnie's name at 10s is a text-message sender, not a spoken subtitle. Early stretch samples show workout/to-do/menu/UI and are distinct from dialogue.",
+        "Andrew label is displayed over the store scene. SQLite uses a dynamic script-voice entry and Jason as listener; export only the verified cues."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 586,
+          "keys": [
+            "0xA2A392D2",
+            "0x17078FA0"
+          ],
+          "reason": "Identical visible span; no variant selection."
+        }
+      ],
+      "translation_edits": 0,
+      "tag_commits": [
+        {
+          "patch": 875,
+          "commit": "85538d2772ec4e57d8ef5a0b4740251208fc0969",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00004.mkv"
+    "part_00005.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
