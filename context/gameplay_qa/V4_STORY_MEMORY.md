@@ -125,3 +125,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00207/01:10–01:26: Jason lo chuyện có người dọn phòng; Lucia trấn an rồi nói cả hai nên lo rời đi. Không điền danh tính hay đồ vật vào phần lời không nêu rõ. 00208: lời Moses cảm ơn tại xưởng và cuộc gọi sau đó là hai lượt khác nhau.
 - 00209/03:46–04:10: Dunk gọi khen Lucia, dùng cụm 'one-woman PG money machine'; giữ PG trong lời thoại. Sau đó Lucia bảo Dunk có tin cho cả hai. Các khung kiểu tóc không phải lời dẫn. 00210/04:10 Jason nói đã lấy đủ, chữ mục tiêu tìm thuốc thuộc HUD.
 - 00213–00214: Staff Member và Clerk là tag gốc khác nhau, bản Việt nhất quán 'Nhân viên'. Giữ Dick là tên người được gọi. Tin nhắn có tên Jason ở 00214/02:58 không phải phụ đề thoại.
+
+## V4 00215–00218: phòng motel và những nhãn thoại chồng nhau
+- 00215/05:22: Lucia mời Jason xem cùng; khung sau cho thấy cả hai ngồi chung trước TV. Chương trình TV và nội dung điện thoại không phải lời của hai người. 00216/01:20–01:22: Jason bảo ra ngoài một lát, Lucia đáp tạm biệt. Tại 04:34, chính Jason hỏi Lucia có muốn ra ngoài không.
+- 00216/01:46: nhãn Shanese hiển thị trực tiếp, khác cảnh trước có nhãn Resident. Không thay thế chung mọi nhãn bằng tên riêng.
+- 00217–00218: các nhãn Local/Locals, Hostage, Staff Member, Lucia và Jason có lúc xuất hiện cùng màn hình; không gộp câu. Jason nhắc ngăn đựng tiền ở quầy, không phải két sắt. Câu giả định của con tin vẫn là giả định; không coi có thai là tình tiết đã xảy ra.
