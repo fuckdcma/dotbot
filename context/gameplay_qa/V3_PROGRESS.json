@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 93,
+  "completed_clip_count": 98,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 93,
+  "next_file_index": 98,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T06:18:10.406Z",
+  "updated": "2026-12-16T06:24:55.988Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -160,7 +160,12 @@
     "context/gameplay_qa/v3_00091-00092_tag_evidence.tsv",
     "context/gameplay_qa/v3_00091-00092_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_1067.tsv",
-    "translated_tagged/american_bot_ready_patch_886.tsv"
+    "translated_tagged/american_bot_ready_patch_886.tsv",
+    "context/gameplay_qa/v3_00093-00097_pass01.tsv",
+    "context/gameplay_qa/v3_00093-00097_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00093-00097_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00093-00097_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_865.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -173,144 +178,32 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 180,
+    "verified_english_exact": 184,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
   "prefetch_verified_count": 2,
   "last_batch": {
-    "scheduled_for": "2026-12-16T05:51:20+00:00",
-    "first_file": 46,
-    "last_file": 92,
-    "clip_count": 47,
-    "source_seconds": 16848.003000999997,
-    "verified_tags": 64,
-    "total_verified_tags": 180,
-    "verified_translation_fixes": 17,
+    "scheduled_for": "2026-12-16T06:21:20+00:00",
+    "first_file": 93,
+    "last_file": 97,
+    "clip_count": 5,
+    "source_seconds": 1326.018,
+    "verified_tags": 4,
+    "total_verified_tags": 184,
+    "verified_translation_fixes": 1,
     "corrections": [
       {
-        "file": 46,
-        "time_s": 225,
-        "patch": 776,
-        "key": "0x0C346BDC",
-        "commit": "383fdc94be624a296987ed03f836623390b2487f"
-      },
-      {
-        "file": 49,
-        "time_s": 137.6,
-        "patch": 1116,
-        "key": "0x7349DA89",
-        "commit": "47703a73edec5b67247519e0ad1322d8860d4523"
-      },
-      {
-        "file": 56,
-        "time_s": 28.9,
-        "patch": 702,
-        "key": "0xD16ECBD9",
-        "commit": "86fe7fa4fde3dadbe5375bf52e77808b18fc4b0c"
-      },
-      {
-        "file": 60,
-        "time_s": 179.6,
-        "patch": 704,
-        "key": "0x06FE7C8C",
-        "commit": "ad04b16ec1fe63c0484ae2d222ec45d64f424345"
-      },
-      {
-        "file": 64,
-        "time_s": 12.9,
-        "patch": 963,
-        "key": "0xE8A18F35",
-        "commit": "41b719a6f5f65e8ad85994cf16b09e9164dbd691"
-      },
-      {
-        "file": 65,
-        "time_s": 94.2,
-        "patch": 1115,
-        "key": "0x49B4327F",
-        "commit": "bb9dd98e1350ac1b70892e712834dfae25b0f6fc"
-      },
-      {
-        "file": 66,
-        "time_s": 179.2,
-        "patch": 870,
-        "key": "0xD8DAC5AF",
-        "commit": "f336883dcc2adc716bca362f29e5c99952534bc4"
-      },
-      {
-        "file": 67,
-        "time_s": 8.9,
-        "patch": 887,
-        "key": "0xD7D32A21",
-        "commit": "5923d8694420309f6181af31212796a048a07900"
-      },
-      {
-        "file": 70,
-        "time_s": 15.8,
-        "patch": 888,
-        "key": "0xCFB0ED7B",
-        "commit": "6daafc14fbb83b0eddd86f9679f0ce8af28bdcba"
-      },
-      {
-        "file": 73,
-        "time_s": 13,
-        "patch": 709,
-        "key": "0x33F6B20E",
-        "commit": "65ca88786ef8198db4071311e0d7b87c93f86f09"
-      },
-      {
-        "file": 77,
-        "time_s": 65,
-        "patch": 1070,
-        "key": "0x87A14496",
-        "commit": "68909f599bb84423482939afc68502d0911e9060"
-      },
-      {
-        "file": 79,
-        "time_s": 117,
-        "patch": 1065,
-        "key": "0xC03F6E81",
-        "commit": "65f81231d768fb2f4f4c5f0a470ae39b47904191"
-      },
-      {
-        "file": 77,
-        "time_s": 65,
-        "patch": 1070,
-        "key": "0x87A14496",
-        "commit": "68909f599bb84423482939afc68502d0911e9060"
-      },
-      {
-        "file": 79,
-        "time_s": 117,
-        "patch": 1065,
-        "key": "0xC03F6E81",
-        "commit": "65f81231d768fb2f4f4c5f0a470ae39b47904191"
-      },
-      {
-        "file": 83,
-        "time_s": 377,
-        "patch": 1063,
-        "key": "0x7B4B12B5",
-        "commit": "92e8e8a6655908ae4e25151a41c30d18715a8b70"
-      },
-      {
-        "file": 89,
-        "time_s": 221,
-        "patch": 820,
-        "key": "0x5B1185C8",
-        "commit": "57c180c7acd6d1772532aeebd1a23c9be4a46870"
-      },
-      {
-        "file": 91,
-        "time_s": 45.5,
-        "patch": 1067,
-        "key": "0x410C47E2",
-        "commit": "fe7611f66e8a59766f7e35bf0585fb28bce8e926"
+        "file": 93,
+        "time_s": 11.7,
+        "patch": 865,
+        "key": "0x57512855",
+        "commit": "436895c271964e7c2f366bd5da74a15e2e4c4ea2"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1610,
-    "work_elapsed_seconds_to_checkpoint_write": 1532,
-    "batch_size_decision": "Nhóm 10: dùng quỹ còn lại cho hai clip; giữ đệm trước lịch kế, nhóm tiếp không thể chốt an toàn.",
+    "elapsed_seconds_to_checkpoint_write": 216,
+    "work_elapsed_seconds_to_checkpoint_write": 155,
+    "batch_size_decision": "Nhóm 1: năm clip; tiếp tục nhóm kế trong cùng lượt.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -337,10 +230,11 @@
     "00076–00080: hai key lời Linda với Chester giống nhau, chưa chọn. Frankie nói tiếng Pháp có biến thể lặp. Nối 00081.",
     "00081–00085: các tin thoại trùng của Lucia và lời đáp mờ sau Dr. Bill chưa chọn người/biến thể. Nối 00086.",
     "00086–00090: đối chiếu cả nhãn Stranger và Kyle nhưng giữ nguyên theo từng cue; lời Dunk trùng giữ chờ. Nối 00091.",
-    "00091–00092: câu rất ngắn về niềm tin và tiếng nền chưa chọn key. Tiếp 00093."
+    "00091–00092: câu rất ngắn về niềm tin và tiếng nền chưa chọn key. Tiếp 00093.",
+    "00093–00097: câu về tiền có ba nhánh trùng; lượt đáp mờ, giọng nền và tên trong HUD để riêng. Tiếp 00098."
   ],
   "prefetch_next": [
-    93,
-    94
+    98,
+    99
   ]
 }
