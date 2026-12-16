@@ -498,3 +498,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00885–00894: Silas, tên loài và Killtelligence
 - 00887/178s ‘chicken dinner’ là tiếng lóng đùa về thắng cuộc. 00888/13s Silas chọc đối thủ; 00889/58s thách tới đích, sau đó chuyển cảnh quán.
 - 00891/5s Whitetail Buck và 00892/226s Whitetail Doe là hai nhãn động vật đực/cái. 00893/58–130s Jason hỏi Bret về Killtelligence và KillRX; giữ tên, không diễn giải thành khuyến nghị. 00894/82s Tourist nhớ sai câu vần, câu tiếp theo xác nhận không đúng.
+
+### V4 00895–00903: trấn an, khu bảo tồn, Bret và gara
+- 00895/130–202s: Jason trấn an Lu; Andy nói mỉa về người đẹp trai chưa nghề nghiệp ổn định. Những câu mẫu lặp ở các bản ghi riêng cùng bảng 318; không nối thành chuỗi thời gian hay sửa nhầm biến thể.
+- 00896–00898: Các tên loài và Kalaga National Park thuộc HUD/bản đồ, không phải lời thoại.
+- 00899/172–173s: Bret Vogel bảo mang đồ tới kho lạnh; tag nhìn thấy khớp 790/0xE30A18D4 (story000:357:420), giữ nghĩa đã dịch.
+- 00900–00903: gara và di chuyển ban đêm. Âm quảng cáo do ASR gợi được để riêng, không gán cho người đang cầm lái.
