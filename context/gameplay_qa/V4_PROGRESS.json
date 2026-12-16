@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:13:45.674Z",
+  "updated_at": "2026-12-16T21:14:56.458Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1578,
-  "translation_edit_count": 276,
+  "new_tag_rows_count": 1583,
+  "translation_edit_count": 278,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -14035,10 +14035,207 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00725.mp4",
+      "source_sha256": "e8e1f236b8516032ff21d94e25720019a282fbb1b50c5461743fdb56a6bb2dce",
+      "source_drive_id": "1BfbrZqgVjRhqpsq44fLSCBghKURjUzc5",
+      "duration_s": 81.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–77s xe vàng đi tuyến HUD; không có tag đọc được trong ảnh lấy mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00726.mp4",
+      "source_sha256": "e2efd3e8ca3420a509992eb17e271bbd91d745fe54838c0a2b48ed27c1043dd9",
+      "source_drive_id": "1ElBqKA3EfT39TJUkaNdPsI35tLCSjAfp",
+      "duration_s": 395.2,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 795,
+          "key": "0xF3D87DBE",
+          "record_id": "story000:361:1087",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 58
+        },
+        {
+          "patch": 871,
+          "key": "0x29AFDD00",
+          "record_id": "story000:567:3418",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Randy chơi chữ Gauntlet Hellfire/hell khi nhìn xe và gạch khỏi danh sách; 250s Driver là lời riêng, 298s Jason hỏi tiếp trong cuộc gọi."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "795",
+          "key": "0xF3D87DBE",
+          "rec": "story000/361/1087",
+          "en": "\"Wow. This Guantlet Hellfire really went through hell, huh? At least we got it. Scratched from the list.\"",
+          "old": "Chà. Con Gauntlet Hellfire này đúng là vừa qua địa ngục nhỉ? Ít ra kiếm được rồi. Gạch khỏi danh sách.",
+          "vi": "Chà. Con Gauntlet Hellfire này đúng là vừa lết từ địa ngục về nhỉ? Dù sao cũng lấy được rồi. Gạch tên khỏi danh sách.",
+          "timecode_s": 58,
+          "why": "Randy nhìn tình trạng chiếc xe và chơi chữ Hellfire/hell; giữ tên xe đúng như hiện trong gameplay và không đụng source.",
+          "commits": [
+            "2dd68614d1a85ac4f38f67d441defa512e10fc7e",
+            "93804e06185f016f47ddce229d09c519335779a8"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 795,
+          "commit": "6bc664fae81e88be99d3f4943a1e8c26ce7d7f72",
+          "n": 1
+        },
+        {
+          "patch": 871,
+          "commit": "3a57c32f00d178b9b6c235187b859eaa69a4c75f",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00727.mp4",
+      "source_sha256": "c4b69f1c4692cb43f7dd737f88090c8826bb1d7f00cf5e1711fa71329fadbfdd",
+      "source_drive_id": "1xSd3YMZgdwDH1JbD2IKtmpp2M6uOHnL9",
+      "duration_s": 339.48,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1092,
+          "key": "0x028376BE",
+          "record_id": "story000:1012:140",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        },
+        {
+          "patch": 1092,
+          "key": "0xA844EFF7",
+          "record_id": "story000:1012:165",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "202s Lucia nhớ nhà vùng Keys, trong đó coffee table là bàn trà. 226s Lucia nhắc Mattia như người được giới thiệu, không khẳng định ai chịu toàn bộ lỗi."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1092",
+          "key": "0x028376BE",
+          "rec": "story000/1012/140",
+          "en": "\"~sl:0:2.31~I'm just remembering our house in the Keys.~sl:0.29~That new carpet, new curtains, even that stupid coffee table...\"",
+          "old": "~sl:0:2.31~Tôi đang nhớ căn nhà của mình ở Keys.~sl:0.29~Thảm mới, rèm mới, cả cái bàn cà phê ngớ ngẩn đó...",
+          "vi": "~sl:0:2.31~Đang nhớ tới căn nhà của mình ở vùng Keys thôi.~sl:0.29~Tấm thảm mới, rèm mới, cả cái bàn trà ngớ ngẩn ấy...",
+          "timecode_s": 202,
+          "why": "Lucia nhớ các món đồ trong căn nhà chung; ‘coffee table’ là bàn trà trong nhà, không phải bàn ở quán.",
+          "commits": [
+            "1fd0f476e940f2c5d335cfd564e22b411344d636",
+            "6cdb1b8eef1704dd9625ce956016296117c9ed0b"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1092,
+          "commit": "8430acba9f56380560be140f744054bb1f96298d",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00728.mp4",
+      "source_sha256": "2b43401de4a8c033f08c5916cc6c1990321600d3d42034bb81177319129c234b",
+      "source_drive_id": "1zPpOcNzpJ1KvHyhpsQwKTkSy7_qR4mYs",
+      "duration_s": 60.800667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1092,
+          "key": "0xCB1C0387",
+          "record_id": "story000:1011:111",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 13
+        }
+      ],
+      "observations": [
+        "13s Jason gọi ‘Lu’ qua điện thoại; 21–53s chuyển cảnh, không nối các khung sau thành câu đang nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00729.mp4",
+      "source_sha256": "bf3ee6177061a1a305fa328b2658563ab59a2dd11ac62bdddfff24da1c236a85",
+      "source_drive_id": "1tzPbr_UwkmyiLRW3w96jkjA_4kZ_8mK_",
+      "duration_s": 395.200667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 657,
+          "key": "0x026DB348",
+          "record_id": "story000:65:17",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s Evelyn trách đã đưa vật cho người kia; hồ sơ câu trước xác định là bức tượng. 226s Jason's House là tên địa điểm, 250s Jason nói người kia không cần nán lại."
+      ],
+      "pending_records": [
+        "130s 0x1C462202 / 0x045760C3 chưa khớp duy nhất."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 657,
+          "commit": "fa5e43c949d40686028f0210c53e5dd0f05c2e01",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00725.mp4"
+    "part_00730.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -14298,6 +14495,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 725,
-  "last_sequential_clip": 724
+  "files_sample_reviewed_count": 730,
+  "last_sequential_clip": 729
 }
