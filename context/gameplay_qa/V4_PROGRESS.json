@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:31:20.243Z",
+  "updated_at": "2026-12-16T15:32:55.854Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 330,
+  "new_tag_rows_count": 338,
   "translation_edit_count": 34,
   "files_sample_reviewed": [
     {
@@ -6571,11 +6571,111 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00113.mp4",
+      "source_sha256": "ce59b75b6f3682655a2da2e784d3c5c851162d583728cfe2ff858b0d68808173",
+      "duration_s": 321.406,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 701,
+          "key": "0xED854505",
+          "record_id": "story000:120:123",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 702,
+          "key": "0xAF728D35",
+          "record_id": "story000:120:290",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        },
+        {
+          "patch": 702,
+          "key": "0xAE164C15",
+          "record_id": "story000:120:260",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 58
+        },
+        {
+          "patch": 702,
+          "key": "0x676E5239",
+          "record_id": "story000:120:401",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 154
+        },
+        {
+          "patch": 702,
+          "key": "0x1584C860",
+          "record_id": "story000:120:184",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 226
+        },
+        {
+          "patch": 702,
+          "key": "0x613AD9BF",
+          "record_id": "story000:120:566",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 250
+        },
+        {
+          "patch": 703,
+          "key": "0xE44334D2",
+          "record_id": "story000:120:1124",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 703,
+          "key": "0xC3202F3C",
+          "record_id": "story000:120:1022",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason, Lucia và Mattia ra bến rồi lên xuồng. Mattia phô trương về Pegassi Tower; Jason nói với Mattia về việc thu tiền ngoài vận chuyển. 'You paid your dues' chỉ công sức đã bỏ ra, không phải nộp phí."
+      ],
+      "pending_records": [
+        "'You're too humble, Jay' có dạng độc lập và dạng nối; chưa gắn tag nếu không thấy vế trước."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 701,
+          "commit": "95e32ba7978506f2e51d6e6cce5887f203bd7718",
+          "n": 1
+        },
+        {
+          "patch": 702,
+          "commit": "dcadd5e9371726462ea1d32d798091c4b5900fd8",
+          "n": 5
+        },
+        {
+          "patch": 703,
+          "commit": "9c2c3e7c7e3b64af6e8e073509cdaec3512df326",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00113.mp4"
+    "part_00114.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
