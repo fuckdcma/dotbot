@@ -429,3 +429,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00696/178s Jason rủ đi tỉa tóc, 370s Local càu nhàu độc lập. 00697/250s Lucia hỏi muốn đi câu ở đâu. 00698/202s Jason rủ xem quanh đó, không phải mục tiêu HUD.
 - 00700/58s tag Jason phân biệt được câu giống hệt của Lucia. 106s Randy nói về gạch Vitello khỏi danh sách xe. 00701/226s ‘scrumptious’ là lời khen/trêu về vẻ ngoài.
 - 00704/226s DJ gọi Indica lên sân khấu; 322s Dancer lại là người nói riêng. Không đem nhãn Driver từ cảnh ngoài đường 58s sang trong quán.
+
+### V4 00705–00714: quán, tiệm đồ cổ và Halifax
+- 00706/202s Dancer và Local hiện hai tag sáng. 00708/58s Drivers mắng vì cách lái; 322s Evelyn Andrews Antiques là địa điểm trên mục tiêu HUD.
+- 00709/13s Lucia mới nêu các khả năng. 00710/226s cô hỏi liệu người kia đứng sau việc này, chưa xác nhận. 00711/82s ‘Too many irons in the fire’ là ôm đồm; 154s Halifax nói trước khi Annabelle gọi Benny ở 178s. Không gán câu của Annabelle cho Halifax.
+- 00712/322s Tola Bay là địa danh bản đồ; 00713/322s Progen/Jason's Emerus là tên trên bảng xe.
