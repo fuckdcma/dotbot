@@ -1853,3 +1853,17 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00247 · 02:03 | 0x487E2303 | Lucia nói với Nate qua điện thoại, living the dream là thành ngữ. |
 | 00248 · 02:58 | 0xFE95BDE4 | Nate xin lỗi với giọng ngập ngừng; không lấy người đứng trước làm speaker. |
 | 00249 · 02:03 | 0xCAB1AA44;0xCBE54477 | Quản lý kho yêu cầu đợi; tách lời Lucia giải thích đã thuộc lòng ở phần sau. |
+
+## Gameplay v3 · 250–256
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00250 · 02:03 | 0x94D59C12;0xEF97F1B3 | Raul nói với Omar, Nate gọi Cisco ở cue riêng. Không nhầm đích gọi thành speaker. |
+| 00251 · 06:42 | 0xD67E7F9A | Francisco nói với Jason, giữ nhấn tình huống đã qua. |
+| 00252 · 00:14 | — | Francisco thốt tiếng lóng Tây Ban Nha, không khóa một biến thể riêng từ từ thán ngắn. |
+| 00253 · 06:36 | 0xA89EC5C8 | Raul nói giết thời gian tại Vice City, là thành ngữ. |
+| 00254 · 00:22 | 0x07C48652 | Jason đùa sắp hết món để gọi khi chờ ở hồ bơi; lời khách nhờ xóa ảnh ở đầu clip riêng. |
+| 00255 · 05:59 | 0x876436E5 | Santino gọi Jason báo có lời nhắn ở lễ tân, chưa tiết lộ nội dung. |
+| 00256 · 02:43 | 0x1B5CA010 | Jason nói với Lucia về việc đàn ông ít tâm sự; câu hỏi nhận lời nhắn trước đó là cảnh khác. |
