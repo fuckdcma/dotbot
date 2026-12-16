@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:15:34.032Z",
+  "updated_at": "2026-12-16T16:16:09.003Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 533,
-  "translation_edit_count": 54,
+  "new_tag_rows_count": 537,
+  "translation_edit_count": 55,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -10402,11 +10402,82 @@
           "n": 4
         }
       ]
+    },
+    {
+      "filename": "part_00181.mp4",
+      "source_sha256": "ebd97f4b83804a6acb836f4ef1a861b1c70c3e9056bea59ea1058e3e4abe3e44",
+      "duration_s": 404.834,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1069,
+          "key": "0xD1B256E3",
+          "record_id": "story000:893:316",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 58
+        },
+        {
+          "patch": 1069,
+          "key": "0x1399DAA5",
+          "record_id": "story000:893:377",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1069,
+          "key": "0xB0AC5ED4",
+          "record_id": "story000:893:446",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1069,
+          "key": "0x996E09A2",
+          "record_id": "story000:893:143",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Peaches được Bill gọi rõ là chó của mình; tag Kolt & Associates là nhóm người khác, không phải Bill. Bill nhận thấy họ căng thẳng. Dunk nói với Lucia ở lời về tàu vũ trụ, không chuyển người nghe theo câu trước."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1069",
+          "key": "0x1399DAA5",
+          "rec": "story000/893/377",
+          "en": "\"Hey, what's goin' on, why is everyone so jumpy today? Y-you guys know me.\"",
+          "old": "Này, chuyện gì mà hôm nay ai cũng giật mình vậy? M-mấy anh biết tôi mà.",
+          "vi": "Này, có chuyện gì mà hôm nay ai cũng căng thế? M-mấy anh biết tôi mà.",
+          "timecode_s": 82,
+          "why": "Bill thấy nhóm cảnh giác và căng thẳng khi trao đổi; không ai vừa giật mình trong khung này.",
+          "commits": [
+            "0065989f2ed504f5f079d86e1ccee7e624a42de4",
+            "7c2ab45eb992788257ea77156b15e00ee939e325"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1069,
+          "commit": "39312160c78f222cad2ab2d68fdf277060b8ea95",
+          "n": 4
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00181.mp4"
+    "part_00182.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
