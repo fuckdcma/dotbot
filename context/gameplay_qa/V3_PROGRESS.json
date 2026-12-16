@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 14,
+  "completed_clip_count": 17,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 14,
+  "next_file_index": 17,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T04:23:54.729Z",
+  "updated": "2026-12-16T04:54:23.809Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -53,7 +53,15 @@
     "context/gameplay_qa/v3_00011-00013_tag_evidence.tsv",
     "context/gameplay_qa/v3_00011-00013_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_774.tsv",
-    "translated_tagged/american_bot_ready_patch_866.tsv"
+    "translated_tagged/american_bot_ready_patch_866.tsv",
+    "context/gameplay_qa/v3_00014-00016_pass01.tsv",
+    "context/gameplay_qa/v3_00014-00016_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00014-00016_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00014-00016_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_730.tsv",
+    "translated_tagged/american_bot_ready_patch_731.tsv",
+    "translated_tagged/american_bot_ready_patch_775.tsv",
+    "translated_tagged/american_bot_ready_patch_1139.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -66,46 +74,39 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 60,
+    "verified_english_exact": 70,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
   "prefetch_verified_count": 2,
   "last_batch": {
-    "scheduled_for": "2026-12-16T04:21:20+00:00",
-    "first_file": 11,
-    "last_file": 13,
+    "scheduled_for": "2026-12-16T04:51:20+00:00",
+    "first_file": 14,
+    "last_file": 16,
     "clip_count": 3,
-    "source_seconds": 828.012,
+    "source_seconds": 1032,
     "verified_tags": 10,
-    "total_verified_tags": 60,
-    "verified_translation_fixes": 3,
+    "total_verified_tags": 70,
+    "verified_translation_fixes": 2,
     "corrections": [
       {
-        "file": 12,
-        "time_s": 1,
-        "patch": 774,
-        "key": "0x4B62C47B",
-        "commit": "eb213fe994807258ad70a60a31653b890c8fadde"
+        "file": 16,
+        "time_s": 31,
+        "patch": 730,
+        "key": "0xBC5CD583",
+        "commit": "6e89af79c4334b3fac7663cf9b7f914890769745"
       },
       {
-        "file": 12,
-        "time_s": 59,
-        "patch": 774,
-        "key": "0x6665F971",
-        "commit": "eb213fe994807258ad70a60a31653b890c8fadde"
-      },
-      {
-        "file": 13,
-        "time_s": 35.6,
-        "patch": 774,
-        "key": "0x1C61ED48",
-        "commit": "5f4cacc6161b6e5576d81eec22752de72310048c"
+        "file": 15,
+        "time_s": 431.4,
+        "patch": 731,
+        "key": "0x1318FFA9",
+        "commit": "74e4cfb1b880bd62b358709bd1078d185fe09622"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 155,
-    "work_elapsed_seconds_to_checkpoint_write": 198,
-    "batch_size_decision": "Ba clip tổng 13:48, clip 00012 ngắn và thoại nối Cal–Jason; 00014–00015 tải sẵn, kiểm SHA256.",
+    "elapsed_seconds_to_checkpoint_write": 184,
+    "work_elapsed_seconds_to_checkpoint_write": 159,
+    "batch_size_decision": "Ba clip tổng 17:12; 00014 ngắn thiên về gameplay, 00016 nối Shirley rồi tách sang Mandy/Bert. Đã tải và kiểm SHA256 hai clip tiếp theo.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -115,10 +116,11 @@
     "00002–00004: lời ngắn/chồng hiệu ứng, giọng qua liên lạc, từng thành viên nhóm Kingfishers và người nghe ngoài khung chưa xác minh hết. Không suy từ người đang điều khiển; nối 00005 từ khu nhà xe sau lời Donnie gọi Jason.",
     "00005: lời Donnie ở khu trại có hai key trùng; chồng lời và người nghe ngoài hình chưa xác minh. 00007: lời đầu chỉ hiện tag bản ghi trại giam, bản SQLite có câu trùng chưa chọn key. Chưa QA từng câu hoặc xác nhận cuộc gọi cuối; nối 00008.",
     "00008–00010: tin nhắn Joey, một số lời trong cửa hàng và câu hỏi động cơ còn biến thể trùng. Cuộc điện thoại Brian và các cue chồng/ngoài khung chưa gắn theo dòng. Nối 00011 từ giao diện điện thoại; chưa QA từng dòng.",
-    "00011–00013: lời ở đầu cuộc gọi Brian có câu gần trùng, gắn tag chỉ cho key đã khớp. Trong cuộc nói chuyện với Cal, không biến giả thuyết của Cal thành tiểu sử Jason. Cuộc gọi Brian cuối 00013 và các tiếng nền còn cue chưa gắn. Nối 00014; chưa QA từng dòng."
+    "00011–00013: lời ở đầu cuộc gọi Brian có câu gần trùng, gắn tag chỉ cho key đã khớp. Trong cuộc nói chuyện với Cal, không biến giả thuyết của Cal thành tiểu sử Jason. Cuộc gọi Brian cuối 00013 và các tiếng nền còn cue chưa gắn. Nối 00014; chưa QA từng dòng.",
+    "00014–00016: còn biến thể câu chào tổng đài Taxi, lời hỏi Joey và lời Bert về bồn rửa. Không gán theo đúng một câu trùng; Mandy nói với Bert không đồng nhất với nhân vật đang hiện. Nối 00017 trong nhà; chưa QA từng dòng."
   ],
   "prefetch_next": [
-    14,
-    15
+    17,
+    18
   ]
 }
