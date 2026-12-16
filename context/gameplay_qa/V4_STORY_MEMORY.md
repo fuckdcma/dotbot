@@ -300,3 +300,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00490/31–42s khớp đúng chuỗi CONV_163_0022: nhận xét của thẩm phán, quyết định giao quyền nuôi cho dì, rồi đề nghị nói chuyện riêng với cô Caminos. Không nhập câu mở đầu của biến thể khác chỉ vì cùng giọng.
 - 00493/322s có đồng thời hai tag Local và Locals thuộc hai lượt khác nhau; giữ nguyên nhãn tiếng Anh theo cảnh, không ghi đè bản đã xác minh ở cảnh khác.
 - 00494/106–130s Lucia cân nhắc Cuba và một địa điểm khác ven biển châu Âu. “Cold ones” trong lời ngay trước là các địa điểm có khí hậu lạnh, không liên quan đến bia.
+
+### 00495–00499: Đua loại dần ở Hamlet Boone
+- 00495/45s và 00497/45s: Luis giải thích cuối mỗi vòng người ở cuối bị loại; “elimination race” là đua loại dần, không phải giải loại trực tiếp theo cặp.
+- 00496–00499: Luis dẫn, quảng cáo và bình luận ở nhiều lượt đua khác nhau. Nội dung phần nói về tay đua chỉ là lời bình, không xác nhận điều đã xảy ra. Chỉ giữ ghi chú chuyển ngôn ngữ ở nhịp có trong nguồn; tách HUD vòng/thứ hạng khỏi lời thoại.
