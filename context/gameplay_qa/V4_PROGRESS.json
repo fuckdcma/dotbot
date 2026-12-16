@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:12:17.237Z",
+  "updated_at": "2026-12-16T22:13:58.445Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1686,
-  "translation_edit_count": 288,
+  "new_tag_rows_count": 1692,
+  "translation_edit_count": 289,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -18462,10 +18462,196 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00875.mp4",
+      "source_sha256": "78cd715b2d28306f8278fe400e44b62e7456732da1f199817a5aee1e9614fce2",
+      "source_drive_id": "1SXt1ScT2Gv62TD9PPf7joHVLVdP_zUGd",
+      "duration_s": 329.34,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1037,
+          "key": "0x1BBAAEA3",
+          "record_id": "story000:867:10039",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Lucia nhớ cảm giác rong ruổi; Score ở bên cạnh tách khỏi lời. 178s checkpoint đặt lượt thử mới."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1037,
+          "commit": "5a636616fce62cd82acebe97f15f0ee731d8c61a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00876.mp4",
+      "source_sha256": "9ff7aff21fc49718578be19c504c2354f3c0da11dba291d4682240b28296d464",
+      "source_drive_id": "1HyDrAtD3vN8eL-oOGZ_Sz25vi_K8WeX_",
+      "duration_s": 35.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–29s đoạn điều hướng đường đêm; các khung mẫu không có câu đủ rõ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00877.mp4",
+      "source_sha256": "64d5626b7a43ddb66a0e02b881a9542888b1bb7223059b5bb0e8ff2c867fd95a",
+      "source_drive_id": "1_m8orB0oPjB2OW5vUykiTO4DjJsT0otU",
+      "duration_s": 364.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 654,
+          "key": "0xF5C924D1",
+          "record_id": "story000:27:119",
+          "en": "Colby",
+          "vi": "Colby",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1145,
+          "key": "0x56F1C551",
+          "record_id": "story000:1197:76",
+          "en": "Silas Price",
+          "vi": "Silas Price",
+          "timecode_s": 154
+        },
+        {
+          "patch": 1145,
+          "key": "0x7417316B",
+          "record_id": "story000:1197:19",
+          "en": "Colby Carter",
+          "vi": "Colby Carter",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Colby hiện ở màn chọn xe; 154s Silas khích đối thủ. 322s hiện đầy đủ Colby Carter, khác với dạng rút ở 82s. ‘Don't doubt me’ là thách đua."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1145",
+          "key": "0x7417316B",
+          "rec": "story000/1197/19",
+          "en": "\"Fuck nah, don't doubt me!\"",
+          "old": "Đéo có chuyện đó, đừng nghi tôi!",
+          "vi": "Đéo đâu! Đừng có coi thường tôi!",
+          "timecode_s": 322,
+          "why": "Câu thách đối thủ trên đường đua, không phải nghi ngờ lời khai hay nghi phạm.",
+          "commits": [
+            "db5a84dcf5772904f0e51bd993706434b18d2dcf",
+            "254e2c7a6e1d2be34d4f05d74ab4873568812007"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 654,
+          "commit": "605a0d053f4b595687f28560eb10f2cd8595e6b8",
+          "n": 1
+        },
+        {
+          "patch": 1145,
+          "commit": "c49e91ac6f1bd5adefce4ef8735e44ab0f23e5b6",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00878.mp4",
+      "source_sha256": "f6e5c73497a2abba50658f76cf04bd1e7fc9d8ca42caee7f4f5e9a65f1fb3ec9",
+      "source_drive_id": "1-rks6MTraxxrr7757lX8R3Reo0YPDXsC",
+      "duration_s": 364.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1145,
+          "key": "0x0A5AF8E1",
+          "record_id": "story000:1197:142",
+          "en": "Silas Price",
+          "vi": "Silas Price",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s và 130s Colby Carter, 106s và 274s Silas Price. ‘LFG’ là lời hô hào, không phải ‘tìm nhóm’. Mốc % đặt lại giữa lượt."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1145,
+          "commit": "55c7cb0c62e466fff1843e516c7642347ba17ca3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00879.mp4",
+      "source_sha256": "6633ea7a221af6d39d06f7ece9fff62cfdb2a9e83bc0836a5f94e516e7a1d56b",
+      "source_drive_id": "1BA9kcfjV_K6Ov0pIin93OSDrfsVMg1er",
+      "duration_s": 329.34,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1145,
+          "key": "0x9CB0047F",
+          "record_id": "story000:1197:66",
+          "en": "Colby Carter",
+          "vi": "Colby Carter",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s và 226s Colby Carter nói; ‘son’ ở đây cảm thán, không chứng minh quan hệ cha con. Các cột /8 là thứ hạng tức thời."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1145,
+          "commit": "a89a0fcf16c784ebafde4d3a5d46276612772ff7",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00875.mp4"
+    "part_00880.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -18761,6 +18947,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 875,
-  "last_sequential_clip": 874
+  "files_sample_reviewed_count": 880,
+  "last_sequential_clip": 879
 }
