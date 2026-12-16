@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:00:57.267Z",
+  "updated_at": "2026-12-16T14:02:15.187Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,7 +17,7 @@
     "note": "Uploading; no final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 10,
+  "new_tag_rows_count": 20,
   "translation_edit_count": 0,
   "files_sample_reviewed": [
     {
@@ -155,11 +155,155 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00002.mkv",
+      "source_sha256": "e352e39a5455c0199dbd3798c1f9714263e6e6c69d3ebb50f644e43685d7d9cc",
+      "duration_s": 785.341,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "27 timeline frames and targeted subtitle crops",
+      "audio_evidence": "10 local ASR windows, no direct audio listening capability; overlapping voice attribution not verified",
+      "new_exported_tags": [
+        {
+          "patch": 964,
+          "key": "0x242C827A",
+          "record_id": "story000:840:31",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 660
+        },
+        {
+          "patch": 965,
+          "key": "0x2E994572",
+          "record_id": "story000:840:79",
+          "en": "Kingfishers",
+          "vi": "Kingfishers",
+          "timecode_s": 150
+        },
+        {
+          "patch": 965,
+          "key": "0x08004A05",
+          "record_id": "story000:840:167",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 630
+        },
+        {
+          "patch": 965,
+          "key": "0xAA791314",
+          "record_id": "story000:840:340",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 180
+        },
+        {
+          "patch": 965,
+          "key": "0x433F938B",
+          "record_id": "story000:840:344",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 330
+        },
+        {
+          "patch": 965,
+          "key": "0xF5515572",
+          "record_id": "story000:840:380",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 360
+        },
+        {
+          "patch": 965,
+          "key": "0x0D715A66",
+          "record_id": "story000:840:458",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 420
+        },
+        {
+          "patch": 966,
+          "key": "0x27AA2ADC",
+          "record_id": "story000:840:750",
+          "en": "Kingfishers",
+          "vi": "Kingfishers",
+          "timecode_s": 120
+        },
+        {
+          "patch": 966,
+          "key": "0xFE756511",
+          "record_id": "story000:840:652",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 510
+        },
+        {
+          "patch": 966,
+          "key": "0xFDFB6A49",
+          "record_id": "story000:840:737",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 570
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 965,
+          "key": "0x7BED0DBC",
+          "timecode_s": 210,
+          "en": "Kingfishers"
+        }
+      ],
+      "observations": [
+        "150s Kingfishers and Jason have separate tags, not one combined speaker. At 210s the same faction label displays in two colors; no individual attribution from faction tag alone.",
+        "510s game subtitle Donnie and objective text appear alongside a separate stream graphic. ASR conflicts or repeats around this span; do not attribute its unmatched fragments to streamer or game without further evidence.",
+        "690s Jason, 720s Brian and 780s Donnie captions each match multiple database records. Leave not-yet-mapped versions untagged."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 690,
+          "keys": [
+            "0x5F0EDDDD",
+            "0x08C77F6B"
+          ]
+        },
+        {
+          "timecode_s": 720,
+          "keys": [
+            "0x58615442",
+            "0x4CA5B607"
+          ]
+        },
+        {
+          "timecode_s": 780,
+          "keys": [
+            "0x04D5A638",
+            "0x676B6DB6"
+          ]
+        }
+      ],
+      "translation_edits": 0,
+      "tag_commits": [
+        {
+          "patch": 964,
+          "commit": "1587ecb4e67f1e506124ea64045dfc421bc0f786",
+          "n": 1
+        },
+        {
+          "patch": 965,
+          "commit": "944ae6945c3a3b4c4abedefc9fc0086cea64804e",
+          "n": 6
+        },
+        {
+          "patch": 966,
+          "commit": "2f71171bfe49f1cad715d0a1e1c42b6144a2dd3e",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00002.mkv"
+    "part_00003.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
