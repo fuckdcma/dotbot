@@ -1456,3 +1456,13 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00089 · 00:13–03:41 | 0xDCC80151;0x5B1185C8 | Nhân vật ban đầu hiện Stranger, sau mới hiện Kyle. Giữ đúng tag từng thời điểm; nhánh cảm ơn trong clip này nói với Lucia. |
 | 00089 · 07:09 | 0xC2E39FF3 | Jason nói với Lucia sau chuyển cảnh về phòng. |
 | 00090 · 00:11–06:30 | 0x63401E94 | Lucia nhắc lâu chưa đi ăn ngoài cùng Jason. Phần chơi sau đó tách khỏi lời riêng này. Nối 00091. |
+
+## Gameplay v3 · 91–92
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00091 · 00:45 | 0x410C47E2 | Lucia trêu Jason trong xe. HUD và tiếng ngoài xe không phải lời cô. |
+| 00092 · 01:05–01:57 | 0x2925F0C8 | Tách câu hỏi về niềm tin giữa Jason và Lucia khỏi cuộc gọi sau có tag Vicki. Câu ngắn trùng chưa gắn nếu chưa khớp key. |
+| 00092 · 05:25–07:48 | 0x881C2536 | Jason đáp Lucia trong cảnh trong nhà, sau đó đổi cảnh ra xe. Tiếp 00093. |
