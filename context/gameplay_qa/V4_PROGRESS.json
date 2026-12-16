@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T20:53:53.455Z",
+  "updated_at": "2026-12-16T20:55:17.375Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1495,
-  "translation_edit_count": 266,
+  "new_tag_rows_count": 1503,
+  "translation_edit_count": 268,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -11130,10 +11130,245 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00640.mp4",
+      "source_sha256": "0d4a67d9ff1fab250062bd5dfbadb6e9487cb1132fcd874d2b29bcd1bc6aad9d",
+      "source_drive_id": "15UpPYEENo6tuCJ0fFBgvcORXEjhVjmAZ",
+      "duration_s": 349.767313,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 24,
+          "key": "0xCB60D3B0",
+          "record_id": "final:13:313",
+          "en": "Locals",
+          "vi": "Người địa phương",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "178s Locals cảm thán khi xe đi ngang, không gán đích danh NPC; 298s Log On là nhắc thao tác HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 24,
+          "commit": "c27a653b0377f65a4833b7dc35c105006fbbf42e",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00641.mp4",
+      "source_sha256": "639cb9601012a5340b4215159d36bbb895082522966d455fe4c7c50f28259015",
+      "source_drive_id": "1182c1PkFOt2buIhy_Srl2uU4lfC0A8AK",
+      "duration_s": 352.233333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 953,
+          "key": "0xA8C1B913",
+          "record_id": "story000:796:131",
+          "en": "Caden O",
+          "vi": "Caden O",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 953,
+          "key": "0x0D967F02",
+          "record_id": "story000:796:234",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 130
+        }
+      ],
+      "observations": [
+        "130s Stranger trong lời chào có câu tự xưng Caden O ở cùng mục SQLite; 154–226s tag hiển thị chuyển thành Caden O khi kêu cứu. Tách nhãn hiển thị với danh tính."
+      ],
+      "pending_records": [
+        "226s ‘Help! Help!’ không gán theo text ngắn một mình."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 953,
+          "commit": "7ef01b2acb685f5db9fac9e20ce4d2e23abe19ed",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00642.mp4",
+      "source_sha256": "2088594825cbc77358aad4906ed5b3f0f3ef22c2b4d9ce865288f755e2ac30a5",
+      "source_drive_id": "1czWFBvV5DBsQAtn2rq4mAhq2VyFlJAhW",
+      "duration_s": 353.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Port Vice City trên bản đồ, 154s thông tin phương tiện và 322s ‘Get in the car’ là HUD; 346s Jason thực sự có phụ đề."
+      ],
+      "pending_records": [
+        "346s Yeah quá ngắn; chờ câu liền trước/sau để chọn ID."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00643.mp4",
+      "source_sha256": "1ad58f980fa85d1e4b6b2191c067e53dc9d7382bfe5a9d042b112c94e1afb2e6",
+      "source_drive_id": "1JPoo87b9HzNtwQ9Y_9ObG_NH7LQq0Jl6",
+      "duration_s": 356.667313,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1107,
+          "key": "0x8F3BCDD7",
+          "record_id": "story000:1043:297",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1107,
+          "key": "0xF2D9D65E",
+          "record_id": "story000:1043:474",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Lucia nói với Jason về giới hạn cần đặt với người đang được nhắc đến. 130s ‘Step on it, babe’ là dòng mờ; giữ tag Lucia chỉ cho câu sáng, không gán người nói cho câu mờ."
+      ],
+      "pending_records": [
+        "10s 0xFBB7AAD1 và 0xDD4E1302 trùng toàn câu, chưa đủ phân biệt."
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1107",
+          "key": "0x8F3BCDD7",
+          "rec": "story000/1043/297",
+          "en": "\"~sl:0:1.02~Sure, it's just...~sl:0:2.7~look, we gotta put some fuckin' boundaries up with this guy,~sl:0.09~I can feel it.\"",
+          "old": "~sl:0:1.02~Tất nhiên, chỉ là...~sl:0:2.7~nghe này, mình phải đặt giới hạn rõ ràng với ông ta,~sl:0.09~tôi cảm thấy thế.",
+          "vi": "~sl:0:1.02~Ừ, chỉ là...~sl:0:2.7~nghe này, với ông ta mình phải có giới hạn rõ ràng, chứ đéo thể để thế này mãi.~sl:0.09~Em có linh cảm vậy.",
+          "timecode_s": 34,
+          "why": "Lucia nói với Jason trong xe; dùng em và giữ nhịp ngập ngừng.",
+          "commits": [
+            "f053c32a499b74789094b82160bf605350d1744f",
+            "27e7acb60bc65ddf54fb2acb64c2364670e828d4",
+            "f053c32a499b74789094b82160bf605350d1744f",
+            "27e7acb60bc65ddf54fb2acb64c2364670e828d4"
+          ]
+        },
+        {
+          "patch": "1107",
+          "key": "0x8F3BCDD7",
+          "rec": "story000/1043/297",
+          "en": "\"~sl:0:1.02~Sure, it's just...~sl:0:2.7~look, we gotta put some fuckin' boundaries up with this guy,~sl:0.09~I can feel it.\"",
+          "old": "~sl:0:1.02~Ừ, chỉ là...~sl:0:2.7~nghe này, với ông ta mình phải có giới hạn rõ ràng, chứ đéo thể để thế này mãi.~sl:0.09~Em có linh cảm vậy.",
+          "vi": "~sl:0:1.02~Ừ, chỉ là...~sl:0:2.7~nghe này, mình phải vạch ranh giới rõ ràng với ông ta cho bằng được,~sl:0.09~em có linh cảm vậy.",
+          "timecode_s": 34,
+          "why": "Lucia nói với Jason; giữ nhấn giọng và không thêm diễn biến không có trong nguyên văn.",
+          "commits": [
+            "f053c32a499b74789094b82160bf605350d1744f",
+            "27e7acb60bc65ddf54fb2acb64c2364670e828d4",
+            "9f6be91c1f0930ab4a25e281e77713809409a37c",
+            "76f4361fc662f1360bc140eff4222c4690350542"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1107,
+          "commit": "f485f28b0a54f847fbebef27424a93d0205e2693",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00644.mp4",
+      "source_sha256": "03cb2700d129506591ca0e2f3ac57cbae7bffac4df6aad650061fffa6152f31a",
+      "source_drive_id": "1aq9gunBiXfwpUuwNaFIw_TDMb06B7pIQ",
+      "duration_s": 350.733333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1106,
+          "key": "0x5406244D",
+          "record_id": "story000:1043:94",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 322
+        },
+        {
+          "patch": 1107,
+          "key": "0x9AB91D75",
+          "record_id": "story000:1043:624",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        },
+        {
+          "patch": 1107,
+          "key": "0xA7F91420",
+          "record_id": "story000:1043:425",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1107,
+          "key": "0xC89995B6",
+          "record_id": "story000:1043:466",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10–34s Lucia nói sát cảnh; dòng mờ ở 34s không gộp vào người mang tag. 154s Raul hỏi tình hình bằng thành ngữ ‘out of the woods’, không nói về rừng; 250s nhắc thao tác là HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1106,
+          "commit": "797dfa40ebdaf054e58359e12e9b71270f1bf957",
+          "n": 1
+        },
+        {
+          "patch": 1107,
+          "commit": "ab061467febfedd931c28d4d2f427a11b343455d",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00640.mp4"
+    "part_00645.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -11393,6 +11628,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 640,
-  "last_sequential_clip": 639
+  "files_sample_reviewed_count": 645,
+  "last_sequential_clip": 644
 }
