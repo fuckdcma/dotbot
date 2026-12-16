@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:11:58.946Z",
+  "updated_at": "2026-12-16T16:12:42.856Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 518,
+  "new_tag_rows_count": 519,
   "translation_edit_count": 52,
   "files_sample_reviewed": [
     {
@@ -10101,11 +10101,43 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00175.mp4",
+      "source_sha256": "718ecf44d9d416bd24d160f7ed7b6c81c060050b16503eba95391de0b468cfed",
+      "duration_s": 405.9,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 123,
+          "key": "0xFC31FD53",
+          "record_id": "final:149:289",
+          "en": "Vagrant",
+          "vi": "Người lang thang",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Vagrant nói không thấy mặt người điều khiển, khớp đúng bản ghi ambient. Tách tin trên điện thoại và lựa chọn kiểu tóc khỏi thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 123,
+          "commit": "3306ee1423fdc05ab2aa4b5456d78cd5d95f5d58",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00175.mp4"
+    "part_00176.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
