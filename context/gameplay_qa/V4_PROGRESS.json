@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:38:59.000Z",
+  "updated_at": "2026-12-16T15:39:10.743Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 383,
+  "new_tag_rows_count": 387,
   "translation_edit_count": 38,
   "files_sample_reviewed": [
     {
@@ -7430,11 +7430,74 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00124.mp4",
+      "source_sha256": "ad7d1068becc7718783ddf84a4a04c92cb9e466655988286069956ae86494b1e",
+      "duration_s": 64.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 963,
+          "key": "0xF597EF15",
+          "record_id": "story000:838:387",
+          "en": "Lori",
+          "vi": "Lori",
+          "timecode_s": 45
+        },
+        {
+          "patch": 963,
+          "key": "0x0E9FA128",
+          "record_id": "story000:838:27",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 61
+        },
+        {
+          "patch": 964,
+          "key": "0xF3AE58BF",
+          "record_id": "story000:838:651",
+          "en": "Lori",
+          "vi": "Lori",
+          "timecode_s": 13
+        },
+        {
+          "patch": 964,
+          "key": "0x59AFB747",
+          "record_id": "story000:838:612",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 53
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lori bảo Jason đi nhanh rồi nói mình ổn; Brian nói Donnie đã chết. Tag Lori chỉ cho dòng sáng, chưa xác định ai thốt 'Oh. Oh, God.' bên dưới."
+      ],
+      "pending_records": [
+        "Không khẳng định danh tính người nói dòng mờ."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 963,
+          "commit": "718010215c08b29e0ef0ad4b69fa50a6bfb84297",
+          "n": 2
+        },
+        {
+          "patch": 964,
+          "commit": "3e3008b3bead1da49758e46eafa6896a477ec3b1",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00124.mp4"
+    "part_00125.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
