@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:10:21.799Z",
+  "updated_at": "2026-12-16T21:11:24.806Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1568,
-  "translation_edit_count": 275,
+  "new_tag_rows_count": 1573,
+  "translation_edit_count": 276,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -13607,10 +13607,181 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00710.mp4",
+      "source_sha256": "1bf4a10330bf1858b499bba901655cd56ac0cc678d55e35e42ff464d3c95e42b",
+      "source_drive_id": "151NfLKeH_qr_LLyyC2OQLjo-07hZt-N6",
+      "duration_s": 370.500667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 678,
+          "key": "0xE2966AD4",
+          "record_id": "story000:92:217",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 106
+        },
+        {
+          "patch": 679,
+          "key": "0x9DE5901C",
+          "record_id": "story000:92:316",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Jason nhận xét đồ nhà giàu; 226s Lucia hỏi liệu người kia có đứng sau việc này, chưa khẳng định. 298s mục tiêu tìm Halifax ở motel là HUD; 322s Local nói chuyện khác."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 678,
+          "commit": "1dd8555f0c822a1eb4a522c668d0e95660ba6fdf",
+          "n": 1
+        },
+        {
+          "patch": 679,
+          "commit": "275ed3b79e2e56e0d0ec7f55d0343178674d99e1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00711.mp4",
+      "source_sha256": "813bcc59ce9d6754b2c19485cb6fb21280b1102254dbb595c423bf9e08411b30",
+      "source_drive_id": "1L3Cg985YOS1AtkIOZ1MOX5x82Uul-IHD",
+      "duration_s": 373.733333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 678,
+          "key": "0x3ABF47E4",
+          "record_id": "story000:92:142",
+          "en": "Halifax",
+          "vi": "Halifax",
+          "timecode_s": 82
+        },
+        {
+          "patch": 678,
+          "key": "0x1C5BA0E1",
+          "record_id": "story000:92:5",
+          "en": "Halifax",
+          "vi": "Halifax",
+          "timecode_s": 154
+        },
+        {
+          "patch": 679,
+          "key": "0xF7A34F65",
+          "record_id": "story000:92:296",
+          "en": "Annabelle",
+          "vi": "Annabelle",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Halifax ‘Too many irons in the fire’ = ôm quá nhiều việc, không nói về sắt/lửa. 178s Annabelle gọi Benny, xen vào sau Halifax; không nhập người nói. 346s Signature là mỹ phẩm UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "679",
+          "key": "0xF7A34F65",
+          "rec": "story000/92/296",
+          "en": "Benny! I'm getting awful chilly all alone!",
+          "old": "Benny! Tôi một mình lạnh quá!",
+          "vi": "Benny! Ở một mình lạnh quá đi mất!",
+          "timecode_s": 178,
+          "why": "Annabelle gọi Benny xen vào, giữ giọng gọi thân mật mà không gán xưng hô khi chưa xác minh.",
+          "commits": [
+            "bfbc2c9614a0374cae54810a3266824ccb3bc246",
+            "e634eebef88c4089febc03ac7a6e729477aee41d"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 678,
+          "commit": "3493ca6cc25e4cff4c40e71ed50af8f3af921ebb",
+          "n": 2
+        },
+        {
+          "patch": 679,
+          "commit": "fe7de5a4bdf5f6f6176e525a2ee1d06a7708d8b1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00712.mp4",
+      "source_sha256": "36c5f20db2511b8d66b224ecd5c7a66d412749806a9c08973ec93392415d9791",
+      "source_drive_id": "13LVNjuYZOKzw2Mlyc7SOO_XMLsAjwte7",
+      "duration_s": 369.967333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Lucia đồng ý nhẹ bằng câu ngắn; sau đó cảnh lái xe, 322s Tola Bay trên bản đồ."
+      ],
+      "pending_records": [
+        "106s ‘That sounds good...’ không đủ riêng biệt để chọn record."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00713.mp4",
+      "source_sha256": "c3d7e85b33c1aefb50822921ccfb1edd4631a98fbf6fd7c97b02f14b85aca320",
+      "source_drive_id": "18Y_frMHtDAvomWOjKwqxcHydfmgXw7cm",
+      "duration_s": 365.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đi đường ban đêm và chuyển góc nhìn; 322s Progen/Jason's Emerus là bảng phương tiện, không phải tên người đang phát câu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00714.mp4",
+      "source_sha256": "fab918c08dd60d630388e518796b1dc55fd8a8e35b3b7a9e9eb880053080242f",
+      "source_drive_id": "1cuzdxwqDiIyb1fCS8sxU32T_cBTYuKJ2",
+      "duration_s": 232.647333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Chuyển từ đường tối vào nhà, qua giường, kệ trang phục rồi quay lại xe; không có phụ đề rõ trong ảnh lấy mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00710.mp4"
+    "part_00715.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -13870,6 +14041,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 710,
-  "last_sequential_clip": 709
+  "files_sample_reviewed_count": 715,
+  "last_sequential_clip": 714
 }
