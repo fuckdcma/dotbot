@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:08:26.303Z",
+  "updated_at": "2026-12-16T16:08:32.006Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 510,
+  "new_tag_rows_count": 513,
   "translation_edit_count": 51,
   "files_sample_reviewed": [
     {
@@ -9872,11 +9872,59 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00168.mp4",
+      "source_sha256": "4d1a77074b53fdc3eb70d66a128a86549d9390962eaf636170a7b00d6196df38",
+      "duration_s": 325.246,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 820,
+          "key": "0x3D7409C3",
+          "record_id": "story000:408:162",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 82
+        },
+        {
+          "patch": 820,
+          "key": "0x93D38B1D",
+          "record_id": "story000:408:189",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 106
+        },
+        {
+          "patch": 820,
+          "key": "0x813E4D79",
+          "record_id": "story000:408:227",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Kyle kể chuyện trái cây và giá dâu; giữ 'năm trăm đô một quả' theo ý câu kể chứ không coi là giá thực. 'Cần câu cơm' chỉ máy bay đang dùng trong cảnh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 820,
+          "commit": "b770cf72ca9f73779a0c6ff0ee5f7ce6a8228ce5",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00168.mp4"
+    "part_00169.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
