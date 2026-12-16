@@ -54,3 +54,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00097–00103: đi qua Cottonmouth Lake, bến và cánh đồng; giữ tên loài/địa điểm và nút tương tác ngoài tag. Driver và các cụm lặp ambient phải có đúng record, không dò bằng một phần câu rồi gán đại.
 - 00104: Jason thấy Lucia đeo dây chuyền anh tặng; hai người nói về con chung và dự tính đón con từ bang Liberty. “Booster seat” là ghế nâng trẻ em trên ô tô. Lời Jason nhắc cho Dolores ăn không phải nhãn giao diện cùng chữ.
 - 00106: Brian đang uống Bushwacker; người ở quầy có tag hiển thị Patron (Khách) dù SQLite đặt tên Aussie. Lời Brian cảm ơn là đáp lại khách, không phải khen Jason.
+
+## V4 00107–00118: Donnie, rồi đến đoàn Mattia
+- 00107–00110: Brian thuật lại lời phàn nàn về số hàng. Pilot Pete và Dispatcher là hai giọng khác nhau; giữ NL74573. Donnie nói với đầu mối ở nhà chứa máy bay trước khi chuyện đổ bể. Sau đó về nhà lắp đồ là cảnh riêng: Lucia trêu Jason xem ai nhanh hơn; dòng mờ gọi Donnie không phải lời Donnie.
+- 00112–00116: tin nhắn về Kat và Mattia không phải phụ đề. Cảnh Mattia nói đến FLAM và tác phẩm gấu là quãng đi thuyền; tách lời trầm trồ của Jason và lời nói tiếng Ý của Mattia. Trên du thuyền giữ Maleek Rivers riêng và không gộp những người cùng mang nhãn Stranger.
+- 00117–00118: ở cửa quán, Local hỏi về một người không đến; Mattia chỉ hai nhóm ba khách, không đếm đồ vật. Người dẫn vào khu VIP nói 'Your table'; Mattia hát riêng, không nhập vào lời streamer hoặc HUD.
