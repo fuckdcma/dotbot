@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T19:46:53.614Z",
+  "updated_at": "2026-12-16T19:47:03.839Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1652,
@@ -560,7 +560,8 @@
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00538.mp4"
+    "part_00538.mp4",
+    "part_00539.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -569,21 +570,21 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-16T18:51:20Z",
-    "started_at": "2026-12-16T18:51:12.509Z",
-    "recorded_at": "2026-12-16T19:16:56.210Z",
-    "run_wall_seconds": 1544,
-    "seconds_from_schedule": 1536,
-    "source_seconds": 14570.655,
-    "clips_sampled": 57,
-    "new_exported_tag_rows": 81,
-    "translation_edits": 14,
+    "scheduled_for": "2026-12-16T19:21:20Z",
+    "started_at": "2026-12-16T19:22:01.033Z",
+    "recorded_at": "2026-12-16T19:47:03.839Z",
+    "run_wall_seconds": 1503,
+    "seconds_from_schedule": 1544,
+    "source_seconds": 19832.167,
+    "clips_sampled": 68,
+    "new_exported_tag_rows": 129,
+    "translation_edits": 22,
     "prefetched": [
-      "part_00470.mp4",
-      "part_00471.mp4"
+      "part_00538.mp4",
+      "part_00539.mp4"
     ],
-    "next_scheduled_for": "2026-12-16T19:21:20Z",
-    "end_reason": "Đã xác minh xong nhóm 00468–00469. Dừng trước ngưỡng 28 phút; lượt sau bắt đầu từ hai clip đã tải và kiểm SHA, không chạy chồng.",
+    "next_scheduled_for": "2026-12-16T19:51:20Z",
+    "end_reason": "Đã rà và xác minh qua 00537. Giữ hai clip tiếp theo đã kiểm SHA; không mở nhóm mới sát lượt kế tiếp. Drive đã chốt 1.652 file, chưa thấy số 00001.",
     "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
   },
   "run_history": [
@@ -747,6 +748,24 @@
       ],
       "next_scheduled_for": "2026-12-16T18:51:20Z",
       "end_reason": "Đã chốt các nhóm 00354–00412 và tải sẵn 00413–00414. Không mở nhóm tiếp vì cần giữ đệm xác minh trước lượt sau; V4 vẫn đang có thêm tệp và chưa có xác nhận tải đủ.",
+      "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
+    },
+    {
+      "scheduled_for": "2026-12-16T18:51:20Z",
+      "started_at": "2026-12-16T18:51:12.509Z",
+      "recorded_at": "2026-12-16T19:16:56.210Z",
+      "run_wall_seconds": 1544,
+      "seconds_from_schedule": 1536,
+      "source_seconds": 14570.655,
+      "clips_sampled": 57,
+      "new_exported_tag_rows": 81,
+      "translation_edits": 14,
+      "prefetched": [
+        "part_00470.mp4",
+        "part_00471.mp4"
+      ],
+      "next_scheduled_for": "2026-12-16T19:21:20Z",
+      "end_reason": "Đã xác minh xong nhóm 00468–00469. Dừng trước ngưỡng 28 phút; lượt sau bắt đầu từ hai clip đã tải và kiểm SHA, không chạy chồng.",
       "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
     }
   ],
