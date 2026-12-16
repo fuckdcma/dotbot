@@ -424,3 +424,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00680/5s Progen/Jason's Emerus là tên xe trên bảng. 00682/34s Jason cảm thán về gia tốc; 178s Randy ví von chiếc Zorrusso về sau xuất hiện trên Snapmatic, chưa nói thương vụ đã xảy ra.
 - 00683/250s Rockridge/8th Avenue là nội dung tin nhắn Lucia. 00684/82s phụ đề hiện Stranger dù hồ sơ SQLite ghi Jaylah; giữ hai trường riêng. 00685/202s Jason và Lucia là hai tag sáng cùng lúc.
 - 00687/58s Jason gọi Lucia là Lu; 250s Randy nói riêng. 00692/21–29s Randy đón đúng hai người rồi hỏi đùa về tình cảm. 00693/34s ‘Cuban spot’ là quán; 00694/202s Lucia phỏng đoán khi thấy túi, không biết chắc số tiền.
+
+### V4 00695–00704: sinh hoạt ngoài nhiệm vụ và thoại trong quán
+- 00696/178s Jason rủ đi tỉa tóc, 370s Local càu nhàu độc lập. 00697/250s Lucia hỏi muốn đi câu ở đâu. 00698/202s Jason rủ xem quanh đó, không phải mục tiêu HUD.
+- 00700/58s tag Jason phân biệt được câu giống hệt của Lucia. 106s Randy nói về gạch Vitello khỏi danh sách xe. 00701/226s ‘scrumptious’ là lời khen/trêu về vẻ ngoài.
+- 00704/226s DJ gọi Indica lên sân khấu; 322s Dancer lại là người nói riêng. Không đem nhãn Driver từ cảnh ngoài đường 58s sang trong quán.
