@@ -1388,3 +1388,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00064 · 00:13 | 0xE8A18F35 | Lucia hỏi Jason khi hai người đứng bên cửa sổ. Không nhân rộng cách gọi cho cảnh ngoài. |
 | 00065 · 01:34 | 0x49B4327F | Lucia nói phải đi làm khi đang ở hiên với Jason, tách khỏi cuộc gọi sau. |
 | 00065 · 03:40–06:17 | 0xC93A99AC | Aviator là nhãn hiện hình. Không suy tên thật, tiếng nền và chỉ dẫn gameplay không phải lời của một người. Tiếp 00066. |
+
+## Gameplay v3 · 66–70
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00066 · 02:59 | 0xD8DAC5AF | Jason gọi Lucia và nói Cal đang suy sụp vì chuyện Donnie. Sau đó về nhà và nói với Lucia. Không gán lời ngoài khung. |
+| 00067 · 00:09 | 0xD7D32A21 | Lucia hỏi Jason đã nói gì với người được nhắc. Giữ anh–em cho cảnh này. |
+| 00067 · 04:50–04:53 | 0xC72B037F | Trên thuyền, Cal hỏi Lucia về liên lạc. Không trộn với cuộc gọi khác. |
+| 00068 · 00:42 | 0x1C38535B | Jason trấn an Cal; Lucia có mặt nhưng không phải người được gọi tên. |
+| 00069 · 01:20 | 0xD2DC1B31 | Cal nói lời tưởng niệm Donnie. Những chỉ dẫn câu cá trên HUD không phải thoại. |
+| 00070 · 00:16–00:22 | 0xCFB0ED7B | Cal kể về chị và chồng chị, rồi đề nghị cả hai tắt thứ đang phát. Sau đó là phần chơi quanh bếp nướng; nối 00071. |
