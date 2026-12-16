@@ -1170,3 +1170,16 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00001 · 03:00–05:56 | — | Chèn hồi tưởng với góc nhìn Lucia; không gán lời của cảnh đó cho Stefanie đang nói trong buổi gặp. |
 | 00001 · 06:00–06:55 | 0xE358F94F; 0x4BBC48DC | Quay về buổi gặp. Hồ sơ nêu địa chỉ dự định; không coi câu hỏi giữa hai người là xác nhận thủ tục đã xong. Lời kế sau câu hỏi của Lucia bị ASR nghe không rõ, để mở. |
 | 00001 · 07:00–07:48 | 0xC2FEAF58 | Chuyển sang chương Gone Fishing; Cal xuất hiện cùng Jason trên thuyền. Nối 00002 từ đoạn này, không coi số thứ tự clip là timeline chung. |
+
+### Gameplay v3 · 00002–00004 (rà mẫu, chưa QA từng câu)
+
+| Clip · mốc | Key hoặc đầu mối | Ghi chú |
+| --- | --- | --- |
+| 00002 · 00:00–01:25 | 0x9E2C755E; 0x28888A14; 0x3ADB2EB9; 0x857CC3FB; 0xFDF1B4E7 | Nối Gone Fishing. Cal kể suy đoán rồi nói thích câu cá; Jason nâng chai đáp. Góc máy nhìn Jason không đồng nghĩa Jason nói. Không đưa lời đùa vào hồ sơ như sự kiện. |
+| 00002 · 01:25–04:49 | — | Tiếng Donnie qua liên lạc, câu nói trên thuyền và HUD là các nguồn riêng. Những cue ngắn hoặc chồng tiếng chưa gắn hết key. |
+| 00002 · 04:50–06:48 | 0x4044E871 | Jason hỏi Cal về Brian; Brian không trực tiếp tham gia cuộc thoại. Cảnh trên thuyền nối sang clip 00003. |
+| 00003 · 00:10–00:25 | 0xA0DDE8E4; 0x92D74CD7; 0x5C1BDF61; 0xA24345EF | Cal ngập ngừng, Jason đáp. Người nói không đồng nhất với nhân vật trong khung. Donnie là người được nhắc tới. |
+| 00003 · 00:25–00:54 | — | Chuyển từ thuyền sang bờ và thấy biển Sunfish RV Park; dòng ngoài khung sau chuyển cảnh chưa khớp đủ. |
+| 00004 · 00:10–01:16 | 0x1DA16D69; 0x7BED0DBC | Nối khu trại. Donnie và Kingfishers có tag riêng; Kingfishers là nhãn nhóm, chưa xác minh tên từng người. Không mặc định Jason là người nghe mọi lời ngoài khung. |
+| 00004 · 01:16–04:05 | — | Phân biệt các đoạn chơi và thoại ngắn với chữ HUD; chưa gán biến thể chồng hiệu ứng. |
+| 00004 · 04:09–06:10 | 0x12DD18C5; 0x4F60782F | Donnie nói với Jason dù hình theo Jason; chưa rõ vật được nói tới ở chữ it. Cuối clip Donnie gọi Jason từ ngoài khung ở khu nhà xe, nối 00005. |
