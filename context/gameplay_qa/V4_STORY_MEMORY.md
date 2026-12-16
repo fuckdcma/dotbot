@@ -574,3 +574,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00987–00991: nhóm Nicole và đoàn quay
 - 00988/322s tag Jason chốt bản ghi 696/0x42DEFB4E; bản ghi của Lucia trùng câu không nhận tag. 00989 Karim nói trên cuộc gọi, không nhập với lời Security/Jason ở 298s.
 - 00990–00991 Gil, Director, Makeup artist và Sound Operator là các vai riêng. Câu mờ sau lời khen ở 00991/82s không thuộc tag Makeup artist mặc định. ‘Skim the pool’ chỉ vớt rác hồ bơi, không áp nghĩa đọc lướt từ cảnh khác.
+
+### V4 00992–00996: đoàn quay, Nicole và Roxy/Bae-Luxe
+- 00992/154s Lucia hỏi người ta đang quay gì, xác nhận nghĩa ‘shooting’ theo cảnh đoàn phim. Các cue sáng Director, Sound Operator và Jason tách riêng. 00993/250s Lucia chê kế hoạch rối tung; Nicole nói về kết cấu, còn mốc thời gian là HUD.
+- 00995–00996 Roxy, Dre’Quan, Bae-Luxe, Cash City Gang và DWNPLY không phải cùng giọng dù chat phủ cùng lúc. 00996/178s Bae-Luxe khen Lu; lời kể sau đó được giữ là lời nhân vật, không tự xác nhận diễn biến ngoài cảnh.
