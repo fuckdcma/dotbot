@@ -504,3 +504,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00896–00898: Các tên loài và Kalaga National Park thuộc HUD/bản đồ, không phải lời thoại.
 - 00899/172–173s: Bret Vogel bảo mang đồ tới kho lạnh; tag nhìn thấy khớp 790/0xE30A18D4 (story000:357:420), giữ nghĩa đã dịch.
 - 00900–00903: gara và di chuyển ban đêm. Âm quảng cáo do ASR gợi được để riêng, không gán cho người đang cầm lái.
+
+### V4 00904–00908: đêm, tin nhắn và Local
+- 00906/10–106s: Jason hiện trong thông báo, tách khỏi phụ đề thoại. 346s là nhãn Local (patch 191/0x80CBFB94); người này bực vì bị câu giờ. Không gán thân phận hoặc dùng nhãn đó cho các cảnh tương tự.
+- 00907–00908: Junkyard T-Rex và phần trăm/thứ hạng đua là HUD. Không quy tiếng bình luận stream cho người lái.
