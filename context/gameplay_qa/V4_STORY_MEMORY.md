@@ -447,3 +447,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00730–00734: Dorean và đoạn lặn với Todd
 - 00730/250s Dorean bất ngờ khi gặp lại Jason. 298–370s là Drunken Man, không dùng lời lảm nhảm để xác nhận danh tính hay tên nhóm. 00731/106s Jason nhắc hàng xóm cũ, 202s Residential House là giao diện.
 - 00733/82s hiện Todd, đến 154–178s hiện Sir Todd Bancroft; giữ đúng nhãn từng cue. Cartel Member ở 322s là người khác. 00734/322s và 394s hiển thị La Polilla Negra; giữ tên riêng và không biến ‘loose ends’ thành hành động cụ thể không có trong câu.
+
+### V4 00735–00744: Kenton, Yasmani và khẩu ngữ ngoài đường
+- 00735/34s Kenton báo mình bị kẹt khi nước tràn vào, không nói riêng về chân. 00736/37s Kenton lại nói sau khi nổi lên; 00737/58s Jason hỏi thăm anh, khác tin nhắn cho Lu tại 154s.
+- 00738/178s nhân viên và Jason có hai tag sáng riêng; 274s ‘heat’ trong câu Lucia là cảnh sát. 00739/202s Yasmani chuyển mã Gracias/tío; không suy rộng đâu là cách xưng hô thường trực.
+- 00740/178s khách du lịch trách suýt bị xe tông, không nói đã bị cán. 00743/346s Staff Member nói lương không đáng để ở lại; Locals hiện ở một câu độc lập.
