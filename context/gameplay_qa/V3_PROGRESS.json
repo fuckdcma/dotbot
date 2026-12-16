@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 280,
+  "completed_clip_count": 285,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 280,
+  "next_file_index": 285,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T08:27:30.413Z",
+  "updated": "2026-12-16T08:30:00.854Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -402,7 +402,13 @@
     "context/gameplay_qa/v3_00275-00279_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_705.tsv",
     "translated_tagged/american_bot_ready_patch_711.tsv",
-    "translated_tagged/american_bot_ready_patch_710.tsv"
+    "translated_tagged/american_bot_ready_patch_710.tsv",
+    "context/gameplay_qa/v3_00280-00284_pass01.tsv",
+    "context/gameplay_qa/v3_00280-00284_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00280-00284_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00280-00284_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_707.tsv",
+    "translated_tagged/american_bot_ready_patch_706.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -415,7 +421,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 410,
+    "verified_english_exact": 413,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -423,12 +429,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T08:21:20+00:00",
     "first_file": 270,
-    "last_file": 279,
-    "clip_count": 10,
-    "source_seconds": 5118,
-    "verified_tags": 10,
-    "total_verified_tags": 410,
-    "verified_translation_fixes": 4,
+    "last_file": 284,
+    "clip_count": 15,
+    "source_seconds": 6654.012,
+    "verified_tags": 13,
+    "total_verified_tags": 413,
+    "verified_translation_fixes": 6,
     "corrections": [
       {
         "file": 270,
@@ -457,11 +463,25 @@
         "patch": 710,
         "key": "0x01D318BC",
         "commit": "8518ec778b0e622142410643228acb38dff4cf1e"
+      },
+      {
+        "file": 282,
+        "time_s": 297.5,
+        "patch": 707,
+        "key": "0x2C1834CC",
+        "commit": "8e4cba53d7a524d31b6e87cb2c6fb7c6b2b546c2"
+      },
+      {
+        "file": 284,
+        "time_s": 38.1,
+        "patch": 706,
+        "key": "0x7E848F31",
+        "commit": "eca6b2eacd1fc17ae2d24113d8452a0f6d9d6ba6"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 370,
-    "work_elapsed_seconds_to_checkpoint_write": 413,
-    "batch_size_decision": "Nhóm 5, lưu ngoại lệ nhãn đổi trong một hàng theo timecode thay vì ép một tag.",
+    "elapsed_seconds_to_checkpoint_write": 521,
+    "work_elapsed_seconds_to_checkpoint_write": 564,
+    "batch_size_decision": "Nhóm 5 có hai clip ngắn, xử lý liên tục đến nhóm kết v3.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -525,10 +545,11 @@
     "260 giữ các biến thể của Andrea chưa khóa; 258 không tự gán phần mờ.",
     "264 lời Ah, good hiển thị mờ chưa gán. Các lượt tác vụ trên UI không tính là thoại.",
     "Các câu rất ngắn ở 271–273 chưa khóa biến thể; cảnh thay đổi góc nhìn nên không lấy nhân vật trên màn hình thay speaker.",
-    "278 row 0xDA940483 có hai tag theo từng vế, bỏ trống cột cho cả hàng; cân nhắc xưng tôi–cô ở QA từng dòng, giữ tình trạng truy tố dự kiến."
+    "278 row 0xDA940483 có hai tag theo từng vế, bỏ trống cột cho cả hàng; cân nhắc xưng tôi–cô ở QA từng dòng, giữ tình trạng truy tố dự kiến.",
+    "281 và 283 không thêm tag nếu chưa định danh đủ. 282 câu Méndez dài chỉ kiểm được vế cuối trong mẫu."
   ],
   "prefetch_next": [
-    280,
-    281
+    285,
+    286
   ]
 }
