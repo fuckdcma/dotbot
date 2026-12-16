@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:07:11.391Z",
+  "updated_at": "2026-12-16T21:08:23.688Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1552,
-  "translation_edit_count": 274,
+  "new_tag_rows_count": 1557,
+  "translation_edit_count": 275,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -13090,10 +13090,190 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00695.mp4",
+      "source_sha256": "e316d495be4dfeb8f29ed2831306cff55cb7237d1a07af1b83a60d3debb5ffe7",
+      "source_drive_id": "1MLIUq76a__sAF-d_vjJnSs5UuhfyryBY",
+      "duration_s": 43.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29s Lucia cảm thán ngắn trên xe; không đủ chữ để xác định record."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00696.mp4",
+      "source_sha256": "6f3ddcff72520ba7d0544fd51988d02d27fb39b838c5735ae8d9aa9eed9e746b",
+      "source_drive_id": "1FQ-HS-IZ4_pNiuXNo0XOAa7-VinGlsIv",
+      "duration_s": 372.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 980,
+          "key": "0x650473FF",
+          "record_id": "story000:849:1712",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 178
+        },
+        {
+          "patch": 77,
+          "key": "0xAD3B007F",
+          "record_id": "final:82:9",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "178s Jason rủ đi cùng khi tỉa tóc; lời Local ở 370s là càu nhàu độc lập. Tropik Haze, Little Cuba, Casanova Island là tên vị trí, không phải người nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "077",
+          "key": "0xAD3B007F",
+          "rec": "final/82/9",
+          "en": "\"Yo... why you on that fuckshit, fam?\"",
+          "old": "\"Ê... sao cứ làm cái trò cứt đó vậy, ông bạn?\"",
+          "vi": "Ê... ông bạn, bày cái trò chó gì vậy?",
+          "timecode_s": 370,
+          "why": "Local phản ứng bực trước hành vi vừa thấy; giữ độ thô mà không dịch ‘fuckshit’ thành chữ chỉ chất thải hoặc mặc định hành vi lặp.",
+          "commits": [
+            "719339e195d472492566a70d05925c9c2a50a036",
+            "4e75c86b2f96a69fbafc7c9a20b29832e1dbf8b1"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 980,
+          "commit": "d3991ca7cd07caee73778d508eadb6564c60a6ee",
+          "n": 1
+        },
+        {
+          "patch": 77,
+          "commit": "3e2a7b6dd92fda648574c9ef7a39652c43291650",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00697.mp4",
+      "source_sha256": "bc7b716432bd0d21ea4beee9af373a0291ccbddcd3e9b34b5a763bbc2eb4653f",
+      "source_drive_id": "1wnH6Vkbj-ivaVW2UYiiEameRn6EtAlas",
+      "duration_s": 372,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 650,
+          "key": "0xC6CBAFC0",
+          "record_id": "story000:9:149",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Signature và màu mỹ phẩm là UI; 130s Staff Member chào; 250s Lucia hỏi địa điểm câu cá, ‘fish’ là động từ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 650,
+          "commit": "cfc666b765400b18fc6a8d1590859f76b11ce1c5",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00698.mp4",
+      "source_sha256": "ce27ccab440c844a1bc54c73bbed40e6c988f8d5d391d80dfba87c237f508c1a",
+      "source_drive_id": "1NVIpv3V9BsDkLukhB2T_yT6n8iASmWlv",
+      "duration_s": 367,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1002,
+          "key": "0xA94F4BEA",
+          "record_id": "story000:849:12536",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–82s Owned và phối trang phục thuộc UI; 202s Jason rủ đi xem quanh khu này, không phải mục tiêu bắt buộc."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1002,
+          "commit": "45fbbae8404c37b38a52505ff44d22f7b7329980",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00699.mp4",
+      "source_sha256": "12484a393fb10fa16a8b7e108d2a27bb439fcb06f1562d03efd21bf44286f29b",
+      "source_drive_id": "1Z41FPwLy66nX9NmvQFDFcil8Ch__X1Hd",
+      "duration_s": 370,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 984,
+          "key": "0x9374FDB9",
+          "record_id": "story000:849:3771",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Atlantic Ave là nhãn bản đồ, 178–202s bảng giá thuộc từng xe, 226s Jason nói và 250s Local đáp lại ở cue riêng."
+      ],
+      "pending_records": [
+        "250s hai bản ghi trùng chính xác và nhiều biến thể dài, chưa chốt."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 984,
+          "commit": "93cc4105182aa4d6ced663e2c9feb977ad95c6f8",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00695.mp4"
+    "part_00700.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -13353,6 +13533,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 695,
-  "last_sequential_clip": 694
+  "files_sample_reviewed_count": 700,
+  "last_sequential_clip": 699
 }
