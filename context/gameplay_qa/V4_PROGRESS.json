@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:17:50Z",
+  "updated_at": "2026-12-16T16:23:34.575Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 690,
@@ -44,8 +44,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 545,
-  "translation_edit_count": 55,
+  "new_tag_rows_count": 549,
+  "translation_edit_count": 56,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -10658,11 +10658,105 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00185.mp4",
+      "source_sha256": "580b2c025e8240e1a65d516bd182172615b513e4e98a2a5e86b251d1e5b9eb82",
+      "duration_s": 403.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1068,
+          "key": "0x56DC6129",
+          "record_id": "story000:893:12",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 226
+        },
+        {
+          "patch": 1069,
+          "key": "0x2B1A85B3",
+          "record_id": "story000:893:92",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1069,
+          "key": "0xC4E6F254",
+          "record_id": "story000:893:256",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 178
+        },
+        {
+          "patch": 1069,
+          "key": "0x2415FB9D",
+          "record_id": "story000:893:395",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1069,
+          "key": "0xADE5A9B5",
+          "record_id": "story000:893:144",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 58
+        },
+        {
+          "patch": 1069,
+          "key": "0xA89DA204",
+          "record_id": "story000:893:32",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 130
+        }
+      ],
+      "observations": [
+        "00:58 Dunk gọi người khác là đồng phạm; không chuyển sang góc nhìn Bill. 02:07–02:13 Dunk hỏi có vào hay không, Bill trả lời; bản sửa người nghe ở câu về 'nguồn' đã có. 02:52 Dunk hỏi Bill sao cư xử kỳ lạ, 02:56–02:58 Bill đáp nhắc Peaches. 03:22 Kolt & Associates là nhãn hiển thị, không dùng mã giọng để bịa tên."
+      ],
+      "pending_records": [
+        "04:34 Hai biến thể 'curtains for you' trùng cả câu và người nói; chưa xác minh nhánh."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1069",
+          "key": "0xC4E6F254",
+          "rec": "story000/893/256",
+          "en": "I'm not! You've got a gun pointed at Peaches' head. I'm doing the best I can.",
+          "old": "Tôi không làm thế! Cô đang chĩa súng vào đầu Peaches. Tôi đang cố hết sức.",
+          "vi": "Tôi có làm gì lạ đâu! Anh đang chĩa súng vào đầu Peaches. Tôi đang cố hết sức rồi.",
+          "timecode_s": 178,
+          "why": "Bill đáp ngay sau khi Dunk hỏi sao cư xử kỳ quặc; SQLite cũng ghi Dunk là người nghe.",
+          "commits": [
+            "c5ab1a956923347d13b63fd0bcf3a98ce6a3bfb6",
+            "d75e948af2734e9240edac5bf5c813e11ad36a92"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1068,
+          "commit": "758b76761af01ffc07ca5e5075d98ab8eadc240e",
+          "n": 1
+        },
+        {
+          "patch": 1069,
+          "commit": "2e8bb4e01767a362d1ef7cef78d3446bc9f045f4",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00185.mp4",
     "part_00186.mp4"
   ],
   "pending": [
