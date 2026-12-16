@@ -408,3 +408,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00654/29s Jason tự đắc giữa cuộc đua; nhóm câu lân cận trong bảng story000:1198 cùng nói về đua xe, khác bản ghi trùng chữ trong nhóm thoại chung. Cùng nguyên tắc dùng cho 00659/226s và 298s.
 - 00655/274s ‘up there’ là ở hạng trước, không phải vị trí cao. Bản dịch hiện tại đã thể hiện được ý này.
 - 00657/274s Marta ‘Bebé’; 00658/13s Ricky ‘Big Rick’; 00659/10s Santiago; 00659/202s Driver là các lượt riêng, không gán chung cho người đua đang được điều khiển.
+
+### V4 00660–00674: đua, thủy cung và AudaCity
+- 00660/5s Workers và Cop cùng hiện, 21s Cops là một nhãn khác. 00664/82s xác nhận lại lời châm chọc của Marta ‘Bebé’.
+- 00665/21s và 00666/178s Santiago khích đối thủ. 00668/154s Benicio ‘BB’ bỏ dở câu, 298s Ricky ‘Big Rick’ nói riêng. Chỉ dùng các mốc % và /6, /8 để phân biệt trạng thái và lượt đua, không coi là kết quả.
+- 00670/202–226s Lucia mỉa khi nói qua điện thoại. 00670/322–346s lời kêu gọi của Protester ở thủy cung. 00671/154s lời Jason là giả định về một hòn đảo, không phải quyết định đã chốt.
+- 00673/58–274s ‘Wait your turn’ và ‘Take your shot’ thuộc giao diện bida. 00674/322–346s Lucia nói về việc bị lừa và Papa Audacity chào đón cô; dấu mục tiêu ‘Meet Papa Audacity’ không phải câu của Lucia.
