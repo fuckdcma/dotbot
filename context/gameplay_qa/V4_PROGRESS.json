@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:02:15.187Z",
+  "updated_at": "2026-12-16T14:03:32.937Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,7 +17,7 @@
     "note": "Uploading; no final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 20,
+  "new_tag_rows_count": 29,
   "translation_edit_count": 0,
   "files_sample_reviewed": [
     {
@@ -299,11 +299,145 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00003.mkv",
+      "source_sha256": "78cc97b7b942c9f0d2bdc803ba8e0164cb8e894ede6f06dd5dc062bc902534b8",
+      "duration_s": 780.288,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "32 timestamped thumbnails and subtitle crops",
+      "audio_evidence": "whole-file local ASR navigation, not used as proof of speaker identity",
+      "new_exported_tags": [
+        {
+          "patch": 965,
+          "key": "0xF90708E3",
+          "record_id": "story000:840:138",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 82
+        },
+        {
+          "patch": 965,
+          "key": "0xBCBD1194",
+          "record_id": "story000:840:306",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 58
+        },
+        {
+          "patch": 966,
+          "key": "0xAA4F61A6",
+          "record_id": "story000:840:583",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 514
+        },
+        {
+          "patch": 966,
+          "key": "0xB9CAA88C",
+          "record_id": "story000:840:710",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 562
+        },
+        {
+          "patch": 966,
+          "key": "0x3312F483",
+          "record_id": "story000:840:925",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 466
+        },
+        {
+          "patch": 966,
+          "key": "0x1083B4DD",
+          "record_id": "story000:840:926",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 442
+        },
+        {
+          "patch": 966,
+          "key": "0x3470F5F7",
+          "record_id": "story000:840:950",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 682
+        },
+        {
+          "patch": 966,
+          "key": "0x07D13C78",
+          "record_id": "story000:840:1068",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 586
+        },
+        {
+          "patch": 967,
+          "key": "0xB02B7F31",
+          "record_id": "story000:840:1118",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Brian/Cal aftermath, drive and call snippets appear in separate scenes. Do not treat tags as relationship rules.",
+        "At 394s phone HUD Unknown is separate from subtitle label Prison Recording; identical recording lines exist.",
+        "Lucia talks about possible supervised release and Jason asks about the boy. Preserve uncertainty about timing.",
+        "At 682s Jason's game subtitle and Chuck's Gun Shop caller HUD are different channels."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 154,
+          "keys": [
+            "0x46CCC198",
+            "0xABB0D040"
+          ]
+        },
+        {
+          "timecode_s": 178,
+          "keys": [
+            "0x27025375",
+            "0xD864727C"
+          ]
+        },
+        {
+          "timecode_s": 394,
+          "reason": "duplicate prison recording across source records"
+        },
+        {
+          "timecode_s": 418,
+          "keys": [
+            "0xDDCB50B5",
+            "0x9410BBFD"
+          ]
+        }
+      ],
+      "translation_edits": 0,
+      "tag_commits": [
+        {
+          "patch": 965,
+          "commit": "febbfe4b6544a6ccf438eb672837cbe08a9e6c69",
+          "n": 2
+        },
+        {
+          "patch": 966,
+          "commit": "ee55a5cdf8b57ebde97ea15a348ebb233f985750",
+          "n": 6
+        },
+        {
+          "patch": 967,
+          "commit": "1a3f79761a12061a832b3e8e943bd2baefc6ea76",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00003.mkv"
+    "part_00004.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
