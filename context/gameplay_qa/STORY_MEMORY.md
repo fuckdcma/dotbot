@@ -1544,3 +1544,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00120 · 04:51 | 0x245BF38D | Jason gặp Yasmani trước; đoạn sau Tyrone nói ở một địa điểm khác. |
 | 00121 · 06:26 | 0x63BF3D22 | HUD xác nhận Brian là người nghe qua điện thoại; Cal chỉ được nhắc đến. |
 | 00122 · 06:42 | 0x3C18113D | Lucia bàn thực đơn với Jason; tách thoại nhân viên Effluvia khỏi câu của Lucia. |
+
+## Gameplay v3 · 123–127
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00123 · 00:12 | 0xF3044DD5 | Jason đáp Lucia riêng; sau đó mở thực đơn tại bàn, Brian hỏi hai người còn lại. |
+| 00124 · 05:00 | 0x37F73171 | Chuyển từ bữa ăn sang đường và khu hàng; phụ đề Lucia nói cái đang kiểm tra gần trống. |
+| 00125 · 02:38 | 0xFACDFADD | Lucia nhận xét chiếc xe lái êm ngay trong cảnh lái, không phải mô tả tốc độ. |
+| 00126 · 06:41 | — | Cuộc gọi nhóm Yasmani và Jason; giữ dấu chuyển ngôn ngữ, chưa chốt biến thể SQLite trùng chữ. |
+| 00127 · 05:53 | 0xD90897DD | Randy tự giới thiệu với Lucia; câu đáp mờ là lượt nói riêng. |
