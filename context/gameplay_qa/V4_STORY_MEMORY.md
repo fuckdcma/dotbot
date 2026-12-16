@@ -402,3 +402,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00643/34s Lucia nói với Jason về giới hạn với người thứ ba. 00643/130s và 00644/34s có phản hồi mờ: không tự gán cho người có tag dòng sáng.
 - 00645/82s Raul gọi Lucia là ‘mamita’ trong lời chào, không nói về quan hệ gia đình. Cảnh 178s Jason chưa muốn giữ ổ cứng lâu, nhưng cũng chưa quyết định nói cho người kia.
 - 00646/82s lời Jason kết thúc cuộc gọi đồng thời với lời chê lái xe từ Locals là hai dòng độc lập. 00648–00649: phần trăm và thứ hạng là trạng thái từng thời điểm, không ghi thành kết quả.
+
+### V4 00650–00659: thoại đua và thứ hạng tạm
+- 00653/154s Ricky ‘Big Rick’ dùng ‘twelve’ để chỉ cảnh sát, không phải số mười hai. 250s Cop là lượt thoại độc lập.
+- 00654/29s Jason tự đắc giữa cuộc đua; nhóm câu lân cận trong bảng story000:1198 cùng nói về đua xe, khác bản ghi trùng chữ trong nhóm thoại chung. Cùng nguyên tắc dùng cho 00659/226s và 298s.
+- 00655/274s ‘up there’ là ở hạng trước, không phải vị trí cao. Bản dịch hiện tại đã thể hiện được ý này.
+- 00657/274s Marta ‘Bebé’; 00658/13s Ricky ‘Big Rick’; 00659/10s Santiago; 00659/202s Driver là các lượt riêng, không gán chung cho người đua đang được điều khiển.
