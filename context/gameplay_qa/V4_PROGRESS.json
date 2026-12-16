@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:07:07.593Z",
+  "updated_at": "2026-12-16T18:08:34.377Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1108,
@@ -41,8 +41,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 908,
-  "translation_edit_count": 149,
+  "new_tag_rows_count": 921,
+  "translation_edit_count": 150,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -19214,11 +19214,288 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00328.mp4",
+      "source_sha256": "8ecd4691d9e3f03ecdabfb5723ff7d206e7dd39a619aeb82c79dc45c8172acce",
+      "source_drive_id": "1cNmed8vS_e_Hjj4_S-dArFzObXWfhrsd",
+      "duration_s": 55.9,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 170,
+          "key": "0xA73229C4",
+          "record_id": "final:205:130",
+          "en": "Strangers",
+          "vi": "Những người lạ",
+          "timecode_s": 29
+        },
+        {
+          "patch": 54,
+          "key": "0x78966243",
+          "record_id": "final:47:38",
+          "en": "Vagrant",
+          "vi": "Người lang thang",
+          "timecode_s": 37
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29s Strangers nhận xét lúng túng, 37s Vagrant là lượt khác; Sub Sandwich ($5) là mục bán trên HUD, hai key tên món trùng chưa chọn."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 170,
+          "commit": "a6c21dc93648e6aeb0d561a5a30f5f70da6296b1",
+          "n": 1
+        },
+        {
+          "patch": 54,
+          "commit": "42b8fcccecd3c63c713d6e74e3e4f80e571c61ed",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00329.mp4",
+      "source_sha256": "90b712b4621b37dbf70dddf77a4af5fa93ca9d9e8433663c1df66ee4f9194ed4",
+      "source_drive_id": "1h_aV-uClcSaYkxr9mGD698QGgL5RX1Ga",
+      "duration_s": 356.272667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 104,
+          "key": "0xC296BE65",
+          "record_id": "final:120:302",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 82
+        },
+        {
+          "patch": 223,
+          "key": "0x64592BB9",
+          "record_id": "final:279:271",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 34
+        },
+        {
+          "patch": 334,
+          "key": "0x1D5781C9",
+          "record_id": "final:421:27",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 322
+        },
+        {
+          "patch": 336,
+          "key": "0xB4A5143B",
+          "record_id": "final:423:118",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 274
+        },
+        {
+          "patch": 366,
+          "key": "0xF2A4EC34",
+          "record_id": "final:462:230",
+          "en": "Strangers",
+          "vi": "Những người lạ",
+          "timecode_s": 34
+        },
+        {
+          "patch": 914,
+          "key": "0xC0B9AC03",
+          "record_id": "story000:681:305",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 106
+        },
+        {
+          "patch": 914,
+          "key": "0x7693ACC1",
+          "record_id": "story000:681:319",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s hai nhãn Local/Strangers thuộc hai lượt riêng; 106–130s giọng Local nói về tiền và Botanica trong cảnh, không xác nhận nguồn tiền. 274s/322s nhãn Staff Member ở các câu riêng, 322s lời van xin."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "334",
+          "key": "0x1D5781C9",
+          "rec": "final/421/27",
+          "en": "\"Don't hurt me, come on! I've never done anything that bad!\"",
+          "old": "Đừng làm tôi đau, thôi nào! Tôi chưa từng làm gì tệ đến thế!",
+          "vi": "Xin đừng làm hại tôi! Tôi chưa bao giờ làm gì tệ đến thế!",
+          "timecode_s": 322,
+          "why": "Nhân viên van xin trong cảnh, ‘come on’ tăng lực cầu xin, không phải giục người kia ‘thôi nào’.",
+          "commits": [
+            "744c546615a7b47b9b3618da06e44be046dfe606",
+            "2b5cb120224a035a122d259b64ef1c5b099579c0"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 104,
+          "commit": "a081bd0d51e7a84b4d07401beb62f41b56ebd0b1",
+          "n": 1
+        },
+        {
+          "patch": 223,
+          "commit": "c88dc574cccedf239da30685e43e68ed7b4245a5",
+          "n": 1
+        },
+        {
+          "patch": 334,
+          "commit": "90e0d0eb40e5d7798a5381caed3bda0d6fa1c21b",
+          "n": 1
+        },
+        {
+          "patch": 336,
+          "commit": "4b0eceeb3e8f2c0749d186bf43ab37405a9a3869",
+          "n": 1
+        },
+        {
+          "patch": 366,
+          "commit": "72a420fa10b9bb7aeb45e758ec1d3d9623314904",
+          "n": 1
+        },
+        {
+          "patch": 914,
+          "commit": "a76699600a46d298d07c90719cc3d667d02058bf",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00330.mp4",
+      "source_sha256": "9bfd5f921539775367883914f3a3682c7f7354090f149db43752b01b4a5e94f5",
+      "source_drive_id": "1nb7U1z3eJ245w321AXzdGZcJS6KspTHx",
+      "duration_s": 38.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13–29s mở menu đồ trên xe, mẫu không có lượt thoại với tag đủ rõ; không tự biến âm nền thành thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00331.mp4",
+      "source_sha256": "8e54c4254ef2417c79185a843f4810b52c1f6f5fc8281d3ca6e9f70de55e5202",
+      "source_drive_id": "1LA5jLiwnRoc2wqQIP9THUkLDYTTpcMVV",
+      "duration_s": 397.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 17,
+          "key": "0xCBF0C80F",
+          "record_id": "final:6:154",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Tourist nói lời trách mắng, giữ nhãn Du khách. 106–394s bản đồ và chạy xe qua các mốc, các tên đường là HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 17,
+          "commit": "99e86fd226588d01d71a76b1b813483c9536de95",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00332.mp4",
+      "source_sha256": "4ff0d4c274cc1cbd636c86682e62bc690e75067efd6dc2a2e775c3db77260652",
+      "source_drive_id": "1Vp7eLojNqBj8AGaUT-blpA1vxXj3rwYR",
+      "duration_s": 394.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 106,
+          "key": "0x2E1818AD",
+          "record_id": "final:124:184",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 10
+        },
+        {
+          "patch": 36,
+          "key": "0x05B09BFF",
+          "record_id": "final:24:571",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 10
+        },
+        {
+          "patch": 80,
+          "key": "0xCE23C09B",
+          "record_id": "final:87:11",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Locals và Local trùng khung nhưng là hai lượt. 34s tên chiếc xe trên HUD không phải người nói. 226s Local khen người chơi bỏ công, tách khỏi lựa chọn ngoại hình 274–298s và điện thoại 370s."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 106,
+          "commit": "f1658e1befd12c863874f44f44a2f4b0faee6b73",
+          "n": 1
+        },
+        {
+          "patch": 36,
+          "commit": "f7fee66db8891b8dd6ac951bbdd99877060a2561",
+          "n": 1
+        },
+        {
+          "patch": 80,
+          "commit": "a7806a01b7475250c0a3ad3d6a5f4a5f31adc24c",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00328.mp4"
+    "part_00333.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
