@@ -1790,3 +1790,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 |---|---|---|
 | 00220 · 03:13 | 0x4B6D921D | Andrés nói với Jason, phân biệt khách đi chơi với nhân viên trong câu thoại. |
 | 00221 · 00:25 | 0x91E13077 | Paulo đáp Jason. Hai vế cùng tag, Jason lên tiếng ngay sau đó. |
+
+## Gameplay v3 · 222–227
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00222 · 06:09 | 0x03DE714E | César mắng Andrés bằng phép ví von hề và rạp xiếc; stay out of là tránh xa. |
+| 00223 · 00:35 | 0xFCC3E559;0xE3CFB469;0xD8ED16CC | Cuộc gặp gia đình: Andrés nói cả nhà tìm cách, César ngăn Andrés; Gustavo lên tiếng ở phần sau. |
+| 00224 · 01:56 | 0xB5E3BE58 | Dre'Quan kể với Jason về thời gian thực tập, nêu khoảng tối đa. |
+| 00225 · 02:47 | — | Đoạn có lời và hình trong màn hình giải trí. Tách nội dung phát lại khỏi thoại trực tiếp, không gán người nói theo HUD. |
+| 00226 · 04:30 | 0x62DC1077 | César nói quyết định tại bàn, đoạn gặp Dre'Quan trước đó là cảnh khác. |
+| 00227 · 00:13 | 0xD2DB5207;0x7975A9F7 | Andrés nói hơi lắp vì không chắc; Jason đáp sau đó. Không biến Rafa thành người dự đối thoại. |
