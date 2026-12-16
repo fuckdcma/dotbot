@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:42:22.425Z",
+  "updated_at": "2026-12-16T16:43:52.015Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 629,
-  "translation_edit_count": 70,
+  "new_tag_rows_count": 634,
+  "translation_edit_count": 73,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -12473,11 +12473,162 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00215.mp4",
+      "source_sha256": "ab4179b3fb7c7b98d5c325d88955c6d24b59a767efb8c79ff676f4a7779c7e6c",
+      "source_drive_id": "1_1g8NrYTaRT3wheVr_bjKC3wBAoSd6cd",
+      "duration_s": 394.767333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 135,
+          "key": "0x1854B9D8",
+          "record_id": "final:163:214",
+          "en": "Vagrant",
+          "vi": "Người lang thang",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1044,
+          "key": "0xB653B78C",
+          "record_id": "story000:867:13980",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:34 lời Vagrant bên đường, tách khỏi menu sửa xe. 05:22 Lucia mời Jason xem cùng; 05:24–05:30 họ ngồi chung trước TV. Phụ đề chương trình và tin nhắn trên điện thoại là hai nguồn riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1044",
+          "key": "0xB653B78C",
+          "rec": "story000/867/13980",
+          "en": "You wanna watch this with me?",
+          "old": "Muốn xem cái này với tôi không?",
+          "vi": "Anh xem cùng em không?",
+          "timecode_s": 322,
+          "why": "Lucia mời Jason trong phòng, hai người ngồi xem ở các khung 05:24–05:30. Dùng anh–em theo tương tác thân mật này.",
+          "commits": [
+            "9ffc91426f2ff859e327d4b72ac98a13a0f012b7",
+            "2384281f14714036957c132dc5f07229cafa8091"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 135,
+          "commit": "48d760312318893d8a3936d01792d4aa42c75977",
+          "n": 1
+        },
+        {
+          "patch": 1044,
+          "commit": "fe6ece89666d03a0a6a87b539588a2b926a88f0f",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00216.mp4",
+      "source_sha256": "d202c11131c2c85e7b8e98f85cd634a36735cb9d60f8f522c9665b80129073be",
+      "source_drive_id": "1HPt5E3WE9AYesLY4t0mEqW0ed4-MMuOC",
+      "duration_s": 397.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 739,
+          "key": "0xC36D612D",
+          "record_id": "story000:253:29",
+          "en": "Shanese",
+          "vi": "Shanese",
+          "timecode_s": 106
+        },
+        {
+          "patch": 994,
+          "key": "0xEF123863",
+          "record_id": "story000:849:8474",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        },
+        {
+          "patch": 1037,
+          "key": "0x805EAF63",
+          "record_id": "story000:867:10044",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:20 Jason nói ra ngoài một lát, 01:22 Lucia tạm biệt anh. 01:46 tag Shanese gọi Chester và nhắc Linda. 04:34 Jason hỏi Lucia thấy sao và có muốn đi ra ngoài, cô đáp sau đó."
+      ],
+      "pending_records": [
+        "05:22 câu Lucia có bốn record giống chữ; chưa đủ căn cứ chọn nhánh."
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1037",
+          "key": "0x805EAF63",
+          "rec": "story000/867/10044",
+          "en": "\"Bye, babe!\"",
+          "old": "Chào cưng!",
+          "vi": "Gặp anh sau nhé!",
+          "timecode_s": 82,
+          "why": "Jason nói sẽ ra ngoài một lát, Lucia gọi với theo. Đây là lời tạm biệt anh, không phải lời chào gặp mặt.",
+          "commits": [
+            "c6bff91ac3082cc0aaa4e7247581c80a210d321f",
+            "bba7fae3e695cdc0fb28db0c5a9908ff41414436"
+          ]
+        },
+        {
+          "patch": "994",
+          "key": "0xEF123863",
+          "rec": "story000/849/8474",
+          "en": "How you feeling? Wanna go out?",
+          "old": "Thấy thế nào? Muốn ra ngoài không?",
+          "vi": "Em thấy sao rồi? Muốn ra ngoài không?",
+          "timecode_s": 274,
+          "why": "Jason hỏi Lucia trong phòng, sau đó cô đáp muốn đi. Giữ quan hệ của cảnh này.",
+          "commits": [
+            "bc4d3af10482584c30c9b65666a56835985a22da",
+            "719f1b75cbe04a42e8ea9563501efa7813a581d2"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 739,
+          "commit": "3544455b5a84293ca163d42783b6086dd69ea399",
+          "n": 1
+        },
+        {
+          "patch": 994,
+          "commit": "bf08f9cfcc698b0db2a9b5e28bcc668f5906cac8",
+          "n": 1
+        },
+        {
+          "patch": 1037,
+          "commit": "15208dac4f0ca1d19276f98ebff5c66c7f7de060",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00215.mp4"
+    "part_00217.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
