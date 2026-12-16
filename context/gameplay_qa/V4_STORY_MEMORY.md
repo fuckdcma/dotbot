@@ -153,3 +153,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00241–00244: cùng lời bình luận có thể phát lại ở nhiều lượt, không đếm lại. Sau cuộc đua, Billy nói với cả hai về việc làm. 00244/03:58–04:03 Lucia nói riêng với Jason về lời hẹn của Billy, nhãn Race Organizer cùng lúc thuộc người khác. “Nếu anh ấy chịu gọi thật” giữ tính điều kiện, không phải đã gia nhập nhóm.
 - 00245–00246: lời mời tại sân đua, tin Wyman về xe đang làm dở và lời loa giới thiệu nhạc là ba nguồn khác nhau. Mud Park trong cảnh này giữ “khu đua bùn”.
 - 00247/02:32–02:42: Shanese và Chester đùa về tru với trăng, rồi Chester nhắc trần bê tông và mặt trăng giấy. Record 0x046B721B hiện Shanese trong lần quay này nhưng đã thấy tag Resident ở phiên bản khác. Giữ xuất bản hiện có và ghi cả hai dẫn chứng theo cảnh; không đồng nhất mọi Resident với Shanese.
+
+## V4 00249–00252: giao xe và giả thuyết về ổ cứng
+- 00249/01:35–01:38: Moses đón xe tại Watkins Auto Parts rồi cảm ơn về việc trước đó. 00250/01:01 là tin nhắn với tên Jason, không phải câu được nói. Không suy người nhận chỉ từ ảnh thông báo.
+- 00251/05:13–05:50: Lucia gọi tên vật là ổ cứng trong túi; Jason nói nhiều người nhắm tới và coi đây có thể là cơ hội của cả hai. Chốt xưng hô anh–em cho lượt này. 00252/01:22: Lucia **đoán** nội dung là tài liệu tống tiền, Jason có lượt đáp riêng. Không biến lời suy đoán thành tình tiết xác nhận.
