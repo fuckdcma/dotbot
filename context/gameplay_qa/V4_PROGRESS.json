@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:54:02.579Z",
+  "updated_at": "2026-12-16T22:55:22.835Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1819,
-  "translation_edit_count": 300,
+  "new_tag_rows_count": 1831,
+  "translation_edit_count": 301,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -6256,10 +6256,263 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00992.mp4",
+      "source_sha256": "5a36da2c29819195617a1048e968c0c940e32aeab915cdcafa723f9f61ae37dc",
+      "source_drive_id": "1_HXOykOKGKOX9UnPrhiz2YEnrYNf0Z9C",
+      "duration_s": 354.667333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 694,
+          "key": "0x5925521E",
+          "record_id": "story000:108:355",
+          "en": "Director",
+          "vi": "Đạo diễn",
+          "timecode_s": 82
+        },
+        {
+          "patch": 694,
+          "key": "0x47464E32",
+          "record_id": "story000:108:281",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 82
+        },
+        {
+          "patch": 695,
+          "key": "0xA5686ABF",
+          "record_id": "story000:108:904",
+          "en": "Sound Operator",
+          "vi": "Kỹ thuật viên âm thanh",
+          "timecode_s": 106
+        },
+        {
+          "patch": 696,
+          "key": "0x6CE73A46",
+          "record_id": "story000:108:1206",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Director cho nghỉ và Jason cảm ơn riêng. Sound Operator ở 106s đang nhận ra Jason, 154s Lucia hỏi đang quay gì, không phải hỏi bắn gì. 298s Gil/Jason là tag riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 694,
+          "commit": "3b356921d60e527714a1fd0a8d162d39fafdc78b",
+          "n": 2
+        },
+        {
+          "patch": 695,
+          "commit": "c278b02127551fb132bac81868227c89fc3b0932",
+          "n": 1
+        },
+        {
+          "patch": 696,
+          "commit": "f044056cbfcd8c46d9c0c1f699d229f027244976",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00993.mp4",
+      "source_sha256": "14b45ba447aaf0d682025fd1e3da1e7c50c82c70d4ba38ad7d5de1218aecf7cf",
+      "source_drive_id": "1EenKrekODAE7i_-6XeQR4UJ4CXPbBw8q",
+      "duration_s": 349.600667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 695,
+          "key": "0x1AFD6261",
+          "record_id": "story000:108:718",
+          "en": "Felipe",
+          "vi": "Felipe",
+          "timecode_s": 178
+        },
+        {
+          "patch": 695,
+          "key": "0x15D8E092",
+          "record_id": "story000:108:675",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Felipe chỉ ra xe đẩy; 202s Nicole nói về kết cấu (hai biến thể), 250s Lucia chê kế hoạch rối tung. Mốc đếm ngược và nhắc thao tác là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "695",
+          "key": "0x15D8E092",
+          "rec": "story000/108/675",
+          "en": "This was a messy plan.",
+          "old": "Kế hoạch này bừa bộn thật.",
+          "vi": "Kế hoạch này rối tung thật.",
+          "timecode_s": 250,
+          "why": "Lucia nhận xét sự việc rối ren sau khi làm, không nói đồ vật bừa bãi.",
+          "commits": [
+            "a66bbf6c828c6a36730092f16e55d2844126adfc",
+            "b8b6b11cdf81ff2881c03b5b7a43fc29fa6418ca"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 695,
+          "commit": "33969d0a8147a3f98d22088b3c007c65d94f2bec",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00994.mp4",
+      "source_sha256": "24d9bc62e84d659b76b85d197667ae31802eb640efeb960c8a31f3c9dbeca2e8",
+      "source_drive_id": "1lWrkhvmQzDQhBM7enffxvOYqWORZtlGC",
+      "duration_s": 354.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 735,
+          "key": "0x75CEC0BB",
+          "record_id": "story000:222:15",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        },
+        {
+          "patch": 1093,
+          "key": "0xE24218B6",
+          "record_id": "story000:1013:382",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Lucia nói đã tưởng thấy thứ bậy bạ, 298s nói chưa biết nhiều và suy đoán cứ tới; không đổi thành tình tiết đã biết. Tách dòng nhắc trong HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 735,
+          "commit": "943d99eed660f8ac568f9e08ffbcba4e7107ea60",
+          "n": 1
+        },
+        {
+          "patch": 1093,
+          "commit": "8ad4af61e44fd5babf2200815a9165678159514b",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00995.mp4",
+      "source_sha256": "3c202997ea40eece5b6f0605432b293968c62e3531ce4a2896dc982150b137d7",
+      "source_drive_id": "1pKqcyvPwZKO8ygOxtJSFRsyiiwooxTV6",
+      "duration_s": 354.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 758,
+          "key": "0xC277026C",
+          "record_id": "story000:278:40",
+          "en": "Roxy",
+          "vi": "Roxy",
+          "timecode_s": 58
+        },
+        {
+          "patch": 758,
+          "key": "0x08C34F09",
+          "record_id": "story000:278:242",
+          "en": "Bae-Luxe",
+          "vi": "Bae-Luxe",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Roxy nói bỏ qua chuyện cũ; 82s Dre’Quan có ba bản ghi trùng câu. 250s Bae-Luxe xuất hiện trong bối cảnh video/stream trong game, không lẫn chat."
+      ],
+      "pending_records": [
+        "82s tag rõ nhưng ba key 0x6C45443E/0x7573C976/0x89C61062 chưa phân nhánh."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 758,
+          "commit": "37aff8bf0e8bf7ff6c86e1af60310bf33704d171",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00996.mp4",
+      "source_sha256": "62314f4555273cb88d44fcd4ff2894d63331df3609b4217b471214eed6b4e0dc",
+      "source_drive_id": "1yyJkf9oinRkZpnRPDIyCCEvnHlEnoSQN",
+      "duration_s": 354.667333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 758,
+          "key": "0x694884AE",
+          "record_id": "story000:278:71",
+          "en": "Roxy",
+          "vi": "Roxy",
+          "timecode_s": 10
+        },
+        {
+          "patch": 758,
+          "key": "0xF727F7F4",
+          "record_id": "story000:278:381",
+          "en": "Bae-Luxe",
+          "vi": "Bae-Luxe",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Roxy 10s, Bae-Luxe khen Lu ở 178s. 154s Bae-Luxe và Cash City Gang hai tag sáng; câu 202s là lời kể của Bae-Luxe, không phải xác nhận ngoài cảnh. Tách chữ chat."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 758,
+          "commit": "ee4a43b5dec224f74b32991f24cccb5d7a275e90",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00992.mp4"
+    "part_00997.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -6599,6 +6852,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 992,
-  "last_sequential_clip": 991
+  "files_sample_reviewed_count": 997,
+  "last_sequential_clip": 996
 }
