@@ -471,3 +471,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00800–00809: sân mini-golf
 - 00800/298s Jason mua hai vé chơi trọn sân. ‘For the whole course’ không phải thuê cả sân. 00801–00806 tee là điểm phát bóng, shot là cú đánh; Golf Ball, Change Stance, Wait for Lucia và Leave space for Lucia to play là lời nhắc giao diện.
 - 00807/322s chữ Tây Ban Nha nằm trong giao diện có nút Next Tab, không coi là thoại. 00809/346–370s ‘Part of Ultimate’ thuộc chú thích bộ hình xăm.
+
+### V4 00810–00824: nhãn động, Pineapples và lời giới thiệu Cellerica
+- 00813/226s cùng mục 0xFC35B7C6 hiện Driver trong cảnh này, trong khi tag đã xuất là Tourist. Ghi cả hai nhãn trong bằng chứng, không ghi đè. 00815/106s Pineapples là cách gọi dùng khi Raul nói với Lucia; chưa diễn giải thêm. 00816/82s Guardia Brother số ít, 274s Guardia Brothers số nhiều.
+- 00817/106s ‘Thanks’ mờ không phải tự động của Jason; 322s cũng giữ quy tắc tương tự cho lời đáp bên dưới Raul. 00818/58s Lucia nhắc Karim qua tin nhắn, không đổi tag. 00819/202s Lucia kết thúc cuộc gọi với Roxy.
+- 00822/34s Bailey là ‘Pillar’ của Andy, vai trò cố vấn trong cách gọi của cô. 00823/34s ‘skim’ chỉ đọc lướt cuốn sách. 00823/202s và 00824/21s ‘whale’ chỉ nhà đầu tư lớn; ‘silent’ là kín tiếng, không khẳng định đầu tư phi pháp.
