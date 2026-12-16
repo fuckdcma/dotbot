@@ -1099,3 +1099,15 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00182 · 15:02–19:20 | — | Tiếp cảnh đêm từ phần một; lượt chơi và cảnh cắt đổi góc nhiều lần. Câu ngắn thiếu phụ đề và lời trùng chưa đủ căn cứ để gán người nói. |
 | 00182 · 20:00–21:25 | 0x4AB8E40B; 0x6A3A230D (ứng viên) | Các cue về podcast và Mensroom xuất hiện trong bản nhận dạng và bảng nguồn. Chưa gán chắc người nói qua bộ đàm, không dùng giọng ASR để chọn biến thể. |
 | 00182 · 22:20–28:08 | — | Hình tiếp sang cảnh trong nhà, rồi bãi xe ban đêm. HUD và lời nhân vật là các lớp riêng. Cuối clip còn cảnh bãi xe; kiểm nối đầu 00183. |
+
+## Gameplay v2 · 00183 · Rà mẫu và đối chiếu SQLite (chưa QA từng câu)
+
+| Clip · Mốc | Key / ứng viên | Ngữ cảnh |
+|---|---|---|
+| 00183 · 00:00–02:00 | — | Tiếp phần chơi ban đêm cuối 00182. Cắt giữa hình trong nhà và bãi xe; đừng coi giọng bộ đàm là của nhân vật đang điều khiển. |
+| 00183 · 02:00–12:12 | — | Nhiều tiếng hiệu ứng lớn lấn lời; nhận dạng bỏ sót những câu thấy trên hình. Ghi đây là rà mẫu, để mở người nói và biến thể radio. |
+| 00183 · 12:16–13:45 | 0xE41005AC; 0x505D5E45; 0x1215E54F; 0x228B863A | Các lượt hỏi về chương trình, than danh tiếng và nói chuyện về nhà diễn ra khi nhóm gặp lại. Không gán người nói theo một khung hình duy nhất. |
+| 00183 · 13:45–14:55 | 0xFF03BE27 (ứng viên) | Cảnh chuyển về căn hộ ánh đỏ. «Back on top» nếu khớp câu là nói trở lại thời kỳ đắc thế, không phải quay về tầng trên. |
+| 00183 · 14:55–15:22 | 0x15FF5D06; 0x3C5629B3; 0xBF2BAF5C; 0xE0E4F2CE | Giorgio đón cả Jason và Lucia trong văn phòng; chuyển cận Jason không đổi người nghe. Bốn câu đều hướng tới hai người, gồm lời nói đùa về món quà và tự do. |
+| 00183 · 15:22–17:55 | 0x88CD1411; 0x7490EB95 | Camila ở đầu bên kia cuộc gọi, khác với hai người ngồi trước bàn. Tách lời hứa của Giorgio khỏi tình trạng đã được xác nhận. |
+| 00183 · 20:30–22:10 | 0xE5B9423D; 0x1BD82E7A; 0x20887F93 | Trong xe đỏ, câu chuyện hang động và penthouse là chuyện ví von/đùa. Không coi nghi ngờ về Gigi là sự kiện. Cuối clip Lucia xuống xe trước Lucretia Law Group; kiểm nối đầu 00184. |
