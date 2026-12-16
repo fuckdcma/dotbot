@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:13:58.445Z",
+  "updated_at": "2026-12-16T22:15:09.791Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1692,
-  "translation_edit_count": 289,
+  "new_tag_rows_count": 1695,
+  "translation_edit_count": 290,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -18648,10 +18648,162 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00880.mp4",
+      "source_sha256": "996f452fc63317cb9878b06814f998a286a5b5ad47e08e5572c832e96150b2c9",
+      "source_drive_id": "1ZRze595u0AwbT1JK__l5vtcEHNUXRnrV",
+      "duration_s": 35.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–29s tiến độ 47→53%, hạng thay đổi trên /8. Không có lời hiện rõ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00881.mp4",
+      "source_sha256": "ffa1d49adddfecbbe22a9d4b3c303676b29a84b4f80271160ce2174d44265f78",
+      "source_drive_id": "1kENcRo0ykIV1r34w_HdAO9uuA8emlcGG",
+      "duration_s": 329.34,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1145,
+          "key": "0x7417316B",
+          "record_id": "story000:1197:19",
+          "en": "Colby Carter",
+          "vi": "Colby Carter",
+          "timecode_s": 10
+        }
+      ],
+      "observations": [
+        "10s Colby Carter lặp câu khích 00877, tái xác nhận tag. HUD từ /8 đổi sang /6 giữa các lượt."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00882.mp4",
+      "source_sha256": "d42c986a0990205bd5a0e07383995da6345e8ff0e5b10dcdfe600cd29c184126",
+      "source_drive_id": "11frNOhfaCqtX9zBJngR4U4n6aK5kW-24",
+      "duration_s": 35.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–29s tiến độ 82→90%, không đủ để kết luận thứ hạng cuối."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00883.mp4",
+      "source_sha256": "8bc5c51cef57635d2dfac4a1c4f4e1d78aa61202e68afe73ff0a9a84b521eee3",
+      "source_drive_id": "1BjpQa4OwhaajzPeR0abqjRrSykVw_u93",
+      "duration_s": 314.14,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1145,
+          "key": "0xB7645561",
+          "record_id": "story000:1197:78",
+          "en": "Colby Carter",
+          "vi": "Colby Carter",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1145,
+          "key": "0x452EEA16",
+          "record_id": "story000:1197:156",
+          "en": "Colby Carter",
+          "vi": "Colby Carter",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s và 202s Colby lặp lời hô vượt lên; 58s đáp bằng câu chửi. 250s câu ngắn chưa đủ chọn ID."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1145",
+          "key": "0xB7645561",
+          "rec": "story000/1197/78",
+          "en": "Colby comin' through!",
+          "old": "Colby tới đây!",
+          "vi": "Tránh đường, Colby vượt đây!",
+          "timecode_s": 34,
+          "why": "Colby hô hai lần khi đang đua, không phải thông báo đến địa điểm.",
+          "commits": [
+            "db8a562e5961f5549b78b77336a74a52d3f1b81e",
+            "959005e165878e4096aa561902b8ac33d5056f36"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1145,
+          "commit": "f5a4c8fdc294dda700374eb8feec3a7ad4d70c50",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00884.mp4",
+      "source_sha256": "0a13c68e2dddbddfcee96fb86e6e7e9494a3a7006d41ce757ce4bb0e326bbeb4",
+      "source_drive_id": "1hvMnAVHrCpGgR02GACrU9eFkIqpBAIhI",
+      "duration_s": 50.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1145,
+          "key": "0x9CE33C8C",
+          "record_id": "story000:1197:204",
+          "en": "Silas Price",
+          "vi": "Silas Price",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29s Silas Price khích đối thủ; hồ sơ trong nhóm thoại đua thay vì thoại ngoài đường bị trùng chữ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1145,
+          "commit": "b50d28156622b095b2f7f260d48c717319dae078",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00880.mp4"
+    "part_00885.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -18947,6 +19099,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 880,
-  "last_sequential_clip": 879
+  "files_sample_reviewed_count": 885,
+  "last_sequential_clip": 884
 }
