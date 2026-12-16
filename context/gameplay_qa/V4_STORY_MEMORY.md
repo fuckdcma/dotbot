@@ -359,3 +359,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00583/58s Jason đùa sẽ tính phí truyền nghề. 274s cuộc thoại 396 làm rõ hai người là anh em Yago, và Guardia Brothers là nhóm họ từng thuộc về, không phải họ gia đình.
 - 00584/250s Affiliate và Santiago là hai tag sáng riêng; bằng chứng của câu Santiago “Ooh, I'm too nice!” nằm tại đây. 00585–00586 có nhiều lượt chạy lại, không ghép các thông số HUD thành một cuộc đua duy nhất.
 - 00586/106s “Señor Chauffeur” là cách Manuel gọi mỉa đối thủ. 250s Yago reo “Yes, baby!”, không có người được gọi là cưng.
+
+### 00587–00590: Lời reo và lời kể sau đua
+- 00587/34s Jason nói “Boom” như tiếng reo đắc ý, không phải tiếng nổ. Lượt đua được chơi lại nên thanh tiến độ không tăng xuyên video.
+- 00588/82s Yago kể chuyện của mình trong quá khứ; 322s “smoked” là cho đối thủ hít khói trong cuộc đua, còn 346s Jason muốn Yago bớt làm quá chứ không nhắc giảm tốc xe.
