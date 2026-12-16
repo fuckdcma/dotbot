@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:16:24.352Z",
+  "updated_at": "2026-12-16T21:16:38.339Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -14438,7 +14438,8 @@
     }
   ],
   "next_candidates": [
-    "part_00735.mp4"
+    "part_00735.mp4",
+    "part_00736.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -14447,21 +14448,21 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-16T20:21:20Z",
-    "started_at": "2026-12-16T20:22:49.987Z",
-    "recorded_at": "2026-12-16T20:48:38.898Z",
-    "run_wall_seconds": 1549,
-    "seconds_from_schedule": 1639,
-    "source_seconds": 13666.241,
-    "clips_sampled": 48,
-    "new_exported_tag_rows": 123,
-    "translation_edits": 20,
+    "scheduled_for": "2026-12-16T20:51:20Z",
+    "started_at": "2026-12-16T20:51:05.766Z",
+    "recorded_at": "2026-12-16T21:16:38.339Z",
+    "run_wall_seconds": 1533,
+    "seconds_from_schedule": 1518,
+    "source_seconds": 30491.785,
+    "clips_sampled": 105,
+    "new_exported_tag_rows": 108,
+    "translation_edits": 15,
     "prefetched": [
-      "part_00630.mp4",
-      "part_00631.mp4"
+      "part_00735.mp4",
+      "part_00736.mp4"
     ],
-    "next_scheduled_for": "2026-12-16T20:51:20Z",
-    "end_reason": "Xác minh đủ 1.653 video sau khi anh bổ sung 00001. Đã rà mẫu đầy đủ danh sách từ 00000 qua 00629, từng số đúng một lần; 00630–00631 đã kiểm SHA, để tiếp tục ở lượt sau.",
+    "next_scheduled_for": "2026-12-16T21:21:20Z",
+    "end_reason": "Kết thúc nhóm đã xác minh; không bắt đầu nhóm mới sát mốc an toàn. Đã đọc lại archive, tiến độ và chuẩn bị hai clip kế tiếp.",
     "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
   },
   "run_history": [
@@ -14679,6 +14680,24 @@
       ],
       "next_scheduled_for": "2026-12-16T20:21:20Z",
       "end_reason": "Hoàn tất các nhóm đến 00582; giữ hai clip đã xác minh cho lượt sau. Lượt thực tế bắt đầu khoảng 5 phút sau mốc lịch, dừng trước ngưỡng tránh chồng lượt. 00001 vẫn không có trên Drive.",
+      "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
+    },
+    {
+      "scheduled_for": "2026-12-16T20:21:20Z",
+      "started_at": "2026-12-16T20:22:49.987Z",
+      "recorded_at": "2026-12-16T20:48:38.898Z",
+      "run_wall_seconds": 1549,
+      "seconds_from_schedule": 1639,
+      "source_seconds": 13666.241,
+      "clips_sampled": 48,
+      "new_exported_tag_rows": 123,
+      "translation_edits": 20,
+      "prefetched": [
+        "part_00630.mp4",
+        "part_00631.mp4"
+      ],
+      "next_scheduled_for": "2026-12-16T20:51:20Z",
+      "end_reason": "Xác minh đủ 1.653 video sau khi anh bổ sung 00001. Đã rà mẫu đầy đủ danh sách từ 00000 qua 00629, từng số đúng một lần; 00630–00631 đã kiểm SHA, để tiếp tục ở lượt sau.",
       "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
     }
   ],
