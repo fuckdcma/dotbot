@@ -1769,3 +1769,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00212 · 01:56 | 0xAF9DBE91 | Nate rời bàn vì cuộc gọi KG; giữ người gọi và người đang phát biểu riêng. |
 | 00213 · 02:56 | — | Damien và Francisco nói ở đoạn di chuyển, có phần chữ bị che trong nguồn; không khôi phục bằng suy đoán. |
 | 00214 · 01:13 | 0x6434F564 | Nate nói qua điện thoại với Lucia. Absent father ở đây là cách ví KG mất liên lạc. |
+
+## Gameplay v3 · 215–219
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00215 · 00:13 | 0x4DF04369 | Nate ngập ngừng khi trả lời Lucia qua điện thoại; cảnh Jason cuối clip riêng. |
+| 00216 · 01:56 | 0x13EB939A;0x903F4794 | Nhãn Girl khi nhờ chụp ảnh, Kordell nói chuyện với Lucia ở đoạn khác. |
+| 00217 · 01:56 | 0x1F6872BA | Andrés nói có thể dùng xe công ty; không gán sang Jason. |
+| 00218 · 02:45 | 0x9AC88DC4;0x088FE951 | Bouncer báo chỗ đã được đặt. Câu phản ứng Andrés khóa đúng biến thể qua next key. |
+| 00219 · 00:13 | 0x3071D3BA;0x1018D4EB | Andrés khen set nhạc rồi nói phòng nóng, fan là quạt. Sau đó Jason hỏi người khác có thấy Andrés không. |
