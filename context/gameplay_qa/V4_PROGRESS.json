@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:37:26.265Z",
+  "updated_at": "2026-12-16T16:39:57.207Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 617,
-  "translation_edit_count": 67,
+  "new_tag_rows_count": 625,
+  "translation_edit_count": 69,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -12118,11 +12118,227 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00207.mp4",
+      "source_sha256": "e42cdcd281e728413ac96d9521ad29ffc2e9d4dc048cabef04a6d47517222de0",
+      "source_drive_id": "1gqTYBuhBgDeTEOTWrgbBrWF5Z6aFsG4b",
+      "duration_s": 397.634,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 871,
+          "key": "0x0DEDE835",
+          "record_id": "story000:567:3582",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 866,
+          "key": "0xF579374C",
+          "record_id": "story000:567:881",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 78
+        },
+        {
+          "patch": 868,
+          "key": "0xD3B47393",
+          "record_id": "story000:567:1779",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 70
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:10 Jason nhắc quy luật dọn phòng theo kiểu nói đùa; 01:18–01:26 Lucia trả lời về khả năng có người tìm thấy thứ đang bàn. Dùng cách xưng hô giữa họ trong đoạn này. Menu quần áo từ sau lúc đến nơi là UI."
+      ],
+      "pending_records": [
+        "Không tự điền danh tính người được nhắc hoặc thứ có thể bị tìm thấy vào bản dịch."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "871",
+          "key": "0x0DEDE835",
+          "rec": "story000/567/3582",
+          "en": "\"~sl:0:3.29~I mean, she wouldn't even know what she was looking at if they did find it.~sl:0.42~Let's just concentrate on trying to get out of here soon.\"",
+          "old": "~sl:0:3.29~Ý tôi là dù họ tìm được, cô ấy cũng chẳng biết đang nhìn cái gì.~sl:0.42~Cứ tập trung tìm cách rời khỏi đây sớm.",
+          "vi": "~sl:0:3.29~Ý em là có tìm thấy thật thì cô ấy cũng chẳng biết đó là thứ gì.~sl:0.42~Mình cứ lo tìm cách rời khỏi đây sớm đã.",
+          "timecode_s": 82,
+          "why": "Jason lo lắng ngay ở lượt trước; Lucia trấn an anh rồi nói về cả hai. Không điền tên người được nhắc hay vật khi câu không gọi tên.",
+          "commits": [
+            "bef30a803d7026c8717f4437d9f62a9a91677d9f",
+            "682dabe8175a7caf84999a9daf3c4e1d137d0403"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 871,
+          "commit": "e141cd11936778599a2b624956f9b50d0f3f8324",
+          "n": 1
+        },
+        {
+          "patch": 866,
+          "commit": "9d400bdd3a36e5cda97a4388ace4e0ea88280bb4",
+          "n": 1
+        },
+        {
+          "patch": 868,
+          "commit": "3d4d6f59c315fa266ff9154ca61af7dd4e0870fd",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00208.mp4",
+      "source_sha256": "3f69eb61250c37623e15bbc86e5a92e0e29b8194072a119ba9883ffe0454eef5",
+      "source_drive_id": "1ZTkHtn6po5mxBVZX-Ju-d3uwEzK_a2Tn",
+      "duration_s": 397.233333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 792,
+          "key": "0x4EB07116",
+          "record_id": "story000:359:287",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 106
+        },
+        {
+          "patch": 792,
+          "key": "0x70CFCD23",
+          "record_id": "story000:359:211",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 93
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:33 Moses cảm ơn sau khi nhận giúp đỡ. Khung 01:43–01:46 cho thấy một thông báo cuộc gọi Moses riêng. Các nhãn kiểu tóc 'Signature' và 'Not applied' là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 792,
+          "commit": "94a3b456c322e8758b2815a5143c56d17bc4c72d",
+          "n": 1
+        },
+        {
+          "patch": 792,
+          "commit": "7d1e95c202551cf07bd278fb6f37525954f10384",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00209.mp4",
+      "source_sha256": "bfaa95d05925d1a22b26ef8c09a5a5373f06d02f40bd5f9f9d252ce2aee0d985",
+      "source_drive_id": "1ZwZlkujEbS3HtXWExE79LGBH2Ktrh2gT",
+      "duration_s": 396.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 865,
+          "key": "0xEC7D0D5A",
+          "record_id": "story000:567:244",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 226
+        },
+        {
+          "patch": 866,
+          "key": "0x880E3C9B",
+          "record_id": "story000:567:972",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Các khung đầu là menu kiểu tóc, sau đó là lái xe. 03:46 Dunk gọi khen Lucia; 04:10 Lucia nói Dunk vừa gọi và có tin cho cả hai. 'PG' giữ nguyên như phụ đề, không tự giải nghĩa trong lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "865",
+          "key": "0xEC7D0D5A",
+          "rec": "story000/567/244",
+          "en": "\"~sl:0:3.42~Gangster girl. You are slaying out there.~sl:0.04:1.77~Straight unstoppable.~sl:0.16~Man, you're like a one-woman PG money machine.\"",
+          "old": "~sl:0:3.42~Cô nàng giang hồ. Bà đang tung hoành đấy.~sl:0.04:1.77~Không ai cản nổi.~sl:0.16~Trời, bà đúng là cỗ máy kiếm tiền PG một mình cân hết.",
+          "vi": "~sl:0:3.42~Cô em giang hồ, dạo này tung hoành ghê.~sl:0.04:1.77~Không ai cản nổi.~sl:0.16~Trời, một mình cô đúng là cái máy in tiền của PG.",
+          "timecode_s": 226,
+          "why": "Dunk gọi để khen Lucia; cô xác nhận cuộc gọi sau đó. Giữ giọng thân mật đã dùng cho Dunk và giữ nguyên chữ viết tắt PG.",
+          "commits": [
+            "d43c8c91690daad4e7a887a549a424f7f562566f",
+            "2c8d147c45b9241635c920a481c0f3f06f402629"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 865,
+          "commit": "9aab94a612bc39d7feb9cf9dfc192a71eb1cb511",
+          "n": 1
+        },
+        {
+          "patch": 866,
+          "commit": "d44bca8dea820b4cfc887443754ad5decd414117",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00210.mp4",
+      "source_sha256": "3c93d29925ba44d7a4a1ca87e785845e5896f004593a535c771126d24511e2d6",
+      "source_drive_id": "18KTGBYGFnIeD1QimYVzaVQrGY2kdzJ3S",
+      "duration_s": 336.346,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 836,
+          "key": "0xE5D47B94",
+          "record_id": "story000:452:50",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "02:34 HUD hiện mục tiêu tìm thuốc trong nhà xe; 04:10 Jason nói đã đủ và giục đi. Không coi lời chỉ dẫn UI là tag Jason."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 836,
+          "commit": "02d23d5fe1c3063d50ae51bb2bdcb46fe45a4a69",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00207.mp4"
+    "part_00211.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
