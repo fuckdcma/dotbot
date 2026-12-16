@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:37:58.384Z",
+  "updated_at": "2026-12-16T14:38:19.257Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,8 +47,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 164,
-  "translation_edit_count": 14,
+  "new_tag_rows_count": 169,
+  "translation_edit_count": 15,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -3058,11 +3058,101 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00040.mp4",
+      "source_sha256": "9e7bb1dd7a3bc8913c0d24a4055a6e4cacc7f8fb9f4365408c77cfcae81d8619",
+      "duration_s": 390.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 969,
+          "key": "0x30349FCC",
+          "record_id": "story000:842:755",
+          "en": "Lori",
+          "vi": "Lori",
+          "timecode_s": 10
+        },
+        {
+          "patch": 969,
+          "key": "0x58961453",
+          "record_id": "story000:842:488",
+          "en": "Dorean",
+          "vi": "Dorean",
+          "timecode_s": 130
+        },
+        {
+          "patch": 970,
+          "key": "0xD249AAEE",
+          "record_id": "story000:842:1010",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 58
+        },
+        {
+          "patch": 970,
+          "key": "0xA5C334F6",
+          "record_id": "story000:842:1247",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 370
+        },
+        {
+          "patch": 973,
+          "key": "0xD67D7578",
+          "record_id": "story000:842:2715",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lori's speaking caption at 10s comes while the HUD interaction label is Lucia; do not merge them. Dorean is a separate audible-captioned character over the phone menu.",
+        "The 44–70s frames show Cal discussing dating profiles, then the Like/Dislike activity. At 298s full dance card jokes about a full dating schedule, not a literal dance card."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 973,
+          "key": "0xD67D7578",
+          "rec": "story000/842/2715",
+          "en": "~sl:0:2.63~Whoa! Guess I got a full dance card.",
+          "old": "~sl:0:2.63~Chà! Chắc kín lịch nhảy rồi.",
+          "vi": "~sl:0:2.63~Chà! Chắc tôi kín lịch hẹn rồi.",
+          "timecode_s": 298,
+          "why": "Vừa đóng giao diện Like/Dislike của mục hẹn hò, Cal đùa mình có nhiều người để hẹn; full dance card không phải lịch khiêu vũ thật.",
+          "commits": [
+            "bf1584038a3024a7b97417b3d6776bd0ff8b8f3a",
+            "1be4216ce1b2bb17f80b3b3e1a2f2bc74a93057e"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 969,
+          "commit": "18e2165060d04b2cefecbe10f92ed93dcb8cb2c3",
+          "n": 2
+        },
+        {
+          "patch": 970,
+          "commit": "98f177cac652d8d30f83634ecf8484b5173154f2",
+          "n": 2
+        },
+        {
+          "patch": 973,
+          "commit": "be16da8da3bafa28de378ca52dd5d80576572bb3",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00040.mp4"
+    "part_00041.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
