@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:39:10.743Z",
+  "updated_at": "2026-12-16T15:40:32.659Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 387,
+  "new_tag_rows_count": 395,
   "translation_edit_count": 38,
   "files_sample_reviewed": [
     {
@@ -7493,11 +7493,120 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00125.mp4",
+      "source_sha256": "c5a49fbb1482d984ac5024b54021f1e212a5047f4539f143808ce9a4fb6bbf47",
+      "duration_s": 395.434,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 963,
+          "key": "0x53B7CDF0",
+          "record_id": "story000:838:353",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 10
+        },
+        {
+          "patch": 963,
+          "key": "0xADD08228",
+          "record_id": "story000:838:51",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 34
+        },
+        {
+          "patch": 963,
+          "key": "0xC4F92F69",
+          "record_id": "story000:838:386",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 36
+        },
+        {
+          "patch": 963,
+          "key": "0xA5096F7E",
+          "record_id": "story000:838:385",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 58
+        },
+        {
+          "patch": 963,
+          "key": "0x927EE41D",
+          "record_id": "story000:838:108",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 964,
+          "key": "0x28E07842",
+          "record_id": "story000:838:632",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 24
+        },
+        {
+          "patch": 964,
+          "key": "0xA7447400",
+          "record_id": "story000:838:537",
+          "en": "Lori",
+          "vi": "Lori",
+          "timecode_s": 41
+        },
+        {
+          "patch": 1114,
+          "key": "0x13674167",
+          "record_id": "story000:1080:27",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 963,
+          "key": "0xD30C4C9F",
+          "record_id": "story000:838:331",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 27
+        }
+      ],
+      "observations": [
+        "Brian nói đã quyết mua một căn hộ khác và nhắc lại chuyện Donnie. Jason hỏi việc làm, rồi nhắn/nói riêng với Cal. Lucia nói chuyện gom tiền; đoạn sau là lời nhắn cuộc gọi khác, không nhập vào lời khi ở hiên."
+      ],
+      "pending_records": [
+        "Chưa đổi xưng hô ở câu 'you're young, you're strong' nếu chưa xác nhận đối tượng qua giọng và hình."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 963,
+          "commit": "7be9623b61e78fe925ad5185e029a9f2c6684f30",
+          "n": 5
+        },
+        {
+          "patch": 964,
+          "commit": "94445c940a0bceb0e13cefa1ef59ae7cc7e1325f",
+          "n": 2
+        },
+        {
+          "patch": 1114,
+          "commit": "8f118ba3bcbe1b2a50f25056d6a8926264cc5c50",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00125.mp4"
+    "part_00126.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
