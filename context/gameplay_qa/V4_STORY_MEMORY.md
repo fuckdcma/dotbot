@@ -570,3 +570,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00979–00983: tên loài và cách Bret gọi Duval
 - 00979/106s Piebald Whitetail Buck là nhãn HUD về hươu đuôi trắng đực có đốm lang; các bản dịch đốm lang/đốm loang/loang được ghi để thống nhất khi QA thuật ngữ, không chọn tùy tiện variant.
 - 00983/10s Bret Vogel gọi Duval ‘What’s going on, dude?’, khác câu hỏi ‘You all good?’ ở 00923; khớp patch 790/0x909A68D8.
+
+### V4 00987–00991: nhóm Nicole và đoàn quay
+- 00988/322s tag Jason chốt bản ghi 696/0x42DEFB4E; bản ghi của Lucia trùng câu không nhận tag. 00989 Karim nói trên cuộc gọi, không nhập với lời Security/Jason ở 298s.
+- 00990–00991 Gil, Director, Makeup artist và Sound Operator là các vai riêng. Câu mờ sau lời khen ở 00991/82s không thuộc tag Makeup artist mặc định. ‘Skim the pool’ chỉ vớt rác hồ bơi, không áp nghĩa đọc lướt từ cảnh khác.
