@@ -419,3 +419,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00675/322s ‘B-roll’ là cảnh quay chèn. 00676/226s Lucia hỏi mỉa về tiền thật; 298s Papa Audacity muốn duy trì sự chú ý của công chúng; 322s tỷ phú là lời hứa có điều kiện, không phải sự kiện xảy ra.
 - 00677/82–130s Randy gọi Lucia và nhắc khu căn hộ Hathaway. Câu trực tiếp của Locals ở 202s không thuộc tin nhắn Papa Audacity cùng hiển thị. ‘Spice’ ở đây là sự ghê gớm/cá tính, không phải cay theo nghĩa vị giác.
 - 00678/34–130s là giao diện trang phục; 250–274s là màn điện thoại, không gán tag người nói.
+
+### V4 00680–00694: xe, nhãn động và lời Randy
+- 00680/5s Progen/Jason's Emerus là tên xe trên bảng. 00682/34s Jason cảm thán về gia tốc; 178s Randy ví von chiếc Zorrusso về sau xuất hiện trên Snapmatic, chưa nói thương vụ đã xảy ra.
+- 00683/250s Rockridge/8th Avenue là nội dung tin nhắn Lucia. 00684/82s phụ đề hiện Stranger dù hồ sơ SQLite ghi Jaylah; giữ hai trường riêng. 00685/202s Jason và Lucia là hai tag sáng cùng lúc.
+- 00687/58s Jason gọi Lucia là Lu; 250s Randy nói riêng. 00692/21–29s Randy đón đúng hai người rồi hỏi đùa về tình cảm. 00693/34s ‘Cuban spot’ là quán; 00694/202s Lucia phỏng đoán khi thấy túi, không biết chắc số tiền.
