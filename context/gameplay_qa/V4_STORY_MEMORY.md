@@ -380,3 +380,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00605–00614: Lời đùa và thứ hạng trong các lượt đua
 - 00607–00614 có nhiều lượt đua; phần trăm HUD quay về đầu là lượt khác. Không ghép các lời rải rác thành một đoạn thoại.
 - 00609/34s Yago nói về bàn đạp bên phải, không bảo dùng chân phải. 00614/37s Santiago chọc người dẫn trước, 'up there' nói về thứ hạng. Nhãn Ricky “Big Rick” ở 00611/298s là lời chế giễu, không có bà của ai được xác nhận đang cầm lái.
+
+### Bổ sung 00001: Cảnh mở đầu, Tomás và chuyển sang Gone Fishing
+- Anh đã bổ sung clip còn thiếu. Khung 298s là lời của Quản lý ngay sau khi trước đó có người báo về em bé; “it” chỉ đứa bé, không phải một món đồ. Không xác nhận người quản lý nói với giới tính nào.
+- 322–346s Lucia hỏi có được đón Tomás về nếu được thả có giám sát; Stefanie tách quyền nuôi con khỏi việc thả và đọc địa chỉ của cha đứa bé. Đó là câu hỏi về quyền nuôi, không phải thông báo đã được trả con.
+- Cảnh tiếp theo có Cal và Donnie; giữ biệt danh vô tuyến Manatee One/Flamingo Six là lời thoại có tag, tách khỏi nhắc nhiệm vụ trên HUD.
