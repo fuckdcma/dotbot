@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:04:49.618Z",
+  "updated_at": "2026-12-16T16:06:03.985Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 497,
+  "new_tag_rows_count": 499,
   "translation_edit_count": 50,
   "files_sample_reviewed": [
     {
@@ -9611,11 +9611,56 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00163.mp4",
+      "source_sha256": "e35d13b9e7548dae4bd7735051a1e77db5a980e84577981e74e9bd13f7ae26ad",
+      "duration_s": 401.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 739,
+          "key": "0x35D2E74B",
+          "record_id": "story000:249:121",
+          "en": "Zach",
+          "vi": "Zach",
+          "timecode_s": 394
+        },
+        {
+          "patch": 906,
+          "key": "0x693D36F7",
+          "record_id": "story000:656:112",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Kolt & Associates hiện là tên nhóm, không phải tên riêng của một người; Zach nói về khóa ở đoạn về motel sau đó. Tách đường US-9 và menu bản đồ khỏi hội thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 739,
+          "commit": "a9807637f70bd0f738dbb5b3bdf753ab1cfcf41c",
+          "n": 1
+        },
+        {
+          "patch": 906,
+          "commit": "1493351bb0f20b5f4b64070638f0a7078bad95ec",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00163.mp4"
+    "part_00164.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
