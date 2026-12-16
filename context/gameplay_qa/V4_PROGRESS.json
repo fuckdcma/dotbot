@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:41:16.362Z",
+  "updated_at": "2026-12-16T15:42:30.312Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,8 +19,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 398,
-  "translation_edit_count": 38,
+  "new_tag_rows_count": 399,
+  "translation_edit_count": 39,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -7693,11 +7693,60 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00129.mp4",
+      "source_sha256": "e78b496767259b1dfb9e59adbabc49f4c37e28a200b2a0e2aa60c66a5a97f0da",
+      "duration_s": 387.833333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 865,
+          "key": "0x9EF21E52",
+          "record_id": "story000:567:517",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lời Lucia qua điện thoại nói về một buổi hẹn tệ trên Pester. SQLite có lời thoại về Pester matches/profile/ghép đôi, xác nhận tên ứng dụng chứ không phải 'kẻ quấy rầy'."
+      ],
+      "pending_records": [
+        "Joey nói câu chào tiệm có ít nhất sáu record trùng nguyên văn; chưa xác nhận đúng key."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "865",
+          "key": "0x9EF21E52",
+          "rec": "story000/567/517",
+          "en": "\"Nothing, said it was probably just a bad pester date or something,\"",
+          "old": "Không có gì, bảo chắc chỉ là một buổi hẹn tệ với kẻ quấy rầy hay gì,",
+          "vi": "Không có gì, bảo chắc chỉ là một buổi hẹn tệ trên Pester hay gì đó,",
+          "timecode_s": 250,
+          "why": "Các record final:12:216, final:18:316 và final:327:35 xác nhận Pester là tên ứng dụng hẹn hò, không phải động từ quấy rầy.",
+          "commits": [
+            "cabb2512e3639f4f6494efc42e7e48c1267a8818",
+            "8899ac99fa6181b5d03899bd503cf45bd1661ae8"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 865,
+          "commit": "1457d057328a6dff7253b2cc2385a4c7c5b3531c",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00129.mp4"
+    "part_00130.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
