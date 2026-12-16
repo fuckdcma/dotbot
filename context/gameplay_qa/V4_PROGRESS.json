@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:34:40.124Z",
+  "updated_at": "2026-12-16T15:35:08.941Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,8 +19,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 351,
-  "translation_edit_count": 35,
+  "new_tag_rows_count": 356,
+  "translation_edit_count": 36,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -6886,11 +6886,100 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00117.mp4",
+      "source_sha256": "9862b6f0d3aa366393edc497da97b0e34463c66e9ab24bf64fb582e9bbbcecf1",
+      "duration_s": 37,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 702,
+          "key": "0x0D2B59B5",
+          "record_id": "story000:120:560",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 5
+        },
+        {
+          "patch": 702,
+          "key": "0xC631CBC3",
+          "record_id": "story000:120:250",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 14
+        },
+        {
+          "patch": 703,
+          "key": "0xF2CB24F5",
+          "record_id": "story000:120:778",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 7
+        },
+        {
+          "patch": 703,
+          "key": "0xB470A841",
+          "record_id": "story000:120:856",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 16
+        },
+        {
+          "patch": 704,
+          "key": "0x1E36FBCC",
+          "record_id": "story000:120:1255",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 11
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Ở cửa quán, Local hỏi về một người không có mặt; Mattia trả lời người đó đi xa và chỉ hai nhóm ba khách. Câu dặn Jason và Lucia đi sát là biến thể ngắn đúng nhóm c0267."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "704",
+          "key": "0x1E36FBCC",
+          "rec": "story000/120/1255",
+          "en": "\"~sl:0:2.99~Nah, nah. Out of town. It's these three, and the other three over there.~sl:0.27~And this is for you.\"",
+          "old": "~sl:0:2.99~Không, không. Ngoài thành phố. Ba cái này, với ba cái đằng kia.~sl:0.27~Còn cái này cho cậu.",
+          "vi": "~sl:0:2.99~Không, không. Đi xa rồi. Ba người đây với ba người đằng kia.~sl:0.27~Còn cái này cho cậu.",
+          "timecode_s": 11,
+          "why": "Cảnh ở cửa quán và câu hỏi trước đó xác nhận đang nói về khách đến, không phải đếm sáu đồ vật.",
+          "commits": [
+            "404c9027ba383d41cfc4a47d413427e1a9f13767",
+            "7472b5542883b9b7d8aa5320d8dafcf4011d2113"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 702,
+          "commit": "f402f14ad2eecd81cc795cde2f9073bbc5169f27",
+          "n": 2
+        },
+        {
+          "patch": 703,
+          "commit": "aa3d33387d809f53488b1e6ef3cb45b54cdbdb0c",
+          "n": 2
+        },
+        {
+          "patch": 704,
+          "commit": "bff7509453be1c47a38710a011eda88e6b87208b",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00117.mp4"
+    "part_00118.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
