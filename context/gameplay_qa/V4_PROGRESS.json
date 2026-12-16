@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:51:59.062Z",
+  "updated_at": "2026-12-16T14:54:04.797Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 191,
+  "new_tag_rows_count": 193,
   "translation_edit_count": 20,
   "files_sample_reviewed": [
     {
@@ -3823,11 +3823,57 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00057.mp4",
+      "source_sha256": "b721e6b700466a028d232361c54f234664fe4927bf9e9c4d853227c61ecef8f7",
+      "duration_s": 390.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 731,
+          "key": "0x76EF5D21",
+          "record_id": "story000:187:342",
+          "en": "Shirley",
+          "vi": "Shirley",
+          "timecode_s": 202
+        },
+        {
+          "patch": 1115,
+          "key": "0x299DC543",
+          "record_id": "story000:1080:129",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "202s Shirley's game subtitle is separate from map and contacts. At 346s Jason addresses Lucia as Lu; the concurrent fitness toast is HUD.",
+        "82s the short Cop cue is generic and not assigned to a unique key."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 731,
+          "commit": "9fe3f178c453e6670a6c90dfb8b972d558817084",
+          "n": 1
+        },
+        {
+          "patch": 1115,
+          "commit": "eec874071c52f3919abd7d315d7f89a192e2877d",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00057.mp4"
+    "part_00058.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
