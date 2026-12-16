@@ -546,3 +546,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00949–00953: Nicole, Raul và ổ cứng
 - 00949/178s Staff Member gọi Ricky, cùng lúc Raul có dòng riêng. Nicole Park thuộc cuộc hẹn; các câu văn phòng/hẹn bị trùng variant vẫn chờ. 00950 phân riêng các guard nói tiếng Tây Ban Nha; cuối đoạn Jason chỉ nêu khả năng nhờ Karim, không xác nhận kết quả với ổ cứng.
 - 00951/10s Lucia nêu giả thuyết bị gài, không phải tình tiết đã xảy ra. 250s Raul đáp về tài khoản hết tiền của Nicole (patch 691); các đoạn Raul/Nicole được tách theo tag. 00952 chào ở phòng tập; 00953 tiếp cuộc liên lạc của Raul, không lấy HUD làm danh xưng.
+
+### V4 00954–00958: Brian, Pete, các biến thể của cảnh
+- 00954/346s Brian nói mỉa, chưa chọn giữa hai bản ghi gần giống. 00955 Brian giới thiệu Pete và nói về tổ chức bí mật theo kiểu gợi hỏi, không khẳng định tên thật.
+- 00956/154s Pete reo vì phấn khích; bỏ cách gọi ‘cưng’ vì ‘baby’ là tiếng đệm ở đây (patch 686). 00957/13s là Lucia. Trong 00958/178s Jason sáng tên ở câu đáp, khác biến thể một hàng có phần đáp mờ sau lời Pete. 274s Lucia nói đồ thuộc Brian; câu Felipe 226s còn hai variant.
