@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T20:52:36.786Z",
+  "updated_at": "2026-12-16T20:53:53.455Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1489,
-  "translation_edit_count": 264,
+  "new_tag_rows_count": 1495,
+  "translation_edit_count": 266,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -10920,10 +10920,220 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00635.mp4",
+      "source_sha256": "98727e852aca1aa87529d4d1b7553b91ed100975a44f1b0775663344f7044e64",
+      "source_drive_id": "1QpoWV7b_HK5sfbZV4XRY1u1-KK1hO9vE",
+      "duration_s": 349.267313,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Lucia đồng ý; 154s Lucia ‘Come on!’ và Local ‘You’re pathetic!’ cùng hiện hai nhãn sáng riêng; 322s Stranger ở cảnh sau."
+      ],
+      "pending_records": [
+        "106s và 154s để chờ phân biệt biến thể."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00636.mp4",
+      "source_sha256": "b92fafb0dbb0c1b8ad868afa1d42d2f0c9d75ee8535a9e3b9d6804f9639c81cd",
+      "source_drive_id": "1jiMEkqTUfUcqb2hbos0ilXQYk87WH56Q",
+      "duration_s": 352.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 837,
+          "key": "0x780CA6F8",
+          "record_id": "story000:464:115",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Benjamin Williams nằm trên bìa sách, không phải người nói; 250s Local thách thức, ‘Be my guest’ không phải lời mời lịch sự."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "837",
+          "key": "0x780CA6F8",
+          "rec": "story000/464/115",
+          "en": "You? You're gonna fight me? Be my guest.",
+          "old": "Mày? Mày định đánh tao à? Xin mời.",
+          "vi": "Mày á? Mày định đánh tao à? Ngon thì nhào vô.",
+          "timecode_s": 250,
+          "why": "Local đang thách thức, không dùng lời mời lịch sự theo nghĩa đen.",
+          "commits": [
+            "1a47f28eddb164834066d9964876e4dfd4807253",
+            "f97f8832ed8d0098cab13e1257c67e11c04f939c"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 837,
+          "commit": "11600402b74766f3d432a625dcf33de61300d756",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00637.mp4",
+      "source_sha256": "c012b9221ea17dbbcaa7985d1b4a88ef7c2f3e3a8bb78607704de5036a41a5a9",
+      "source_drive_id": "1MjDPeH06vlCP1juKUp2i8hpP9RB_7T2h",
+      "duration_s": 354.966667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 997,
+          "key": "0xE2DAAC5D",
+          "record_id": "story000:849:10136",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Jason nói phải quay lại chỗ xe; 58s VCIA là nhãn bản đồ và 130s Salton là HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "997",
+          "key": "0xE2DAAC5D",
+          "rec": "story000/849/10136",
+          "en": "I gotta get back to my wheels.",
+          "old": "Tôi phải về chỗ xe mình.",
+          "vi": "Phải quay lại chỗ đỗ xe thôi.",
+          "timecode_s": 10,
+          "why": "Độc thoại khi đi bộ, sau đó trở lại lái xe; không áp xưng hô với người nghe.",
+          "commits": [
+            "f29f578722352c4f8468458b969db9dd39061ed9",
+            "e3e4896533ce1ecaf2cc7884dcb36a7da31d3b8d"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 997,
+          "commit": "40cdf9aa085d9721ecda9c0f1261690af7456229",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00638.mp4",
+      "source_sha256": "8d5b05ea8ee7cbd18e2ac75496e86f1528f0655413dece54a45bd16a0a038ae2",
+      "source_drive_id": "1zhDOxe89Jdz9UMKHAqvFaMSqGVhnXLBY",
+      "duration_s": 354.367313,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 784,
+          "key": "0xF8CC079E",
+          "record_id": "story000:355:123",
+          "en": "Yasmani",
+          "vi": "Yasmani",
+          "timecode_s": 106
+        },
+        {
+          "patch": 925,
+          "key": "0xDDA79135",
+          "record_id": "story000:715:33",
+          "en": "Guardia Brothers",
+          "vi": "Guardia Brothers",
+          "timecode_s": 346
+        },
+        {
+          "patch": 41,
+          "key": "0x659982AC",
+          "record_id": "final:30:57",
+          "en": "Tourist",
+          "vi": "Khách du lịch",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Yasmani nói lời chào kết bằng tiếng Tây Ban Nha; 226s Local nhận xe và Tourist ví với giải xe đâm nhau, hai nhãn riêng; 346s Guardia Brothers nhắc phù hiệu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 784,
+          "commit": "8dec2e7a98a3961c502e3c0ea4ef1dfe46da36d6",
+          "n": 1
+        },
+        {
+          "patch": 925,
+          "commit": "d2a9883adad8a5139759c3b9fd907082908d840a",
+          "n": 1
+        },
+        {
+          "patch": 41,
+          "commit": "d96218e4ff83bf544e40d2409b68c7b3e70507b3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00639.mp4",
+      "source_sha256": "301c8005792517a0d3467ba98ab32dbb352ea784263e930a1c2d5c40b7636840",
+      "source_drive_id": "120AtPHhxBBNf3MB9uy_MgYTZo0UQ1ubi",
+      "duration_s": 353.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 925,
+          "key": "0x58DA87D5",
+          "record_id": "story000:715:173",
+          "en": "Guardia Brothers",
+          "vi": "Guardia Brothers",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s câu hỏi vặn của Guardia Brothers, 34s Victim lưỡng lự; giá bán và Tracker là HUD."
+      ],
+      "pending_records": [
+        "34s 0x69F61042 và 0x864639D0 trùng toàn câu và voice; chưa khớp duy nhất."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 925,
+          "commit": "5d0e5b667f80301048a537053119a4345751df2d",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00635.mp4"
+    "part_00640.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -11183,6 +11393,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 635,
-  "last_sequential_clip": 634
+  "files_sample_reviewed_count": 640,
+  "last_sequential_clip": 639
 }
