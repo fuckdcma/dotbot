@@ -587,3 +587,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01002–01003 ‘Baby Dodo’ là cách gọi của Rosebud, dùng theo cảnh. Worker là nhãn khác ở 01002/322–346s. 01003/298s chỉ tag Lucia cho câu sáng; không nhập lời đáp mờ.
 - 01004/322s Raph khoe kiếm bộn tiền; sửa cấu trúc nhấn giọng, không tả tiền là ‘chó chết’. Những lời về việc bị đuổi là lời Shayna kể.
 - 01005/226s và 322–346s xác nhận Lucia gọi Mia là Ma, hỗ trợ mẹ–con riêng cảnh. 01006/82s ‘Lucia? Lucia!’ là Mia, không lấy bản ghi có thêm lời tự xưng của Shayna.
+
+### V4 01007–01011: Mia dẫn xem nhà và Shayna đối đáp Raph
+- 01007–01009 Mia nói với khách như người dẫn xem nhà, rồi nói với Lucia như mẹ. 01008/106s ‘Mami’, 01009/178s ‘Ma’ là căn cứ theo cue. Jason 01009/202s hỏi Lucia có cần đón, không nói với Mia.
+- 01010/346s tag Raph chỉ gắn lời trấn an dòng sáng; lời đáp mờ là lời chửi của người đối thoại. Patch 941 giữ mã `~n~~m~`, bỏ dịch literal ‘chó con’. Shayna kể về Raph và dự đoán bữa tiệc, không trình bày như sự việc chắc chắn.
