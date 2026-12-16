@@ -2,49 +2,47 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:48:52.259Z",
+  "updated_at": "2026-12-16T17:53:47.556Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 1062,
+    "visible_video_count": 1108,
     "observed_range": [
       0,
-      1088
+      1132
     ],
     "missing_within_observed_range": [
       1,
-      992,
       1009,
-      1019,
-      1031,
-      1036,
-      1044,
-      1045,
-      1048,
-      1051,
-      1052,
-      1059,
-      1060,
-      1063,
       1066,
-      1070,
-      1071,
-      1073,
       1074,
-      1075,
-      1077,
-      1078,
-      1081,
       1082,
-      1083,
       1084,
-      1086
+      1096,
+      1099,
+      1100,
+      1103,
+      1104,
+      1105,
+      1109,
+      1111,
+      1112,
+      1113,
+      1114,
+      1119,
+      1121,
+      1122,
+      1124,
+      1125,
+      1126,
+      1128,
+      1131
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 825,
-  "translation_edit_count": 130,
+  "new_tag_rows_count": 828,
+  "translation_edit_count": 131,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -17395,12 +17393,102 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00297.mp4",
+      "source_sha256": "cb903f2904b6a928a6b8fddfe391645b2a31a879819fd3de3f96a8f7c50005c7",
+      "source_drive_id": "1EsaADQ3qo9gx3nRDYnIGW2jUaIJcR_ep",
+      "duration_s": 55.734,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 918,
+          "key": "0x2B39B509",
+          "record_id": "story000:697:130",
+          "en": "Caleb",
+          "vi": "Caleb",
+          "timecode_s": 5
+        },
+        {
+          "patch": 918,
+          "key": "0xDB8166D2",
+          "record_id": "story000:697:170",
+          "en": "Caleb",
+          "vi": "Caleb",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s/29s Caleb hiện rõ ở hai cue liền mạch sau 00296; lời nói mỉa về nông trại. 21s/37s Stop the tractor in a secluded location là mục tiêu HUD, không phải thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "918",
+          "key": "0x2B39B509",
+          "rec": "story000/697/130",
+          "en": "\"~sl:0:2.78~Man... smells good, don't it?~sl:0.79:2.45~That's the smell of payback.\"",
+          "old": "~sl:0:2.78~Chà... thơm đấy chứ?~sl:0.79:2.45~Mùi của trả thù đấy.",
+          "vi": "~sl:0:2.78~Chà... thơm đấy chứ?~sl:0.79:2.45~Mùi trả đũa đấy.",
+          "timecode_s": 5,
+          "why": "Caleb nói mỉa trong cảnh ở nông trại; bỏ cấu trúc gượng ‘mùi của trả thù’ và giữ cả hai mốc ~sl~.",
+          "commits": [
+            "10a958685e54da7ede35f4aff61d9a3a33635a9c",
+            "03610aab26c66ea0c135742a3386140d1117e463"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 918,
+          "commit": "593b5f8b4bc8ce8dc8c32afee563eeb4b0d46d42",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00298.mp4",
+      "source_sha256": "706c5f7d5900def0bb79bf500160108a44be0f302941989e78688a58be36be9a",
+      "source_drive_id": "1Zhvz8FnbSzkfaRsySfO8AvKw0nU7FCcP",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 919,
+          "key": "0xEED28EA2",
+          "record_id": "story000:697:379",
+          "en": "Caleb",
+          "vi": "Caleb",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Caleb nói với người chơi, đã chốt thẻ nhãn theo câu có mốc ~sl~; 106s Emerald River là địa danh bản đồ; 226s bảng thông số xe là UI, không gán cho Caleb."
+      ],
+      "pending_records": [
+        "ASR có nhiều vòng lặp giả, không dùng làm bằng chứng các câu không thấy phụ đề."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 919,
+          "commit": "73aba78d7ebfe1044ab97ac4dfd27e6afc17f498",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00297.mp4",
-    "part_00298.mp4"
+    "part_00299.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
