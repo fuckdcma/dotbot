@@ -1841,3 +1841,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00242 · 02:59 | 0xA75E799D | Dre'Quan nói với Royce, không lẫn trao đổi ở phần biểu diễn. |
 | 00243 · 06:32 | 0x49DC8483 | Lucia nói và nhắc Jimmy De Santa; tên trên HUD là nhãn tương tác riêng. |
 | 00244 · 00:55 | 0x20A4CFCB;0x8E858B5F | Giữ tag Sexyy Red trong game như nguồn, phân biệt lúc Dre'Quan gọi cả nhóm và gọi riêng Loony. |
+
+## Gameplay v3 · 245–249
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00245 · 00:24 | 0xEF3F3A3F | DWNPLY lên tiếng, giữ chính tả tag nguồn. |
+| 00246 · 04:47 | 0xE388D66B | Stevie J đang nói với khán giả chứ không phải nói riêng với Jason. |
+| 00247 · 02:03 | 0x487E2303 | Lucia nói với Nate qua điện thoại, living the dream là thành ngữ. |
+| 00248 · 02:58 | 0xFE95BDE4 | Nate xin lỗi với giọng ngập ngừng; không lấy người đứng trước làm speaker. |
+| 00249 · 02:03 | 0xCAB1AA44;0xCBE54477 | Quản lý kho yêu cầu đợi; tách lời Lucia giải thích đã thuộc lòng ở phần sau. |
