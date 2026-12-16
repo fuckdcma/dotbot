@@ -1360,3 +1360,17 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00054 · 02:17 | 0xD976E033 | Lucia nói với Jason từ phòng khác; HUD là lớp riêng. Các cuộc gọi ngoài hiên chưa xác định người ở đầu kia. |
 | 00055 · 00:09–00:47 | 0x0D729227;0x0A9748DA | Lucia nói với Jason trong xe. Tiếp theo có quán và cảnh ngoài bến; không coi các cảnh sau là cùng một lượt thoại. |
 | 00055 · 03:15–05:08 | — | Jason, Lucia và Mattia xuất hiện ở các cảnh riêng; lời ngoài khung và biến thể chưa gắn. Nối 00056. |
+
+## Gameplay v3 · 56–60
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00056 · 00:29–00:34 | 0xD16ECBD9 | Mattia nói với Lucia trên thuyền; 'two steps' là hai bước, không phải hai người. |
+| 00057 · 00:09–03:35 | 0xDB64DC7D;0xEB31C888 | Mattia nói với nhóm. Lời hô lặp lại ở dòng mờ giữ riêng, không gán cùng người. |
+| 00058 · 00:53 | 0x933F209A | Trong phần chơi trên nước, Lucia nói đã quen cách điều khiển; cue khớp ngữ cảnh chuyến đi cùng nhóm. |
+| 00059 · 00:10–02:18 | — | Từ trên nước qua cảnh ở trong nhà. Mấy lời chồng/nhắc ngắn chưa đủ để gắn biến thể. |
+| 00059 · 03:00–06:22 | — | Đổi cảnh sang di chuyển ban đêm; không coi HUD là lời nói. |
+| 00060 · 01:35–02:17 | 0xA81C8A77;0xD6B89792 | Mattia nói ở lối vào; Jason về sau nói riêng với Lucia trong cảnh bên nước. Không gộp hai đoạn. |
+| 00060 · 02:59–06:20 | 0x06FE7C8C | Jason hỏi Lucia về điều cô lo; sau đó chuyển sang lời qua điện thoại và một cuộc gặp khác. Nối 00061. |
