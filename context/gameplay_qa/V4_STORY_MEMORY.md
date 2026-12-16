@@ -633,3 +633,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01077–01081: Dimez và sự kiện Sprunk
 - 01077 Lucia nhắc lời Raymond, không phải Raymond đang nói. Boobie gọi đồ của mình ‘my babies’; không suy quan hệ gia đình. Contact trong 01078 có variant trùng.
 - 01079–01080 Announcer, Tourists và Security Guard là ba loại cue riêng quanh sự kiện quả trứng trong game; hashtag phải giữ nguyên. 01081 Local xin để yên cùng lúc Tourists phản ứng, hai tag sáng tách riêng.
+
+### V4 01082–01086: Jeff, Dodo và bác sĩ thú y
+- Jeff nói với dodo và gọi nó ‘little one’; không gán tiếng đáp mờ hoặc tiếng kêu cho Jeff. Jason trấn an Dodo ở 01085/37s.
+- 01084/250s vet là bác sĩ thú y ở Capri; 01086/82s chính Jason hỏi về quyên góp, không dùng bản ghi gần giống của Lucia. Lời về quyên góp là lời nhân vật.
