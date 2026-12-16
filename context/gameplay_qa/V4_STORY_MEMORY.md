@@ -367,3 +367,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00591–00594: Nhãn không tiết lộ danh tính và lời khen tay lái
 - 00591–00592: Yago và Santiago xuất hiện trong tin nhắn. 00592/298s “You lyin'!” hiện Stranger dù SQLite gắn giọng Jaylah; không đưa tên thật vào nhãn hiển thị.
 - 00593 cuối clip có lời rủ đua và chỉ dẫn HUD. 00594/34s lời Local nối sau đó khen ngạc nhiên về tay lái, không nói về địa vị, vật sở hữu hay tiền.
+
+### 00595–00599: Randy nói tách nhịp, các vai ở câu lạc bộ
+- 00598/178–183s Randy nói “I talk more about / supply and demand” theo hai cue nối; Lucia đáp ở 181s, Randy nói tiếng Nga sau đó. Không gộp cue và không gán câu tiếng Nga cho Lucia.
+- 00599/250–322s dòng mờ nằm dưới Bartender, Bae-Luxe và Pooch không mặc định cùng người. Câu hỏi “Pooch, is that you?” không gán cho Pooch chỉ vì tag trên là Pooch. Dre'Quan ở 346s có nhãn nổi riêng.
