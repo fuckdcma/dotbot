@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 178,
+  "completed_clip_count": 183,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 178,
+  "next_file_index": 183,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T07:18:26.871Z",
+  "updated": "2026-12-16T07:23:49.499Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -275,7 +275,14 @@
     "context/gameplay_qa/v3_00176-00177_scene_anchors.tsv",
     "context/gameplay_qa/v3_00176-00177_tag_evidence.tsv",
     "context/gameplay_qa/v3_00176-00177_verified_fixes.tsv",
-    "translated_tagged/american_bot_ready_patch_757.tsv"
+    "translated_tagged/american_bot_ready_patch_757.tsv",
+    "context/gameplay_qa/v3_00178-00182_pass01.tsv",
+    "context/gameplay_qa/v3_00178-00182_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00178-00182_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00178-00182_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_688.tsv",
+    "translated_tagged/american_bot_ready_patch_687.tsv",
+    "translated_tagged/american_bot_ready_patch_689.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -288,116 +295,39 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 284,
+    "verified_english_exact": 288,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
   "prefetch_verified_count": 2,
   "last_batch": {
-    "scheduled_for": "2026-12-16T06:51:20+00:00",
-    "first_file": 138,
-    "last_file": 177,
-    "clip_count": 40,
-    "source_seconds": 13402.136974999998,
-    "verified_tags": 51,
-    "total_verified_tags": 284,
-    "verified_translation_fixes": 13,
+    "scheduled_for": "2026-12-16T07:21:20+00:00",
+    "first_file": 178,
+    "last_file": 182,
+    "clip_count": 5,
+    "source_seconds": 1677.0800000000002,
+    "verified_tags": 4,
+    "total_verified_tags": 288,
+    "verified_translation_fixes": 2,
     "corrections": [
       {
-        "file": 139,
-        "time_s": 191.4,
-        "patch": 1102,
-        "key": "0x6EEACED1",
-        "commit": "6525f59d8173dcca32b5b568285a56c3781c24f6"
+        "file": 179,
+        "time_s": 50,
+        "patch": 688,
+        "key": "0x9ED0B8DF",
+        "commit": "566a69f56c7a8f9a0a6e25bb3bf6b9f52e14d383"
       },
       {
-        "file": 140,
-        "time_s": 82.3,
-        "patch": 1103,
-        "key": "0xCBADD632",
-        "commit": "53965e1345e3fec57d71d160ba0e96ade33a1d57"
-      },
-      {
-        "file": 145,
-        "time_s": 49,
-        "patch": 754,
-        "key": "0x06BC69C7",
-        "commit": "6ce0851c72f54de404654598b040e7155d08d16b"
-      },
-      {
-        "file": 146,
-        "time_s": 9.4,
-        "patch": 754,
-        "key": "0x252C6CC7",
-        "commit": "6ce0851c72f54de404654598b040e7155d08d16b"
-      },
-      {
-        "file": 149,
-        "time_s": 145.4,
-        "patch": 679,
-        "key": "0xA8D5F0BB",
-        "commit": "6a32995d28a71e499436460545f41e14e57fb934"
-      },
-      {
-        "file": 157,
-        "time_s": 56.3,
-        "patch": 686,
-        "key": "0x00693994",
-        "commit": "f6cdd404faa29dbf525dabaff74d59c5c6baabd9"
-      },
-      {
-        "file": 160,
-        "time_s": 89.9,
-        "patch": 694,
-        "key": "0x6EFCCD0D",
-        "commit": "9305649d3416ed040b249776c669e1cce5b3be9e"
-      },
-      {
-        "file": 163,
-        "time_s": 24.1,
-        "patch": 694,
-        "key": "0xC040C8DE",
-        "commit": "9305649d3416ed040b249776c669e1cce5b3be9e"
-      },
-      {
-        "file": 166,
-        "time_s": 58.5,
-        "patch": 683,
-        "key": "0x5E051F5B",
-        "commit": "ecc8a17afd727cc795a11fa9f159b76bc3e7b6a0"
-      },
-      {
-        "file": 169,
-        "time_s": 277.5,
-        "patch": 810,
-        "key": "0xDD212C0B",
-        "commit": "cb076b7643c1583a83d7d48b3bca764a239a6429"
-      },
-      {
-        "file": 171,
-        "time_s": 338.2,
-        "patch": 810,
-        "key": "0x66F923A2",
-        "commit": "41871479233b250d1902e550b632b3e74aef0ecb"
-      },
-      {
-        "file": 172,
-        "time_s": 198.9,
-        "patch": 810,
-        "key": "0x7A53678C",
-        "commit": "41871479233b250d1902e550b632b3e74aef0ecb"
-      },
-      {
-        "file": 177,
-        "time_s": 242.8,
-        "patch": 757,
-        "key": "0x57D728E2",
-        "commit": "d35df53344263a0ee34944b4c2aeb96d4f0ef086"
+        "file": 182,
+        "time_s": 292,
+        "patch": 689,
+        "key": "0x7316457C",
+        "commit": "68a5c4621175803839f413eb73806b88f8134d15"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1627,
-    "work_elapsed_seconds_to_checkpoint_write": 1323,
-    "batch_size_decision": "Chọn 2 clip đã tải sẵn vì nhóm dài hơn không đủ đệm trước lượt kế. Lượt vào muộn trong khi kết nối máy; không cắt bớt kiểm tra để đủ số clip.",
+    "elapsed_seconds_to_checkpoint_write": 149,
+    "work_elapsed_seconds_to_checkpoint_write": 159,
+    "batch_size_decision": "Nhóm 5, có 1 clip 61 giây. Giữ khoảng an toàn trước lượt 14:51 và chỉ chốt mốc sau khi kiểm đủ dữ liệu.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -442,10 +372,11 @@
     "159 câu phần trăm có cụm trùng; 160 Nicole và 164 hai cụm khác cũng trùng nhiều key. Không gán chưa đủ căn cứ.",
     "168:338.8 mới có giữa cue Jason 0x7B2BFB68, chưa dùng làm căn cứ đổi xưng hô cả hàng.",
     "175:384.1 câu hỏi của Jason trùng bốn key tại bảng 277 nên chưa ghi tag key. Không lấy xưng hô của Mia áp sang Viper.",
-    "Giữ lời ẩn ngoài khung chưa có cue xác minh cho QA sau."
+    "Giữ lời ẩn ngoài khung chưa có cue xác minh cho QA sau.",
+    "178 lời Felipe, 181 lời Raul và 182 tiền ứng có nhiều key giống; chưa ghi tag hàng nếu thiếu variant."
   ],
   "prefetch_next": [
-    178,
-    179
+    183,
+    184
   ]
 }
