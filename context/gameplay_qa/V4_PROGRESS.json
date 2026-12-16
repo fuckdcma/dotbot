@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:59:23.137Z",
+  "updated_at": "2026-12-16T15:59:43.061Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 469,
+  "new_tag_rows_count": 470,
   "translation_edit_count": 48,
   "files_sample_reviewed": [
     {
@@ -9080,11 +9080,54 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00153.mp4",
+      "source_sha256": "c9efbee76ed2e123837dcadcedc2fd262cb28bb203582fcf4afa4b92e6aa1bd0",
+      "duration_s": 310.014,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1065,
+          "key": "0x72EEC656",
+          "record_id": "story000:888:151",
+          "en": "Frankie",
+          "vi": "Frankie",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1065,
+          "key": "0xC03F6E81",
+          "record_id": "story000:888:356",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        }
+      ],
+      "observations": [
+        "Delights là nơi họ ghé, Frankie tự giới thiệu Frankie Delight; tag hiển thị là Frankie. Lucia hỏi quần áo và Frankie nói trực tiếp với Vicki. Phần stream che chưa tính."
+      ],
+      "pending_records": [
+        "Câu tên Frankie có bốn bản ghi chứa cụm cuối; chưa xác định vế đầu qua phần bị che."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1065,
+          "commit": "31493a7437831a5bcafb61c00ba6b1ec79179175",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00153.mp4"
+    "part_00154.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
