@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:46:30.250Z",
+  "updated_at": "2026-12-16T14:46:33.193Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -48,7 +48,7 @@
   },
   "final_line_qa_count": 0,
   "new_tag_rows_count": 189,
-  "translation_edit_count": 19,
+  "translation_edit_count": 20,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -3752,11 +3752,43 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00054.mp4",
+      "source_sha256": "14bb53cd22a9070b8a799053136316dd1ee514a98a3d26cbd5505a6c3be9e341",
+      "duration_s": 395.2,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Boat and flight transition includes menu/reset discontinuities, so no continuous chronology assumed. At 346s the on-screen sender Lucia asks to move the bank visit to tomorrow; text message is not a speaker tag. Updated pronouns in that exact SMS and preserved the unconfirmed plan."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 532,
+          "key": "0xF1133A44",
+          "record_id": "final:898:14849",
+          "en": "We're not gonna make it to the bank. Can we please go tomorrow? Whole thing is kinda stressing me tf out a little.",
+          "old": "Mình không tới ngân hàng kịp đâu. Mai đi được không? Cả chuyện này làm tôi hơi căng đéo chịu được.",
+          "vi": "Mình không tới ngân hàng kịp đâu. Mai đi được không anh? Vụ này làm em hơi căng đến phát điên.",
+          "timecode_s": 346,
+          "why": "Tin nhắn hiển thị từ Lucia nối lời hẹn ở Fleeca. Giữ cách xưng hô anh/em, đây là lời xin dời sang ngày mai chứ không xác nhận đã đi.",
+          "commits": [
+            "dde4c841a87ee2f33b0a5e0e2dff62dd78487ce9"
+          ],
+          "readback": "normalized complete TSV; one Vietnamese field only"
+        }
+      ],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00054.mp4"
+    "part_00055.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
