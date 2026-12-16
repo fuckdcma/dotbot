@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 51,
+  "completed_clip_count": 56,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 51,
+  "next_file_index": 56,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T05:55:11.161Z",
+  "updated": "2026-12-16T05:57:45.949Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -103,7 +103,13 @@
     "context/gameplay_qa/v3_00046-00050_tag_evidence.tsv",
     "context/gameplay_qa/v3_00046-00050_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_776.tsv",
-    "translated_tagged/american_bot_ready_patch_1116.tsv"
+    "translated_tagged/american_bot_ready_patch_1116.tsv",
+    "context/gameplay_qa/v3_00051-00055_pass01.tsv",
+    "context/gameplay_qa/v3_00051-00055_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00051-00055_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00051-00055_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_1114.tsv",
+    "translated_tagged/american_bot_ready_patch_885.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -116,7 +122,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 124,
+    "verified_english_exact": 130,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -124,11 +130,11 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T05:51:20+00:00",
     "first_file": 46,
-    "last_file": 50,
-    "clip_count": 5,
-    "source_seconds": 1903.3693329999999,
-    "verified_tags": 8,
-    "total_verified_tags": 124,
+    "last_file": 55,
+    "clip_count": 10,
+    "source_seconds": 3759.5153339999997,
+    "verified_tags": 14,
+    "total_verified_tags": 130,
     "verified_translation_fixes": 2,
     "corrections": [
       {
@@ -146,9 +152,9 @@
         "commit": "47703a73edec5b67247519e0ad1322d8860d4523"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 231,
-    "work_elapsed_seconds_to_checkpoint_write": 153,
-    "batch_size_decision": "Nhóm 1: năm clip đã chốt; tiếp tục trong lượt.",
+    "elapsed_seconds_to_checkpoint_write": 386,
+    "work_elapsed_seconds_to_checkpoint_write": 308,
+    "batch_size_decision": "Nhóm 2: tiếp tục theo nhóm, đã kiểm tag và phân biệt lời ngoài khung.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -166,10 +172,11 @@
     "00032–00036: giữ chờ biến thể của một số câu quầy hoa, salon và thông tin sản phẩm không gắn khẳng định. Nối 00037 tại trại giam.",
     "00037–00041: lời chồng ở quán và trước cửa chưa gắn hết. Cảnh chuyển và trang phục không xác định trật tự toàn game. Tiếp 00042.",
     "00042–00045: giữ các cue nhóm, ngoài khung và vài câu qua điện thoại chưa khớp biến thể. Tiếp 00046.",
-    "00046–00050: các lời nền, người ngoài khung và SMS chưa gắn hết; tiếp 00051."
+    "00046–00050: các lời nền, người ngoài khung và SMS chưa gắn hết; tiếp 00051.",
+    "00051–00055: để chờ cue ngoài khung và nhãn nhóm ở các đoạn chuyển nhanh. Tiếp 00056."
   ],
   "prefetch_next": [
-    51,
-    52
+    56,
+    57
   ]
 }
