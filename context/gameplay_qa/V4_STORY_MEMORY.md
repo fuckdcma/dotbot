@@ -595,3 +595,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01012–01016: câu mỉa căng tin, Yasmani và nghĩa ở quầy
 - 01013/5–13s Jason hỏi Lucia từng sống ở đó, Lucia mỉa căng tin nhà tù năm sao; anh–em theo diễn biến, không phải lời khen thật.
 - 01014 Yasmani nhắc món trang sức trong tạp chí, hai variant lời nhớ tạp chí chưa phân được. 01015 Jason hỏi đói, Lucia chọc ‘big shot’. 01016/106s register là ngăn tiền tại quầy, không phải két sắt. 202s Locals chơi chữ pay attention; giữ giọng trêu và không gán xưng hô thân mật.
+
+### V4 01017–01021: Noah, Jeremy và Kingfishers
+- 01017 Noah nói với Jeremy rồi Jason chào; Noah sửa cách gọi tinh tinh. 01018 ghi lời Noah về nơi tự xưng sanctuary là lời nhân vật; không xác nhận các suy đoán của anh ấy.
+- 01019/130s Handler và Noah có tag sáng riêng; 298s Noah nói đã cứu một mạng, 322s Jeremy phản đối đưa tinh tinh lên thuyền. 01020 Noah gọi Jeremy; Local là cue khác. 01021/130,154s cùng nhãn nhóm Kingfishers nhưng hai bản ghi ambient, không gộp thành một người.
