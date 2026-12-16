@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 215,
+  "completed_clip_count": 220,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 215,
+  "next_file_index": 220,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T07:43:34.062Z",
+  "updated": "2026-12-16T07:47:01.905Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -323,7 +323,15 @@
     "context/gameplay_qa/v3_00208-00214_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_751.tsv",
     "translated_tagged/american_bot_ready_patch_660.tsv",
-    "translated_tagged/american_bot_ready_patch_872.tsv"
+    "translated_tagged/american_bot_ready_patch_872.tsv",
+    "context/gameplay_qa/v3_00215-00219_pass01.tsv",
+    "context/gameplay_qa/v3_00215-00219_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00215-00219_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00215-00219_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_666.tsv",
+    "translated_tagged/american_bot_ready_patch_1054.tsv",
+    "translated_tagged/american_bot_ready_patch_1052.tsv",
+    "translated_tagged/american_bot_ready_patch_1053.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -336,7 +344,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 330,
+    "verified_english_exact": 339,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -344,12 +352,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T07:21:20+00:00",
     "first_file": 178,
-    "last_file": 214,
-    "clip_count": 37,
-    "source_seconds": 14135.818331999999,
-    "verified_tags": 46,
-    "total_verified_tags": 330,
-    "verified_translation_fixes": 13,
+    "last_file": 219,
+    "clip_count": 42,
+    "source_seconds": 16439.818332,
+    "verified_tags": 55,
+    "total_verified_tags": 339,
+    "verified_translation_fixes": 14,
     "corrections": [
       {
         "file": 179,
@@ -441,11 +449,18 @@
         "patch": 870,
         "key": "0xB474C8E1",
         "commit": "aa7cf4323f507637671dff202f435e911329cccc"
+      },
+      {
+        "file": 218,
+        "time_s": 164.7,
+        "patch": 1052,
+        "key": "0x9AC88DC4",
+        "commit": "ea9692d38b13e8f350c640b53764799350453805"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1334,
-    "work_elapsed_seconds_to_checkpoint_write": 1344,
-    "batch_size_decision": "Nhóm 7 nhờ ba đoạn 72–90 giây; giữ không gán lời mờ hoặc chỗ che.",
+    "elapsed_seconds_to_checkpoint_write": 1542,
+    "work_elapsed_seconds_to_checkpoint_write": 1552,
+    "batch_size_decision": "Nhóm 5 dài; dùng lời tiếp để khóa một biến thể Bouncer, không dựa câu ngắn đơn độc.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -497,10 +512,11 @@
     "195 câu Jason và Valentina trùng biến thể; 196 câu Trust me trùng câu đơn và hàng ghép, chưa khóa.",
     "Lượt đáp sau 199:269.5 chưa chốt speaker; giữ mờ.",
     "Các câu ở buổi hướng dẫn dài cần đọc đủ vế trước khi cập nhật xưng hô hoặc thuật ngữ trên hàng.",
-    "209 cuộc gọi Abe trùng hai key; 213 phụ đề bị che không đủ khóa hết biến thể."
+    "209 cuộc gọi Abe trùng hai key; 213 phụ đề bị che không đủ khóa hết biến thể.",
+    "215 Jason nói cần light chưa đủ để quyết giữa nghĩa đen và bóng; giữ bản hiện tại."
   ],
   "prefetch_next": [
-    215,
-    216
+    220,
+    221
   ]
 }
