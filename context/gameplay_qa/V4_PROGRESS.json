@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:55:21.227Z",
+  "updated_at": "2026-12-16T23:56:56.007Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2080,
-  "translation_edit_count": 320,
+  "new_tag_rows_count": 2085,
+  "translation_edit_count": 321,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -12619,10 +12619,195 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01147.mp4",
+      "source_sha256": "b313bf5a8887627c90c8bd061beba1c2ee3801f6260ba91ecde2f7b06e68e655",
+      "source_drive_id": "1hts3qEFJ43YgD4COoRCd1gwtSof-f_a0",
+      "duration_s": 382.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 454,
+          "key": "0x1850D364",
+          "record_id": "final:583:275",
+          "en": "Local",
+          "vi": "Dân địa phương",
+          "timecode_s": 130
+        },
+        {
+          "patch": 97,
+          "key": "0x8EA66F90",
+          "record_id": "final:111:335",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1154,
+          "key": "0xE5708C9D",
+          "record_id": "story000:1223:317",
+          "en": "Yasmani",
+          "vi": "Yasmani",
+          "timecode_s": 34
+        }
+      ],
+      "observations": [
+        "34s Yasmani báo một chỗ đáng xem; 130s Local tự giới thiệu là tài xế RydeMe; 202s tag Locals thuộc một lượt khác. Giữ nguyên tên RydeMe."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 454,
+          "commit": "011f4168fca4ab5ad698e164eee07b69e9688d6d",
+          "n": 1
+        },
+        {
+          "patch": 97,
+          "commit": "f95bd3b692c3ae18259c3af626325d577ad72473",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01148.mp4",
+      "source_sha256": "07c6532e47aa8c9e86c9ee8984ee1eb1b58efef3ba785e332454c974ae22b39b",
+      "source_drive_id": "1Wj0QDkVr2nIk9rh6wagFHrbNCdH5mr1d",
+      "duration_s": 330.312667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 62,
+          "key": "0xC95D999F",
+          "record_id": "final:58:236",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s dân địa phương buông lời miệt thị trực tiếp; sửa cách dịch máy móc. 250s Jason là lượt riêng, không gán biến thể câu cảm thán ngắn."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "062",
+          "key": "0xC95D999F",
+          "rec": "final/58/236",
+          "en": "Why'd I even fuss with a limpdick like you?",
+          "old": "Tội gì tao dây với đồ cu mềm như mày?",
+          "vi": "Tội gì tao dây với thằng yếu sinh lý như mày?",
+          "timecode_s": 154,
+          "why": "Lời miệt thị trực tiếp của NPC; bỏ lối dịch từng chữ và giữ ý chê bất lực.",
+          "commits": [
+            "62d6bc8440b6dc78bc1685c6aa810ab9887a0278",
+            "fe43a96a538f62ace5796434d9e6f07f5513d948"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 62,
+          "commit": "9f1412af083460f69941687b9e0d49e3d7260d8a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01149.mp4",
+      "source_sha256": "55e7c3dfb83cb6a03a723c33bcfc47cb1b71de076318b26b28e80b525ded00f9",
+      "source_drive_id": "1E_o7nErsCecFzG5MbHZ5MHrtPIjdB4Gb",
+      "duration_s": 47.733333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s Ambrosia và 21s North Kelly County là nhãn địa danh; từ 29s chuyển sang giao diện điện thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01150.mp4",
+      "source_sha256": "f101aac548552f5f46831f3455d32872e90f34bc0fd0589ae7e815469ed5ae8f",
+      "source_drive_id": "1AvxSYzorVMh-1zvGPWXS-qM5z3jXw87g",
+      "duration_s": 376.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "178s menu xe cho thấy Lucia’s ’88 Comet; không phải nhân vật lên tiếng. Mẫu ở các mốc còn lại là di chuyển và chuyển cảnh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01151.mp4",
+      "source_sha256": "fa27ad42edad08438178b83e4ecf38df8145dc25b1f3aed4a5029c70dd82cb2d",
+      "source_drive_id": "1Jkngp6905zFk09J4pGd1t1hIXdlLaDd1",
+      "duration_s": 382.916667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 784,
+          "key": "0x2F020D72",
+          "record_id": "story000:355:205",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 785,
+          "key": "0xAA2F9BC3",
+          "record_id": "story000:355:417",
+          "en": "Yasmani",
+          "vi": "Yasmani",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Yasmani chào nhóm; 130s Lucia hỏi việc ở quầy; 154s Gambit Bay chỉ là địa danh trên bản đồ. 322s Jason là tên người gửi tin nhắn."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 784,
+          "commit": "5675ca8a0945e6a5ae62fe29ab7031e16823684b",
+          "n": 1
+        },
+        {
+          "patch": 785,
+          "commit": "89d7d86dea42a4c1c73dae15fb22393ba6e424b7",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01147.mp4"
+    "part_01152.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -12998,6 +13183,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1147,
-  "last_sequential_clip": 1146
+  "files_sample_reviewed_count": 1152,
+  "last_sequential_clip": 1151
 }
