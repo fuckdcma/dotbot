@@ -525,3 +525,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00925–00926: Local trong cửa hàng gắn từng cue; hai dòng sáng Local ở 00925/346s có hai lượt đối đáp. ERIS và các lựa chọn đồ là giao diện. ‘Reps’ chỉ giày nhái.
 - 00927/154s: DWNPLY nêu ví dụ lời nhắn để ký lên đôi giày. ‘Stay in school’ là ‘đừng bỏ học’, không phải chỉ nhắc đi học đủ buổi. 298s Cash City Gang là nhãn hiển thị, không xác định danh tính cá nhân.
 - 00928/34–130s: Dre’Quan nói về Speedshop, và DWNPLY xen lời; tách theo tag. 178–226s là điện thoại, không gán thông tin màn hình cho người đang nói.
+
+### V4 00929–00933: hai tiếng trong xe, Randy và Lucia
+- 00929/298s: Tourists hoảng hốt và Jason lên tiếng riêng. Hai tag sáng cùng lúc, không phải dòng mờ của một người.
+- 00930/154s: Randy đánh dấu Dubsta đã xong rồi chê tên đó. Patch 793/0x8B024C95 chỉnh trạng thái hoàn tất và đối tượng bị chê.
+- 00931/154s: Lucia gọi về két sắt, bản ghi có lời đệm ’Ey! (patch 1033), không lẫn bản 1041. 00932/178s hai người cùng nhãn Stranger không mặc định là một giọng.
