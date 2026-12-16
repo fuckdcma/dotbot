@@ -258,3 +258,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ## V4 00413–00417: chuyện Lucia kể về mẹ
 - 00413/04:46–05:10: mạch PTFR_CHAT_MIA_POST. Lucia nói mình có thể đã bảo mẹ là Jason không muốn có con rồi lại nói đã gọi anh. Giữ “hình như/có khi” của lời kể; đây không phải ý Jason tự xác nhận. “She” nối về mẹ Lucia.
 - 00413/01:22–01:27 Stranger tìm thấy đồ và phàn nàn màn hình nứt. 00415/04:10 Stranger tự xưng Caden O, đó là thông tin trong lời thoại, không ghi đè Tagname_EN hiển thị. 00417/01:22 “out for a minute” nghĩa là ở ngoài khá lâu, không phải đúng một phút.
+
+## V4 00427–00447: Tatánka, chỉ số và mối nghi về ổ cứng
+- 00427/02:58 Yasmani nhận dây chuyền Tatánka và nói xen Tây Ban Nha, không dùng bản ghi Vaquero; 00438/00:37 ông lại xác nhận đây là dây chuyền. Hai dòng là lời ông, không suy danh tính Clerk.
+- 00439/03:22 Lucia nhận xét với Jason về người có trang Peekhole; khoản tiền chỉ là suy đoán. 00444/00:05 cô nhắc Jason dùng đồ bổ trợ trước tập, không chỉ loại cụ thể.
+- 00445/00:34–02:34 ở tab Gangs, Operation Goods Stolen là **giá trị** hiện bằng tiền theo băng nhóm; không phải nút hành động. Đã sửa 504:0xF698283F.
+- 00447/03:22 Lucia nhắc chuẩn bị bữa tối với Brian/Lori. 04:34–04:58 cô nghi dữ liệu trong ổ cứng chứa chuyện khuất tất; Jason đưa giả thuyết về tiền, chưa biết chắc. 05:46 thấy hai Stranger: mạch Marv nói về Clint và Jaylah đáp “Mm-hmm. If you say so,” nay đã khóa 728:0xB529A811.
