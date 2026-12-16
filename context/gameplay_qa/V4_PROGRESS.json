@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T19:00:28.575Z",
+  "updated_at": "2026-12-16T19:02:43.297Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1342,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1119,
-  "translation_edit_count": 194,
+  "new_tag_rows_count": 1122,
+  "translation_edit_count": 195,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -24471,11 +24471,159 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00438.mp4",
+      "source_sha256": "f904911f2999fdb72240f312136f0985513726ef5a3de79a8ce2f5b9df3cb902",
+      "source_drive_id": "19PpOwMw6xLyQ9oiOxGxTc9cQ5PB4iwDx",
+      "duration_s": 60.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 786,
+          "key": "0xA317FFC2",
+          "record_id": "story000:355:951",
+          "en": "Yasmani",
+          "vi": "Yasmani",
+          "timecode_s": 37
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "21s Clerk chào ở Tropik Haze; trùng câu ngắn chưa khóa key. 37s Yasmani xác nhận dây chuyền và trêu nghe lời, không thay người nói bằng Clerk; Little Cuba là tên khu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 786,
+          "commit": "cdc6d999d383e189042c986fb840e847519fffa9",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00439.mp4",
+      "source_sha256": "0fde0bf86bbe1483394e2d2cd5e8040d346f5ab2bb5d9130f06f2ebcfefcf173",
+      "source_drive_id": "10ncVbGXj74fJkBPAjvqpXJVxk_KszTf8",
+      "duration_s": 327.146,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1096,
+          "key": "0x9F02E3D5",
+          "record_id": "story000:1016:900",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        },
+        {
+          "patch": 59,
+          "key": "0x26C93F27",
+          "record_id": "final:53:311",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s lời Local ngắn chưa khóa, 130s Local thúc làm gì đó. 202s Lucia nói với Jason, nhận định về tiền và trang Peekhole của người khác chỉ là phỏng đoán."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1096",
+          "key": "0x9F02E3D5",
+          "rec": "story000/1016/900",
+          "en": "~sl:0:4.16~I can believe that. Girl's probably making a lot of money on her own anyways.~sl:0.24~I saw her Peekhole...",
+          "old": "~sl:0:4.16~Tôi tin đấy. Chắc cô ấy tự kiếm được khối tiền rồi.~sl:0.24~Tôi thấy Peekhole của cô ấy...",
+          "vi": "~sl:0:4.16~Nghe cũng có lý. Chắc cô ấy tự kiếm được khối tiền rồi.~sl:0.24~Em có thấy trang Peekhole của cô ấy...",
+          "timecode_s": 202,
+          "why": "Lucia nói với Jason ở PTFR_CHAT_C3_SAFEHOUSE, giữ giọng gần gũi, và nhận định về khoản tiền vẫn chỉ là suy đoán.",
+          "commits": [
+            "849a0abc457a71abec8723db4ab75089e6753fb1",
+            "7ec073a7afd1ea07ab9072c6eb761b7b982784d2"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1096,
+          "commit": "f1d8e0adc0b583da5489df1be0c82539364c6d38",
+          "n": 1
+        },
+        {
+          "patch": 59,
+          "commit": "01183c0237c60d86e076a4ddb647e0960ebbd875",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00440.mp4",
+      "source_sha256": "fd08ced40e49ab06897a30e44f6e403b858ed16188a1ea12c830a98072788237",
+      "source_drive_id": "1zb4p_HbVKMdoHpxD3EfSlbyOeDsBgWFJ",
+      "duration_s": 52.566667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mẫu ngắn chuyển từ xe sang đi bộ và vào trong; nút HUD là giao diện, không có thoại đủ căn cứ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00441.mp4",
+      "source_sha256": "d6bbd45ac0a009e21f6ab81d9fa5da5ba5533d56e696967e33240947e5e7b7d6",
+      "source_drive_id": "1XC7A1XjWvpg-JOaaE57mJ_oTsGjEPDeB",
+      "duration_s": 78.55,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "37s Get Dressed là nút trong căn hộ; các khung khác không cho tag đủ rõ, không suy lời từ hình."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00442.mp4",
+      "source_sha256": "195ea4474f4b5aa691600160e451cd681a4e5d6b647b053644d2fea024431529",
+      "source_drive_id": "1J87kta56x1OEdg4O-Y9lTpTGjKLnXaKO",
+      "duration_s": 385.067333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Examine và 106–322s giao diện chọn áo, giày, màu. ASR đầu clip lặp câu/chưa có phụ đề khớp; không gán cho nhân vật."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00438.mp4"
+    "part_00443.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
