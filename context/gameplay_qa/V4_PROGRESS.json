@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:12:47.670Z",
+  "updated_at": "2026-12-16T16:13:54.557Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 519,
-  "translation_edit_count": 52,
+  "new_tag_rows_count": 523,
+  "translation_edit_count": 53,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -10150,11 +10150,87 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00177.mp4",
+      "source_sha256": "98f464ed87dc45934e6901547e5f70eb8466694e339edd389dab2aa945331247",
+      "duration_s": 325.900666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 954,
+          "key": "0xC9E1F00D",
+          "record_id": "story000:799:2",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 10
+        },
+        {
+          "patch": 955,
+          "key": "0xD193FF49",
+          "record_id": "story000:799:279",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 82
+        },
+        {
+          "patch": 955,
+          "key": "0x0B12EB4E",
+          "record_id": "story000:799:202",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 106
+        },
+        {
+          "patch": 955,
+          "key": "0x6CBD2E75",
+          "record_id": "story000:799:252",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Có hai giọng Người lạ. Câu 'little shits' chỉ cự đà, xác nhận bằng mục tiêu HUD và câu sau nói iguanas, không phải chó con. Câu 'ngủ cũng bắn được' là lời khoe NPC."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "955",
+          "key": "0x0B12EB4E",
+          "rec": "story000/799/202",
+          "en": "Sneaky little shits are spreading all over Leonida.",
+          "old": "Lũ chó con lén lút đó đang lan khắp Leonida.",
+          "vi": "Lũ cự đà quỷ quái này đang lan ra khắp Leonida.",
+          "timecode_s": 106,
+          "why": "Đối tượng trong mục tiêu và câu kế là iguanas; không phải chó. Giữ sắc thái bực bội.",
+          "commits": [
+            "510a17e7271e09feee26527b92499ba07c1701a0",
+            "8cfd055995d0c64ef53d4040ed3000f0dcc54b74"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 954,
+          "commit": "55b77a522878554d3052bd0b1f481d480d0faafc",
+          "n": 1
+        },
+        {
+          "patch": 955,
+          "commit": "9439fc5961af61fdb3ce0d9bf22963463dd02b01",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00177.mp4"
+    "part_00178.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
