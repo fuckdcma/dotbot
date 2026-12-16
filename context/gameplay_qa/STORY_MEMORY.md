@@ -1318,3 +1318,17 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00040 · 00:08–01:55 | 0xF7AE003E;0xE251BC64 | Andy và Mattia nói với Jason ở hai đoạn riêng. Không gộp các lời nền và đoạn chơi bi-a vào cùng cuộc trò chuyện. |
 | 00041 · 00:08–04:40 | 0xD5E9B90E;0x29683557;0x3ECCE014 | Từ quán chuyển về nhà. Mattia nói ở lối ra; Lucia đáp Jason ở cầu thang rồi trong nhà. |
 | 00041 · 04:40–07:42 | — | Jason chuẩn bị rời nhà. Giao diện không phải lời thoại; nối 00042. |
+
+## Gameplay v3 · 42–45
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00042 · 00:10–05:25 | — | Jason đi đường, xem bản đồ và có các cuộc gọi/nhắc điện thoại. Tên trong HUD không tự khớp từng dòng thoại. |
+| 00042 · 05:25–06:48 | — | Jason tới bến, rồi di chuyển trên nước. Gợi ý trên HUD không phải lời NPC. |
+| 00043 · 00:00–01:00 | — | Cảnh ven nước; tag nhóm Kingfishers không xác định cá nhân. Các câu ngắn và tiếng nền chưa gắn biến thể. |
+| 00044 · 00:06–00:10 | 0xA02BDA50 | Donnie gọi Jason. Cụm sở hữu tiếng Anh nhắc một người từng ngồi tù, không phải cả nhóm. |
+| 00044 · 00:48–04:49 | — | Di chuyển trên nước, trở về khu nhà và có cuộc gọi khác. Màn hình subscribe cuối clip là của người đăng, không phải nội dung game. |
+| 00045 · 01:35–04:05 | 0x0721FA1E | Jason vào ngân hàng Fleeca, nói với nhân viên về ứng dụng; giao diện và lời nhân vật là hai nguồn riêng. |
+| 00045 · 04:55–06:20 | 0xCAEF7F22 | Jason nói với Lucia ở nhà về dự tính đi Liberty State. Đây là dự tính trong cảnh, không xác nhận hai người đã đi. Nối 00046. |
