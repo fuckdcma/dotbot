@@ -443,3 +443,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00720–00721 Score, Cardio Workout và Reps là UI phòng tập. 00724/154s câu ‘good side’ nằm trong cảnh camera; giữ cách đọc có thể là lời châm biếm về góc quay. 00724/178s hai tag Cop sáng xen lượt, không đủ để coi cùng người.
 - 00726/58s Randy chơi chữ Gauntlet Hellfire/hell khi thấy xe; gạch khỏi danh sách là đã có chiếc xe. 00727/202s Lucia nhớ căn nhà chung ở vùng Keys, ‘coffee table’ là bàn trà. 00727/226s Mattia là người được giới thiệu.
 - 00728/13s Jason gọi Lu. 00729/130s Evelyn đang nói tới bức tượng theo câu trước trong hồ sơ, nhưng có hai mục nguồn giống hệt; không xuất tag khi chưa khớp. 00729/226s Jason's House là nhãn địa điểm.
+
+### V4 00730–00734: Dorean và đoạn lặn với Todd
+- 00730/250s Dorean bất ngờ khi gặp lại Jason. 298–370s là Drunken Man, không dùng lời lảm nhảm để xác nhận danh tính hay tên nhóm. 00731/106s Jason nhắc hàng xóm cũ, 202s Residential House là giao diện.
+- 00733/82s hiện Todd, đến 154–178s hiện Sir Todd Bancroft; giữ đúng nhãn từng cue. Cartel Member ở 322s là người khác. 00734/322s và 394s hiển thị La Polilla Negra; giữ tên riêng và không biến ‘loose ends’ thành hành động cụ thể không có trong câu.
