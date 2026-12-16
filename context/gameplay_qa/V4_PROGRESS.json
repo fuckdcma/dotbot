@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:24:16.553Z",
+  "updated_at": "2026-12-16T15:24:52.053Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 286,
+  "new_tag_rows_count": 287,
   "translation_edit_count": 31,
   "files_sample_reviewed": [
     {
@@ -5838,11 +5838,43 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00100.mp4",
+      "source_sha256": "f563f18e52c2c31231ba2e27dbfba41b2e9095b2a6c57a2143d79e8648664af3",
+      "duration_s": 395.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 169,
+          "key": "0xF4A0E042",
+          "record_id": "final:204:8",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đi thuyền ban đêm, có thoại riêng của Người lạ ở bến; lời chửi khớp record duy nhất, còn tiếng reo không đủ phân biệt biến thể. 'Leave the area' là mục tiêu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 169,
+          "commit": "e1cf70c4cf3d077bd328725b3c7c3ec8926f1ce1",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00100.mp4"
+    "part_00101.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
