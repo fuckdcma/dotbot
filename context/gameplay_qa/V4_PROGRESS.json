@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:18:06.156Z",
+  "updated_at": "2026-12-16T17:18:37.218Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 868,
@@ -14995,7 +14995,8 @@
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00254.mp4"
+    "part_00254.mp4",
+    "part_00255.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15004,21 +15005,21 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-16T16:21:20Z",
-    "started_at": "2026-12-16T16:21:39.685Z",
-    "recorded_at": "2026-12-16T16:47:43.775Z",
-    "run_wall_seconds": 1564,
-    "seconds_from_schedule": 1584,
-    "source_seconds": 11741.083,
-    "clips_sampled": 36,
-    "new_exported_tag_rows": 99,
-    "translation_edits": 23,
+    "scheduled_for": "2026-12-16T16:51:20Z",
+    "started_at": "2026-12-16T16:51:26.603Z",
+    "recorded_at": "2026-12-16T17:18:37.218Z",
+    "run_wall_seconds": 1631,
+    "seconds_from_schedule": 1637,
+    "source_seconds": 9553.767,
+    "clips_sampled": 33,
+    "new_exported_tag_rows": 82,
+    "translation_edits": 27,
     "prefetched": [
-      "part_00221.mp4",
-      "part_00222.mp4"
+      "part_00254.mp4",
+      "part_00255.mp4"
     ],
-    "next_scheduled_for": "2026-12-16T16:51:20Z",
-    "end_reason": "Stopped after 00220 with the next two files verified. The next group did not fit the remaining time for evidence checks, checkpoint and the two-minute buffer.",
+    "next_scheduled_for": "2026-12-16T17:21:20Z",
+    "end_reason": "Stopped after 00253 after verifying two prefetched files. A further group would not fit with evidence checks, checkpoint and the two-minute buffer.",
     "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
   },
   "run_history": [
@@ -15092,6 +15093,24 @@
       ],
       "next_scheduled_for": "2026-12-16T16:21:20Z",
       "end_reason": "Verified staging and repo readback before the next run with at least a two-minute buffer.",
+      "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
+    },
+    {
+      "scheduled_for": "2026-12-16T16:21:20Z",
+      "started_at": "2026-12-16T16:21:39.685Z",
+      "recorded_at": "2026-12-16T16:47:43.775Z",
+      "run_wall_seconds": 1564,
+      "seconds_from_schedule": 1584,
+      "source_seconds": 11741.083,
+      "clips_sampled": 36,
+      "new_exported_tag_rows": 99,
+      "translation_edits": 23,
+      "prefetched": [
+        "part_00221.mp4",
+        "part_00222.mp4"
+      ],
+      "next_scheduled_for": "2026-12-16T16:51:20Z",
+      "end_reason": "Stopped after 00220 with the next two files verified. The next group did not fit the remaining time for evidence checks, checkpoint and the two-minute buffer.",
       "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
     }
   ]
