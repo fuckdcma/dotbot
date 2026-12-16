@@ -1229,3 +1229,18 @@ Rà mẫu cửa sổ audio và khung hình. Tag chỉ lấy từ phụ đề đ�
 | 00013 · 00:33–00:36 | 0x0AA049C5;0x1C61ED48 | Cal hỏi nửa đùa Jason có muốn mình nán lại không; Jason bảo không nên. Sửa câu đáp dựa trên đúng lượt trước, không áp cho biến thể khác. |
 | 00013 · 00:36–04:40 | — | Đoạn chơi và chỉ dẫn HUD tách khỏi lời hai người trong xe; giọng nền và các cue ngắn chưa gán. |
 | 00013 · 04:43–06:06 | — | Cuộc gọi khác Brian–Jason; tên người gọi có xác minh trên hình, chưa gán các dòng trùng. Cuối clip tiếp tục hành trình; nối clip 00014. |
+
+## Gameplay v3 · 00014–00016
+
+Rà mẫu theo cửa sổ audio và khung hình. Tag chỉ ghi khi đọc trực tiếp, đối chiếu SQLite và patch nguồn. Các mốc tính theo từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh xác minh |
+|---|---|---|
+| 00014 · 00:00–01:42 | — | Nối đoạn lái xe lúc chạng vạng; chủ yếu hình và HUD. ASR không cho ứng viên thoại; không coi kết quả đó là bằng chứng không có lời nền. |
+| 00015 · 00:00–02:55 | — | Nối xe tới gara rồi chuyển qua giao diện. Dòng chỉ dẫn trên màn hình khác phụ đề người nói. |
+| 00015 · 03:15–03:18 | 0x2547A7B9 | Jason gọi Paradise Taxi; phụ đề hiện Taxi Driver. Câu báo xe tới có key dành riêng cho Jason. Câu mở đầu có nhiều key cùng nhân vật, để trống. |
+| 00015 · 06:25 | 0x28C4B552 | Mandy gọi trực tiếp Bert trong phụ đề dù khung hình theo Jason. Chưa xác minh nguồn phát lời; không coi là Mandy nói với Jason. |
+| 00015 · 06:42–07:37 | 0xF07D73C0;0x2D2DCB60;0x910DEE8C;0x1318FFA9;0x98A4E50D;0xA94C2953 | Shirley, hàng xóm của Jason, nhờ một việc liên quan tới ly Mai Tai. Jason đáp ở mốc 07:11, sửa cách gọi Shirley, không để Jason gọi cô ấy là cháu. |
+| 00016 · 00:03–00:31 | 0xBC5CD583 | Nhiệm vụ trên bản đồ tách khỏi Shirley trực tiếp nhắc việc nhờ Jason. Giữ cách Shirley gọi Jason là cháu ở cảnh này. |
+| 00016 · 00:32–04:10 | — | Đổi sang cảnh ở nhà, rồi cuộc gọi Joey–Jason. Joey hỏi có cần cử người qua; nhiều key trùng nên để mở. |
+| 00016 · 05:50–07:44 | 0xAB462EF7 | Mandy/Bert nói chuyện trước nhà, sau đó Mandy trực tiếp nói với Jason trong nhà. Lời Mandy khoe quản lý rất nhiều người là lời nhân vật, không phải dữ kiện. Câu của Bert về bồn rửa còn trùng nhiều key. Nối clip 00017 từ bên trong nhà. |
