@@ -341,3 +341,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00563–00567: HUD tập luyện và các lượt thoại đồng thời
 - 00563–00564: vòng quay là lớp phủ stream, tách khỏi UI game. Kettlebell Swings (16kg) là vung tạ chuông, Lat Pulldowns là kéo xô; giữ số và đơn vị khi rà các bản UI.
 - 00567/82s: Jason và Lucia cùng có tag riêng trên hai dòng, không áp quy tắc dòng mờ khi nhãn Lucia thực sự hiển thị. Kitty Litter là tên riêng ngữ cảnh này, không dịch thành cát vệ sinh mèo.
+
+### 00568–00571: Kyle, Đặc vụ và lời phỏng đoán về Mutandis
+- 00570 McKittrick Farm: Agent gọi tên Kyle ở 58s, Kyle nói ở 154s. Nhãn Talk to Kyle là mục tiêu HUD, không gán cho câu của đặc vụ.
+- 00571/226s: hội thoại CONV_515_0106 cho thấy Kyle là người Jason nói Mutandis có thể tiếp tục truy tìm; đó vẫn là phỏng đoán trong lời thoại với Lucia.
