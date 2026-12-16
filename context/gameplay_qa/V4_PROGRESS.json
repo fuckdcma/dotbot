@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:32:52.228Z",
+  "updated_at": "2026-12-16T23:34:25.760Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1999,
-  "translation_edit_count": 314,
+  "new_tag_rows_count": 2004,
+  "translation_edit_count": 315,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -10597,10 +10597,186 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01097.mp4",
+      "source_sha256": "61d56a5b6bb2e2de6aef1bfb85e747eca385669a4cafb09559e0cbf4bd21d212",
+      "source_drive_id": "1BMM-IxM0uxWV4wj7YW2GhmDjqfG0Y-ug",
+      "duration_s": 63.85,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "La Polilla Negra dùng tiếng Tây Ban Nha; Karim là cue riêng. Bộ đếm và nhắc nhiệm vụ là UI, không chuyển thành hướng dẫn thực tế."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01098.mp4",
+      "source_sha256": "30086ac6e825f57e8500e655af42ad42f1def48b928b458e8376225bcaf8fc54",
+      "source_drive_id": "1u-URISVMUWDr6hPRP_g2QO6wsOluLsMz",
+      "duration_s": 400.983333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 690,
+          "key": "0xA145660C",
+          "record_id": "story000:105:1898",
+          "en": "Nicole",
+          "vi": "Nicole",
+          "timecode_s": 250
+        },
+        {
+          "patch": 691,
+          "key": "0x1ACB7CD9",
+          "record_id": "story000:105:2305",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "250s Nicole nhắc giữ nhịp, đổi ‘Chậm và đều’ thành lời nói tự nhiên. 322s Raul lên tiếng, 394s Police là tag nhóm riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "690",
+          "key": "0xA145660C",
+          "rec": "story000/105/1898",
+          "en": "Slow and steady.",
+          "old": "Chậm và đều.",
+          "vi": "Từ từ, đều tay.",
+          "timecode_s": 250,
+          "why": "Nicole nói ngắn để nhắc giữ nhịp, không phải tên chỉ số. Câu Việt giữ giọng hướng dẫn trong lời thoại game.",
+          "commits": [
+            "9b20001b8d893625dacc0f6b9f60082425b85d97",
+            "63be66d90926a494f9ec09a768ce36ff2940793a"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 690,
+          "commit": "a1a9592a1bddb8aba077bd80ed0e7a0bfe7c15e6",
+          "n": 1
+        },
+        {
+          "patch": 691,
+          "commit": "7a939ee983a726a40c56c4a13aa53f52ad4b7b00",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01099.mp4",
+      "source_sha256": "dad0a030fd783d1184c99020ef5490ff34b500ea2757ee181682601bdddb6726",
+      "source_drive_id": "1WMtcvHqCxP1b5a_qs4rYHt61k_XdvZi2",
+      "duration_s": 399.734,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 690,
+          "key": "0xB7BBF42A",
+          "record_id": "story000:105:2155",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Raul và Andrea có lượt độc lập; 298s lời Raul kèm chỉ dấu Tây Ban Nha. Không gán tag sáng cho thông báo mục tiêu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 690,
+          "commit": "1521021702be6cdfd7491a0d9f603cac96cb17db",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01100.mp4",
+      "source_sha256": "7d22fe707c2d71571269ace94b708e05c1a9b4d8b7a20685198b04d4da1147ef",
+      "source_drive_id": "1HNA2X25yONIGL0yi8-DBn1BOqKGch1iv",
+      "duration_s": 364.966667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 687,
+          "key": "0x923823E4",
+          "record_id": "story000:105:684",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 346
+        },
+        {
+          "patch": 688,
+          "key": "0xA65E389D",
+          "record_id": "story000:105:1065",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s Jason hỏi về hòn đảo. 202s gọi Lu có hai bản ghi giống, để pending. 346s là Raul chê việc người khác làm, không phải Jason."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 687,
+          "commit": "fc5422ccdf5e9a379d8ac795f929daff0f96b5ca",
+          "n": 1
+        },
+        {
+          "patch": 688,
+          "commit": "07e6d4cae4f8e3259408040bc4cbc5528c45abeb",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01101.mp4",
+      "source_sha256": "d163937b3816b599ae9eff51a44a169316653c209a16c8e38093d9f84d8456e6",
+      "source_drive_id": "1W62Ix7q5hmsZ37VMHhbGcG7TbJ3q2r8E",
+      "duration_s": 41.1,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Clip ngắn ban đêm trong đoạn căng thẳng của game. Chữ mục tiêu là HUD, không có tag thoại xác minh trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01097.mp4"
+    "part_01102.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -10958,6 +11134,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1097,
-  "last_sequential_clip": 1096
+  "files_sample_reviewed_count": 1102,
+  "last_sequential_clip": 1101
 }
