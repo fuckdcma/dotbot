@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:54:31.450Z",
+  "updated_at": "2026-12-16T15:54:43.167Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 435,
+  "new_tag_rows_count": 438,
   "translation_edit_count": 44,
   "files_sample_reviewed": [
     {
@@ -8459,11 +8459,71 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00144.mp4",
+      "source_sha256": "89c9f3cf304c787a5f1474cf94c32773af06da817562d8e21239f89b28023011",
+      "duration_s": 443.233333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 704,
+          "key": "0x5C280D67",
+          "record_id": "story000:121:294",
+          "en": "Gang Member",
+          "vi": "Thành viên băng nhóm",
+          "timecode_s": 442
+        },
+        {
+          "patch": 707,
+          "key": "0x68E186CC",
+          "record_id": "story000:125:124",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        },
+        {
+          "patch": 709,
+          "key": "0xF82737C2",
+          "record_id": "story000:125:1037",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia giúp Jason khi anh bị thương rồi nói với Cal về xe; cuộc gọi sau là một lượt riêng. Dòng mờ 'Whoa, what?' không thuộc tag Lucia. Clip chuyển cảnh ở cuối, tách lời thành viên băng nhóm."
+      ],
+      "pending_records": [
+        "Hai nhánh lặp câu về bệnh viện và tình trạng của Jason; chưa chọn key của nhánh chỉ bằng nội dung trùng."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 704,
+          "commit": "a2735767a652b90f8b47ae388ba61f23b3f147b8",
+          "n": 1
+        },
+        {
+          "patch": 707,
+          "commit": "36c5792aefeff64914c1825f815ad63a7228a316",
+          "n": 1
+        },
+        {
+          "patch": 709,
+          "commit": "fa503be004ceacd0c6d65d2f11a5418c4bb34848",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00144.mp4"
+    "part_00145.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
