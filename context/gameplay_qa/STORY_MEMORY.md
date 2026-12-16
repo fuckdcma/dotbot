@@ -1199,3 +1199,18 @@ Rà mẫu bằng hình lấy theo khoảng, cửa sổ ASR và đọc lại tag 
 | 00007 · 02:30–04:50 | 0x387D7E04;0x8BD624B4;0x5DFDC900;0xD47DB602 | Bản ghi điện thoại trại giam khác Lucia. Lucia báo khả năng được ra; Jason trả lời từ đầu dây bên kia. Xưng anh–em cho chính cuộc gọi này. Bản trùng câu bảng 324 có lời kề khác, giữ nguyên. |
 | 00007 · 05:10–06:08 | 0xBD38A748 | Cảnh ban ngày riêng với Brian. Jason chào Brian; không phải lời với Lucia. |
 | 00007 · 07:10–07:46 | — | Cuộc gọi khác ở nhà, dẫn sang clip 00008; chưa gán key và người gọi. |
+
+## Gameplay v3 · 00008–00010
+
+Rà mẫu theo cửa sổ audio và khung hình; kiểm tag trực tiếp tại các mốc đã khớp. Mốc bên dưới tính theo từng clip, không phải timeline của cả game.
+
+| Clip · mốc | Key | Ngữ cảnh xác minh |
+|---|---|---|
+| 00008 · 00:00–03:35 | — | Jason ở nhà sau cuộc gọi clip trước; thao tác trong nhà và gợi ý trên HUD không phải thoại. |
+| 00008 · 04:20 | 0xFF0B2FEF | Tin nhắn Donnie gửi Jason về việc đỡ lời với Brian và phần tiền để trong hòm thư. Không biến tên tiêu đề SMS thành tag thoại. |
+| 00008 · 06:50–07:50 | — | Tin nhắn Joey ghi Cal giới thiệu Jason và địa điểm Coastal Auto Care. Có hai key chữ trùng, không chọn một chỉ vì cùng câu. Cuối clip tới cửa hàng. |
+| 00009 · 00:09–00:30 | 0x5D699C6B;0x4B85F89C;0x79EC5570;0x680DB1B3 | Andrew nói với Jason tại quầy. Câu hỏi tiền mặt có hai biến thể; câu liền sau và câu giảm giá khớp chuỗi 578_c0006. Tên ở mục tương tác không thay cho tag phụ đề. |
+| 00009 · 00:30–07:42 | — | Tách menu và phần chơi ngoài phố khỏi thoại ở quầy. Chưa xác định các tiếng nền. |
+| 00010 · 00:45–00:52 | 0x5AA40672 | Joey nói với Jason về tình trạng chiếc Ganado tại Coastal Auto Care. Câu nhìn bề ngoài khớp duy nhất; lời hỏi động cơ và câu trả lời có nhiều biến thể. |
+| 00010 · 05:50–06:02 | 0xA73BDB0B | Jason đòi thanh toán khi nói với nhân viên. Lời đáp xác nhận đó là tiền thuê, nên bỏ sắc thái 'hết giờ chơi' theo nghĩa đen. Không gộp lời Jason với tag Clerk. |
+| 00010 · 07:30–07:48 | — | Cuối clip hiện danh bạ ở cửa hàng; không dùng danh bạ để suy ra người nói. Kiểm điểm nối 00011. |
