@@ -494,3 +494,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00870–00884: tập luyện, đối đáp và đua xe
 - 00870/154s Y Relax Spa là tên địa điểm. 00871/58s Lucia nói đùa trực tiếp với Jason; ‘Excuse me?’ thể hiện sửng sốt, không xin lỗi. 00872–00875 điểm và đồng hồ thuộc từng lần thử, không tính gộp.
 - 00877/82s hiện Colby dạng ngắn, 322s Colby Carter dạng đầy đủ. ‘Don't doubt me’ là không nên coi thường khả năng đua, tái xác nhận 00881/10s. 00878/106s Silas Price ‘LFG’ là hô hào. 00883/34s và 202s Colby hô vượt lên trong cuộc đua; mốc phần trăm và hạng chỉ là tức thời.
+
+### V4 00885–00894: Silas, tên loài và Killtelligence
+- 00887/178s ‘chicken dinner’ là tiếng lóng đùa về thắng cuộc. 00888/13s Silas chọc đối thủ; 00889/58s thách tới đích, sau đó chuyển cảnh quán.
+- 00891/5s Whitetail Buck và 00892/226s Whitetail Doe là hai nhãn động vật đực/cái. 00893/58–130s Jason hỏi Bret về Killtelligence và KillRX; giữ tên, không diễn giải thành khuyến nghị. 00894/82s Tourist nhớ sai câu vần, câu tiếp theo xác nhận không đúng.
