@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:56:02.779Z",
+  "updated_at": "2026-12-16T15:56:49.528Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 450,
-  "translation_edit_count": 45,
+  "new_tag_rows_count": 454,
+  "translation_edit_count": 46,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -8700,11 +8700,92 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00147.mp4",
+      "source_sha256": "e91cb086a6d6ac26b4340538d93ae7a5f7be2f418c21e2bb0cdf3289bdc5c6bd",
+      "duration_s": 443,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 222,
+          "key": "0x548BB493",
+          "record_id": "final:279:113",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 34
+        },
+        {
+          "patch": 714,
+          "key": "0x5F8190A6",
+          "record_id": "story000:129:296",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        },
+        {
+          "patch": 714,
+          "key": "0xFF924661",
+          "record_id": "story000:129:116",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1070,
+          "key": "0xEFB96E0E",
+          "record_id": "story000:894:130",
+          "en": "Linda",
+          "vi": "Linda",
+          "timecode_s": 418
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia nói đùa với Jason ở bệnh viện về cấp cứu đường không. Lời Local nhận thua là câu ambient riêng. Linda nói ở cảnh sau, không phải giọng trong hospital."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "714",
+          "key": "0xFF924661",
+          "rec": "story000/129/116",
+          "en": "I actually expected you to fly us out. Air ambulance.",
+          "old": "Tôi tưởng cậu đưa mình ra bằng máy bay chứ. Cấp cứu đường không ấy.",
+          "vi": "Em còn tưởng anh sẽ chở cả hai bay khỏi đây chứ. Kiểu cấp cứu đường không ấy.",
+          "timecode_s": 82,
+          "why": "Lucia đùa trực tiếp với Jason: 'you' là Jason, 'us' là cả hai. Không xác định kiểu máy bay từ câu này.",
+          "commits": [
+            "30eef7bb68d8ecc53bfa11df6e59654f97f1df65",
+            "de76a355bdd0c1362fb49393a3236cdefcc238df"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 222,
+          "commit": "45bace8ae258c488e3cbfd45096bf7087900561b",
+          "n": 1
+        },
+        {
+          "patch": 714,
+          "commit": "d7d0e4cd7b34f79f04b50e3bdfa228073bc02d7a",
+          "n": 2
+        },
+        {
+          "patch": 1070,
+          "commit": "5e978c1c72e3745ffc5a22c508217826d24f0526",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00147.mp4"
+    "part_00148.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
