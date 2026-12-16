@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:12:17.123Z",
+  "updated_at": "2026-12-16T14:12:36.131Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 61,
-  "translation_edit_count": 5,
+  "new_tag_rows_count": 64,
+  "translation_edit_count": 6,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -1116,11 +1116,80 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00013.mkv",
+      "source_sha256": "59ef45a3dbd285161a0295df6990a49a90f59255c426bbcf668b49da4d561116",
+      "duration_s": 76.021,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 730,
+          "key": "0x2C6C1701",
+          "record_id": "story000:187:184",
+          "en": "Shirley",
+          "vi": "Shirley",
+          "timecode_s": 5
+        },
+        {
+          "patch": 731,
+          "key": "0x1E3DFAA5",
+          "record_id": "story000:187:274",
+          "en": "Shirley",
+          "vi": "Shirley",
+          "timecode_s": 13
+        },
+        {
+          "patch": 731,
+          "key": "0x16AF2B34",
+          "record_id": "story000:187:299",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 21
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Shirley actually has her own subtitle label now, unlike the interaction prompt in 00012.",
+        "At 05–21s Shirley describes almost snapping and Jason echoes her wording. The evidence supports the emotional sense of snap, preserving the link with the prior utterance."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 731,
+          "key": "0x16AF2B34",
+          "rec": "story000/187/299",
+          "timecode_s": 21,
+          "en": "\"Well, let's hope you don't snap, Shirley.\"",
+          "old": "Vậy mong bà không nổi điên, Shirley.",
+          "vi": "Vậy mong bà đừng mất bình tĩnh, Shirley.",
+          "why": "Jason đáp lại câu Shirley nói mình suýt mất bình tĩnh và ví như dây chun đứt; nối đúng ý snap trong hai lượt, không dùng cách nói nặng hơn.",
+          "commits": [
+            "6a98f41773574df6f721a0b1a72e9005d00077d4",
+            "5637f728a1d701b9c548d7787cdc06eea6fc0aa6"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 730,
+          "commit": "189477e911a23aa798705f9a501d90d13107bd1a",
+          "n": 1
+        },
+        {
+          "patch": 731,
+          "commit": "100ae69e69b4f95ce56c9d813477f04716a1d957",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00013.mkv"
+    "part_00014.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
