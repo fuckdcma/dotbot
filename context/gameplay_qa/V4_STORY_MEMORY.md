@@ -678,3 +678,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01137/34s Abe nói phương án hợp túi tiền hơn; 250s Jason hỏi có muốn rút, không nhập với Celine ở 298s.
 - 01138/82s Lucia phỏng đoán khoản chi tiêu, không khẳng định. 202–226s Andre ở Casa Andre; 346s Ceecee quản lý dịch vụ đỗ xe cho khách sạn, nói trong biến thể gặp cả ông bà Walker (1131/0x2D7CD28D).
 - 01140/154–202s Lucia kể lại một đề nghị liên quan Jason, tên của cô và Tommy; đây là kể lại rồi trêu Jason, không phải một thỏa thuận đã ký. Khóa 1093/0x64CBC98A, 0x7F6B38DD, 0x077AC8FA đã được gắn tag; rà cách xưng hô cả chuỗi khi làm QA từng dòng.
+
+### V4 01145–01156: nhãn đồng thời, RydeMe và các cuộc gọi qua điện thoại
+- 01145/202s Locals và Security Guard là hai nhãn độc lập. 01146/250s Lucia nói “heat” khi HUD hiện truy đuổi, nghĩa là cảnh sát/áp lực chứ không phải nóng.
+- 01147/130s RydeMe là dịch vụ gọi xe; “I’m the RydeMe” là tài xế giới thiệu mình, không phải đổi tên nhân vật. 01151/106–130s Yasmani chào, Lucia hỏi việc; 322s là tin nhắn Jason.
+- 01153/202s Brian hỏi Jason đã ổn định ở Vice City chưa (870/0xB310AD2A). 250–274s Kirk nói qua lời ghi âm trong game, không nhập với Yasmani ở 298–322s.
+- 01154/82–226s Swamp Witch nói về “thanh lọc” trong cảnh hài. 01155/106–178s M7 và Manager riêng; tag M7 gắn với nhiều voice ID nguồn. 01156/250s Final Chapter, 274s M7 có dấu chuyển sang tiếng Tây Ban Nha.
