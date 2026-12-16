@@ -245,3 +245,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00386/02:34–02:58 Boobie đưa Jason tới Tropik Haze và trêu Jay-son. 00387/05:46–06:10 Yasmani nói với Lucia và nhắc các món không trưng bày; lời khác chen vào và có nhiều key Yasmani trùng chữ, tránh chốt nhánh.
 - 00388–00392 các lượt đua có Yago, Manuel, Marta “Bebé”, Benicio “BB” và Guardia Brother. Không nối các khung có mức tiến độ quay về 0 thành cùng một lượt. 00392/04:58 Thanks, man ở dòng mờ, không phải Yago.
 - 00393/02:10–04:58 mạch furry trong game dùng từ nói về thú cưng theo kiểu châm biếm. Fox nói luật mới, không xác nhận quy định có thật bên ngoài game. 00394/02:07–02:10 he chỉ Shadow theo câu hỏi Chase, còn 03:46–03:50 she chỉ Skinny; 04:00 Chase gọi thẳng biệt danh. Chỉ sửa 940:0x23461D22 đã thấy biến thể nữ, giữ các bản khác chờ kiểm. 00395/00:58 Spirit nói xe chắc còn nguyên như lúc để lại.
+
+## V4 00401 và 00404: lo cho con và nhắc lại chuyện gặp mẹ
+- 00401/02:34 Lucia nói mỉa việc Jason tự bảo đang làm sạch đường phố; anh đáp ở 02:58 rằng loại hàng anh đang nói khác thứ trước. Đây là lời nhân vật trong game. 04:10 Lucia nhắc điều kiện lo được cho con và thoát chuyện cũ, chưa nói điều đó đã xong.
+- 00404/01:22–01:46 Lucia nhắc Yasmani; Jason chỉ đoán ông ấy định nhờ gì. 04:58 Lucia nhớ lần mẹ cô nhìn thấy Jason đang đợi bên mô tô; giữ đúng mẹ của Lucia và lời nói hồi tưởng, không lẫn với cuộc gọi hiện tại.
