@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:58:35.464Z",
+  "updated_at": "2026-12-16T14:58:50.238Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 199,
+  "new_tag_rows_count": 200,
   "translation_edit_count": 22,
   "files_sample_reviewed": [
     {
@@ -4152,11 +4152,43 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00068.mp4",
+      "source_sha256": "12318179e58e61251021a045b8c3fecddaba07defe970f391031730f81b05291",
+      "duration_s": 390.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 791,
+          "key": "0x195642B3",
+          "record_id": "story000:358:79",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Boat transit and pier approach to Island Dreams. Kenton is explicitly tagged greeting Jason at 346s; similar wording by Dook is a separate record and was not tagged."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 791,
+          "commit": "1efb7494f2c493bbb5c5c605a684e6d96e9c560b",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00068.mp4"
+    "part_00069.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
