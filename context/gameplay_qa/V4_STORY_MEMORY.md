@@ -562,3 +562,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00969–00973: căn hộ và quà sinh nhật
 - 00969/154s Jason gợi ý về căn hộ, không phải ra lệnh; câu Lucia ở 322s chưa phân được variant. Tiếp theo là các cảnh sinh hoạt và cửa hàng đồ, không biến chữ điện thoại/menu thành phụ đề.
 - 00973/346s Jason nói với Lucia về chiếc áo sinh nhật đã mất. CONV_515_0154 có các lượt người nói/nghe và nhắc con chung; patch 1097 giữ ngập ngừng và anh–em trong riêng câu này, không gán toàn bộ game.
+
+### V4 00974–00978: salon và cuộc gọi Boobie
+- 00975/10s Local nói trễ giờ mài da; 298s Lucia là cue riêng. 00977/250s nhân viên hỏi khách cần gì, bỏ cách gọi ‘đằng ấy’ (patch 335).
+- 00978/154–202s nhãn Boobie thuộc người gọi; Dre’Quan được nhắc nhưng không phải người đang nói. ‘Run my damn check’ đòi khoản tiền phải trả, không phải kiểm tra hồ sơ; giữ bản dịch hiện có.
