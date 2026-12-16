@@ -10,41 +10,25 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 0,
+  "completed_clip_count": 2,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 0,
-  "next_timecode_s": 59,
-  "updated": "2026-12-16T01:57:30.308Z",
+  "next_file_index": 2,
+  "next_timecode_s": 0,
+  "updated": "2026-12-16T02:29:02.000Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
-  "active_file": {
-    "number": 0,
-    "filename": "part_00000.mp4",
-    "sha256": "048fb402bb7a105b5a4e88dc0d57046e0d6f8b6e475fb7fc4c6691ebe6b58ae9",
-    "size_bytes": 149671682,
-    "source_seconds": 467.807,
-    "scan": {
-      "seconds": 467.7935,
-      "audio_windows": 6,
-      "asr_candidates": 119,
-      "visual_frames": 23,
-      "ocr_samples": 234,
-      "elapsed_s": 158
-    },
-    "verified_window_s": [
-      31.2,
-      58.7
-    ],
-    "status": "partial_tag_verification_not_line_complete",
-    "pending": [
-      "Cụm mở đầu trước 00:31 và phần giữa các tag mẫu chưa đối chiếu hết; giữ đầu mối, không coi các key ngoài 4 mẫu đã QA.",
-      "Nối từ 00:59; cụm trên xe, cuộc gọi và trại giam có tag cần khớp theo key. Tách tên ê-kíp, HUD và lượt thoại."
-    ]
-  },
+  "active_file": null,
   "reports": [
     "translated_tagged/american_bot_ready_patch_863.tsv",
     "translated_tagged/american_bot_ready_patch_864.tsv",
     "context/gameplay_qa/v3_00000_tag_evidence.tsv",
-    "context/gameplay_qa/v3_00000_verified_fixes.tsv"
+    "context/gameplay_qa/v3_00000_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_974.tsv",
+    "translated_tagged/american_bot_ready_patch_975.tsv",
+    "translated_tagged/american_bot_ready_patch_966.tsv",
+    "context/gameplay_qa/v3_00000-00001_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00000-00001_verified_fixes.tsv",
+    "context/gameplay_qa/v3_00000-00001_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00000-00001_pass01.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -54,19 +38,58 @@
       "Tagname_EN",
       "Tagname_VI"
     ],
-    "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ."
+    "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 4,
+    "verified_english_exact": 19,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
   "prefetch_verified_count": 2,
   "last_batch": {
-    "scheduled_for": "2026-12-16T01:51:20+00:00",
-    "clip_index": 0,
-    "verified_tags": 4,
-    "verified_translation_fixes": 1,
-    "status": "partial_v3_after_v2_completion"
-  }
+    "scheduled_for": "2026-12-16T02:21:20+00:00",
+    "first_file": 0,
+    "last_file": 1,
+    "clip_count": 2,
+    "source_seconds": 935.807,
+    "verified_tags": 15,
+    "total_verified_tags": 19,
+    "verified_translation_fixes": 3,
+    "corrections": [
+      {
+        "file": 0,
+        "time_s": 182.6,
+        "patch": 864,
+        "key": "0x4EA3F5A9",
+        "commit": "537586ef8d2f1321fc57ccd06637bf044be40a9e"
+      },
+      {
+        "file": 1,
+        "time_s": 149.8,
+        "patch": 974,
+        "key": "0xE7E94BFC",
+        "commit": "c4ef16ca05b4ea3d1ee0c0fb94742581c87878f9"
+      },
+      {
+        "file": 1,
+        "time_s": 169.8,
+        "patch": 975,
+        "key": "0x6CFBD67F",
+        "commit": "a4262343a0f5c0b491ac3d31cb8991d76abfda83"
+      }
+    ],
+    "elapsed_seconds_to_checkpoint_write": 462,
+    "work_elapsed_seconds_to_checkpoint_write": 254,
+    "batch_size_decision": "Rà nốt clip mở đầu và clip liền kề, ưu tiên xác minh đổi tag theo cảnh và đối chiếu từng key. Hai clip tới tải sẵn.",
+    "status": "tagged_gameplay_sample_pass_not_line_complete"
+  },
+  "pending": [
+    "00000: trước 00:31 và trong các đoạn chuyển cảnh/qua điện thoại còn biến thể chưa gắn đúng key; chưa QA từng dòng.",
+    "00001: câu Stefanie hỏi có thể gọi Lucia có nhiều biến thể trùng; chưa chọn key. Lời tiếp sau 06:12 và các giọng nền giữ chờ bằng chứng; ASR không tự gán.",
+    "Clip 00002 nối Gone Fishing, Cal và Jason; kiểm ranh giới khi đổi nhân vật. 00003 chỉ 00:54, kiểm có nối cảnh trước khi kể mạch."
+  ],
+  "prefetch_next": [
+    2,
+    3
+  ]
 }
