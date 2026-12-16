@@ -512,3 +512,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00909–00913: Colby Carter và Silas ở đường đua
 - 00909/29s: nhãn đầy đủ Colby Carter theo cue chế giễu giữa cuộc đua. Patch 1145/0x26D7AD68 bỏ cách dịch từng chữ ‘hóc cặp dái’, thay bằng câu chửi tự nhiên cùng mức tục.
 - 00910/10s: nhãn Silas ở câu chào “Hey! Nice to see ya!” (patch 654/0x706870C3); chào thân thiện, không phải lời khiêu khích. Nhãn và giọng hai cue không áp dụng ra ngoài cảnh.
+
+### V4 00914–00918: câu trêu khi vượt và Locals
+- 00914/10s, 178s: Silas Price nói ‘Later!’ trong cuộc đua. Bản ghi 1145/0x8BB18CC3 có key overtaking và khớp actor với cue 00910; dịch ‘Gặp sau nhé!’ như lời trêu khi bỏ xa, tách khỏi lời chào gặp mặt ở 00910.
+- 00917/13s: Locals là nhãn động khi xe đi ngang; chưa phân được hai bản ghi ambient trùng English nên giữ bản dịch và tag hiện hành, không đẩy thay đổi hàng loạt.
