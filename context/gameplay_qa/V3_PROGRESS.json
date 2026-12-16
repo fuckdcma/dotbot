@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 98,
+  "completed_clip_count": 103,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 98,
+  "next_file_index": 103,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T06:24:55.988Z",
+  "updated": "2026-12-16T06:27:14.799Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -165,7 +165,14 @@
     "context/gameplay_qa/v3_00093-00097_scene_anchors.tsv",
     "context/gameplay_qa/v3_00093-00097_tag_evidence.tsv",
     "context/gameplay_qa/v3_00093-00097_verified_fixes.tsv",
-    "translated_tagged/american_bot_ready_patch_865.tsv"
+    "translated_tagged/american_bot_ready_patch_865.tsv",
+    "context/gameplay_qa/v3_00098-00102_pass01.tsv",
+    "context/gameplay_qa/v3_00098-00102_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00098-00102_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00098-00102_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_798.tsv",
+    "translated_tagged/american_bot_ready_patch_868.tsv",
+    "translated_tagged/american_bot_ready_patch_1092.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -178,7 +185,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 184,
+    "verified_english_exact": 189,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -186,12 +193,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T06:21:20+00:00",
     "first_file": 93,
-    "last_file": 97,
-    "clip_count": 5,
-    "source_seconds": 1326.018,
-    "verified_tags": 4,
-    "total_verified_tags": 184,
-    "verified_translation_fixes": 1,
+    "last_file": 102,
+    "clip_count": 10,
+    "source_seconds": 2806.074,
+    "verified_tags": 9,
+    "total_verified_tags": 189,
+    "verified_translation_fixes": 2,
     "corrections": [
       {
         "file": 93,
@@ -199,11 +206,18 @@
         "patch": 865,
         "key": "0x57512855",
         "commit": "436895c271964e7c2f366bd5da74a15e2e4c4ea2"
+      },
+      {
+        "file": 102,
+        "time_s": 427.2,
+        "patch": 1092,
+        "key": "0x7EBCB8E3",
+        "commit": "09379ff09eb6cf97020c02360a366261161ce4a0"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 216,
-    "work_elapsed_seconds_to_checkpoint_write": 155,
-    "batch_size_decision": "Nhóm 1: năm clip; tiếp tục nhóm kế trong cùng lượt.",
+    "elapsed_seconds_to_checkpoint_write": 355,
+    "work_elapsed_seconds_to_checkpoint_write": 294,
+    "batch_size_decision": "Nhóm 2: thêm năm clip, tiếp tục nhóm liền kề.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -231,10 +245,11 @@
     "00081–00085: các tin thoại trùng của Lucia và lời đáp mờ sau Dr. Bill chưa chọn người/biến thể. Nối 00086.",
     "00086–00090: đối chiếu cả nhãn Stranger và Kyle nhưng giữ nguyên theo từng cue; lời Dunk trùng giữ chờ. Nối 00091.",
     "00091–00092: câu rất ngắn về niềm tin và tiếng nền chưa chọn key. Tiếp 00093.",
-    "00093–00097: câu về tiền có ba nhánh trùng; lượt đáp mờ, giọng nền và tên trong HUD để riêng. Tiếp 00098."
+    "00093–00097: câu về tiền có ba nhánh trùng; lượt đáp mờ, giọng nền và tên trong HUD để riêng. Tiếp 00098.",
+    "00098–00102: biến thể Billy giới thiệu và lượt mờ vẫn chờ đối chiếu. Lời qua điện thoại tách khỏi nhạc nền. Nối 00103."
   ],
   "prefetch_next": [
-    98,
-    99
+    103,
+    104
   ]
 }
