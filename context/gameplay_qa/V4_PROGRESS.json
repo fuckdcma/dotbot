@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:47:34.118Z",
+  "updated_at": "2026-12-16T17:48:39.241Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1062,
@@ -43,7 +43,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 821,
+  "new_tag_rows_count": 825,
   "translation_edit_count": 130,
   "files_sample_reviewed": [
     {
@@ -17333,11 +17333,73 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00296.mp4",
+      "source_sha256": "265556be848be11758a66f6fe8e5d608a57cd41817cfe10e6e990183f600e61f",
+      "source_drive_id": "1RQZ5gT0vXD_D9GbNRnfienjtJAsuPRQi",
+      "duration_s": 334.406,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 918,
+          "key": "0xABBFABD0",
+          "record_id": "story000:697:307",
+          "en": "Caleb",
+          "vi": "Caleb",
+          "timecode_s": 154
+        },
+        {
+          "patch": 918,
+          "key": "0x914AD675",
+          "record_id": "story000:697:154",
+          "en": "Stacy",
+          "vi": "Stacy",
+          "timecode_s": 298
+        },
+        {
+          "patch": 919,
+          "key": "0x4BFF1E25",
+          "record_id": "story000:697:377",
+          "en": "Tractor Driver",
+          "vi": "Tài xế máy kéo",
+          "timecode_s": 106
+        },
+        {
+          "patch": 919,
+          "key": "0xBD3DFCBC",
+          "record_id": "story000:697:329",
+          "en": "Caleb",
+          "vi": "Caleb",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:46 nhãn Tractor Driver ở câu đùa sơn nhà thành màu nâu. Đến 02:34 và 04:34 hiện Caleb; SQLite cùng mã giọng cho các câu đã đối chiếu, nhưng giữ nguyên nhãn từng lượt. 04:58 Stacy là người đáp riêng. Chỉ dẫn trên màn hình không phải lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 918,
+          "commit": "103c0a1ed2c3777ee1f3bb6de3b2cb7ba317ac8b",
+          "n": 2
+        },
+        {
+          "patch": 919,
+          "commit": "5a0d2fc95e816be75f945a2680fc49ebaa8a1780",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00296.mp4"
+    "part_00297.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
