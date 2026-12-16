@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:27:51.568Z",
+  "updated_at": "2026-12-16T18:30:33.835Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1175,
@@ -45,8 +45,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1000,
-  "translation_edit_count": 168,
+  "new_tag_rows_count": 1008,
+  "translation_edit_count": 171,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -21434,11 +21434,251 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00371.mp4",
+      "source_sha256": "4dbad7b9c9ccaed6de4ec52487af3d203a0ccaabffcbd9525b750c8e48aa54c7",
+      "source_drive_id": "1tpP64f-49VQxB4E1lEXqMxIa3xEKyjuK",
+      "duration_s": 384.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 106,
+          "key": "0x214E3DED",
+          "record_id": "final:123:250",
+          "en": "Tourists",
+          "vi": "Du khách",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "178s Electric Fang Tattoo là tên cửa tiệm; 202–250s các mẫu hình xăm. 370s Tourists gọi xen Oye! trước lời nhắc cẩn thận."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "106",
+          "key": "0x214E3DED",
+          "rec": "final/123/250",
+          "en": "Oye! Mind yourself!",
+          "old": "Oye! Coi chừng cách cư xử đi!",
+          "vi": "Oye! Cẩn thận một chút chứ!",
+          "timecode_s": 370,
+          "why": "Khẩu ngữ phản ứng trên đường, không phải lời nhắc về phép lịch sự dài. Giữ tiếng gọi xen Tây Ban Nha.",
+          "commits": [
+            "ec6e3c0700a9883388b14007670e26ef57479c28",
+            "dbb0cf605d9465edb0f5a4282989a70a53194439"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 106,
+          "commit": "0c1df58a97e2fc263a9c36f3149a328fbf4fa422",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00372.mp4",
+      "source_sha256": "5b49fe7d90bd08a9f9e0db29cac637bd9dfdb9012b8de8e3f619653081458f1d",
+      "source_drive_id": "1NjYcvNQwEZT-TYxTseHAj-_eCLCg5N4u",
+      "duration_s": 378.834,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–298s phần lớn là menu bán/sửa xe; Crosstown 346s là tên khu trên HUD; mẫu không có phụ đề nhân vật đủ chắc."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00373.mp4",
+      "source_sha256": "bad9d5e40896879028a113980f485ff91a05f27fc2e6521241ba946a7b527403",
+      "source_drive_id": "1FCuC0XrwP8OWaQi5d75_dzL_j5D9CuVH",
+      "duration_s": 385.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 116,
+          "key": "0xD1644BB2",
+          "record_id": "final:139:249",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 34
+        },
+        {
+          "patch": 199,
+          "key": "0x06B1075F",
+          "record_id": "final:245:152",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 346
+        },
+        {
+          "patch": 280,
+          "key": "0x7CD5EA17",
+          "record_id": "final:348:242",
+          "en": "Tourists",
+          "vi": "Du khách",
+          "timecode_s": 322
+        },
+        {
+          "patch": 86,
+          "key": "0xA2BC681B",
+          "record_id": "final:94:183",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 250
+        },
+        {
+          "patch": 86,
+          "key": "0xCE99675D",
+          "record_id": "final:94:156",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 274
+        },
+        {
+          "patch": 27,
+          "key": "0xFC35B7C6",
+          "record_id": "final:15:376",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Tourist hỏi về đồ uống nhưng chỉ là lời khích, không xác nhận đã có ai bỏ gì. 250–274s Local đổi từ thách thức sang tuôn lời tự thú buồn cười; 322–370s các tag Tourists, Local và Tourist tách riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "086",
+          "key": "0xCE99675D",
+          "rec": "final/94/156",
+          "en": "\"Jesus, ow! I never wanted to fight you! I just wanted to demean and degrade you!\"",
+          "old": "\"Lạy Chúa, á! Tôi đâu muốn đánh nhau! Tôi chỉ định hạ thấp và sỉ nhục bạn thôi!\"",
+          "vi": "\"Trời ơi, đau! Tôi có định đánh nhau đâu! Tôi chỉ muốn làm bẽ mặt, cho nhục chơi thôi mà!\"",
+          "timecode_s": 274,
+          "why": "Câu gây cười vì NPC tự nhận chỉ muốn làm đối phương bẽ mặt; giữ đối lập với đánh nhau và lược đại từ người nghe vì bản ghi ambient.",
+          "commits": [
+            "4963afbc8d334ef2781487c02b7756e6b1cbb202",
+            "1c7026b32dc2c8d188ae7618a372a1d897abf331"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 116,
+          "commit": "b75322f35c021fe9ef5d96fe3ce4e5dd26d42be1",
+          "n": 1
+        },
+        {
+          "patch": 199,
+          "commit": "faaea016f99961f960d80f3e80a768b62f84caba",
+          "n": 1
+        },
+        {
+          "patch": 280,
+          "commit": "30db8633d30b72905ae47d8f256d0a06e2052f6d",
+          "n": 1
+        },
+        {
+          "patch": 86,
+          "commit": "4afd5ea9ca11783de352032115b112a30452e449",
+          "n": 2
+        },
+        {
+          "patch": 27,
+          "commit": "5c36fa049f77ba65670b2fc7d7a867e3c9b6885b",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00374.mp4",
+      "source_sha256": "3cbc1328f024d99376eceefb868ddd8759c02ffff5a91fc5957090b5c455fac9",
+      "source_drive_id": "16URRzqc-CAPFMcTXzeEjDWfj-KppjNmi",
+      "duration_s": 378.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 94,
+          "key": "0x6A1D187D",
+          "record_id": "final:106:176",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Local tự so mình với người bị chê, bỏ đại từ chỉ nam. 178s Mariana County và 226s tên đường là nhãn bản đồ; 370s là tùy chọn trang phục."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "094",
+          "key": "0x6A1D187D",
+          "rec": "final/106/176",
+          "en": "Why are you so fucking annoying? Is this what I'm like to other people? Because fuck.",
+          "old": "Sao ông phiền vãi vậy? Tôi cũng làm người khác thấy thế này à? Đụ má.",
+          "vi": "Sao phiền vãi vậy? Trong mắt người khác, tôi cũng thế này à? Đụ má.",
+          "timecode_s": 10,
+          "why": "Local tự giật mình vì có thể mình cũng khó chịu như người kia; bỏ cách gọi giới tính ông trong bản ghi ambient dùng chung.",
+          "commits": [
+            "5b8c7ae78c7348982ed47b761f8278dd72d7fded",
+            "5e3f78184944b4d903b5e89826f961a00444935c"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 94,
+          "commit": "fa3b954db4af0b8ca39d881d7168f88c826294c1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00375.mp4",
+      "source_sha256": "03f8519c26cfe56668cb0e049edc353d0b63f2dddb1577303890120f2bfb3c80",
+      "source_drive_id": "1vls0C65gEJouq5A06PIGP1hIesnTFSNl",
+      "duration_s": 382,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s HUD gọi đây là Lucia’s Growler (khác nhãn xe của Jason ở clip trước). 250s Stock Transmission là hộp số nguyên bản, 274s High-end Race Wheel là mục trong UI. Không ghi của Jason theo model xe giống nhau."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00371.mp4"
+    "part_00376.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
