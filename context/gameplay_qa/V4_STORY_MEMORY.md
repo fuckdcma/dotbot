@@ -275,3 +275,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00463/21–37s, 00464/58s: Marta “Bebé” bình luận ở cuộc đua; lời của Local là lượt riêng. “Thoughts and prayers” là lời mỉa khi đua, không phải lời tưởng niệm.
 - 00468/29–35s: Lucia phàn nàn NOOSE được điều ra vì chuyện giao thông; Jason đáp đùa sẽ chuyển lời của cô. Không coi đó là lời hứa thật sẽ liên hệ NOOSE.
 - 00468/274–370s → 00469/82–322s: Lucia giục Jason lên đường tới nhà hàng rồi hỏi về người từng ở chung buồng giam với Brian. Họ tiếp tục trò chuyện trước khi thấy nhóm ở quầy bar; tin nhắn Brian trên HUD là nguồn riêng. Tại 00469/298–303s, lời Jason về việc phải dùng súng nằm trong cuộc trao đổi riêng với Lucia, người nhắc anh nói năng có duyên.
+
+### 00470–00474: Brian và Lori ở nhà hàng, Người lạ ở bến hàng
+
+- 00470/5–37s: Lori hỏi cả Jason và Lucia; Brian bảo để họ thở rồi chuyển sang gọi hai Mai Tai. Brian kể chuyện hai vợ chồng đi nghỉ và ví như tuần trăng mật lần hai.
+- 00471/10s: Brian tiếc đã không quyết định nghỉ sớm hơn (“pulled the trigger” là thành ngữ). 00471/226s: Brian truyền lời người giao việc, nói người đó chỉ muốn một trong Jason/Lucia làm.
+- 00473/274s và 298s: hai câu có giọng Karim theo SQLite nhưng phụ đề hiện Người lạ tại cảnh này. Giữ nhãn hiển thị riêng; không suy tất cả Người lạ cùng danh tính.
