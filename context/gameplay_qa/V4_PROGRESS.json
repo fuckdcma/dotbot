@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:06:16.642Z",
+  "updated_at": "2026-12-16T16:07:14.312Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 502,
+  "new_tag_rows_count": 505,
   "translation_edit_count": 50,
   "files_sample_reviewed": [
     {
@@ -9714,11 +9714,59 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00165.mp4",
+      "source_sha256": "87ca6ac8a937c684bc620a5e69788587d255d4ff246e3cbd42a6a2fdeadb7c4e",
+      "duration_s": 401.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 738,
+          "key": "0xE1D8C88B",
+          "record_id": "story000:247:15",
+          "en": "Wyman",
+          "vi": "Wyman",
+          "timecode_s": 10
+        },
+        {
+          "patch": 738,
+          "key": "0xBE8EF942",
+          "record_id": "story000:247:17",
+          "en": "Wyman",
+          "vi": "Wyman",
+          "timecode_s": 226
+        },
+        {
+          "patch": 738,
+          "key": "0x6EC84761",
+          "record_id": "story000:247:117",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Wyman đứng ngoài và bảo Lucia nhấn ga vừa đủ. Wyman nhân cách hóa chiếc xe; không dịch các từ chỉ chiếc xe thành lời với một phụ nữ. Các nhãn trên điện thoại không phải thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 738,
+          "commit": "ea6d95bca7dfa8640dffe0e0c5ea21235a718531",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00165.mp4"
+    "part_00166.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
