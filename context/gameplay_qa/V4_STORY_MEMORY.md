@@ -396,3 +396,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00635/154s và 00638/226s: hai tag sáng khác nhau xuất hiện đồng thời. Đây là hai lượt khác người, không áp quy tắc dòng mờ cho hai tag sáng.
 - 00636/250s: Local nói ‘Be my guest’ khi thách đối phương đánh, không phải lời mời lịch sự. 00637/10s: ‘my wheels’ là xe của Jason.
 - 00638/346s và 00639/10s: Guardia Brothers là nhãn nhóm. Câu Victim ở 00639/34s có hai hồ sơ cùng thoại và cùng voice, chưa đủ cơ sở xác nhận biến thể.
+
+### V4 00640–00649: nhãn Caden O, Jason/Lucia và lời ngoài cuộc gọi
+- 00641/130s hiển thị Stranger mặc dù hồ sơ 0x0D967F02 dẫn sang lời tự xưng Caden O; 202s cuộc kêu cứu hiện Caden O. Nhãn hiển thị không phải danh tính cố định.
+- 00643/34s Lucia nói với Jason về giới hạn với người thứ ba. 00643/130s và 00644/34s có phản hồi mờ: không tự gán cho người có tag dòng sáng.
+- 00645/82s Raul gọi Lucia là ‘mamita’ trong lời chào, không nói về quan hệ gia đình. Cảnh 178s Jason chưa muốn giữ ổ cứng lâu, nhưng cũng chưa quyết định nói cho người kia.
+- 00646/82s lời Jason kết thúc cuộc gọi đồng thời với lời chê lái xe từ Locals là hai dòng độc lập. 00648–00649: phần trăm và thứ hạng là trạng thái từng thời điểm, không ghi thành kết quả.
