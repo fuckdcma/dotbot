@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:39:23.716Z",
+  "updated_at": "2026-12-16T22:41:20.775Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1784,
+  "new_tag_rows_count": 1790,
   "translation_edit_count": 297,
   "files_sample_reviewed": [
     {
@@ -21341,10 +21341,188 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00959.mp4",
+      "source_sha256": "b5cf64deddf079232bdfac2dc7190ea70d944754db2b9cafde68005eae11276b",
+      "source_drive_id": "1-8T6WMI2aWi6kx3lEFF-JI6sH6WAYdBb",
+      "duration_s": 317.212667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cuộc gọi Raul/Lucia thương lượng. 58 và 202s ‘15%’ nói phần cho cả hai và có ‘maybe’; 228s số tiền là lời nêu trong cuộc gọi, không phải đã chốt. Chưa chọn hàng trùng."
+      ],
+      "pending_records": [
+        "Các variant trùng source ở patch 864–866 và 866/871."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00960.mp4",
+      "source_sha256": "3aa58d44304612331a1f16e9511f815616e9c90c3b572bd511c88cf9c37616c5",
+      "source_drive_id": "1W7xHqYnfwt7sAFe5zU4R9xDvgYNk7roI",
+      "duration_s": 51.167333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1092,
+          "key": "0x83935F7D",
+          "record_id": "story000:1011:190",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 37
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s tin nhắn Dre’Quan là màn hình. 37s Lucia gọi ‘papi’, giọng trêu thân mật ở riêng cảnh này, không phải thân phận cha con."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1092,
+          "commit": "811b7726ba732bb2f26d8e3ae8d7e6cdf1ad65ff",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00961.mp4",
+      "source_sha256": "f45bc3a7aff6988727e50ce0ff7e4bfc4bcfd27c5cda91d1954d018b2a8375e8",
+      "source_drive_id": "1xp0isnxRFTAoS4EKXAJxo12OB-jEp9Yt",
+      "duration_s": 336.333333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 348,
+          "key": "0x2A846106",
+          "record_id": "final:441:25",
+          "en": "Vagrant",
+          "vi": "Người lang thang",
+          "timecode_s": 10
+        },
+        {
+          "patch": 838,
+          "key": "0xEB31B858",
+          "record_id": "story000:464:431",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 58
+        },
+        {
+          "patch": 1092,
+          "key": "0x8FB8E32F",
+          "record_id": "story000:1013:44",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 226
+        },
+        {
+          "patch": 1093,
+          "key": "0xE52C0E14",
+          "record_id": "story000:1013:214",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Vagrant và 58s Local là cue khác. 202s Lucia đính chính ‘not pissed exactly’, 226s đang thuật lại lời người khác, không áp lời trích cho người đang nghe."
+      ],
+      "pending_records": [
+        "106s câu chửi ngắn Vagrant không đủ bản ghi duy nhất."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 348,
+          "commit": "d012a6045b7f09d32ba1f8b782d9956be649d3a2",
+          "n": 1
+        },
+        {
+          "patch": 838,
+          "commit": "b64570cec960db1ba62534222971d18c17e14f84",
+          "n": 1
+        },
+        {
+          "patch": 1092,
+          "commit": "058069e29e7a1d82be008e5d6579b2a15b2d9016",
+          "n": 1
+        },
+        {
+          "patch": 1093,
+          "commit": "d2678198df1f9b2ea58d143f1052b3a30f73e9ee",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00962.mp4",
+      "source_sha256": "5059e65547f9bec364ec1425ce7434976ddfdd2885be9331ccd378d7881b8ac5",
+      "source_drive_id": "14-V7xUPGNF_-gl1vEWpcumwrPXU-8m5u",
+      "duration_s": 35.216667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Clip ngắn nối cảnh trong nhà trước lúc ra cửa; chưa có phụ đề sáng có tag ở mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00963.mp4",
+      "source_sha256": "f7bd57d452ff94b5bd230e1542d976da778b79ceb8b01152adb1d0b0ef92d864",
+      "source_drive_id": "17Q1njrStNSRNxpydPytHJtAneAo0Lzj9",
+      "duration_s": 370.450667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 470,
+          "key": "0xCAB2A67C",
+          "record_id": "final:621:148",
+          "en": "Criminal",
+          "vi": "Tội phạm",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Tin nhắn Raul và menu xe tách khỏi thoại. 202s Lucia báo đến nơi (nhiều bản ghi tương tự), 250s Criminal xác nhận tag patch 470."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 470,
+          "commit": "c4bb332db7cd462f2001c71193463b6f350db221",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00959.mp4"
+    "part_00964.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -21658,6 +21836,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 959,
-  "last_sequential_clip": 958
+  "files_sample_reviewed_count": 964,
+  "last_sequential_clip": 963
 }
