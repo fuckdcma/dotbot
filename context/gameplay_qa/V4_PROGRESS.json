@@ -2,31 +2,24 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:44:05.572Z",
+  "updated_at": "2026-12-16T17:46:25.266Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 1019,
+    "visible_video_count": 1039,
     "observed_range": [
       0,
-      1046
+      1065
     ],
     "missing_within_observed_range": [
       1,
-      975,
-      980,
-      991,
       992,
-      997,
-      1001,
       1003,
       1009,
       1011,
       1017,
       1018,
       1019,
-      1020,
       1021,
-      1023,
       1024,
       1027,
       1029,
@@ -34,18 +27,24 @@
       1034,
       1036,
       1037,
-      1041,
       1042,
-      1043,
       1044,
-      1045
+      1045,
+      1047,
+      1048,
+      1049,
+      1051,
+      1052,
+      1059,
+      1060,
+      1063
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 808,
-  "translation_edit_count": 126,
+  "new_tag_rows_count": 818,
+  "translation_edit_count": 129,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -17018,11 +17017,238 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00290.mp4",
+      "source_sha256": "95e525843c7574f87e72df9ab1b3d25d06c746e5ba9c28896e064519e1ea8cbb",
+      "source_drive_id": "1Zv2ckxNY3u1Hilfy8V1lWWHGxEDSFMm2",
+      "duration_s": 60.800667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 821,
+          "key": "0x5761E3C2",
+          "record_id": "story000:409:98",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 5
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:05 Jason nói với Kyle qua điện thoại, khớp biến thể Jason không đề cập tăng giá. Kyle nói riêng về đợt cuối và dâu tây; tên Final Chapter trên mục tiêu là UI."
+      ],
+      "pending_records": [
+        "Các câu Kyle 00:13–00:45 có biến thể giống chữ, không chọn theo nội dung duy nhất."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "821",
+          "key": "0x5761E3C2",
+          "rec": "story000/409/98",
+          "en": "\"Hey, bro, I got your chemicals. Just uh... maybe stay away from biker friends from now on.\"",
+          "old": "Này, ông bạn, tôi lấy được hóa chất rồi. Chỉ là, ờ... từ giờ né mấy ông bạn mô tô ra nhé.",
+          "vi": "Này, tôi lấy được hóa chất cho cậu rồi. Có điều, ờ... từ giờ nên tránh xa mấy tay bạn chơi mô tô của cậu.",
+          "timecode_s": 5,
+          "why": "Jason nói qua điện thoại với Kyle, báo đã lấy hàng rồi khuyên giữ khoảng cách với nhóm bạn đi mô tô. Không dịch calque 'ông bạn mô tô'.",
+          "commits": [
+            "9adce347dc02d337ca11f8db413e7b39100a2fc4",
+            "5564cfdc964a574b01e1154404e9e40ac287eaaa"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 821,
+          "commit": "f3a021984ee90685f3bb4c5d555314f9a9f496a3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00291.mp4",
+      "source_sha256": "118e0279a960054ae750ba22dca0a3e7aeb7ef5c4c8f3acc805bb6735dc2fb45",
+      "source_drive_id": "10G05mj2sRxnPzTOi4kheGzdt7bgQQKGH",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 821,
+          "key": "0x13BAE3B0",
+          "record_id": "story000:409:85",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 202
+        },
+        {
+          "patch": 821,
+          "key": "0x332A2255",
+          "record_id": "story000:409:49",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 250
+        },
+        {
+          "patch": 821,
+          "key": "0x3DB11348",
+          "record_id": "story000:409:76",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 322
+        },
+        {
+          "patch": 821,
+          "key": "0x2D846FB0",
+          "record_id": "story000:409:389",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 346
+        },
+        {
+          "patch": 821,
+          "key": "0xDD2623D0",
+          "record_id": "story000:409:89",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "03:22–05:46 các lượt Kyle và Jason được gắn riêng; câu cảm ơn Jason có đúng biến thể nhân vật. Kyle nói mình phá kỷ lục và sẽ làm nên lịch sử, không xác nhận con số/thành tích ngoài lời nhân vật."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "821",
+          "key": "0x2D846FB0",
+          "rec": "story000/409/389",
+          "en": "This is record breaking- I'm going to make history.",
+          "old": "Cái này sẽ phá kỷ lục... Tôi sẽ làm nên lịch sử.",
+          "vi": "Phá kỷ lục rồi... Tôi sắp làm nên lịch sử!",
+          "timecode_s": 346,
+          "why": "Kyle tự hào nói như đã phá kỷ lục, rồi mới dự báo mình sẽ làm nên lịch sử; không chuyển cả hai mệnh đề về tương lai.",
+          "commits": [
+            "b03f03f829874dbc02fe9414ab467e35a8ed78f1",
+            "1a8a9069a9b74f9c3b776a44b4830cb84214ca97"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 821,
+          "commit": "a5ec5de4356948d6ff204cee2bcd71fddceb24f9",
+          "n": 5
+        }
+      ]
+    },
+    {
+      "filename": "part_00292.mp4",
+      "source_sha256": "4212a0c63da7240de73a3327a79fd863e7832a2622e07437b28667ed0b3f9aa7",
+      "source_drive_id": "16HZ2uuDJHrq4Rxrorw2Oe1WkSZjNqHeg",
+      "duration_s": 384.016667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 901,
+          "key": "0x7D31D084",
+          "record_id": "story000:644:8",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Bản đồ, menu thiết bị và kiểu tóc thuộc giao diện. 03:46 Stranger nói riêng, có bản ghi khớp, chưa biết tên hay quan hệ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 901,
+          "commit": "7f9d27816b3ada189f7ff0af6db7c10f552a831d",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00293.mp4",
+      "source_sha256": "43ef6c6af809dde34bc27f83edba494829ef6ee763d5d20736b1e402115eb26a",
+      "source_drive_id": "1Eac5CvJSnXeYvbQz4DsDKxPQj76sfqFV",
+      "duration_s": 386.116667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 950,
+          "key": "0x8950F898",
+          "record_id": "story000:789:6",
+          "en": "SWAT",
+          "vi": "SWAT",
+          "timecode_s": 298
+        },
+        {
+          "patch": 950,
+          "key": "0x60088BAE",
+          "record_id": "story000:789:44",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 322
+        },
+        {
+          "patch": 950,
+          "key": "0xF4EA84D8",
+          "record_id": "story000:789:66",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "04:58 hiện tag SWAT, vật được mô tả là cát vệ sinh mèo. 05:22–05:46 Local có hai câu khớp cùng mã giọng; câu cuối nói đi nằm nghỉ hoặc uống say. HUD trang bị và nút ảnh không phải phụ đề."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "950",
+          "key": "0xF4EA84D8",
+          "rec": "story000/789/66",
+          "en": "I need to go lie down. Or get drunk. Maybe both.",
+          "old": "Tôi cần nằm xuống. Hoặc uống say. Có khi cả hai.",
+          "vi": "Tôi phải đi nằm nghỉ. Hoặc đi uống cho say. Có khi cả hai.",
+          "timecode_s": 346,
+          "why": "Local nói mình cần nghỉ sau việc vừa xảy ra, 'go lie down' không phải lệnh chọn tư thế.",
+          "commits": [
+            "be0cd89d61575ce17dcad69754878c47de68a57b",
+            "85deecb316beb8e0dc4163e32670ce9f186c23b1"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 950,
+          "commit": "a739d7719579022eee2a2ca978bbfcabf9c55350",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00290.mp4"
+    "part_00294.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
