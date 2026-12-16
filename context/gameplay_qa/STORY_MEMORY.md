@@ -1347,3 +1347,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00049 · 00:11–02:18 | 0x6F25A4EE;0x7349DA89 | Tách lời Lucia với cán bộ khỏi tranh luận riêng với Jason trong bếp; xưng hô đổi theo người nghe. |
 | 00050 · 00:10–05:06 | — | Jason đi qua nhiều cảnh; SMS, cảnh báo HUD và lời ngoài khung riêng, không gán cá nhân từ nhãn Kingfishers. |
 | 00050 · 05:48 | 0x7F504D6E | Brian nói lúc Jason tới gặp, không gộp lời của khách trước đó. Nối 00051. |
+
+## Gameplay v3 · 51–55
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00051 · 00:11–05:48 | 0x7B9B9AD9;0xEE61B0DE | Brian gọi Jason bằng biệt danh; sau đó Donnie nói giễu Jason. Pilot Pete nghe qua liên lạc, chưa gắn trọn dòng. |
+| 00052 · 00:10–00:53 | 0x5DD761B8 | Phụ đề hiện vai trò đầu mối Devil's Dozen. Các nhãn nhóm và lời chồng ở đoạn sau không đủ để xác định từng người. |
+| 00053 · 00:10–05:47 | — | Nối phần chơi cùng Donnie rồi đổi sang cảnh ở nhà Jason. Không kéo mạch thoại qua biên cảnh chỉ vì cùng clip. |
+| 00054 · 02:17 | 0xD976E033 | Lucia nói với Jason từ phòng khác; HUD là lớp riêng. Các cuộc gọi ngoài hiên chưa xác định người ở đầu kia. |
+| 00055 · 00:09–00:47 | 0x0D729227;0x0A9748DA | Lucia nói với Jason trong xe. Tiếp theo có quán và cảnh ngoài bến; không coi các cảnh sau là cùng một lượt thoại. |
+| 00055 · 03:15–05:08 | — | Jason, Lucia và Mattia xuất hiện ở các cảnh riêng; lời ngoài khung và biến thể chưa gắn. Nối 00056. |
