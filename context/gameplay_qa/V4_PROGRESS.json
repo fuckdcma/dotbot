@@ -2,46 +2,47 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:18:37.218Z",
+  "updated_at": "2026-12-16T17:25:38.856Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 868,
+    "visible_video_count": 920,
     "observed_range": [
       0,
-      891
+      944
     ],
     "missing_within_observed_range": [
       1,
-      755,
-      787,
-      802,
-      837,
-      843,
-      847,
-      859,
-      861,
-      862,
-      863,
       866,
-      870,
       871,
-      873,
-      875,
-      877,
-      879,
-      881,
-      883,
-      885,
-      887,
-      889,
-      890
+      901,
+      906,
+      914,
+      916,
+      918,
+      921,
+      922,
+      924,
+      925,
+      926,
+      927,
+      928,
+      929,
+      930,
+      931,
+      933,
+      934,
+      937,
+      938,
+      939,
+      942,
+      943
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 726,
-  "translation_edit_count": 105,
+  "new_tag_rows_count": 737,
+  "translation_edit_count": 108,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -14991,12 +14992,295 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00254.mp4",
+      "source_sha256": "959f280936dd8c33e82e127d01324dca44aca09e02970e47ab307828f205fd99",
+      "source_drive_id": "19ZvBG2GKVFS06QKv13vitVf8u1LofTWU",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 381,
+          "key": "0xF90F7902",
+          "record_id": "final:481:517",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "04:10 câu kể về B-Nice hiện nhãn Kolt & Associates, không đồng nhất mã giọng với những câu nhãn nhóm ở clip khác. Tên riêng giữ nguyên. Mục tương tác/nhặt trên hình là UI."
+      ],
+      "pending_records": [
+        "Từ lóng '8-ball' cần đối chiếu vật được nhắc khi QA cuối; không coi là bi-a hay tự điền loại chất."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 381,
+          "commit": "52454f2dbb078e93ed482aa2a7be220fb834fe23",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00255.mp4",
+      "source_sha256": "0d1f7dd8f9ec9263e30441eb2171a5416d369c144fc63bee7f6b1eef57dd0b26",
+      "source_drive_id": "1EP1wY8l9OlnQt29eVizumhBjR8GT5ueL",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 270,
+          "key": "0xC74C224A",
+          "record_id": "final:337:29",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 274
+        },
+        {
+          "patch": 793,
+          "key": "0x0A8318D3",
+          "record_id": "story000:359:421",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 173
+        },
+        {
+          "patch": 1031,
+          "key": "0xF2B9F068",
+          "record_id": "story000:867:7259",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 53
+        },
+        {
+          "patch": 1096,
+          "key": "0x69C16461",
+          "record_id": "story000:1016:896",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 44
+        },
+        {
+          "patch": 1097,
+          "key": "0x349AFA11",
+          "record_id": "story000:1016:1430",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 67
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1096,
+          "key": "0x51A5B426",
+          "record_id": "story000:1016:1294",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        }
+      ],
+      "observations": [
+        "00:44–01:10 Jason hỏi ai giới thiệu Moses, rồi cả hai bàn việc có nên tin ông ấy; đổi biển số chiếc Tulip là hành động đã được Lucia nhắc. 02:51–02:55 Moses nói về xe bên hông xưởng; 04:34 là một người mang nhãn nhóm Kolt & Associates riêng."
+      ],
+      "pending_records": [
+        "03:22 Driver nói 'Step off!', nhiều nguồn trùng ngắn."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 270,
+          "commit": "404b97ca3fcea07c9c0e6c45202c259ecf3e42ca",
+          "n": 1
+        },
+        {
+          "patch": 793,
+          "commit": "bd217514dc82d07ce91727b3624e5b90e87e1e2f",
+          "n": 1
+        },
+        {
+          "patch": 1031,
+          "commit": "077e746c3fb913564f31d8cccee09c82ba897d70",
+          "n": 1
+        },
+        {
+          "patch": 1096,
+          "commit": "a09c196034f1e263a1e693f833b6a671218c5625",
+          "n": 1
+        },
+        {
+          "patch": 1097,
+          "commit": "f9aea721a10044546a7f7bb252136f1bea45465f",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00256.mp4",
+      "source_sha256": "05fff23eac24eee3eb9e451176acd67e9f9c78038089b737cb11549183d0e2d5",
+      "source_drive_id": "1JjNMFPg3kRTtTnjS6HK3JJR4PVppp8s3",
+      "duration_s": 385.067333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1094,
+          "key": "0xB7F08394",
+          "record_id": "story000:1016:76",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        },
+        {
+          "patch": 1095,
+          "key": "0x2BBCD0F0",
+          "record_id": "story000:1016:424",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1095,
+          "key": "0x050BD0B3",
+          "record_id": "story000:1016:425",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:58 Lucia gọi Jay để mở lời. 01:46 cô nói đùa rằng mẹ sẽ đòi chỗ ở riêng nếu họ phất lên; 02:10 Lucia khẳng định mẹ không ghét Jason mà chỉ muốn bảo vệ cô. Hai câu có sắc thái riêng. Phí đăng ký là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1094",
+          "key": "0xB7F08394",
+          "rec": "story000/1016/76",
+          "en": "\"~sl:0:2.92~Well, you know, if we start doing too good,~sl:0.32~my ma's gonna show up and demand a mother-in-law suite.\"",
+          "old": "~sl:0:2.92~Chà, biết đấy, nếu mình bắt đầu phất quá,~sl:0.32~mẹ tôi sẽ mò tới đòi hẳn một căn riêng cho mẹ vợ.",
+          "vi": "~sl:0:2.92~Anh biết đấy, nếu mình phất quá,~sl:0.32~mẹ em sẽ mò tới đòi hẳn một căn phụ để bà ở.",
+          "timecode_s": 106,
+          "why": "Lucia trêu Jason về chuyện nếu họ phất lên. Đây là chỗ ở riêng cho mẹ, không phải khẳng định họ đã cưới.",
+          "commits": [
+            "18cff49fbbe02004cc29ab174e14b7c4d5c07dd1",
+            "e84782cf186d10fdbf4ef63d76a52d828a0d4c68"
+          ]
+        },
+        {
+          "patch": "1095",
+          "key": "0x050BD0B3",
+          "rec": "story000/1016/425",
+          "en": "\"So, Jay.\"",
+          "old": "Vậy, Jay.",
+          "vi": "Này, Jay.",
+          "timecode_s": 58,
+          "why": "Tiếng gọi mở lời của Lucia, không mang nghĩa kết luận 'vậy'.",
+          "commits": [
+            "c7b96f39408aa427a94d5ef8cb304e28bdf67415",
+            "c85fda652cc38beb9d5ce5aad9dde7829a613f18"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1094,
+          "commit": "1b8d3f780ffefe584ee4b32bd2af7ba46121d843",
+          "n": 1
+        },
+        {
+          "patch": 1095,
+          "commit": "73b0a9d8b5119a7e3889a854fa8866cc01c3434e",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00257.mp4",
+      "source_sha256": "a532304de41738bf499b741c03d56734310a34fa7cf06e7c6abdd1b1902d1b5e",
+      "source_drive_id": "1G1SUrSL6nNA2vHGotWOKhQ9STl1TI1Tl",
+      "duration_s": 339.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 793,
+          "key": "0xA4D5F756",
+          "record_id": "story000:359:388",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 258
+        },
+        {
+          "patch": 995,
+          "key": "0x3CCA65AA",
+          "record_id": "story000:849:9141",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 792,
+          "key": "0x4EB07116",
+          "record_id": "story000:359:287",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 250
+        }
+      ],
+      "observations": [
+        "04:10 Jason nói với Lucia về đi lấy xe của cô, đồng thời có một dòng riêng từ Moses. 04:18 vẫn là lời Moses, không gán cho Jason; mã Moses đã từng xuất hiện ở clip xưởng khác."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "995",
+          "key": "0x3CCA65AA",
+          "rec": "story000/849/9141",
+          "en": "We should get your ride...",
+          "old": "Mình nên đi lấy xe của cậu...",
+          "vi": "Mình đi lấy xe của em đi...",
+          "timecode_s": 250,
+          "why": "Jason quay sang Lucia trong khung rộng. Câu của Moses hiển thị cùng lúc nhưng là nguồn riêng.",
+          "commits": [
+            "c470ec39514164e0675df20de363a56459f8ac5c",
+            "2f415bae316456155618787eeb416b75fc989887"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 793,
+          "commit": "71bb5e1dfc453f0fb360eff27ea819744e33076e",
+          "n": 1
+        },
+        {
+          "patch": 995,
+          "commit": "ce21e612e51a6a051fcbfbcf1dc568ae7abf5bfe",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00254.mp4",
-    "part_00255.mp4"
+    "part_00258.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
