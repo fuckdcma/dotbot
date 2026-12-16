@@ -134,3 +134,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ## V4 00219: Vicki, Jordy và Delights
 - 01:20–01:51: Vicki nói với cả Jason và Lucia qua cuộc gọi nhóm. Câu gọi tên Lucia phân biệt với phiên bản Vicki trực tiếp gọi Jason; các biến thể cùng chữ còn chờ đối chiếu tiếp. Kế hoạch kiếm tiền và đưa Jordy ra khỏi nơi ở hiện tại là đề xuất của Vicki, chưa phải việc đã xảy ra.
 - 02:51–03:00: Jason hỏi Jordy là ai; Lucia trả lời là con gái Vicki và nói tiếp về sự nghiêm túc của Vicki khi bàn chuyện tiền. Không gộp hai người thành một đối tượng đại từ. Jason hỏi Lucia về Delights ngay sau đó; giữ anh–em trong cảnh này.
+
+## V4 00221–00226: trở lại Gellhorn và phân biệt nhãn nhóm
+- 00222/04:03–04:32: các lượt Kolt & Associates, Lucia và Jason hiển thị riêng. Nhiều người có thể cùng dùng nhãn Kolt & Associates. Lucia mỉa mai khi nhắc bị nhóm buôn thuốc vây, không nói “ngọt ngào”. 05:15–05:25: Jason nhắc người quen có ích, Lucia nói họ ít lựa chọn; không tự điền danh tính chưa hiện trong đoạn hẹp.
+- 00223–00224: nhãn gốc Cops là số nhiều dù bản dịch nhãn vẫn là “Cảnh sát”; không gộp các mã giọng. 00226 có một người lạ lên tiếng ở 03:06 giữa cảnh lái xe đêm; lời đe dọa là thoại của NPC, khác bình luận streamer và chỉ dẫn UI.
