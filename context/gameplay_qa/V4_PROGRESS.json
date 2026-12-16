@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:37:58.385Z",
+  "updated_at": "2026-12-16T15:38:23.086Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 375,
+  "new_tag_rows_count": 379,
   "translation_edit_count": 38,
   "files_sample_reviewed": [
     {
@@ -7299,11 +7299,81 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00122.mp4",
+      "source_sha256": "153d0f821777291fefdfd9b649a81c7772ac4029d0fd54c35ae528c2f3eff768",
+      "duration_s": 391.300667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 963,
+          "key": "0x386EC9B5",
+          "record_id": "story000:838:260",
+          "en": "Doug",
+          "vi": "Doug",
+          "timecode_s": 130
+        },
+        {
+          "patch": 963,
+          "key": "0xCB75CB96",
+          "record_id": "story000:838:316",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 178
+        },
+        {
+          "patch": 964,
+          "key": "0x5D691ABE",
+          "record_id": "story000:838:685",
+          "en": "Lori",
+          "vi": "Lori",
+          "timecode_s": 346
+        },
+        {
+          "patch": 964,
+          "key": "0x04587FE8",
+          "record_id": "story000:838:817",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 963,
+          "key": "0xAB963213",
+          "record_id": "story000:838:481",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 274
+        }
+      ],
+      "observations": [
+        "Doug nói về việc không đúng quy định; Brian khoác lác với Doug về chuyến hàng cũ. Sau đổi lượt, Brian nói với Jason và Lori gọi Brian, không gom các câu cùng cảnh thành một mạch người nghe."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 963,
+          "commit": "a5ea3f711280f81c709ec7f45a8dc5c59d4c6973",
+          "n": 2
+        },
+        {
+          "patch": 964,
+          "commit": "887a67617532eb9db885ccebaa5d3424eb734c8c",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00122.mp4"
+    "part_00123.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
