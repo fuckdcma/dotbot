@@ -1244,3 +1244,18 @@ Rà mẫu theo cửa sổ audio và khung hình. Tag chỉ ghi khi đọc trực
 | 00016 · 00:03–00:31 | 0xBC5CD583 | Nhiệm vụ trên bản đồ tách khỏi Shirley trực tiếp nhắc việc nhờ Jason. Giữ cách Shirley gọi Jason là cháu ở cảnh này. |
 | 00016 · 00:32–04:10 | — | Đổi sang cảnh ở nhà, rồi cuộc gọi Joey–Jason. Joey hỏi có cần cử người qua; nhiều key trùng nên để mở. |
 | 00016 · 05:50–07:44 | 0xAB462EF7 | Mandy/Bert nói chuyện trước nhà, sau đó Mandy trực tiếp nói với Jason trong nhà. Lời Mandy khoe quản lý rất nhiều người là lời nhân vật, không phải dữ kiện. Câu của Bert về bồn rửa còn trùng nhiều key. Nối clip 00017 từ bên trong nhà. |
+
+## Gameplay v3 · 17–21
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00017 · 00:05–01:48 | 0xA5C5D7C8 | Nối nhà Mandy: Mandy hỏi Jason về bồn rửa; không gán lời cô cho góc máy theo Jason. |
+| 00017 · 04:20–05:05 | 0x72DD9729 | Cuộc gọi Brian và hội thoại ở quầy là hai cảnh. Nhân viên giữ Salty Squid cho Shirley và nhắc khoản mua chịu. |
+| 00018 · 01:04–01:30 | 0x5FE8B22C;0x16E32022 | Brian nói với Jason ở khu hồ bơi; Cal được nhắc, không phải người nói. |
+| 00018 · 03:10–06:24 | — | Cal nhập cùng xe, đoạn cuối Brian gặp Arnold; cảnh và lời đối đáp tiếp sang 00019. Không gộp với cảnh bên hồ sau đó. |
+| 00019 · 00:00–01:18 | 0x513145EC | Nối cảnh trước và chuyển sang hành trình trên cầu; Jason hỏi những người cùng xe. Nhiều lời nền chưa gắn key. |
+| 00020 · 00:00–03:40 | — | Phần chơi bên bờ nước; sau đó chuyển cảnh khác. Không coi âm thanh nền là cuộc đối thoại liên tục với clip trước. |
+| 00020 · 04:16–06:06 | 0x26CB3637;0x6953BCA7 | Brian nói ở dòng sáng, lượt đáp mờ giữ riêng. Sau đó Kenton mời Jason ghé tiệm. |
+| 00021 · 00:00–01:06 | — | Jason về nhà và thử giao diện tập thể lực. Không tìm thấy ứng viên thoại trong cửa sổ ASR; HUD không phải thoại. |
