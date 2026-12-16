@@ -235,3 +235,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00377/03:18–03:46: Lucia định liên lạc lại sau khi mẹ nhắn hẹn uống cà phê. “She” trong chuyện gọi cảnh sát và “her” trong câu Jason hỏi bị theo dõi đều chỉ mẹ Lucia. Hai ý là lo lắng/giả định, không phải sự kiện đã xảy ra.
 - 00379–00380/00:10 và 00:34: nhóm biểu tình trước thùng xe gọi một con gấu là “chị gấu phương Bắc”; SQLite story000:714 xác nhận liên hệ bear/sister. Giữ hai lượt nói riêng, không nhầm với quan hệ chị em của nhân vật.
 - 00380/03:22: Dre'Quan nói sẽ ra mắt EP trong cuộc gọi. Menu radio và ghi chú Catch Up With Ma là nguồn khác.
+
+## V4 00381–00385: Tyrone, Charles và Jack of Hearts
+- 00381/01:46 Dook đáp “nhầm cửa” ở cue riêng, không gán cho Jason chỉ vì cùng chữ trong bản ghi ghép. 02:34 Kitty Litter là tên được Jason nói trong mạch với Tyrone. 03:22 lời Hairdresser có thể dùng “swimming” ẩn dụ, chưa đủ căn cứ ép một nghĩa.
+- 00382/00:34–02:10 Jason tìm Charles, Tyrone nhắc tiệm đồ cũ qua điện thoại. 00383/00:58–01:22 có nhiều bản ghi cùng chữ với giọng Jason/Tyrone; giữ phân biệt cuộc gọi này và thông báo chữ sau đó.
+- 00384/04:34 Dre'Quan ví vũ công với A&R (tìm tài năng); Boobie chen lời khác. Tip Dollaz là nhãn nhìn thấy, không chỉnh tên gốc từ clip khác. 00385/00:34 Boobie kể về William “Ducky” Brown và 02:34 nói dự định ghé Big Mike; không biến lời dự định thành giao dịch đã xong.
