@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:59:02.744Z",
+  "updated_at": "2026-12-16T18:00:54.303Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1108,
@@ -41,8 +41,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 868,
-  "translation_edit_count": 139,
+  "new_tag_rows_count": 880,
+  "translation_edit_count": 142,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -18217,11 +18217,289 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00309.mp4",
+      "source_sha256": "52dbad01e7b73303fa68ff113f2a413b93dd3b615e495ac56273f681581f60fb",
+      "source_drive_id": "1boRH3ASVcjHDGbjwyDav5UmS3ctuaLu1",
+      "duration_s": 385.067333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 457,
+          "key": "0x4EF5B04B",
+          "record_id": "final:587:228",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130–202s bộ đếm Reps là số lần tập, không phải số hiệp. 250s Staff Member bình luận khi xem áo; phân biệt với nút Wear Jacket."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 457,
+          "commit": "a29606ee4386380aa656bd459f189c0d47fcfc39",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00310.mp4",
+      "source_sha256": "1d2b5a254b9f5281b277da2d01cfc9710869845c500a010d8d485409cbdb3adc",
+      "source_drive_id": "1WzM2lHQSXJFZdBEk4vsRTRwq2WdIBjWb",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 865,
+          "key": "0xEE2C226E",
+          "record_id": "story000:567:568",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 42
+        },
+        {
+          "patch": 867,
+          "key": "0x52A86B65",
+          "record_id": "story000:567:1646",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 54
+        },
+        {
+          "patch": 868,
+          "key": "0xE06586E1",
+          "record_id": "story000:567:2079",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 47
+        },
+        {
+          "patch": 870,
+          "key": "0x0281CB15",
+          "record_id": "story000:567:3156",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 36
+        },
+        {
+          "patch": 870,
+          "key": "0xF521B055",
+          "record_id": "story000:567:2736",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 38
+        },
+        {
+          "patch": 871,
+          "key": "0x103BE689",
+          "record_id": "story000:567:3565",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–54s điện thoại Lucia–Jason, cùng conversation FLOW_S000_CH3LUCIA qua 865–871. Jason trả lời, Lucia muốn lo ổn chỗ ở trước; dùng anh–em ở hai lượt được xác nhận. Reps/Score/Lift là HUD phòng tập."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "865",
+          "key": "0xEE2C226E",
+          "rec": "story000/567/568",
+          "en": "\"Nah, not yet. How about you? Done anything good?\"",
+          "old": "Không, chưa. Còn cậu? Làm được vụ gì hay chưa?",
+          "vi": "Chưa. Còn em? Có làm được gì hay không?",
+          "timecode_s": 42,
+          "why": "Đúng cuộc gọi Lucia–Jason về D và chỗ ở chung, không phải gọi với bạn ngang hàng.",
+          "commits": [
+            "b709abcbfa5dfb62aff7dbfd9f742a0908b5347c",
+            "e8b43c31c3e169dba94705dfa57671aa531fe8f6"
+          ]
+        },
+        {
+          "patch": "868",
+          "key": "0xE06586E1",
+          "rec": "story000/567/2079",
+          "en": "\"Yeah, no I don't want to get into anything until we got this place right, y know. Go see D and we'll catch up after.\"",
+          "old": "Ừ, không, tôi không muốn dính việc gì cho tới khi lo chỗ này ổn đã, biết mà. Đi gặp D rồi mình nói sau.",
+          "vi": "Chưa, em chưa muốn dính vào việc gì khi chỗ ở của mình còn chưa ổn. Anh cứ đi gặp D đi, rồi mình nói tiếp.",
+          "timecode_s": 47,
+          "why": "Lucia trả lời Jason trong cùng cuộc gọi; câu Yeah, no là lời bác lại và ‘this place’ chỉ chỗ ở hai người mới thu xếp, không đổi danh tính người nói/nhận của đoạn.",
+          "commits": [
+            "3d13cf30dbd6db09eb437082a335162fc47d2589",
+            "6b9805217a8934fa73b1940fb5ce43237cb0f236"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 865,
+          "commit": "b10a2604b9984d04b797d40cc1cf0dadfe8de9d9",
+          "n": 1
+        },
+        {
+          "patch": 867,
+          "commit": "350239216a55fcdcab4ec265daab3514fadeca3e",
+          "n": 1
+        },
+        {
+          "patch": 868,
+          "commit": "3f834429f549096fc94036a090e7fd797904bf0a",
+          "n": 1
+        },
+        {
+          "patch": 870,
+          "commit": "a597af2af3a092ea237e8858b33dc8fe711958a4",
+          "n": 2
+        },
+        {
+          "patch": 871,
+          "commit": "f05bfa56039f5bd9b2c9fbb99a67615a2acc545c",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00311.mp4",
+      "source_sha256": "fe77fc1faa237b45f00054a419115c780549698fb46eb6381fdd4926c67f7227",
+      "source_drive_id": "1Ii0meD_wgTm-vAA1Dpwv0ZPeL__yBJ27",
+      "duration_s": 31.75,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–13s Panos Plaza là nhãn bản đồ; 29s Delete trong trình duyệt media của game. Không thấy câu thoại có thể đối chiếu trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00312.mp4",
+      "source_sha256": "ca772a3391b035c143870629aa7f73f8bd401a774102185aa0f1244889ea1ef3",
+      "source_drive_id": "1nnPQ_lUldDmLctNgbYc-bbzLtvrbrcpE",
+      "duration_s": 400.566667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Freshen Up là nút tương tác; 82s Vice-Dale County, 130–394s Panos Plaza chủ yếu là bản đồ đứng yên; không gán lời streamer cho nhân vật."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00313.mp4",
+      "source_sha256": "ef63503410b7e3d031d6cce5062d2f96bc05e87caeb208057dbc4d9e699610be",
+      "source_drive_id": "1vZX88sV5ZqfYIKkuANUDWEcLFEBLehjT",
+      "duration_s": 391.366667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 728,
+          "key": "0x651207E3",
+          "record_id": "story000:175:111",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 178
+        },
+        {
+          "patch": 729,
+          "key": "0x4E41DA43",
+          "record_id": "story000:175:402",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 176
+        },
+        {
+          "patch": 729,
+          "key": "0xCAF4D3A7",
+          "record_id": "story000:175:303",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 198
+        },
+        {
+          "patch": 729,
+          "key": "0xAB6F949D",
+          "record_id": "story000:175:314",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 202
+        },
+        {
+          "patch": 729,
+          "key": "0xE8330E17",
+          "record_id": "story000:175:218",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 205
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "176–205s hai Stranger nói về Frank và Clint khi ở Bayside; SQLite chỉ ra Jaylah hỏi và Marv kể, nhãn không đổi. 198s lời đáp có nhãn riêng cùng xuất hiện với lời Marv. Không biến lời kể về Clint thành dữ kiện đã được kiểm."
+      ],
+      "pending_records": [
+        "198s Mm-hmm. If you say so: giữ là lượt riêng, chưa khóa bản ghi."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "729",
+          "key": "0xCAF4D3A7",
+          "rec": "story000/175/303",
+          "en": "They need to go up there to 304 and see what Clint lil' happy ass doin'.",
+          "old": "Họ nên lên phòng 304 xem thằng Clint đang vui vẻ làm cái gì.",
+          "vi": "Họ nên lên phòng 304 xem thằng Clint đang làm trò gì.",
+          "timecode_s": 198,
+          "why": "Marv đang nói mỉa về Clint, câu sau chê hắn không biết giữ mồm; ‘lil’ happy ass’ ở đây là cách nói giễu, không xác nhận Clint đang vui.",
+          "commits": [
+            "b0f4eaa5e5fce8e0f4cdb6c6278e410bf7f9b0b6",
+            "15adebbecd36931b6f11fae4fc88841a9362184d"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 728,
+          "commit": "18597165d1d075a8f9fc6d331445f3cdf43ccd4f",
+          "n": 1
+        },
+        {
+          "patch": 729,
+          "commit": "3644ac5ed089779019baabf7e60d80561b695245",
+          "n": 4
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00309.mp4"
+    "part_00314.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
