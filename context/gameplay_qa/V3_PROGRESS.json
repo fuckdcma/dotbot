@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 170,
+  "completed_clip_count": 176,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 170,
+  "next_file_index": 176,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T07:13:07.154Z",
+  "updated": "2026-12-16T07:16:42.252Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -263,7 +263,14 @@
     "translated_tagged/american_bot_ready_patch_758.tsv",
     "translated_tagged/american_bot_ready_patch_683.tsv",
     "translated_tagged/american_bot_ready_patch_684.tsv",
-    "translated_tagged/american_bot_ready_patch_810.tsv"
+    "translated_tagged/american_bot_ready_patch_810.tsv",
+    "context/gameplay_qa/v3_00170-00175_pass01.tsv",
+    "context/gameplay_qa/v3_00170-00175_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00170-00175_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00170-00175_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_811.tsv",
+    "translated_tagged/american_bot_ready_patch_691.tsv",
+    "translated_tagged/american_bot_ready_patch_756.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -276,7 +283,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 273,
+    "verified_english_exact": 281,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -284,12 +291,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T06:51:20+00:00",
     "first_file": 138,
-    "last_file": 169,
-    "clip_count": 32,
-    "source_seconds": 10382.402976,
-    "verified_tags": 40,
-    "total_verified_tags": 273,
-    "verified_translation_fixes": 10,
+    "last_file": 175,
+    "clip_count": 38,
+    "source_seconds": 12556.836974999998,
+    "verified_tags": 48,
+    "total_verified_tags": 281,
+    "verified_translation_fixes": 12,
     "corrections": [
       {
         "file": 139,
@@ -360,11 +367,25 @@
         "patch": 810,
         "key": "0xDD212C0B",
         "commit": "cb076b7643c1583a83d7d48b3bca764a239a6429"
+      },
+      {
+        "file": 171,
+        "time_s": 338.2,
+        "patch": 810,
+        "key": "0x66F923A2",
+        "commit": "41871479233b250d1902e550b632b3e74aef0ecb"
+      },
+      {
+        "file": 172,
+        "time_s": 198.9,
+        "patch": 810,
+        "key": "0x7A53678C",
+        "commit": "41871479233b250d1902e550b632b3e74aef0ecb"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1307,
-    "work_elapsed_seconds_to_checkpoint_write": 1003,
-    "batch_size_decision": "Nhóm 5 clip dài; tách giọng trên livestream, mốc chuyển caption và lời mờ trước khi ghi.",
+    "elapsed_seconds_to_checkpoint_write": 1522,
+    "work_elapsed_seconds_to_checkpoint_write": 1218,
+    "batch_size_decision": "Nhóm 6 nhờ clip mở đầu 76 giây; vẫn giữ kiểm kê đủ và các biến thể chưa khóa chờ lại.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -407,10 +428,11 @@
     "152:284 có ba key trùng lời; không suy key chỉ vì HUD ghi Randy. 150:10 chưa xác minh người nói dòng mờ.",
     "156:56.3 hai biến thể về đi tàu du lịch trùng chữ; chưa khóa. 158 chưa gán người nói đoạn mờ.",
     "159 câu phần trăm có cụm trùng; 160 Nicole và 164 hai cụm khác cũng trùng nhiều key. Không gán chưa đủ căn cứ.",
-    "168:338.8 mới có giữa cue Jason 0x7B2BFB68, chưa dùng làm căn cứ đổi xưng hô cả hàng."
+    "168:338.8 mới có giữa cue Jason 0x7B2BFB68, chưa dùng làm căn cứ đổi xưng hô cả hàng.",
+    "175:384.1 câu hỏi của Jason trùng bốn key tại bảng 277 nên chưa ghi tag key. Không lấy xưng hô của Mia áp sang Viper."
   ],
   "prefetch_next": [
-    170,
-    171
+    176,
+    177
   ]
 }
