@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:47:40Z",
+  "updated_at": "2026-12-16T14:51:55.169Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 189,
+  "new_tag_rows_count": 191,
   "translation_edit_count": 20,
   "files_sample_reviewed": [
     {
@@ -3755,11 +3755,62 @@
         }
       ],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00055.mp4",
+      "source_sha256": "0aff43e4549ae358aeb973bfd6cdc3e32c422fcda5f56668c8bc8e2a6f45a0c6",
+      "duration_s": 319.212667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 352,
+          "key": "0xB0F37B5D",
+          "record_id": "final:445:319",
+          "en": "Cops",
+          "vi": "Cảnh sát",
+          "timecode_s": 226
+        },
+        {
+          "patch": 360,
+          "key": "0x3B8B6FA6",
+          "record_id": "final:455:430",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Cal's spadefish SMS is the metric 2.7kg variant, not the separate 6lbs record, and the notification is not dialogue.",
+        "226s Cops is plural on screen. At 250s the two colored Cop captions are different turns; the longer full phrase identifies only its own key."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 250,
+          "reason": "Short Do not move! is reused; leave unmatched."
+        }
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 352,
+          "commit": "34433567f6e0441a975a70d264d85614536e3fc5",
+          "n": 1
+        },
+        {
+          "patch": 360,
+          "commit": "078bb169815f2c4e78bc2ac8bab94854fe93e5b4",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00055.mp4"
+    "part_00056.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
