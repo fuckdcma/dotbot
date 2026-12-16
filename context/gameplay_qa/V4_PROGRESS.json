@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:12:36.131Z",
+  "updated_at": "2026-12-16T14:12:38.722Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 64,
-  "translation_edit_count": 6,
+  "new_tag_rows_count": 68,
+  "translation_edit_count": 7,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -1185,11 +1185,110 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00014.mkv",
+      "source_sha256": "7856752c6dfa32f54cd73b82c7e32e5ee57e56d8bad85eaca1792cf87670c015",
+      "duration_s": 592.821,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 362,
+          "key": "0x38F7E881",
+          "record_id": "final:458:242",
+          "en": "Local",
+          "vi": "Người dân",
+          "timecode_s": 82
+        },
+        {
+          "patch": 362,
+          "key": "0xB229916E",
+          "record_id": "final:458:32",
+          "en": "Local",
+          "vi": "Người dân",
+          "timecode_s": 178
+        },
+        {
+          "patch": 777,
+          "key": "0x5D7CB0C3",
+          "record_id": "story000:339:106",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 562
+        },
+        {
+          "patch": 64,
+          "key": "0xAB2DA442",
+          "record_id": "final:62:104",
+          "en": "Locals",
+          "vi": "Người dân",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 777,
+          "key": "0x5FE8B22C",
+          "record_id": "story000:339:66",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 490
+        },
+        {
+          "patch": 876,
+          "key": "0x72DD9729",
+          "record_id": "story000:581:23",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 106
+        }
+      ],
+      "observations": [
+        "At 106s the game subtitle label is Clerk; keep separate from interaction labels. At 250s the label is Locals, not Local for the unique record.",
+        "At 298/322s the game shows ARUGULA next to PET and the dog is visible. Resolve the unique Arugula UI record as a proper name; no speaker-tag column filled for the interaction.",
+        "Late scene Brian is independently tagged at 490s and 562s; vehicle and store objectives are HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 550,
+          "key": "0x28FD2C7B",
+          "record_id": "final:898:23791",
+          "timecode_s": 322,
+          "en": "Arugula",
+          "old": "Rau rocket",
+          "vi": "Arugula",
+          "why": "Nhãn tương tác ARUGULA nằm cùng lệnh PET khi Jason vuốt ve chú chó; các dòng [Arugula yapping] và [Arugula whining] độc lập củng cố tên riêng.",
+          "commits": [
+            "745d955c95bb76136d699673d31ab2793ff6ca22"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 362,
+          "commit": "4c6d477e7606acffe1fa067c5e78c23c6cbbc950",
+          "n": 2
+        },
+        {
+          "patch": 777,
+          "commit": "7fd1a9f91de3d3e129a64a483ebd5080f6079657",
+          "n": 1
+        },
+        {
+          "patch": 64,
+          "commit": "b3590eb3463277248d0f2485364b5208ced0b4cb",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00014.mkv"
+    "part_00015.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
