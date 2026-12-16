@@ -1183,3 +1183,19 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00004 · 00:10–01:16 | 0x1DA16D69; 0x7BED0DBC | Nối khu trại. Donnie và Kingfishers có tag riêng; Kingfishers là nhãn nhóm, chưa xác minh tên từng người. Không mặc định Jason là người nghe mọi lời ngoài khung. |
 | 00004 · 01:16–04:05 | — | Phân biệt các đoạn chơi và thoại ngắn với chữ HUD; chưa gán biến thể chồng hiệu ứng. |
 | 00004 · 04:09–06:10 | 0x12DD18C5; 0x4F60782F | Donnie nói với Jason dù hình theo Jason; chưa rõ vật được nói tới ở chữ it. Cuối clip Donnie gọi Jason từ ngoài khung ở khu nhà xe, nối 00005. |
+
+## Gameplay v3 · 00005–00007
+
+Rà mẫu bằng hình lấy theo khoảng, cửa sổ ASR và đọc lại tag trực tiếp ở mốc chọn; chưa QA từng dòng. Mốc tính theo clip, không phải timeline toàn game.
+
+| Clip · mốc | Key | Ngữ cảnh xác minh |
+|---|---|---|
+| 00005 · 00:00–00:35 | 0x97ECD91D;0xC8CF432E | Nối khu nhà xe. Tag nhóm Kingfishers và lời Jason chồng lên nhau; giữ hai người nói riêng. Không suy ra thành viên hay người nghe từ góc máy. |
+| 00005 · 00:35–01:38 | — | Donnie và Jason rời khu trại; Donnie có lời thúc giục trùng nhiều key, chưa chọn biến thể. |
+| 00006 · 01:56–02:01 | 0xD3A5BDB9 | Donnie nói với Jason khi hai người về bến; Brian chỉ được nhắc tới. |
+| 00006 · 02:52–03:49 | 0x2DCCC979;0xB49E0B9A | Donnie và Jason gặp Brian ở bến; Jason đáp Donnie về người trả công, sau đó Brian hỏi Jason. |
+| 00006 · 07:24–07:42 | 0xEB6BE44F | Jason hỏi Cal về việc ở cùng chị gái và chồng chị ấy; Cal nói họ đã có thỏa thuận riêng. |
+| 00007 · 00:00–00:37 | — | Tiếp từ đoạn Jason chở Cal về. Cal nói với Jason ở cửa xe; không nhập vào cuộc gọi sau. |
+| 00007 · 02:30–04:50 | 0x387D7E04;0x8BD624B4;0x5DFDC900;0xD47DB602 | Bản ghi điện thoại trại giam khác Lucia. Lucia báo khả năng được ra; Jason trả lời từ đầu dây bên kia. Xưng anh–em cho chính cuộc gọi này. Bản trùng câu bảng 324 có lời kề khác, giữ nguyên. |
+| 00007 · 05:10–06:08 | 0xBD38A748 | Cảnh ban ngày riêng với Brian. Jason chào Brian; không phải lời với Lucia. |
+| 00007 · 07:10–07:46 | — | Cuộc gọi khác ở nhà, dẫn sang clip 00008; chưa gán key và người gọi. |
