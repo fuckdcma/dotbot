@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:32:00.233Z",
+  "updated_at": "2026-12-16T14:32:42.018Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 140,
+  "new_tag_rows_count": 143,
   "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
@@ -2510,6 +2510,65 @@
           "patch": 934,
           "commit": "359053e5ad6d49572e6c5211169412d19f3e6a57",
           "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_00028.mkv",
+      "source_sha256": "fb441aedc4cfaacba6bff2ff2c33805b3ad20f284d75d7b2ce809970d382807c",
+      "duration_s": 785.354,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 200,
+          "key": "0xE8FB0859",
+          "record_id": "final:246:193",
+          "en": "Local",
+          "vi": "Người dân",
+          "timecode_s": 130
+        },
+        {
+          "patch": 865,
+          "key": "0xDF2D172C",
+          "record_id": "story000:567:406",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 754
+        },
+        {
+          "patch": 934,
+          "key": "0x5CE67622",
+          "record_id": "story000:742:131",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Tourist and 130s Local are ambient dialogue, not quest narration. The 322s message names Lucia using Yolanda's phone; do not assign it to Yolanda.",
+        "At 754s Jason is the game subtitle even while Kenton is the named contact. The underwater section mostly shows diving HUD in sampled frames."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 200,
+          "commit": "5483b68929985f15805ad4373474a6d8f9d81853",
+          "n": 1
+        },
+        {
+          "patch": 865,
+          "commit": "1d04db44dd303025a058632a4b023034164503bd",
+          "n": 1
+        },
+        {
+          "patch": 934,
+          "commit": "a01671f06bce60a23ad8a563155479cb7e581e8b",
+          "n": 1
         }
       ]
     }
