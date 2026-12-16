@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:46:59.011Z",
+  "updated_at": "2026-12-16T15:47:03.305Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 416,
+  "new_tag_rows_count": 417,
   "translation_edit_count": 41,
   "files_sample_reviewed": [
     {
@@ -8137,11 +8137,43 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00140.mp4",
+      "source_sha256": "f81248aeb2a9abf0727d9d471afdfe368664a91605d5a88eaa3df0dada57e6dc",
+      "duration_s": 17.583333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 182,
+          "key": "0xD1B16383",
+          "record_id": "final:221:72",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 5
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Một câu mỉa từ Locals ở ngoài xưởng; khớp duy nhất cụm 'Mr. Fancy' với record ambient. Không đổi mức tục dựa vào một khung hình."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 182,
+          "commit": "9c0a08481a46e129da5e2c074fd2ba35d188adf4",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00140.mp4"
+    "part_00141.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
