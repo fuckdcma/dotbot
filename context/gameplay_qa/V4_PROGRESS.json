@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:44:47.790Z",
+  "updated_at": "2026-12-16T14:45:05.570Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 187,
+  "new_tag_rows_count": 188,
   "translation_edit_count": 19,
   "files_sample_reviewed": [
     {
@@ -3671,11 +3671,43 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00051.mp4",
+      "source_sha256": "cce5e16b0f8f29f42d8c0bad158b50fc27a5a8d5140eca0e972f1991142d4b77",
+      "duration_s": 319.206,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 760,
+          "key": "0x680C4D5B",
+          "record_id": "story000:292:18",
+          "en": "Kingfishers",
+          "vi": "Kingfishers",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "The map shows Wetman Bay before beach gameplay. The 82s line has the visible Kingfishers label, but the brief 106s line was not mapped without an exact full record."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 760,
+          "commit": "cb5f757c48366d340fe1e6b8a7e08ccbc10f15ca",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00051.mp4"
+    "part_00052.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
