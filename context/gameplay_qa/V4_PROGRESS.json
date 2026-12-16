@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:23:38.480Z",
+  "updated_at": "2026-12-16T16:24:57.792Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 690,
@@ -44,7 +44,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 554,
+  "new_tag_rows_count": 558,
   "translation_edit_count": 58,
   "files_sample_reviewed": [
     {
@@ -10870,11 +10870,67 @@
           "n": 4
         }
       ]
+    },
+    {
+      "filename": "part_00187.mp4",
+      "source_sha256": "a1add01e6962ae0e8196b4558626dd0b3c4a9a03b11ff1fb7d6169792b8b0f18",
+      "duration_s": 400.734,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1069,
+          "key": "0xDE858688",
+          "record_id": "story000:893:106",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 10
+        },
+        {
+          "patch": 1069,
+          "key": "0xC3AA50CA",
+          "record_id": "story000:893:227",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 58
+        },
+        {
+          "patch": 1069,
+          "key": "0x055176A0",
+          "record_id": "story000:893:313",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1069,
+          "key": "0x44B4828E",
+          "record_id": "story000:893:35",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:10 Dunk chê Bill về hưu; 00:58 nói về nhóm ở khu bowling cũ; 01:22 Lucia nói Dunk đã giúp đủ rồi. 02:10 là lời Lucia ở cảnh bác sĩ, không gán cho người phát stream. Sau đó là chuyển cảnh, bản đồ và lái xe."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1069,
+          "commit": "9bda1631d9510b357a00c26fa3a536e3482eccab",
+          "n": 4
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00187.mp4"
+    "part_00188.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
