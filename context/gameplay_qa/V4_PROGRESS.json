@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:29:13.515Z",
+  "updated_at": "2026-12-16T15:29:39.619Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 312,
+  "new_tag_rows_count": 319,
   "translation_edit_count": 33,
   "files_sample_reviewed": [
     {
@@ -6273,11 +6273,105 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00108.mp4",
+      "source_sha256": "7931f726597b61e45c093d304b44ca4a1a140bef9289a3147e0fa8a6054cab3c",
+      "duration_s": 396,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 967,
+          "key": "0xAD8BABE5",
+          "record_id": "story000:841:225",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 10
+        },
+        {
+          "patch": 967,
+          "key": "0x821FEACC",
+          "record_id": "story000:841:199",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 58
+        },
+        {
+          "patch": 967,
+          "key": "0x646D439C",
+          "record_id": "story000:841:60",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 130
+        },
+        {
+          "patch": 967,
+          "key": "0xBDED8C49",
+          "record_id": "story000:841:230",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 250
+        },
+        {
+          "patch": 968,
+          "key": "0x7E191FAE",
+          "record_id": "story000:841:606",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 154
+        },
+        {
+          "patch": 968,
+          "key": "0xFF9F1B44",
+          "record_id": "story000:841:511",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 274
+        },
+        {
+          "patch": 968,
+          "key": "0xFB151C4D",
+          "record_id": "story000:841:532",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 967,
+          "key": "0x5DD761B8",
+          "record_id": "story000:841:28",
+          "en": "Devil's Dozen Contact",
+          "vi": "Đầu mối Devil's Dozen",
+          "timecode_s": 322
+        }
+      ],
+      "observations": [
+        "Donnie giục Jason quay lại nhà chứa máy bay sau khi người chơi cất cánh lần nữa. Đến cuộc gặp hàng, lời Donnie giới thiệu Jason nói với đầu mối, không phải nói với Jason. Câu nhờ xem giúp có tag Devil's Dozen Contact, chưa gán danh tính riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 967,
+          "commit": "6ce0b48fb4f2819a31e1d7272a97b20727cfd0a7",
+          "n": 4
+        },
+        {
+          "patch": 968,
+          "commit": "fe1dbc03917fc1b750c2c0325890344ab00c3fcb",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00108.mp4"
+    "part_00109.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
