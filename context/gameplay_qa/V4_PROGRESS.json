@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:27:45.735Z",
+  "updated_at": "2026-12-16T14:28:33.316Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 124,
+  "new_tag_rows_count": 127,
   "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
@@ -2210,11 +2210,63 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00024.mkv",
+      "source_sha256": "f0a47f19c3f7def94de1b1c53ef83a65e9c1026253f16fe2ac56af15b61c7af6",
+      "duration_s": 684.014,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 779,
+          "key": "0xFD4D47AC",
+          "record_id": "story000:343:123",
+          "en": "Andy",
+          "vi": "Andy",
+          "timecode_s": 586
+        },
+        {
+          "patch": 779,
+          "key": "0x8CDC9925",
+          "record_id": "story000:343:22",
+          "en": "Andy",
+          "vi": "Andy",
+          "timecode_s": 610
+        },
+        {
+          "patch": 779,
+          "key": "0x73B0ED9F",
+          "record_id": "story000:343:92",
+          "en": "Andy",
+          "vi": "Andy",
+          "timecode_s": 634
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 866,
+          "key": "0x18B62B84",
+          "record_id": "story000:567:709",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        }
+      ],
+      "observations": [
+        "Unknown is the phone HUD at 250s, while the game caption is Jason. Existing verified Vietnamese already describes Andy preparing clothes for Lucia; did not claim a new translation fix.",
+        "274s Andy is text notification sender. At 586/610/634s Andy is then specifically shown as speaker. 'My girl' is her friend in this discussion, not evidence of a romance; current Vietnamese retains friendship."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00024.mkv"
+    "part_00025.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
