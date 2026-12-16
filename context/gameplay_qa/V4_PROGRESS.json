@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:53:41.220Z",
+  "updated_at": "2026-12-16T15:54:31.450Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 425,
-  "translation_edit_count": 43,
+  "new_tag_rows_count": 435,
+  "translation_edit_count": 44,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -8328,11 +8328,142 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00143.mp4",
+      "source_sha256": "80d7de8ffd6440b0c0f8e6b5de77daf18a1f142a23a64b72f5f4b369ae8f8417",
+      "duration_s": 444.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 707,
+          "key": "0x8F5FCA1E",
+          "record_id": "story000:125:186",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 418
+        },
+        {
+          "patch": 707,
+          "key": "0x8C6CCD58",
+          "record_id": "story000:125:249",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 394
+        },
+        {
+          "patch": 708,
+          "key": "0x8D3FDBD3",
+          "record_id": "story000:125:509",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 34
+        },
+        {
+          "patch": 708,
+          "key": "0x8FFFE153",
+          "record_id": "story000:125:602",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 34
+        },
+        {
+          "patch": 708,
+          "key": "0x21E099AE",
+          "record_id": "story000:125:483",
+          "en": "Galecki",
+          "vi": "Galecki",
+          "timecode_s": 130
+        },
+        {
+          "patch": 708,
+          "key": "0x02895704",
+          "record_id": "story000:125:425",
+          "en": "Galecki",
+          "vi": "Galecki",
+          "timecode_s": 250
+        },
+        {
+          "patch": 708,
+          "key": "0x47FF61F3",
+          "record_id": "story000:125:614",
+          "en": "Officer Gutierrez",
+          "vi": "Sĩ quan Gutierrez",
+          "timecode_s": 274
+        },
+        {
+          "patch": 708,
+          "key": "0x715C6344",
+          "record_id": "story000:125:653",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        },
+        {
+          "patch": 709,
+          "key": "0xF349AF95",
+          "record_id": "story000:125:884",
+          "en": "Méndez",
+          "vi": "Méndez",
+          "timecode_s": 178
+        },
+        {
+          "patch": 709,
+          "key": "0x3ED2B15D",
+          "record_id": "story000:125:921",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Hai Tourist khác nhau hỏi đáp về Gemma, không gộp thành một người. Tách Galecki và Sĩ quan Gutierrez khỏi tag Cop. Jason nói với Lucia khi bị thương; không đổi giọng câu đó sang nói với cảnh sát."
+      ],
+      "pending_records": [
+        "Dòng mờ sau Castro chưa xác định ai nói."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "707",
+          "key": "0x8F5FCA1E",
+          "rec": "story000/125/186",
+          "en": "I'm fading. I gotta patch this or I'm bleeding out.",
+          "old": "Tôi sắp lịm rồi. Phải băng vết này, không thì mất máu chết mất.",
+          "vi": "Anh sắp lịm rồi. Phải băng lại, không thì anh mất máu chết mất.",
+          "timecode_s": 418,
+          "why": "Jason nói với Lucia ngay sau khi bị thương, giọng gấp; sửa xưng hô chưa đúng người nghe.",
+          "commits": [
+            "e5f3d3f2f78f4e4d8f9dcfc7cd62e2d8a2feebd7",
+            "46341bf58417caa5c0235a57c0461d2ceea44a52"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 707,
+          "commit": "661a2f532f6ea3e2c1dacafc1b5e8b55a63d4f53",
+          "n": 2
+        },
+        {
+          "patch": 708,
+          "commit": "67cb0f400fe937e252bc84c45e688407c6f540d0",
+          "n": 6
+        },
+        {
+          "patch": 709,
+          "commit": "a7d21996ff2cca778b5d1698df1df004a8ba8d46",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00143.mp4"
+    "part_00144.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
