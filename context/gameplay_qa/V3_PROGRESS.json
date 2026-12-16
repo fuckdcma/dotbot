@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 46,
+  "completed_clip_count": 51,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 46,
+  "next_file_index": 51,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T05:49:05.702Z",
+  "updated": "2026-12-16T05:55:11.161Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -97,7 +97,13 @@
     "context/gameplay_qa/v3_00042-00045_scene_anchors.tsv",
     "context/gameplay_qa/v3_00042-00045_tag_evidence.tsv",
     "context/gameplay_qa/v3_00042-00045_verified_fixes.tsv",
-    "translated_tagged/american_bot_ready_patch_836.tsv"
+    "translated_tagged/american_bot_ready_patch_836.tsv",
+    "context/gameplay_qa/v3_00046-00050_pass01.tsv",
+    "context/gameplay_qa/v3_00046-00050_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00046-00050_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00046-00050_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_776.tsv",
+    "translated_tagged/american_bot_ready_patch_1116.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -110,102 +116,39 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 116,
+    "verified_english_exact": 124,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
   "prefetch_verified_count": 2,
   "last_batch": {
-    "scheduled_for": "2026-12-16T05:21:20+00:00",
-    "first_file": 17,
-    "last_file": 45,
-    "clip_count": 29,
-    "source_seconds": 9982.109667,
-    "verified_tags": 46,
-    "total_verified_tags": 116,
-    "verified_translation_fixes": 11,
+    "scheduled_for": "2026-12-16T05:51:20+00:00",
+    "first_file": 46,
+    "last_file": 50,
+    "clip_count": 5,
+    "source_seconds": 1903.3693329999999,
+    "verified_tags": 8,
+    "total_verified_tags": 124,
+    "verified_translation_fixes": 2,
     "corrections": [
       {
-        "file": 17,
-        "time_s": 305,
-        "patch": 876,
-        "key": "0x72DD9729",
-        "commit": "23949c80487171009ac07bd92857044f1856687b"
+        "file": 46,
+        "time_s": 225,
+        "patch": 776,
+        "key": "0x0C346BDC",
+        "commit": "383fdc94be624a296987ed03f836623390b2487f"
       },
       {
-        "file": 26,
-        "time_s": 275,
-        "patch": 818,
-        "key": "0x01534190",
-        "commit": "1737138bf8eea638db8e34f4eba96cc9efe0f03d"
-      },
-      {
-        "file": 28,
-        "time_s": 105,
-        "patch": 818,
-        "key": "0x9769A46F",
-        "commit": "585d4bf28b8c5aa01908be237525c0b3d5ff2551"
-      },
-      {
-        "file": 31,
-        "time_s": 125,
-        "patch": 1158,
-        "key": "0x2A141699",
-        "commit": "e8425e31133e43de96e7a78e215ecbfcc8e1af9a"
-      },
-      {
-        "file": 32,
-        "time_s": 450,
-        "patch": 866,
-        "key": "0x18B62B84",
-        "commit": "4dd8128540c980d7ba0a4d503bc45cae1489db05"
-      },
-      {
-        "file": 32,
-        "time_s": 68.5,
-        "patch": 780,
-        "key": "0xD8DE315E",
-        "commit": "7eaa915a2762b8eac29111f94ae712d472eb689a"
-      },
-      {
-        "file": 32,
-        "time_s": 81.35,
-        "patch": 780,
-        "key": "0x0D8D9ABC",
-        "commit": "7eaa915a2762b8eac29111f94ae712d472eb689a"
-      },
-      {
-        "file": 38,
-        "time_s": 165,
-        "patch": 972,
-        "key": "0xBF775157",
-        "commit": "969919871c584656b12585cf72cfd5def565e831"
-      },
-      {
-        "file": 38,
-        "time_s": 124,
-        "patch": 970,
-        "key": "0xEE6F36EE",
-        "commit": "85c1e8e73bc8b6f3aceaf768ba4ac211a4149022"
-      },
-      {
-        "file": 41,
-        "time_s": 170,
-        "patch": 970,
-        "key": "0x29683557",
-        "commit": "85c1e8e73bc8b6f3aceaf768ba4ac211a4149022"
-      },
-      {
-        "file": 44,
-        "time_s": 6,
-        "patch": 836,
-        "key": "0xA02BDA50",
-        "commit": "9a670968b94304e58755f1dd5b04ead0c955cc06"
+        "file": 49,
+        "time_s": 137.6,
+        "patch": 1116,
+        "key": "0x7349DA89",
+        "commit": "47703a73edec5b67247519e0ad1322d8860d4523"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1666,
-    "work_elapsed_seconds_to_checkpoint_write": 1554,
-    "batch_size_decision": "Nhóm cuối: thêm bốn clip sau nhóm nhiều thoại; ASR tách riêng để hoàn tất. Dừng trước lịch kế vì không thể chốt clip tiếp theo trong đệm còn lại.",
+    "elapsed_seconds_to_checkpoint_write": 231,
+    "work_elapsed_seconds_to_checkpoint_write": 153,
+    "batch_size_decision": "Nhóm 1: năm clip đã chốt; tiếp tục trong lượt.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -222,10 +165,11 @@
     "00027–00031: nhánh của Kyle đã tách bằng câu trước; các câu ngắn ngoài khung chưa gán. Tách Zoe của minigame và Zoey trong cốt truyện; nối 00032.",
     "00032–00036: giữ chờ biến thể của một số câu quầy hoa, salon và thông tin sản phẩm không gắn khẳng định. Nối 00037 tại trại giam.",
     "00037–00041: lời chồng ở quán và trước cửa chưa gắn hết. Cảnh chuyển và trang phục không xác định trật tự toàn game. Tiếp 00042.",
-    "00042–00045: giữ các cue nhóm, ngoài khung và vài câu qua điện thoại chưa khớp biến thể. Tiếp 00046."
+    "00042–00045: giữ các cue nhóm, ngoài khung và vài câu qua điện thoại chưa khớp biến thể. Tiếp 00046.",
+    "00046–00050: các lời nền, người ngoài khung và SMS chưa gắn hết; tiếp 00051."
   ],
   "prefetch_next": [
-    46,
-    47
+    51,
+    52
   ]
 }
