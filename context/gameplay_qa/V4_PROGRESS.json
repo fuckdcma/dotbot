@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:30:55.902Z",
+  "updated_at": "2026-12-16T17:32:45.942Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 920,
@@ -41,8 +41,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 765,
-  "translation_edit_count": 116,
+  "new_tag_rows_count": 775,
+  "translation_edit_count": 118,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -15900,11 +15900,228 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00266.mp4",
+      "source_sha256": "7b3c9d46e8fc9d2df8d381a108777a5accd8afccee50d606837472a32f71d5a2",
+      "source_drive_id": "119Mg62h_Yq_owiuSkq58u2TfJD32sFOm",
+      "duration_s": 309.072667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 798,
+          "key": "0xE736F7ED",
+          "record_id": "story000:372:114",
+          "en": "EJ",
+          "vi": "EJ",
+          "timecode_s": 58
+        },
+        {
+          "patch": 798,
+          "key": "0x768656B0",
+          "record_id": "story000:372:93",
+          "en": "Billy",
+          "vi": "Billy",
+          "timecode_s": 82
+        },
+        {
+          "patch": 798,
+          "key": "0xA0F67632",
+          "record_id": "story000:372:88",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:58 EJ hỏi Billy đã ngủ chưa trước lượt của Billy. 02:58 Lucia và bảo vệ có hai tag trên cùng khung. Bảo vệ nói cảnh sát đang tới; giữ nghĩa chưa có mặt và không gán tag bảo vệ cho câu Lucia."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "798",
+          "key": "0xA0F67632",
+          "rec": "story000/372/88",
+          "en": "\"The cops are already coming, you guys are done.\"",
+          "old": "Cớm tới rồi, bọn mày xong đời.",
+          "vi": "Cớm đang tới rồi, bọn mày hết đường.",
+          "timecode_s": 178,
+          "why": "Nhân viên an ninh nói họ đang trên đường tới, không nói họ đã có mặt. Dòng Lucia trên đó là người nói khác.",
+          "commits": [
+            "ea79360c42ec933f6c54bb9b896b88ed28e0c6fd",
+            "0dd742c9b99aeca845e09403b9e2962b12bbe8ed"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 798,
+          "commit": "1357d40e8628858c9c2ff16c689eb4aad63fad94",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_00267.mp4",
+      "source_sha256": "2968fc8ef659f39a282884bcae6818105b4273ab4f03dcfc8c11fa58e3e0158b",
+      "source_drive_id": "1S0FnxFu1uojg0AoSq80vCCyjckNgUZIl",
+      "duration_s": 81.067333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 798,
+          "key": "0xC3EC437A",
+          "record_id": "story000:372:36",
+          "en": "Ricky",
+          "vi": "Ricky",
+          "timecode_s": 53
+        },
+        {
+          "patch": 798,
+          "key": "0x8AEF99E3",
+          "record_id": "story000:372:137",
+          "en": "Billy",
+          "vi": "Billy",
+          "timecode_s": 61
+        },
+        {
+          "patch": 798,
+          "key": "0xF1DCE7C0",
+          "record_id": "story000:372:105",
+          "en": "Billy",
+          "vi": "Billy",
+          "timecode_s": 69
+        },
+        {
+          "patch": 798,
+          "key": "0x37287256",
+          "record_id": "story000:372:20",
+          "en": "Billy",
+          "vi": "Billy",
+          "timecode_s": 77
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:53 Ricky hỏi sao tới lâu; 01:01 câu Billy và lời đáp mờ không gộp. 01:09 và 01:17 Billy nói riêng, các lượt này khớp bảng 372."
+      ],
+      "pending_records": [
+        "Câu Billy ở 00:29 có bốn bản ghi trùng nguyên văn; không chọn khi chưa thấy biến thể khác."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 798,
+          "commit": "e6c0d0d2d82654c5101551cd2ba23fef7658910b",
+          "n": 4
+        }
+      ]
+    },
+    {
+      "filename": "part_00268.mp4",
+      "source_sha256": "ab8026d91f8f84277d7152055d1bd67b5ff2bb31a0448ffd2c04684088659f84",
+      "source_drive_id": "1528UKN6XVm9JL-YVIDV89FDnrlDcR-9l",
+      "duration_s": 329.333333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 111,
+          "key": "0x4606EAC9",
+          "record_id": "final:131:229",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 178
+        },
+        {
+          "patch": 798,
+          "key": "0x09B78250",
+          "record_id": "story000:372:19",
+          "en": "Brittney",
+          "vi": "Brittney",
+          "timecode_s": 10
+        },
+        {
+          "patch": 865,
+          "key": "0x6B5929AA",
+          "record_id": "story000:567:677",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:10 Brittney phản ứng, 02:58 Local cắt ngang, 04:54–05:24 Lucia và Jason trao đổi qua điện thoại về tin Cal gửi. Nhận định về Mattia là giả thuyết. Không coi ô người gọi hoặc địa chỉ Ambrosia là tag của người khác."
+      ],
+      "pending_records": [
+        "Các câu 04:58, 05:04, 05:16 và 05:19 có nhiều record nguyên văn; giữ pending, không mặc định cùng nhánh."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "111",
+          "key": "0x4606EAC9",
+          "rec": "final/131/229",
+          "en": "Dude. Get to the fuckin point.",
+          "old": "Ông nội. Vào thẳng mẹ vấn đề đi.",
+          "vi": "Ông nội! Nói thẳng mẹ nó đi!",
+          "timecode_s": 178,
+          "why": "Local cắt ngang, yêu cầu người bên kia đi thẳng vào chuyện. Câu Việt cũ đặt từ tục lạc nhịp.",
+          "commits": [
+            "af2166d5f7438937f756778a65abdd81b1ad9feb",
+            "df99c35b790fb4c6776adafecf4d8c7a1a223efb"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 111,
+          "commit": "5e1314943a9c3654f16bf3a66ed3ccc15764b5cc",
+          "n": 1
+        },
+        {
+          "patch": 798,
+          "commit": "5eac1217437ce169ce7e20e87d48243ee3b7b3d0",
+          "n": 1
+        },
+        {
+          "patch": 865,
+          "commit": "19636dd0b4acf19382cb535b65f928ec9d0d4088",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00269.mp4",
+      "source_sha256": "6d9898b10640deb2ffd12d06359c04f44ccf6f75af89825a4cc95f7d709efb84",
+      "source_drive_id": "1ePiBo_sfDarrlA3xnF--3CY3bEZ7uLfX",
+      "duration_s": 55.733333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mẫu bảng trạng thái xe, giá và phí đăng ký nằm bên phải khi nhân vật đi quanh xe. Không có tag thoại khớp trong các mốc đã xem."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00266.mp4"
+    "part_00270.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
