@@ -376,3 +376,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00600–00601: Levi/Bae-Luxe/DWNPLY được phân biệt; không gán câu mờ cho tag sáng. Các câu có nốt nhạc là biểu diễn. Lucia hỏi về bài hát chung rồi bao ăn ở Peewees, không nói bằng giọng đối đầu với cả nhóm.
 - 00602/202s Jacki chất vấn Kamal; Kamal đáp dỗ dành bằng cách gọi thân mật, nên không dùng cùng ngôi với lời Jacki. 274s Jason thuật lại lời Lu về Roxy.
 - 00604/250–274s record tự xưng Papa Audacity xuất hiện dưới tag AudaCity Engineer. Ghi cả bằng chứng hiển thị và dữ liệu giọng, không suy mọi cue của Kỹ sư là Papa.
+
+### 00605–00614: Lời đùa và thứ hạng trong các lượt đua
+- 00607–00614 có nhiều lượt đua; phần trăm HUD quay về đầu là lượt khác. Không ghép các lời rải rác thành một đoạn thoại.
+- 00609/34s Yago nói về bàn đạp bên phải, không bảo dùng chân phải. 00614/37s Santiago chọc người dẫn trước, 'up there' nói về thứ hạng. Nhãn Ricky “Big Rick” ở 00611/298s là lời chế giễu, không có bà của ai được xác nhận đang cầm lái.
