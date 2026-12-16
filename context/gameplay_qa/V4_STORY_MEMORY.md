@@ -171,3 +171,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ## V4 00266–00269: nhóm Billy và cuộc gọi về Ambrosia
 - 00266–00267: EJ gọi Billy, sau đó Ricky và Billy có tag riêng. Ở 00267/01:01, câu hỏi của Billy và lời đáp mờ phải tách. Lời bảo vệ ở 00266/02:58 nói cảnh sát đang tới, không xác nhận đã đến.
 - 00268/04:54–05:22: Lucia gọi báo tin Cal gửi về Ambrosia. Jason hỏi liệu có liên quan người của Mattia không; cả hai đoán chứ chưa biết. Jason đề cập khả năng đi Vice sau khi giải quyết việc còn lại, không phải thông báo đã đi. Các phiên bản câu trùng chữ chưa được chọn theo key.
+
+## V4 00270–00273: Paleo Bro, Bret và Killtelligence
+- 00270/03:22: Paleo Bro tự nhận là đối thủ trời sinh, còn câu của Stranger cùng xuất hiện thuộc bản ghi và người nói khác. 03:46 lại có giọng khác mang nhãn Stranger.
+- 00272/05:22–05:46: Jason nói đang ở tạm, Bret nói về lượng thịt hươu mình ăn được. Tag hiển thị là Bret ở bàn và Bret Vogel ở đoạn 00273; không tự thay tag gốc để đồng nhất tên. 00273/00:10 xác nhận Killtelligence là thương hiệu trên xe; lời quảng cáo về muối là lời Bret, không phải mô tả thực tế bên ngoài game. 03:46 Jason trêu Bret về ảnh Snapmatic, giữ cách xưng hô thân quen của đoạn.
