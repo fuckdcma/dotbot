@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:35:20.548Z",
+  "updated_at": "2026-12-16T16:37:26.265Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 609,
-  "translation_edit_count": 66,
+  "new_tag_rows_count": 617,
+  "translation_edit_count": 67,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -11932,11 +11932,197 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00203.mp4",
+      "source_sha256": "d73233241a7cdfaf312601a69aae9de97f3c115c0ccd74d4c2d9eb1e406f4496",
+      "source_drive_id": "14QwL474bHXHJuy5rnD8sIGPtuAiRzmBe",
+      "duration_s": 320.600666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 870,
+          "key": "0x6EE9B211",
+          "record_id": "story000:567:2767",
+          "en": "Linda",
+          "vi": "Linda",
+          "timecode_s": 298
+        },
+        {
+          "patch": 954,
+          "key": "0x4200DA82",
+          "record_id": "story000:797:69",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 178
+        },
+        {
+          "patch": 954,
+          "key": "0x5C58A39F",
+          "record_id": "story000:797:109",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 202
+        },
+        {
+          "patch": 954,
+          "key": "0x0A1C834A",
+          "record_id": "story000:797:87",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 226
+        },
+        {
+          "patch": 1019,
+          "key": "0xFE185033",
+          "record_id": "story000:867:1155",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "02:58 Local nói gắt; 03:22 hai tag Lucia và Local trong cảnh xe mắc bùn. Hình cho thấy Lucia đang đứng, bản dịch không nên nói ngồi. 03:46 là Local khác trong bảng mã giọng. 04:58 Linda nói qua điện thoại về dọn phòng, không phải lời của người trong cảnh bùn."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1019",
+          "key": "0xFE185033",
+          "rec": "story000/867/1155",
+          "en": "Do your thing. I'm chilling.",
+          "old": "Cứ làm việc của cậu. Tôi ngồi chill.",
+          "vi": "Cứ làm đi. Tôi đứng đây chơi thôi.",
+          "timecode_s": 202,
+          "why": "Lucia đang đứng cạnh xe mắc bùn, không ngồi; câu nói ngắn cho người còn lại làm việc, không cần gán thêm đại từ.",
+          "commits": [
+            "b1a0bcc1e8edca927cd88cdcce8b87a4dbc197a5",
+            "03b2e44b22cab07de0475afb6c4693447df329b3"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 870,
+          "commit": "0a65c54f7420f7ad12a0d81a1964fcd38da97e76",
+          "n": 1
+        },
+        {
+          "patch": 954,
+          "commit": "12e5f9c572ef92dfd776fcef5aac8e800ce97b12",
+          "n": 3
+        },
+        {
+          "patch": 1019,
+          "commit": "2d6109810c68b391371dc59e38afd88ca66d8111",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00204.mp4",
+      "source_sha256": "cd46efa9213f7e34ccf6830e1b1df8e7c33c03cfe2223ba4ad834cd404834177",
+      "source_drive_id": "1AfKRgKqOcpOfCYyxpLZk-_w5rBqC-e-N",
+      "duration_s": 74.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 835,
+          "key": "0x8F318FF8",
+          "record_id": "story000:447:61",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 13
+        },
+        {
+          "patch": 835,
+          "key": "0x79D0CAB3",
+          "record_id": "story000:447:51",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 5
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:05 và 00:13 Stranger là nhãn một người trong cảnh đường đua, cùng mã giọng cho hai câu tại đây. Mục tiêu ’77 Bandito và bảng giá là UI."
+      ],
+      "pending_records": [
+        "00:45 'Okay!' tag Lucia nhưng câu quá ngắn để xác nhận bản ghi."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 835,
+          "commit": "71e95d796a070b8132478065db14a1f1f484c45c",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00205.mp4",
+      "source_sha256": "0b2f32777645fa7ef88c481a8c452310febee8f04bcf35bbb0e05defc8409650",
+      "source_drive_id": "1MCs988UIQSwtnEv8XQocLKpN-0QNWNZq",
+      "duration_s": 326.04,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 835,
+          "key": "0x8D654F4A",
+          "record_id": "story000:447:54",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 71
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:11 tìm thêm bằng ASR rồi xác nhận khung tag Lucia và hai cụm thoại trong cùng record. Di chuyển qua đường đất và nước rồi HUD báo mục tiêu ’77 Bandito; không gán mục tiêu cho Lucia."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 835,
+          "commit": "24af9fb4b7bbe02b1d18d3107a55028a4f425489",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00206.mp4",
+      "source_sha256": "204cac8b5baf79776c820b3b99016c6b50a704f51370a2b45d89787ab66e9c15",
+      "source_drive_id": "12GK7cGMJu-JNum70aCckIroncPhpbvXU",
+      "duration_s": 67.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Qua vùng bùn rồi chạy trên đường. Từ 00:53 là bảng thông tin phương tiện: Access, Security, Tracker và Sell Value, không phải tag thoại."
+      ],
+      "pending_records": [
+        "ASR lặp, không xác nhận được câu thoại này từ hình."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00203.mp4"
+    "part_00207.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
