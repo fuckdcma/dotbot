@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:24:30.471Z",
+  "updated_at": "2026-12-16T18:26:00.820Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1175,
@@ -45,8 +45,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 985,
-  "translation_edit_count": 163,
+  "new_tag_rows_count": 993,
+  "translation_edit_count": 164,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -20966,11 +20966,227 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00361.mp4",
+      "source_sha256": "b66cbb02314623c7d5d3ddc7b5d0f5e899b6b1be55ffae2bd555a7ca7ae7ffe9",
+      "source_drive_id": "1QRgMyReHY8YimDaKE2wnkZJwmNh7b7Vj",
+      "duration_s": 392.1,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 977,
+          "key": "0x172C039D",
+          "record_id": "story000:849:59",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s Jason nói đồng ý ngắn. 298s Lucia hỏi về bảo hiểm trong cuộc gọi, không khẳng định đã có bảo hiểm."
+      ],
+      "pending_records": [
+        "0xE3FE73C3 và 0x9F8769B0 cùng lời, cùng người nghe Jason, khác con trỏ hội thoại; chưa chọn key."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 977,
+          "commit": "dab559febb6e1f2944f10cd6f34c9a87c9e7f8e3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00362.mp4",
+      "source_sha256": "f8f77dd8cfa6002864a2b54425235edeaddecfc10c83ddaf3baa3ff4eaa3a551",
+      "source_drive_id": "18WypH2PmELKrl-HMwXkxkh2AwmlJ7Gcy",
+      "duration_s": 394.5,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 874,
+          "key": "0x1C41E393",
+          "record_id": "story000:572:61",
+          "en": "Final Chapter",
+          "vi": "Final Chapter",
+          "timecode_s": 58
+        },
+        {
+          "patch": 1033,
+          "key": "0x6FC62598",
+          "record_id": "story000:867:8057",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1037,
+          "key": "0x929AB020",
+          "record_id": "story000:867:10062",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Final Chapter nói về người bên trong; giữ tên nhóm hiển thị. 106s đúng biến thể Lucia, không gộp với Jason; 130s Lucia nhắc két sắt. 346s The Thirsty Wolf là địa điểm."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 874,
+          "commit": "f780794c8cadb9703923aaa006d4671f9de3419e",
+          "n": 1
+        },
+        {
+          "patch": 1033,
+          "commit": "480ec09475a0dc2cc28a10041510fd1893f5d783",
+          "n": 1
+        },
+        {
+          "patch": 1037,
+          "commit": "0148b2264c184bd05c999a8751bc12322bc34ab3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00363.mp4",
+      "source_sha256": "fe249971cedd7e75274d5ada148f00edfe52b54277ec3de41d87ab9315eb47d2",
+      "source_drive_id": "16YObFnIXR8ScbQBZOY31TbZZZJOuI0Jk",
+      "duration_s": 398.4,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 101,
+          "key": "0x411AC8F0",
+          "record_id": "final:117:191",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Local thốt bực và bảo bình tĩnh. 106–202s chủ yếu bản đồ và 370s menu sửa xe; giữ riêng tên riêng Capri Classic / Catalan Island."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 101,
+          "commit": "3a04cdb0bafdb5a9b49f8f630006df4685fb1f28",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00364.mp4",
+      "source_sha256": "0cb108467c53776c9be19c357160405e6dc942a7a3044bc3f13584461bada8b0",
+      "source_drive_id": "1Xt6zuuEWxCWf2Ac9u956AetXidmtczGu",
+      "duration_s": 146.45,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1098,
+          "key": "0x834D2D11",
+          "record_id": "story000:1018:104",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 29
+        },
+        {
+          "patch": 1098,
+          "key": "0xE23B6AEC",
+          "record_id": "story000:1018:53",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 37
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29–37s Lucia kể với Jason từng vẽ graffiti và bị bắt một lần; từ tagged là vẽ graffiti theo mạch, không phải hiện tag phụ đề. 61s Dynamix Fitness và số lần tập là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1098",
+          "key": "0x834D2D11",
+          "rec": "story000/1018/104",
+          "en": "\"Yeah, I tagged a little back in the day... only got caught once...\"",
+          "old": "Ừ, hồi đó tôi có vẽ graffiti chút... chỉ bị bắt một lần...",
+          "vi": "Ừ, hồi đó em cũng vẽ graffiti chút đỉnh... bị bắt có một lần thôi...",
+          "timecode_s": 29,
+          "why": "Lucia kể chuyện cũ trong mạch graffiti với Jason; SQLite xác nhận người nghe ở PTFR_LMK_STKYRD_WALLS, không phải NPC phòng gym.",
+          "commits": [
+            "c64d61cd9eac4ca41bcbafbeb8dc0bd5568a07e1",
+            "c6b6ee20cb7c9598f5f1fe22b25574d215bf4690"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1098,
+          "commit": "32d4269df3160eb79f046ef068f5f5ea5caf5057",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00365.mp4",
+      "source_sha256": "e84e887ca95c4822b5cb4df9102157714a0bb3d08119575d2b6905ed7cd67e77",
+      "source_drive_id": "13hxkUEgn9tI2RCq20YceQ0dh3J5wqwgj",
+      "duration_s": 384.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 987,
+          "key": "0xE7755871",
+          "record_id": "story000:849:5152",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58–274s menu trang phục; 298s Jason gọi Lu trong câu hỏi thăm, không phải câu của Lucia. 322s họa tiết và các tùy chọn còn lại là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 987,
+          "commit": "3a366d9e8776078a6b83897c55acb130c0037bf3",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00361.mp4"
+    "part_00366.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
