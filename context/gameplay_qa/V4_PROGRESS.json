@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:54:08.344Z",
+  "updated_at": "2026-12-16T14:55:03.599Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,8 +18,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 197,
-  "translation_edit_count": 21,
+  "new_tag_rows_count": 199,
+  "translation_edit_count": 22,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -3946,11 +3946,81 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00059.mp4",
+      "source_sha256": "239bc78701543f3b3fecfd2c720f9e3a5d81e3454e71cb58afa5f58594a8738b",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1045,
+          "key": "0xED7BD68B",
+          "record_id": "story000:867:14426",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1115,
+          "key": "0x0C228BE8",
+          "record_id": "story000:1080:314",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "The short Lucia caption at 82s has two candidate records, so no selection solely by English. Jason's getting a pump/tan is exercise and sunbathing on the deck.",
+        "At 250s Lucia comments on Jason's smell after the exercise sequence; kept the affectionate teasing tone rather than a literal 'có mùi' phrase addressed as cưng."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 82,
+          "keys": [
+            "0xD86288C0",
+            "0x54B08F50"
+          ],
+          "reason": "Same English and speaker in distinct record families."
+        }
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 1045,
+          "key": "0xED7BD68B",
+          "rec": "story000/867/14426",
+          "en": "\"Ooh, you smell, babe. Ugh, bad.\"",
+          "old": "Ui, cưng có mùi. Ự, hôi.",
+          "vi": "Ui, anh yêu, người anh có mùi kìa. Eo, hôi quá.",
+          "timecode_s": 250,
+          "why": "Lucia trêu Jason khi anh vừa tập xong. Giữ cả cách gọi thân mật và phản ứng khó chịu, thay lối dịch sát chữ 'cưng có mùi'.",
+          "commits": [
+            "24ddd77928c574b1121d03231d6adf9b9e0f969d",
+            "fec29045ee0ae2a8052fe81b9ae3db14956a47cc"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1045,
+          "commit": "4980e87ac838160329310698ad7e7e802e9a58bb",
+          "n": 1
+        },
+        {
+          "patch": 1115,
+          "commit": "7cc75a8c6b4e0ebc082e1e6e623abc6f6047ae63",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00059.mp4"
+    "part_00060.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
