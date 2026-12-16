@@ -657,3 +657,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01112–01116: xe, ông bà Walker và cuộc gặp Abe
 - 01112 Jason trêu lúc chạy xe, 298s Lucia đáp theo anh–em trong riêng cảnh này. 01113 tin Valentina là giao diện, câu hỏi valet của Stranger là thoại riêng.
 - 01115 Jason vào gặp Abraham Gonzalez theo hẹn. Abe nêu điều kiện và các phương án, không phải giao kèo đã chốt. 01116 Sandy nhắc hợp đồng Megamundo; lời Jason về người ra vào phòng vẫn là lời nhân vật, không chứng minh đang bị theo dõi.
+
+### V4 01117–01121: dự tính, J-Wang và lời của Jason về Mattia
+- 01117 những lời Jason là dự tính có điều kiện. 01118 giữ dòng mờ riêng, không đổi câu Lucia khi bản đang xuất đã tự nhiên.
+- 01119–01120 Receptionist/J-Wang đổi nhãn theo từng khung dù nguồn biết Jalen. Jason ‘I got made’ là bị nhận ra. 01121 Lucia muốn Nate mắng cô ở quầy, không chỉ báo cho biết; Jason nói Mattia Tauro là người Ý sống ở đây, không phải Mattia trực tiếp nói.
