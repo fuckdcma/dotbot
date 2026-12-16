@@ -371,3 +371,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00595–00599: Randy nói tách nhịp, các vai ở câu lạc bộ
 - 00598/178–183s Randy nói “I talk more about / supply and demand” theo hai cue nối; Lucia đáp ở 181s, Randy nói tiếng Nga sau đó. Không gộp cue và không gán câu tiếng Nga cho Lucia.
 - 00599/250–322s dòng mờ nằm dưới Bartender, Bae-Luxe và Pooch không mặc định cùng người. Câu hỏi “Pooch, is that you?” không gán cho Pooch chỉ vì tag trên là Pooch. Dre'Quan ở 346s có nhãn nổi riêng.
+
+### 00600–00604: Real Dimez, Jacki–Kamal và tag Kỹ sư AudaCity
+- 00600–00601: Levi/Bae-Luxe/DWNPLY được phân biệt; không gán câu mờ cho tag sáng. Các câu có nốt nhạc là biểu diễn. Lucia hỏi về bài hát chung rồi bao ăn ở Peewees, không nói bằng giọng đối đầu với cả nhóm.
+- 00602/202s Jacki chất vấn Kamal; Kamal đáp dỗ dành bằng cách gọi thân mật, nên không dùng cùng ngôi với lời Jacki. 274s Jason thuật lại lời Lu về Roxy.
+- 00604/250–274s record tự xưng Papa Audacity xuất hiện dưới tag AudaCity Engineer. Ghi cả bằng chứng hiển thị và dữ liệu giọng, không suy mọi cue của Kỹ sư là Papa.
