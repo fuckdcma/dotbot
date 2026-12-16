@@ -605,3 +605,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 
 ### V4 01027–01031: Swamp Witch đổi nhãn trong khi nói
 - Các nhãn loài ở 01027–01030 thuộc HUD. 01031/106–130s tag là Stranger, 154s trở đi hiện Swamp Witch. SQLite có thể xác định người nói nhưng không được dùng để thay tag hiển thị. 202s khoe tự lo/tự làm, sửa ‘self-sufficient’ ở patch 742. Đối thoại về hệ vi sinh/tảo là lời hư cấu của nhân vật.
+
+### V4 01032–01041: chào tạm biệt, lời cảnh sát và đoạn ở nhà
+- 01032/34s Swamp Witch nói lời tạm biệt, nhãn không quay lại Stranger. 01036/226s Cop có dấu ba chấm, khớp bản ambient thay vì câu cùng chữ có dấu chấm.
+- 01037 Jason/Lucia đùa và tập động tác trong phòng, không gán UI radio cho một người. 01039/106s là Jason gọi; phần sau và 01040–01041 chủ yếu menu tủ đồ.
