@@ -175,3 +175,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ## V4 00270–00273: Paleo Bro, Bret và Killtelligence
 - 00270/03:22: Paleo Bro tự nhận là đối thủ trời sinh, còn câu của Stranger cùng xuất hiện thuộc bản ghi và người nói khác. 03:46 lại có giọng khác mang nhãn Stranger.
 - 00272/05:22–05:46: Jason nói đang ở tạm, Bret nói về lượng thịt hươu mình ăn được. Tag hiển thị là Bret ở bàn và Bret Vogel ở đoạn 00273; không tự thay tag gốc để đồng nhất tên. 00273/00:10 xác nhận Killtelligence là thương hiệu trên xe; lời quảng cáo về muối là lời Bret, không phải mô tả thực tế bên ngoài game. 03:46 Jason trêu Bret về ảnh Snapmatic, giữ cách xưng hô thân quen của đoạn.
+
+## V4 00274–00285: Watkins, Beefslap và Tootsie
+- 00274–00275: tin Jason về Vogel/Marauders và thao tác gọi Paradise Taxi khác với câu chào của tài xế. 00281/03:41–03:47 Moses chào khách tại Watkins Auto Parts, hỏi hôm nay cần làm gì cho xe; các nút dịch vụ không thuộc lời thoại.
+- 00282: Beefslap dùng biệt danh “Jay and Spray” với Jason, khác biến thể gọi Lu. Anh bực vì người kia khoái giành hết hào quang. 00283: giữ Apple Shot là tên trò, Beefie là biệt danh, và tách lời loa khỏi HUD tên thử thách.
+- 00284: Lucia hỏi nên rời nơi ở vì có thể người ta không còn muốn tiếp; chưa phải quyết định. 00285: Tootsie là bò thi sắc đẹp trong lời của người nuôi bò sữa. Lời kể có người trả tiền xem nó tắm bùn là lời của nhân vật trong cảnh, không suy hình thức hay địa điểm khác.
