@@ -79,3 +79,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00141: Local ở ngoài xin thuốc và mời đập tay; không nhập vào đoạn Mattia và Kat giao việc. Kat nói câu tiếng Ý ở dòng sáng; tag không xác nhận người ở dòng mờ.
 - 00142–00144: Jason dặn Lucia để anh lấy túi trong tủ gửi đồ; cảnh cô đã ra tù nhưng vẫn bị giám sát, không dịch thành đang chịu án treo. Hai Tourist trao đổi về Gemma, dù cùng tag. Jason bị thương, Lucia và Cal hỗ trợ; phiên bản câu nói trên thuyền có record trùng, chưa chọn theo suy đoán.
 - 00145–00146: Lucia nói chuyện với Andy, rồi đến thăm Jason; tag Police/Staff Member không đồng nghĩa cùng một người. Lucia gọi Jason tỉnh lại; chỉ xác nhận tag dòng sáng, không quy dòng mờ cho cô.
+
+## V4 00147–00155: chỗ nghỉ, Zach và Vicki
+- 00147–00148: Lucia đùa với Jason về cấp cứu đường không, sau đó họ bàn chuyện laptop/đồ ăn ở chỗ nghỉ. Tách bản tin có Méndez khỏi đối thoại. Chester nói chuyện hầm trú với Linda; không lấy lời từ hai cảnh làm lượt nói liền nhau.
+- 00149–00152: Lucia tìm thuốc cho Jason. Addict là tag thật trên hình dù metadata đề xuất Paramedic. Người ở cửa chuyển từ Stranger sang Zach khi chỉ phòng Vicki. Hai chỗ Lucia gọi nhầm Vicki là “anh” đã sửa; “anh ấy” vẫn chỉ Jason, bạn trai đang bị thương.
+- 00153–00155: Delights là địa điểm, Frankie Delight là tên nhân vật. Vicki nói về chia tiền boa và hỏi liệu Jason có phải bố đứa bé; chưa coi câu hỏi là sự xác nhận.
