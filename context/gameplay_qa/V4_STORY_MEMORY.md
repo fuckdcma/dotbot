@@ -64,3 +64,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - Mattia nhắc chuyến đi với Kat; sau chuyển cảnh Jason nhận cuộc gọi riêng của Brian rồi Lucia. Tại bến Lori hỏi việc ổn định; Brian đánh giá thái độ của Jason, không phải Lori.
 - Câu “bố nói với mẹ” nằm trong phép ví với Donnie như đứa trẻ bị bắt thò tay vào lọ bánh. Không ghi quan hệ cha mẹ hoặc danh tính người mẹ từ phép ví.
 - Lori nói với Brian rồi dặn cả hai cẩn thận, Brian trao đổi riêng với Jason và Doug. Brian báo Donnie đã chết; ghi là lời Brian trong cảnh, không lấy lời khiêu khích trước đó của Doug làm xác nhận độc lập. Dòng mờ sau câu Lori nói mình ổn chưa xác định người nói.
+
+## V4 00125–00130: sau lời báo về Donnie
+- Brian nói chuyện mua căn hộ khác, Jason hỏi việc làm rồi tìm cách báo cho Cal. 00130 Jason nói lại rằng anh kể máy bay Donnie hỏng rồi rơi; đây là nội dung Jason đã kể, không coi là sự kiện được xác nhận.
+- Khi Jason đến lấy đồ của Donnie, Aviator gọi đến rồi xuất hiện gắn tag Aviator; không phải Pilot Pete vì cùng làm phi công. Những câu Brian hỏi về lá cờ/túi đồ có nhiều record cùng nguyên văn, chưa chốt nhánh.
+- 00129 04:10: “pester date” là một cuộc hẹn trên Pester. Các mục Pester matches/profile trong SQLite và glossary dự án đều xác nhận tên ứng dụng. Đã sửa đúng record 567:517, không thay hàng loạt những chỗ “pester” là động từ.
