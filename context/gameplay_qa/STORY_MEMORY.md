@@ -1587,3 +1587,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | Clip · mốc | Key | Ngữ cảnh |
 |---|---|---|
 | 00137 · 01:09 | 0x0BF9D01E | Lucia lên tiếng khi ở trên xuồng. Giữ thoại từng người tách biệt, không chọn biến thể chỉ theo cụm chữ giống. |
+
+## Gameplay v3 · 138–142
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00138 · 02:26 | 0xF38B40E4 | Raul hỏi cả Jason và Lucia về Brian; lời về Karim ở đoạn khác. |
+| 00139 · 00:11 | 0xCD4E1C79 | Andrea nhắc liên lạc Karim. HUD điều khiển là lớp riêng. |
+| 00140 · 01:22 | 0xCBADD632 | Karim nói ngập ngừng và lặp tiếng cảm ơn; đừng xóa sắc thái. |
+| 00141 · 01:10 | — | Lucia hỏi Jason có phải địa điểm Raul đã nhắc đến; hai key câu trùng chưa khóa được. |
+| 00142 · 03:50 | 0xA575699B;0xA848DFEB | Nghe thoại qua cửa thì nhãn Stranger; cảnh nói chuyện sau có tag Valentina. Không áp tên cho mọi đoạn hoặc gom lời Jason. |
