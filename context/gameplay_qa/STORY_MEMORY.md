@@ -1683,3 +1683,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 |---|---|---|
 | 00176 · 05:42 | 0xB35F4150;0x9C6ED632 | Raymond ghi đúng tag hiển thị; lời Jason khi nói chuyện trước đó không phải lời Raymond. |
 | 00177 · 04:04 | 0x57D728E2 | Local chuyển từ gọi một người sang cảnh cáo cả nhóm; giữ cùng nhãn gốc, làm rõ số nhiều trong câu sau. |
+
+## Gameplay v3 · 178–182
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00178 · 03:16 | 0xD4A0C277 | Jason chỉ suy đoán, câu chào Felipe ở cảnh sau có hai biến thể. |
+| 00179 · 00:50 | 0x9ED0B8DF | Lucia nói với người đối diện về việc sẽ không phải gặp lại nhóm. |
+| 00180 · 00:49 | 0xB65E8BD6 | Hai phụ đề có nhãn Stranger và Lucia cùng khung, không gộp. |
+| 00181 · 01:45 | — | Raul lên tiếng trong cảnh có Nicole; hai bản câu ngắn giống hệt chưa đủ phân biệt. |
+| 00182 · 04:52 | 0x7316457C | Lucia nói với Jason ở bàn; Boobie chỉ được nhắc tới. Cuộc gọi Raul trước đó riêng. |
