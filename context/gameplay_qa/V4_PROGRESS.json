@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:44:26.096Z",
+  "updated_at": "2026-12-16T15:45:03.783Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,8 +19,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 412,
-  "translation_edit_count": 40,
+  "new_tag_rows_count": 416,
+  "translation_edit_count": 41,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -7957,11 +7957,89 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00133.mp4",
+      "source_sha256": "daa6da97ee275bfb77a7c4ea5a25bcc2e81a4e98096bf721e6514b059000e855",
+      "duration_s": 394.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 887,
+          "key": "0x7304A05B",
+          "record_id": "story000:606:7",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 178
+        },
+        {
+          "patch": 887,
+          "key": "0xC0B50009",
+          "record_id": "story000:606:1",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        },
+        {
+          "patch": 888,
+          "key": "0xA1BD10AB",
+          "record_id": "story000:606:433",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 82
+        },
+        {
+          "patch": 888,
+          "key": "0x40C4BAFC",
+          "record_id": "story000:606:685",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cal bảo Jason đi theo Lucia. Trên xe về nhà, Jason nói mừng vì có Lucia bên cạnh, không phải mừng vì tự mình ở đó. Lời gợi ý đón ở chỗ làm nói trực tiếp với Jason."
+      ],
+      "pending_records": [
+        "Xác nhận Cal là tag thấy trên hình nhưng câu về việc nhập hàng và lời xin lỗi có nhiều record trùng nghĩa, chưa chốt nhánh."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "887",
+          "key": "0x7304A05B",
+          "rec": "story000/606/7",
+          "en": "I'm just... I'm glad you're around.",
+          "old": "Chỉ là... mừng vì có mặt ở đây.",
+          "vi": "Chỉ là... anh mừng vì có em bên cạnh.",
+          "timecode_s": 178,
+          "why": "Jason đang đáp Lucia khi hai người trên xe về nhà; người hiện diện là Lucia, bản cũ dễ hiểu rằng Jason mừng vì mình ở đây.",
+          "commits": [
+            "2f85ca0d15add2959147b7dd2199b7ebd56114fb",
+            "804179f258abdb9684762748cdfe5f56b924e122"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 887,
+          "commit": "beaf81018f548dc93e1f342296634e7f05b44a81",
+          "n": 2
+        },
+        {
+          "patch": 888,
+          "commit": "dc195cca04d415bea2f461e88200211b921352cb",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00133.mp4"
+    "part_00134.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
