@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:13:43.435Z",
+  "updated_at": "2026-12-16T15:13:53.156Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 279,
+  "new_tag_rows_count": 283,
   "translation_edit_count": 30,
   "files_sample_reviewed": [
     {
@@ -5602,11 +5602,74 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00092.mp4",
+      "source_sha256": "7bbec506a7af0ae87418471dec01b0f0858e015bc53934631351e507ab38a8a8",
+      "duration_s": 367.816667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 948,
+          "key": "0xE5BEE67D",
+          "record_id": "story000:782:100",
+          "en": "Alan",
+          "vi": "Alan",
+          "timecode_s": 10
+        },
+        {
+          "patch": 948,
+          "key": "0x5CC5AC46",
+          "record_id": "story000:782:191",
+          "en": "Alan",
+          "vi": "Alan",
+          "timecode_s": 58
+        },
+        {
+          "patch": 948,
+          "key": "0x83DEC253",
+          "record_id": "story000:782:34",
+          "en": "Alan",
+          "vi": "Alan",
+          "timecode_s": 106
+        },
+        {
+          "patch": 949,
+          "key": "0xDDD1D4DA",
+          "record_id": "story000:782:333",
+          "en": "Alan",
+          "vi": "Alan",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Alan lo cho Janet và suy đoán có băng nhóm khi cả hai đi tìm xe tải đỏ. Banner stream che một đoạn; không tính nội dung bị che đã kiểm. Ở mốc 58 giây tag thực tế là Alan, dù Actor nguồn và SQLite ghi Jason."
+      ],
+      "pending_records": [
+        "0x5CC5AC46 trùng key với record khác trong patch 990; chỉ dùng story000:782:191 cho tag quan sát được, giữ nguyên Actor nguồn."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 948,
+          "commit": "a235e9fbeca5b1b8694003b2d01764849da39649",
+          "n": 3
+        },
+        {
+          "patch": 949,
+          "commit": "c64fa45751f86b948b1a7b90df6c19b5cdf7278a",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00092.mp4"
+    "part_00093.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
