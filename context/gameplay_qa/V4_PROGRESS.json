@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:04:22.647Z",
+  "updated_at": "2026-12-16T15:05:59.928Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 218,
+  "new_tag_rows_count": 221,
   "translation_edit_count": 22,
   "files_sample_reviewed": [
     {
@@ -4532,11 +4532,61 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00077.mp4",
+      "source_sha256": "471864176ee3e85b3bcbecfa0df2e8a68851ee800af099533710833267d44471",
+      "duration_s": 310.000666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 836,
+          "key": "0xBE7E127B",
+          "record_id": "story000:451:43",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        },
+        {
+          "patch": 836,
+          "key": "0xCDE4B148",
+          "record_id": "story000:451:26",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 302
+        },
+        {
+          "patch": 836,
+          "key": "0xB9616C32",
+          "record_id": "story000:451:80",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 308
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason tìm gói hàng rồi hỏi người câu cá; người này chỉ căn chòi phía hạ lưu. Ảnh 302–306 cho thấy toàn bộ biến thể ngắn, không có phần dặn dò của biến thể dài. Tin nhắn Cal và chỉ dẫn nhiệm vụ tách khỏi lời thoại."
+      ],
+      "pending_records": [
+        "Hai record trùng hệt câu tracker nên chưa gắn tag vào key nào từ phụ đề đó."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 836,
+          "commit": "3a48ce66dba2d0c466b189a6e1d9e8c46f3ce9a1",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00077.mp4"
+    "part_00078.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
