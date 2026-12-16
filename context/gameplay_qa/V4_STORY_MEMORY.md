@@ -185,3 +185,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00288: lời dân địa phương bình luận quần áo và câu nhân viên đề nghị giúp là hai nguồn ngoài menu. 00289: Kyle chào qua điện thoại, có nhiều record trùng. Final Chapter giữ nguyên làm tên nhóm hiển thị.
 - 00290–00291: biến thể Jason gọi Kyle khác biến thể Lucia. Kyle đùa hoặc khoe về dâu tây và một kỷ lục; chỉ lưu là lời của Kyle, không xác nhận thực tế. Câu cảm ơn tại 00291/04:58 là Jason, không phải bản ghi cùng câu của Lucia.
 - 00292–00293: các mục trang bị và chọn kiểu là UI. 00293/04:58 tag SWAT nói rõ vật là cát vệ sinh mèo; Local ở sau nói cần đi nằm nghỉ. Tên địa điểm và nút ảnh không phải người nói.
+
+## V4 00297–00300: Caleb và lời cầu cứu bên đường
+- 00297/00:05–00:29 và 00298/01:22: Caleb nói mỉa về chuyện trả đũa rồi bảo người chơi đi, mình sẽ chợp mắt; các lệnh dừng máy kéo và bảng xe là HUD. Không đổi tên hiển thị theo toàn bộ biến thể.
+- 00299/06:10: Nhân viên và người địa phương có hai lượt nói chồng, một người đuổi ra ngoài, người kia rút lui vì không muốn vào tù; không ghép chung thành một câu.
+- 00300/05:57–06:19: Người lạ van xin giúp chồng, kể có tai nạn và không nhấc được anh ấy một mình. Đây là điều cô ấy kể, chưa phải sự kiện độc lập được xác nhận. Jason đáp trấn an; không dịch như mất kiên nhẫn. SQLite gắn các bản ghi với Wendy, nhưng giữ nhãn Stranger như hiển thị.
