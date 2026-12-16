@@ -625,3 +625,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01062–01066: cuộc gọi Jason và cuộc gọi dì Lorena
 - 01062/13s Lucia trêu Jason vì mới xa mấy tiếng đã ‘thành dân cực đoan’; giữ sắc thái đùa và anh–em ở cảnh này. 01063 Pete gọi, còn Locals là cue đường phố khác.
 - 01065/106–130s Lucia cảm ơn vì chăm Tommy và ước có mặt cùng người nghe. SQLite ghép cả hai câu vào CONV_314_0459, người nghe Lorena; patch 865 sửa sang con–dì, không áp cho các cuộc gọi khác.
+
+### V4 01067–01076: Yasmani, Marv và cuộc gặp Méndez
+- 01067–01069 tách lời Yasmani, Raul và Lucia, không coi câu kể là tình tiết đã chốt. 01073 Marv và Boobie là các lượt riêng; dòng đáp mờ sau Boobie không mang tag sáng.
+- 01074–01076 Boobie, San4San, Lucia, Ernesto, Jason và Local tách theo cue; giữ chỉ dấu Tây Ban Nha. Jason 01076/346s nói suýt chạm mặt Méndez, không phải suýt va xe. Đã sửa đúng bản ghi Jason chứ không áp cho variant Lucia.
