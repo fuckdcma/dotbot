@@ -286,3 +286,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 
 - 00475/58–82s: Lucia suy đoán người kia đã thấy cô qua camera hoặc vệ tinh, không xác nhận cách theo dõi. Jason và Lucia nói riêng qua điện thoại: Lucia xưng em, rồi hỏi phần taco mang về; Jason chỉ đề nghị gọi đồ ăn, không nói đổi món.
 - 00476–00479: hình xăm, thay đồ, nhãn bài tập Leg Press và thông báo Kenton là giao diện; lời Local ở 00479/130s tách khỏi các thông báo và không có addressee đủ chắc.
+
+### 00480–00484: Kenton qua lời Jason; nhiều giọng cùng nhãn PTT Youngins
+- 00480/274s: “Kenton says...” là Jason thuật lại lời Kenton, không phải Kenton đang nói.
+- 00481/34s và 250s: Tourist và Staff Member xuất hiện ở hai cảnh khác nhau; nhân viên nói lắp, thuận theo khi bị ép.
+- 00483/37s và 00484/10s: PTT Youngins là nhãn nhóm ở nhiều lượt thoại. Các dòng xác minh bằng record riêng và không định danh từng người chỉ từ nhãn chung.
