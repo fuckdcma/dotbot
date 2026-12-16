@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:15:21.371Z",
+  "updated_at": "2026-12-16T16:15:34.032Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 529,
-  "translation_edit_count": 53,
+  "new_tag_rows_count": 533,
+  "translation_edit_count": 54,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -10331,11 +10331,82 @@
           "n": 5
         }
       ]
+    },
+    {
+      "filename": "part_00180.mp4",
+      "source_sha256": "0d6e9ba676c4d48dddcb9798489a11f35aab36646815c41b140e963bac7e01e1",
+      "duration_s": 69.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1069,
+          "key": "0x59C4F471",
+          "record_id": "story000:893:287",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 5
+        },
+        {
+          "patch": 1069,
+          "key": "0xADE5A9B5",
+          "record_id": "story000:893:144",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 29
+        },
+        {
+          "patch": 1069,
+          "key": "0x22F4274F",
+          "record_id": "story000:893:114",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 45
+        },
+        {
+          "patch": 1069,
+          "key": "0xA89DA204",
+          "record_id": "story000:893:32",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 61
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Bill hỏi tên cô lái xe rồi đáp thẳng câu của Dunk về 'tận nguồn'. Dunk gọi Bill là Doc; Peaches là tên chó, không phải biệt danh người."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1069",
+          "key": "0xA89DA204",
+          "rec": "story000/893/32",
+          "en": "\"You asked to go to the source, I'm taking you to the source.\"",
+          "old": "Cô đòi tới tận nguồn, tôi đang đưa cô tới tận nguồn.",
+          "vi": "Anh đòi tới tận nguồn thì tôi đang đưa anh tới tận nguồn đây.",
+          "timecode_s": 61,
+          "why": "Dunk nói liền trước ở 00:53, SQLite cũng ghi Dunk là người nghe. Không dùng đại từ dành cho Lucia vì cô lái xe.",
+          "commits": [
+            "ddfdbe2833d5ef9bbab63acb738c2f2e378cbd93",
+            "7097441b9ff1df94b344419e6d1d4cd8c22e2833"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1069,
+          "commit": "2f54e4808969942be107363102e44fb036dd7474",
+          "n": 4
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00180.mp4"
+    "part_00181.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
