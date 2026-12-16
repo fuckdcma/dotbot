@@ -138,3 +138,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ## V4 00221–00226: trở lại Gellhorn và phân biệt nhãn nhóm
 - 00222/04:03–04:32: các lượt Kolt & Associates, Lucia và Jason hiển thị riêng. Nhiều người có thể cùng dùng nhãn Kolt & Associates. Lucia mỉa mai khi nhắc bị nhóm buôn thuốc vây, không nói “ngọt ngào”. 05:15–05:25: Jason nhắc người quen có ích, Lucia nói họ ít lựa chọn; không tự điền danh tính chưa hiện trong đoạn hẹp.
 - 00223–00224: nhãn gốc Cops là số nhiều dù bản dịch nhãn vẫn là “Cảnh sát”; không gộp các mã giọng. 00226 có một người lạ lên tiếng ở 03:06 giữa cảnh lái xe đêm; lời đe dọa là thoại của NPC, khác bình luận streamer và chỉ dẫn UI.
+
+## V4 00227–00234: tiêu đề tin, cuộc gọi Lucia và chiếc Futo
+- 00227/03:36–03:46: Lucia bàn quan hệ của người trong tin rồi đọc nguyên một tiêu đề. Trong SQLite, tiêu đề độc lập (565/0xC8DEC93F) khác với lời dẫn đọc tiêu đề (1116/0x432395D1). Để đối chiếu bản dịch tiêu đề ở lượt QA UI.
+- 00230/05:57–06:37: Jason gọi “Lu”, hỏi Lucia đang ở đâu, rồi nói phải mất một lúc mới tới. Cô nói đang ở khách sạn cũ sát bờ nước, ví von hạng năm sao và giục anh; câu trả lời xác nhận cách xưng hô của riêng cảnh này.
+- 00231–00234: mục tiêu hiển thị chiếc Futo đời ’85, bản đồ có đảo Draper và các vệt đường sắt. Source `final/898/10000` (0xDEC231C9) nói rõ Leonida Customs giữ Futo. Moses nhận xe và nói về họ tại 00234/05:22: “Customs” ở đây là hải quan, không phải tên một xưởng độ.
