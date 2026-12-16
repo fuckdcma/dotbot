@@ -534,3 +534,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00934–00938: đổi xe, PTT Youngins và hai bản ghi Jason/Lucia
 - Lucia ở 00934/154s là lời nhận xét trong lúc tùy chỉnh xe, không phải lựa chọn menu; Jason ở 00935/34s nói việc từ thiện và chấm cuộc thi chó. 00935/250s hai cue PTT Youngins trong cửa hàng, chưa tách được biến thể F/G giống chữ.
 - 00938/154s Lucia nói về tiền: đúng patch 1017, không truyền tag sang key trùng tiếng Anh của Jason ở patch 993. 202s Locals bực vì bị lợi dụng tính hay chiều người; sửa thành lời dứt khoát, không suy người nghe. 346s Lucia nói đem đồ bán.
+
+### V4 00939–00943: cảnh đường phố và nội dung ngoài GTA
+- 00939/82s Local có câu mắng ngắn trùng nhiều bản ghi; 298s Tourist nói câu đùa tăng từ hai lên ba lần (patch 121/0x8687EEF6), không nhập tag với Local.
+- 00942–00943: streamer chiếu nội dung về các game khác và trò chuyện với khán giả. Phụ đề tiếng Anh của video lồng, chat và tiếng stream không dùng để ghép thoại GTA hoặc ghi nội dung cốt truyện.
