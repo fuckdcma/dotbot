@@ -295,3 +295,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00485–00489: Lucia nhại Jason; Jenny và Mitch
 - 00486/154–204s: Lucia chọc Jason vì lúc nào cũng diễn vẻ tỉnh bơ. “Cool” là một câu đáp mẫu, không phải chữ “ngầu”; đoạn Lucia nhại “I'm just being normal, Lu” vẫn là lời Lucia. Sửa nhất quán anh–em trong đúng cuộc thoại, không áp dụng toàn bộ.
 - 00488/322s và 00489/82s: Jenny gọi tên Mitch ở hai lượt; tại 00489 là phản ứng hoảng, không phải câu chửi Mitch. Câu nhại/thách ở 00488/346s chưa định danh được người nghe.
+
+### 00490–00494: Thẩm phán và các lựa chọn chưa chốt
+- 00490/31–42s khớp đúng chuỗi CONV_163_0022: nhận xét của thẩm phán, quyết định giao quyền nuôi cho dì, rồi đề nghị nói chuyện riêng với cô Caminos. Không nhập câu mở đầu của biến thể khác chỉ vì cùng giọng.
+- 00493/322s có đồng thời hai tag Local và Locals thuộc hai lượt khác nhau; giữ nguyên nhãn tiếng Anh theo cảnh, không ghi đè bản đã xác minh ở cảnh khác.
+- 00494/106–130s Lucia cân nhắc Cuba và một địa điểm khác ven biển châu Âu. “Cold ones” trong lời ngay trước là các địa điểm có khí hậu lạnh, không liên quan đến bia.
