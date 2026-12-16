@@ -38,3 +38,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ## V4 00077–00080: gói hàng ở Atlee River
 - 00077–00078: người câu cá chỉ cho Jason căn chòi phía hạ lưu, vốn là chỗ câu cũ của ông; giữ nhãn Stranger (Người lạ). Không gộp các biến thể ngắn/dài của lời chỉ đường. Tag Kingfishers là tên nhóm; câu cá sấu trắng dùng “hàng trắng” phù hợp với mục tiêu hiện trên HUD.
 - 00079–00080: Jason báo với Donnie đã lấy lại gói hàng; Donnie chỉ điểm giao là nhà di động, và Jason mỉa chuyện không được cảm ơn. Giữ câu chơi chữ về lá cờ và Donnie “bay”. Tin nhắn Lucia và Donnie là kênh riêng, không tính vào tag phụ đề.
+
+## V4 00081–00090: bến Brian, Dodo và chuyện gia đình
+- 00081–00082: Local/Locals là hai tag hiển thị; ở bãi xe, hai cảnh sát cùng mang tag Cop nhưng SQLite ghi hai mã giọng khác nhau. Lấy “prints” ở đây là lấy dấu vân tay; đừng trộn lời của họ với lời người được đưa đi.
+- 00083–00086: Brian giao Jason chuyến đi lấy hàng ở Leonida Bay bằng Dodo và hỏi chuyện Donnie ngoài giờ (chỉ là câu hỏi). Riêng Cal chỉ cách xịt rửa thân thuyền. Lượt chơi lặp lại cảnh giao việc và bay; kiểm chứng lại tag, không đếm lại câu đã gắn. Lucia trêu Jason là ngài phi công; “cái que” là cần ga, các biến thể giống nhau cần phân biệt. Lời Jason dặn Lucia ở bến nối với lúc anh nhắc lại bên thuyền.
+- 00087–00088: Lucia và Jason nói chuyện trên Dodo, rồi cán bộ giám sát gặp họ sau khi hạ cánh. Tách từng người nghe: cán bộ hỏi Jason về việc Lucia có ở cùng, nhưng nói lời cảnh báo trực tiếp với Lucia. Ở nhà, Lucia nói Tommy đang vui với anh chị em họ, dì Lorena và chú Diego; chưa muốn liên lạc trước khi hai người biết mình có thể lo được cho con.
+- 00089–00090: Lucia hướng dẫn Jason thiền; nút hít/thở trên HUD không phải thoại. Sau khi Jason hỏi Lucia có đi cùng không, cô trêu chuyện uống mimosa với bạn và nói về anh. Điện thoại của Donnie xác nhận Dodo đang sửa ở Sherwin Boatworks, Southwind; không nhầm nơi này với người đang gọi.
