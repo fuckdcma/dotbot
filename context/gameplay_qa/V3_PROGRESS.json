@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 11,
+  "completed_clip_count": 14,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 11,
+  "next_file_index": 14,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T03:55:07.725Z",
+  "updated": "2026-12-16T04:23:54.729Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -47,7 +47,13 @@
     "context/gameplay_qa/STORY_MEMORY.md",
     "translated_tagged/american_bot_ready_patch_778.tsv",
     "translated_tagged/american_bot_ready_patch_875.tsv",
-    "translated_tagged/american_bot_ready_patch_876.tsv"
+    "translated_tagged/american_bot_ready_patch_876.tsv",
+    "context/gameplay_qa/v3_00011-00013_pass01.tsv",
+    "context/gameplay_qa/v3_00011-00013_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00011-00013_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00011-00013_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_774.tsv",
+    "translated_tagged/american_bot_ready_patch_866.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -60,39 +66,46 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 50,
+    "verified_english_exact": 60,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
   "prefetch_verified_count": 2,
   "last_batch": {
-    "scheduled_for": "2026-12-16T03:51:20+00:00",
-    "first_file": 8,
-    "last_file": 10,
+    "scheduled_for": "2026-12-16T04:21:20+00:00",
+    "first_file": 11,
+    "last_file": 13,
     "clip_count": 3,
-    "source_seconds": 1399.6,
-    "verified_tags": 6,
-    "total_verified_tags": 50,
-    "verified_translation_fixes": 2,
+    "source_seconds": 828.012,
+    "verified_tags": 10,
+    "total_verified_tags": 60,
+    "verified_translation_fixes": 3,
     "corrections": [
       {
-        "file": 10,
-        "time_s": 350,
-        "patch": 778,
-        "key": "0xA73BDB0B",
-        "commit": "1d2dca262cbdcee0fe90909be4464858c0b2bd3a"
+        "file": 12,
+        "time_s": 1,
+        "patch": 774,
+        "key": "0x4B62C47B",
+        "commit": "eb213fe994807258ad70a60a31653b890c8fadde"
       },
       {
-        "file": 10,
-        "time_s": 47.5,
-        "patch": 876,
-        "key": "0x5AA40672",
-        "commit": "0a584d29daa7a30bcc87be1e91955300fa03c258"
+        "file": 12,
+        "time_s": 59,
+        "patch": 774,
+        "key": "0x6665F971",
+        "commit": "eb213fe994807258ad70a60a31653b890c8fadde"
+      },
+      {
+        "file": 13,
+        "time_s": 35.6,
+        "patch": 774,
+        "key": "0x1C61ED48",
+        "commit": "5f4cacc6161b6e5576d81eec22752de72310048c"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 228,
-    "work_elapsed_seconds_to_checkpoint_write": 280,
-    "batch_size_decision": "Ba clip tổng 23:20, nhiều đoạn UI hoặc đi lại và đã kiểm bằng chứng ở phần thoại; 00011–00012 tải sẵn, kiểm SHA256.",
+    "elapsed_seconds_to_checkpoint_write": 155,
+    "work_elapsed_seconds_to_checkpoint_write": 198,
+    "batch_size_decision": "Ba clip tổng 13:48, clip 00012 ngắn và thoại nối Cal–Jason; 00014–00015 tải sẵn, kiểm SHA256.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -101,10 +114,11 @@
     "Clip 00002 nối Gone Fishing, Cal và Jason; kiểm ranh giới khi đổi nhân vật. 00003 chỉ 00:54, kiểm có nối cảnh trước khi kể mạch.",
     "00002–00004: lời ngắn/chồng hiệu ứng, giọng qua liên lạc, từng thành viên nhóm Kingfishers và người nghe ngoài khung chưa xác minh hết. Không suy từ người đang điều khiển; nối 00005 từ khu nhà xe sau lời Donnie gọi Jason.",
     "00005: lời Donnie ở khu trại có hai key trùng; chồng lời và người nghe ngoài hình chưa xác minh. 00007: lời đầu chỉ hiện tag bản ghi trại giam, bản SQLite có câu trùng chưa chọn key. Chưa QA từng câu hoặc xác nhận cuộc gọi cuối; nối 00008.",
-    "00008–00010: tin nhắn Joey, một số lời trong cửa hàng và câu hỏi động cơ còn biến thể trùng. Cuộc điện thoại Brian và các cue chồng/ngoài khung chưa gắn theo dòng. Nối 00011 từ giao diện điện thoại; chưa QA từng dòng."
+    "00008–00010: tin nhắn Joey, một số lời trong cửa hàng và câu hỏi động cơ còn biến thể trùng. Cuộc điện thoại Brian và các cue chồng/ngoài khung chưa gắn theo dòng. Nối 00011 từ giao diện điện thoại; chưa QA từng dòng.",
+    "00011–00013: lời ở đầu cuộc gọi Brian có câu gần trùng, gắn tag chỉ cho key đã khớp. Trong cuộc nói chuyện với Cal, không biến giả thuyết của Cal thành tiểu sử Jason. Cuộc gọi Brian cuối 00013 và các tiếng nền còn cue chưa gắn. Nối 00014; chưa QA từng dòng."
   ],
   "prefetch_next": [
-    11,
-    12
+    14,
+    15
   ]
 }
