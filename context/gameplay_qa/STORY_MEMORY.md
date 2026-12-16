@@ -1781,3 +1781,12 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00217 · 01:56 | 0x1F6872BA | Andrés nói có thể dùng xe công ty; không gán sang Jason. |
 | 00218 · 02:45 | 0x9AC88DC4;0x088FE951 | Bouncer báo chỗ đã được đặt. Câu phản ứng Andrés khóa đúng biến thể qua next key. |
 | 00219 · 00:13 | 0x3071D3BA;0x1018D4EB | Andrés khen set nhạc rồi nói phòng nóng, fan là quạt. Sau đó Jason hỏi người khác có thấy Andrés không. |
+
+## Gameplay v3 · 220–221
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00220 · 03:13 | 0x4B6D921D | Andrés nói với Jason, phân biệt khách đi chơi với nhân viên trong câu thoại. |
+| 00221 · 00:25 | 0x91E13077 | Paulo đáp Jason. Hai vế cùng tag, Jason lên tiếng ngay sau đó. |
