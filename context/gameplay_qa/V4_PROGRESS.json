@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:29:33.840Z",
+  "updated_at": "2026-12-16T14:30:45.321Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 129,
+  "new_tag_rows_count": 131,
   "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
@@ -2334,11 +2334,57 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00027.mkv",
+      "source_sha256": "7841a052678f355dcdcb9bdcc4d04d8ca08bb416a68deb293f49a212f12514e1",
+      "duration_s": 177.348,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 237,
+          "key": "0x2F290BD2",
+          "record_id": "final:299:245",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 106
+        },
+        {
+          "patch": 877,
+          "key": "0x402AC6A3",
+          "record_id": "story000:588:16",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Staff Member and Clerk contact prompts are HUD. The jewelry vendor's line at 154s has actual subtitle label Clerk and mentions a brass pendant; keep material as đồng thau, not bronze or gold.",
+        "The street comment at 106s has singular Tourist, unlike the plural Tourists in clip 00026."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 237,
+          "commit": "a0e3df7b9cdbd2f93f63c66bb638b2caf04ab6e5",
+          "n": 1
+        },
+        {
+          "patch": 877,
+          "commit": "feaf0336fde78c5a15f3189114187128e323f0a1",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00027.mkv"
+    "part_00028.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
