@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:10:23.927Z",
+  "updated_at": "2026-12-16T15:11:05.867Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,8 +18,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 252,
-  "translation_edit_count": 26,
+  "new_tag_rows_count": 258,
+  "translation_edit_count": 28,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -5152,11 +5152,117 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00087.mp4",
+      "source_sha256": "ac1345bba78fe09b133cd7e2737e85d40dfc3c83b1e3428d7d94bdd98c9a5600",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 776,
+          "key": "0x5A5351F6",
+          "record_id": "story000:338:446",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 776,
+          "key": "0xE8E6867B",
+          "record_id": "story000:338:150",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 106
+        },
+        {
+          "patch": 776,
+          "key": "0x3961D4E3",
+          "record_id": "story000:338:519",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        },
+        {
+          "patch": 776,
+          "key": "0x206AADC4",
+          "record_id": "story000:338:335",
+          "en": "Parole Officer",
+          "vi": "Cán bộ giám sát",
+          "timecode_s": 346
+        },
+        {
+          "patch": 777,
+          "key": "0xD181B90A",
+          "record_id": "story000:338:632",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        },
+        {
+          "patch": 777,
+          "key": "0xD15AF79C",
+          "record_id": "story000:338:590",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Trên Dodo: Lucia đề xuất kết nối Brian với nhóm Mattia, dặn Jason căn hướng và muốn chụp ảnh hai người bằng điện thoại của mình. Bản ghi có tag Parole Officer nói với Lucia sau khi hạ cánh; chưa dùng tag đó làm tên người."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "777",
+          "key": "0xD15AF79C",
+          "rec": "story000/338/590",
+          "en": "\"Getting my phone, I want a picture of us.\"",
+          "old": "Lấy điện thoại, tôi muốn chụp ảnh chung.",
+          "vi": "Em lấy điện thoại đây, muốn chụp ảnh hai đứa mình.",
+          "timecode_s": 274,
+          "why": "Lucia đang lấy điện thoại của mình để chụp cả hai, không sai Jason đi lấy.",
+          "commits": [
+            "4127754f934a07e08686642223692eab3a76c551",
+            "b3decce879c24ea1a78b3bee033e71beab32b864"
+          ]
+        },
+        {
+          "patch": "776",
+          "key": "0x3961D4E3",
+          "rec": "story000/338/519",
+          "en": "\"Yo, you gotta line it up, man. Get closer.\"",
+          "old": "Ê, phải căn cho thẳng, ông bạn. Lại gần hơn.",
+          "vi": "Này, anh căn cho thẳng đi. Lại gần hơn chút.",
+          "timecode_s": 250,
+          "why": "Lucia đang hướng dẫn Jason khi cả hai trên Dodo; 'man' là tiếng đệm, không chuyển sang cách gọi ông bạn.",
+          "commits": [
+            "63c27863e07c7257f0c8a177be39839888946ad9",
+            "72626a4763a82c019a6d56047cba1c6d8ddc0feb"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 776,
+          "commit": "47a50ab9df1f452d69d369f563aa6fc8e372aad1",
+          "n": 4
+        },
+        {
+          "patch": 777,
+          "commit": "33a5bfe769294e251f99a199b74b9a51588399f2",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00087.mp4"
+    "part_00088.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
