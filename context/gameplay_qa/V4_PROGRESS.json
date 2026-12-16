@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:02:48.964Z",
+  "updated_at": "2026-12-16T16:03:13.737Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 485,
+  "new_tag_rows_count": 490,
   "translation_edit_count": 49,
   "files_sample_reviewed": [
     {
@@ -9368,11 +9368,82 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00158.mp4",
+      "source_sha256": "2fb122688ba864fc4c65ea3a24e2f69a5ae4ead1f7a07101a949883508bb3e6f",
+      "duration_s": 401.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 778,
+          "key": "0xCCA67124",
+          "record_id": "story000:341:26",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 250
+        },
+        {
+          "patch": 778,
+          "key": "0x4350935B",
+          "record_id": "story000:341:77",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        },
+        {
+          "patch": 778,
+          "key": "0xFAC92D14",
+          "record_id": "story000:341:115",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 370
+        },
+        {
+          "patch": 778,
+          "key": "0x54CDCB29",
+          "record_id": "story000:341:84",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 394
+        },
+        {
+          "patch": 779,
+          "key": "0xDC0F8FEA",
+          "record_id": "story000:341:163",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia gặp Moses tại Watkins Auto Parts. 'Ride' là xe; Moses và Lucia nói trực tiếp khi HUD có thông số xe. 'Tracker' là bộ định vị trong giao diện. Không gán danh tính riêng cho những câu ngoài cảnh."
+      ],
+      "pending_records": [
+        "Câu Moses nói không nhận xe gắn định vị có hai bản ghi trùng nguyên văn; không gắn tag cho key suy đoán."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 778,
+          "commit": "c8baf37d9d1891f2718390e925de0c262381798c",
+          "n": 4
+        },
+        {
+          "patch": 779,
+          "commit": "b5d6d63ef05dd9a17ec6290d9235a28a0d3fab99",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00158.mp4"
+    "part_00159.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
