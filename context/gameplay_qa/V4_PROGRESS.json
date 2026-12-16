@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:05:05.590Z",
+  "updated_at": "2026-12-16T18:07:07.593Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1108,
@@ -41,8 +41,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 900,
-  "translation_edit_count": 146,
+  "new_tag_rows_count": 908,
+  "translation_edit_count": 149,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -18967,11 +18967,258 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00323.mp4",
+      "source_sha256": "74bdcd792e4f319282e5b86a82c99b52db766d558033e7f78acdadf2c7505399",
+      "source_drive_id": "1BvhkFkzghSEOHZwpnCAi8stZ9AvGPoEm",
+      "duration_s": 345.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 223,
+          "key": "0x46739EE2",
+          "record_id": "final:279:351",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "322s lời đe dọa của Locals khớp bản ghi ngắn, không phải biến thể bắt đầu bằng I should. Phần bảng xe và chỉ đường là HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "223",
+          "key": "0x46739EE2",
+          "rec": "final/279/351",
+          "en": "Knock yo' damn head off...",
+          "old": "Tao đánh văng cái đầu chết tiệt của mày...",
+          "vi": "Tao đấm bay đầu mày bây giờ...",
+          "timecode_s": 322,
+          "why": "Câu gắt ngoài đường; ‘damn’ nhấn mức bực, không miêu tả cái đầu, giữ ngữ điệu đe dọa nguồn. Bản ghi khớp đúng câu không có I should.",
+          "commits": [
+            "aa53439c226c88e47f0b91b274e2c7a5efa4634d",
+            "981f3d8c9d0d3c2b0c162129ebcd015cbe97ce02"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 223,
+          "commit": "b6b0e1afddcdafb8a54e3961e8ec2cea318f1b7b",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00324.mp4",
+      "source_sha256": "a5d1f15a6bf6bfe28dcf9fe35daefcc66ccbff16c69578782efc80f9ad887896",
+      "source_drive_id": "1l6xMR4wKbmD45icHhmCD7IRUMXufEcdg",
+      "duration_s": 48.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s Crosstown là nhãn khu vực, 29s US-10 là tên tuyến trên bản đồ; bảng thông số xe là UI. Không xác minh được lời game trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00325.mp4",
+      "source_sha256": "b87b79c426d511cf0a3f990a2caa36e40d01512ac046353cccccc291e5fd59c9",
+      "source_drive_id": "1NELvzzuHlbZlrpP2bzIWB7gMjqfgf1TA",
+      "duration_s": 348.94,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 103,
+          "key": "0x5FE69620",
+          "record_id": "final:120:134",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 322
+        },
+        {
+          "patch": 137,
+          "key": "0x6C87A792",
+          "record_id": "final:166:195",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 130
+        },
+        {
+          "patch": 733,
+          "key": "0x3672F950",
+          "record_id": "story000:210:17",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s Local lấy ‘twin’ trêu chuyện giống nhau, không phải quan hệ gia đình; 132s một Local khác chen lời. Các lời ở 226s/322s được lưu theo đúng bản ghi, không gộp toàn bộ thành một người."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "137",
+          "key": "0x6C87A792",
+          "rec": "final/166/195",
+          "en": "\"Yo, the fuck you got goin' on? Look like the same shit I got goin' on. Hey, twin...\"",
+          "old": "\"Ê, mày đang làm cái đéo gì? Trông y như trò của tao. Chào song sinh...\"",
+          "vi": "\"Ê, mày làm cái đéo gì đấy? Trông y chang kiểu của tao. Ê, bản sao...\"",
+          "timecode_s": 130,
+          "why": "Người địa phương nói đùa về sự giống nhau ngay ở câu trước; ‘twin’ không xác nhận song sinh. Giữ mơ hồ về thứ giống và giữ mức tục.",
+          "commits": [
+            "ad4bc40cbf2a4e9279cbe5a955f35ae9201fac8c",
+            "b3a96ea0e1974b5b6b323190e2d8f3a94881cb8c"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 103,
+          "commit": "752d085a960c4595bfbdab9e097770784bf63e8b",
+          "n": 1
+        },
+        {
+          "patch": 137,
+          "commit": "42e08d45c96f9a2f657223d434e92058bafc36fb",
+          "n": 1
+        },
+        {
+          "patch": 733,
+          "commit": "7766cadba354a8868b8c3ed456d28829d2353237",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00326.mp4",
+      "source_sha256": "a7f261f575e905059dd924d2f015255bf312da8030436c7badc875e1138a2338",
+      "source_drive_id": "1rVGFudBc7RZYQ0l4vMrCOjW5FyrXSUj0",
+      "duration_s": 48.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–21s bản đồ rồi 29–45s hướng dẫn rẽ trên HUD; không có lời thoại đủ bằng chứng trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00327.mp4",
+      "source_sha256": "8b203a96d890ec605a02a0003ab947ca38396f829c5020a9c2ef027411e5bf6d",
+      "source_drive_id": "1MKQncrB7L59c642Bbp93ZkZYVeAyYLO1",
+      "duration_s": 337.846,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 155,
+          "key": "0x83B1B44A",
+          "record_id": "final:187:274",
+          "en": "Vagrant",
+          "vi": "Người lang thang",
+          "timecode_s": 202
+        },
+        {
+          "patch": 187,
+          "key": "0x5AD011F5",
+          "record_id": "final:229:48",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 178
+        },
+        {
+          "patch": 188,
+          "key": "0xF85D8D11",
+          "record_id": "final:229:358",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 130
+        },
+        {
+          "patch": 454,
+          "key": "0x427F31E1",
+          "record_id": "final:584:53",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Strangers và Local cùng hiện nhưng là hai lượt nói. 106s/130s/178s nhãn Security Guard, 202s Vagrant là cue khác. 226s điện thoại, không phải phụ đề câu cạnh đó."
+      ],
+      "pending_records": [
+        "58s hai câu rất ngắn có nhiều biến thể; không gán vào một key chỉ vì giống chữ."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "188",
+          "key": "0xF85D8D11",
+          "rec": "final/229/358",
+          "en": "\"Ay, don't be tryin' that shit in here!\"",
+          "old": "\"Ay, đừng có giở cái trò đó trong đây!\"",
+          "vi": "\"Ê, đừng có giở trò đó ở đây!\"",
+          "timecode_s": 130,
+          "why": "Ay là tiếng gọi gắt của nhân viên an ninh, không phải tên hoặc mã. Giữ nguyên cấu trúc trích và lực cấm.",
+          "commits": [
+            "f635b8d4d4ddc55152ff3478fa8aa4ad71d6c693",
+            "fd142e60bcee4acd4eb541bfaa1ab971bcca8b05"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 155,
+          "commit": "7f468b447dbb07bd438864482d5db93b39d05e61",
+          "n": 1
+        },
+        {
+          "patch": 187,
+          "commit": "34f20ac6db81b348dcd695138ba510388cc1f19b",
+          "n": 1
+        },
+        {
+          "patch": 188,
+          "commit": "01a7a6ae9e3e0abf47dd85a4af3941e62a60b4d0",
+          "n": 1
+        },
+        {
+          "patch": 454,
+          "commit": "188ef098a3d26161971e977438a6c8ffaf6d4cc4",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00323.mp4"
+    "part_00328.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
