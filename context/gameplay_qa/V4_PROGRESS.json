@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:13:05.756Z",
+  "updated_at": "2026-12-16T23:14:30.067Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1923,
+  "new_tag_rows_count": 1934,
   "translation_edit_count": 308,
   "files_sample_reviewed": [
     {
@@ -8705,10 +8705,243 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01052.mp4",
+      "source_sha256": "9a5b7c4e40a415c585074efe822a6f73dde561b7f50aee5d55e24d6eacd08a45",
+      "source_drive_id": "1YEQaORBxx0Wuw3VZlVhzxBVDFG9lvM5B",
+      "duration_s": 319.746,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason 10s nói đáp ngắn, Stranger 82s chửi riêng; không suy họ trò chuyện với nhau. Lượt đi xe sau đó là mạch HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01053.mp4",
+      "source_sha256": "f5b87212a7146f34f071e75c6e6faf819f9947196f487cf9735020e17abee6a4",
+      "source_drive_id": "14P5GYuNspE4cP0Cbwe7C7AQ6CW3_-A44",
+      "duration_s": 85.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1019,
+          "key": "0x45A45346",
+          "record_id": "story000:867:1193",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 53
+        },
+        {
+          "patch": 1035,
+          "key": "0xBAC68442",
+          "record_id": "story000:867:9441",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 21
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "21 và 53s hai cue Lucia khi di chuyển, tag giữ đúng lượt, không biến lời cảm thán thành xác nhận ngoài cảnh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1019,
+          "commit": "b97f36e45abeae534149f6f9998dd820f254e8f8",
+          "n": 1
+        },
+        {
+          "patch": 1035,
+          "commit": "36261399ac164fc315fd474da5fb4f7ae6cce688",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01054.mp4",
+      "source_sha256": "457a71515855be26b27185e902ea11153cce94018e7d5af4fa2ff8b133ebbd26",
+      "source_drive_id": "1YafXBjeE4nh1Yfaov0wn2lcNJwfXe8zT",
+      "duration_s": 333.946,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 683,
+          "key": "0x674A158D",
+          "record_id": "story000:103:360",
+          "en": "Andrea",
+          "vi": "Andrea",
+          "timecode_s": 274
+        },
+        {
+          "patch": 683,
+          "key": "0xCDCBE1F6",
+          "record_id": "story000:103:574",
+          "en": "Andrea",
+          "vi": "Andrea",
+          "timecode_s": 322
+        },
+        {
+          "patch": 684,
+          "key": "0x59A97A18",
+          "record_id": "story000:103:1017",
+          "en": "Andrea",
+          "vi": "Andrea",
+          "timecode_s": 250
+        },
+        {
+          "patch": 794,
+          "key": "0xE1AC5D72",
+          "record_id": "story000:361:496",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Randy nói ‘Zero down’ trong mạch danh sách xe. Để kiểm thêm tên xe Zero trước khi coi là số lượng; hiện chỉ xác nhận tag. Andrea khác Stranger nói tiếng Tây Ban Nha."
+      ],
+      "pending_records": [
+        "Patch 794/0xE1AC5D72 cần xem các dòng quanh danh sách xe trước khi chọn nghĩa Zero."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 683,
+          "commit": "b847b9a785a98f0c6a7b76d746464ea5e3255745",
+          "n": 2
+        },
+        {
+          "patch": 684,
+          "commit": "87ba39befec24d518ff9057f9af20b3a0a8798d6",
+          "n": 1
+        },
+        {
+          "patch": 794,
+          "commit": "82aba38415a8a08a4acdad39d8e136486afdd08b",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01055.mp4",
+      "source_sha256": "287f29f88c07d37defbb1a51eae0039147144c4c128b2e44d64568a93ca622a6",
+      "source_drive_id": "1XTBwhy4Kg-GbAWvU8hBrap-anLOUQNQw",
+      "duration_s": 68.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 683,
+          "key": "0x54C5CB11",
+          "record_id": "story000:103:182",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 53
+        },
+        {
+          "patch": 684,
+          "key": "0xE39565F3",
+          "record_id": "story000:103:642",
+          "en": "Andrea",
+          "vi": "Andrea",
+          "timecode_s": 13
+        },
+        {
+          "patch": 684,
+          "key": "0x4975B471",
+          "record_id": "story000:103:907",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 45
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Andrea tự giới thiệu tên khác trong lời thoại, tag vẫn Andrea; 45–61s Stranger nói Tây Ban Nha. Không dùng Roberto là tên người nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 683,
+          "commit": "8b1624cc4f23cba79bc975f9a02d50400ef97750",
+          "n": 1
+        },
+        {
+          "patch": 684,
+          "commit": "6f8f6bef87ed2ea8acb60c825e51a52a95cdaaed",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01056.mp4",
+      "source_sha256": "bc95b0665d739d41aff73fdfff45d235b74b3c7cd5cbef2489ee581483d915b8",
+      "source_drive_id": "1N2YOegSpoPlK33S6lnSENxhEi-yAOzn9",
+      "duration_s": 401.833333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 682,
+          "key": "0x16698631",
+          "record_id": "story000:103:91",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 684,
+          "key": "0xE12CB266",
+          "record_id": "story000:103:867",
+          "en": "Andrea",
+          "vi": "Andrea",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Andrea gọi Monty, nhãn hiển thị chuyển qua Monterossa/Monty ở các cue riêng. Lucia và La Polilla Negra tách người/nhóm; dòng mờ dưới Lucia không gán cho cô."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 682,
+          "commit": "b2a26b52daf67a3b2b5ca0f52913099a0b0ee2c9",
+          "n": 1
+        },
+        {
+          "patch": 684,
+          "commit": "5ddc16e663852c98852e780ff9efb07d79117bc6",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01052.mp4"
+    "part_01057.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -9048,6 +9281,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1052,
-  "last_sequential_clip": 1051
+  "files_sample_reviewed_count": 1057,
+  "last_sequential_clip": 1056
 }
