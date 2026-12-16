@@ -476,3 +476,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00813/226s cùng mục 0xFC35B7C6 hiện Driver trong cảnh này, trong khi tag đã xuất là Tourist. Ghi cả hai nhãn trong bằng chứng, không ghi đè. 00815/106s Pineapples là cách gọi dùng khi Raul nói với Lucia; chưa diễn giải thêm. 00816/82s Guardia Brother số ít, 274s Guardia Brothers số nhiều.
 - 00817/106s ‘Thanks’ mờ không phải tự động của Jason; 322s cũng giữ quy tắc tương tự cho lời đáp bên dưới Raul. 00818/58s Lucia nhắc Karim qua tin nhắn, không đổi tag. 00819/202s Lucia kết thúc cuộc gọi với Roxy.
 - 00822/34s Bailey là ‘Pillar’ của Andy, vai trò cố vấn trong cách gọi của cô. 00823/34s ‘skim’ chỉ đọc lướt cuốn sách. 00823/202s và 00824/21s ‘whale’ chỉ nhà đầu tư lớn; ‘silent’ là kín tiếng, không khẳng định đầu tư phi pháp.
+
+### V4 00825–00839: cá voi, lời chứng và Yago
+- 00825–00828 các dự đoán của Papa Audacity là quảng bá. Lucia ở 00828/274s dùng ‘cá voi’ để trêu về nhà đầu tư trên du thuyền. 00829/130s Guardia Brothers xin một ngày bằng tiếng Tây Ban Nha.
+- 00831/178s Tourist đề nghị làm chứng, Cop đáp riêng. 346s Hostage nói hoảng, câu Jason có tag sáng khác. 00834/298s Lucia nhấn ‘Mine?’ để phản bác, chưa chốt biến thể.
+- 00836/322s ‘this baby’ chỉ chiếc xe. 370s ‘wrong turn’ là lối rẽ đời người; 00837/154s Manuel báo Yago đến. 00838/106s Yago nói không đành gài Jason, 154s mới mong được tha thứ; cách nhận tin nhắn ở 250–298s thuộc lớp UI.
