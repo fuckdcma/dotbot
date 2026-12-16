@@ -226,3 +226,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00356/04:28–04:34 nhiều lượt cùng nhãn Kolt & Associates, không suy một người. 05:40–05:46 Jason báo người đang tới chứ không tả việc đã xong. 00358/00:13 đề nghị đổi diện mạo chỉ khi ở lại khu vực.
 - 00361/04:58 Lucia thắc mắc về bảo hiểm. Hai key 0xE3FE73C3 và 0x9F8769B0 giống câu, giọng và người nghe nhưng thuộc FLOW_S000_SPAM_CALL và PTFR_CHAT_SPAM_CALL; giữ chờ xác minh nhánh.
 - 00364/00:29–00:37 Lucia kể chuyện từng vẽ graffiti cho Jason; chỉ áp xưng hô theo mạch PTFR_LMK_STKYRD_WALLS. 01:01 Dynamix Fitness là tên phòng tập, không nhập vào đoạn thoại.
+
+## V4 00367–00369: cuộc gọi ở căn hộ và mạch người đi đường
+- 00367/00:58 Jason gọi Lu và đùa; 02:10–03:22 Lucia hỏi làm gì cùng nhau, Jason hẹn gặp dưới nhà. Lời Stranger về Frank chồng ở 03:22, còn lời kể 03:46–04:34 nối mạch Marv/Jaylah (00313/00321), không liên quan cuộc gọi. 04:58 điện thoại hiện Brian, lời của Locals là cue riêng.
+- 00369/01:46 Lucia nói muốn có một hòn đảo sang trọng với Jason đang đi cùng; chỉ là ước muốn. 04:34 đề nghị thử gọi vẫn có hai bản ghi cùng lời; không suy người được gọi chỉ dựa tên nhân vật ở các mốc khác.
