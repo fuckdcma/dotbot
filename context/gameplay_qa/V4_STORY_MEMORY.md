@@ -363,3 +363,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00587–00590: Lời reo và lời kể sau đua
 - 00587/34s Jason nói “Boom” như tiếng reo đắc ý, không phải tiếng nổ. Lượt đua được chơi lại nên thanh tiến độ không tăng xuyên video.
 - 00588/82s Yago kể chuyện của mình trong quá khứ; 322s “smoked” là cho đối thủ hít khói trong cuộc đua, còn 346s Jason muốn Yago bớt làm quá chứ không nhắc giảm tốc xe.
+
+### 00591–00594: Nhãn không tiết lộ danh tính và lời khen tay lái
+- 00591–00592: Yago và Santiago xuất hiện trong tin nhắn. 00592/298s “You lyin'!” hiện Stranger dù SQLite gắn giọng Jaylah; không đưa tên thật vào nhãn hiển thị.
+- 00593 cuối clip có lời rủ đua và chỉ dẫn HUD. 00594/34s lời Local nối sau đó khen ngạc nhiên về tay lái, không nói về địa vị, vật sở hữu hay tiền.
