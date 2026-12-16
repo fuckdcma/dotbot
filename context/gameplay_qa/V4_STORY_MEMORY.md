@@ -649,3 +649,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01102–01106: tên Walker, nệm mới và Tommy
 - 01103 Valentina giới thiệu ông bà Walker, các lời về sản phẩm thuộc hư cấu. Lucia nói về khả năng rời đi, không chốt quyết định.
 - 01104 Starlet Motel là mốc so sánh; Jason đùa kiểm tra nệm mới, đã xác minh vật được nói đến bằng các lượt cùng hội thoại. 01105 Lucia gọi con, Passenger nói tại một lượt khác; thông báo và Photo Studio không phải thoại.
+
+### V4 01107–01111: Celine ở Y và nhãn người bán xe
+- 01108/250s người gọi đồ uống là Guest theo phụ đề, dù SQLite biết Celine. 322s trở đi mới dùng Celine ở các cue xác minh. 01109 Score/Reps là HUD phòng tập.
+- 01111 Santino nói với ông bà Walker. Người bán xe đổi từ Salesman sang Rob theo từng cue hiển thị, không dùng nhãn sau để sửa ngược. Canis Kamacho là tên mẫu xe.
