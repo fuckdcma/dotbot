@@ -1720,3 +1720,14 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00191 · 05:21 | 0xCE9203E7 | J-Wang giới thiệu phòng làm rám da cho Jason; biệt danh hiển thị khác tên SQLite. |
 | 00192 · 05:21 | 0xFECB78FD | Nate nói trong phòng tập. Jason hiện tên trong tin nhắn, không phải người nói. |
 | 00193 · 00:13 | — | Lucia nói về việc đã giữ vật quá lâu trên xe; qua cảnh mới ở sảnh, thang máy rồi cuộc gặp khác. |
+
+## Gameplay v3 · 194–197
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00194 · 05:21 | 0x427BDA92;0x2FA5B4E6 | Rob nhận khách có hẹn, hướng hai người tới Jenna. Lucia đáp lại riêng. |
+| 00195 · 00:13 | 0x084CDAF3 | Lucia chọn chiếc xe; đoạn Jason nhận xét và cuộc gọi Valentina sau đó có biến thể, không chốt key. |
+| 00196 · 01:56 | 0x39B14D62 | Elonzo lên tiếng sau lời giới thiệu của Valentina; giữ từng tag riêng. |
+| 00197 · 00:13 | 0xB85DFA40;0xA6FDCB90 | Valentina giới thiệu với Petra. Andrés nói với Jason ở cảnh sau; giữ chính tả dấu và lượt thoại. |
