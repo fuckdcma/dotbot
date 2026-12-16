@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T20:48:38.898Z",
+  "updated_at": "2026-12-16T20:52:36.786Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1485,
-  "translation_edit_count": 263,
+  "new_tag_rows_count": 1489,
+  "translation_edit_count": 264,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -10749,11 +10749,181 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00630.mp4",
+      "source_sha256": "4aeba01552edffcc348297e6de382a2acf47d0cccb0b1c9297348741dbc26a0d",
+      "source_drive_id": "1vwjghVb0QVFYImcrNcR_GJwx7fkmZUVA",
+      "duration_s": 348,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58–250s: điểm và số lượt tập là HUD; 274s Reminders là mục giao diện, không phải nhãn người nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00631.mp4",
+      "source_sha256": "63219fcc1d1166cb4ec923cd4864ed449b5544cc174a0d8de316f150e9d8faf0",
+      "source_drive_id": "1nk03IyLAqTYlWsybGmBZFLPZWzmNCut4",
+      "duration_s": 352,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 913,
+          "key": "0x1039EA6E",
+          "record_id": "story000:679:33",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        },
+        {
+          "patch": 913,
+          "key": "0xA5D451DC",
+          "record_id": "story000:679:25",
+          "en": "Thief",
+          "vi": "Kẻ trộm",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Lucia hỏi nơi định bán; 58s Thief đáp không biết gì thêm. Dấu trên bản đồ từ 106s là hướng dẫn, không nối tiếp lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 913,
+          "commit": "f97eefda35e2041872e85e5b8ab9b2a4b2a62253",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00632.mp4",
+      "source_sha256": "90ede1f283011a1c016d1285e997a672b39b75f1fc1d0de34be21446d3215f89",
+      "source_drive_id": "1DF7dzyiH7Nj2EIm5FKYU7c_RBPzUpKh9",
+      "duration_s": 354.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 838,
+          "key": "0xC9CC4B86",
+          "record_id": "story000:464:208",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1021,
+          "key": "0x630CA22A",
+          "record_id": "story000:867:2335",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 178
+        }
+      ],
+      "observations": [
+        "178s Lucia cảnh báo cớm đang kéo tới. 298s Jason nói với người địa phương; 322s Local đáp, không gộp hai lượt."
+      ],
+      "pending_records": [
+        "298s Jason: 0x401393B1 / 0x289D61CE; mẫu chỉ thấy vế cuối trùng, chưa chốt biến thể."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1021",
+          "key": "0x630CA22A",
+          "rec": "story000/867/2335",
+          "en": "More cops pullin' up!",
+          "old": "Còn thêm cớm tới!",
+          "vi": "Cớm kéo tới nữa kìa!",
+          "timecode_s": 178,
+          "why": "Lucia cảnh báo thêm cảnh sát đang tới, không phải nói về số người còn lại.",
+          "commits": [
+            "415a5c2fdca53f72aa65ee4f3c422e8dbefcafcf",
+            "24567e8fec907fcca0e8c6c0f53409153163e6e5"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 838,
+          "commit": "d00947c3a133747b6bca5c98aa9749513d095cd4",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00633.mp4",
+      "source_sha256": "37faa24d1b7cc326b366383216dc35a688d9b203895c1ccef8b748b862f55130",
+      "source_drive_id": "15EfFfnJ0F4zjNqPtuOB9O5OkdllAICtD",
+      "duration_s": 356.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "274s dòng Jason ‘Took care of that lab near the Blood Center’ nằm trong giao diện tin nhắn, đối chiếu 0x803B29C9; không xuất tag phụ đề."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00634.mp4",
+      "source_sha256": "c1eb190609933e5829b1d56936d0cbe8b088f0f40f4dfc1a9f50604cf54b0684",
+      "source_drive_id": "1ZzO3Zip5hRoy1wHR8nPq2P_QIzXo-p5q",
+      "duration_s": 351.2,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1034,
+          "key": "0x9F8246C8",
+          "record_id": "story000:867:8541",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s Guardia Brothers xuất hiện dạng nhãn nhóm; 202s Lucia giục đi vì cớm sắp tới."
+      ],
+      "pending_records": [
+        "130s ‘Okay, then.’ không đủ riêng biệt để khớp record."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1034,
+          "commit": "b66a35b4b7f3725df71930587c5016e34da57333",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00630.mp4",
-    "part_00631.mp4"
+    "part_00635.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -11013,6 +11183,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 630,
-  "last_sequential_clip": 629
+  "files_sample_reviewed_count": 635,
+  "last_sequential_clip": 634
 }
