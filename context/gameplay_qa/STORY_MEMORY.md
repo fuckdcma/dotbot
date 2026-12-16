@@ -1930,3 +1930,14 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00282 · 03:04 | 0xC0BC78CA;0x2C1834CC | Jason hỏi còn bản sao lưu không; Cal ở đoạn sau xin lượt xem trước, không phải một cuộc thoại nối liền. |
 | 00283 · 01:54 | — | Chữ trong màn hình máy tính là lớp UI; không lấy làm lời nhân vật. |
 | 00284 · 00:38 | 0x7E848F31 | Lucia gọi Jason giúp, giữ mức gấp và cặp xưng hô ở hiện tại. |
+
+## Gameplay v3 · 285–288
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00285 · 06:35 | 0x7DD2C285 | Jason nói với Lucia về điều kiện để nói chuyện. Giữ cách xưng hô trong cảnh. |
+| 00286 · 00:33 | 0x908C230E | Lucia hỏi về tình trạng của một người khác, chưa khóa biến thể lời Jason về sân bay nhỏ ở cuối clip. |
+| 00287 · 01:11 | 0xD95D27BF;0x365A6044 | Jason nhắc bãi cát nổi. Cuộc nói chuyện của Abe là đoạn khác. Danh đề và đoạn sau danh đề phân tách. |
+| 00288 · 00:01 | — | Đoạn cuối là outro của kênh đăng video, không có thoại game và không cần Tagname. |
