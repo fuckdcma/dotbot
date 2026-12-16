@@ -230,3 +230,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ## V4 00367–00369: cuộc gọi ở căn hộ và mạch người đi đường
 - 00367/00:58 Jason gọi Lu và đùa; 02:10–03:22 Lucia hỏi làm gì cùng nhau, Jason hẹn gặp dưới nhà. Lời Stranger về Frank chồng ở 03:22, còn lời kể 03:46–04:34 nối mạch Marv/Jaylah (00313/00321), không liên quan cuộc gọi. 04:58 điện thoại hiện Brian, lời của Locals là cue riêng.
 - 00369/01:46 Lucia nói muốn có một hòn đảo sang trọng với Jason đang đi cùng; chỉ là ước muốn. 04:34 đề nghị thử gọi vẫn có hai bản ghi cùng lời; không suy người được gọi chỉ dựa tên nhân vật ở các mốc khác.
+
+## V4 00377–00380: mẹ Lucia và người biểu tình
+- 00377/03:18–03:46: Lucia định liên lạc lại sau khi mẹ nhắn hẹn uống cà phê. “She” trong chuyện gọi cảnh sát và “her” trong câu Jason hỏi bị theo dõi đều chỉ mẹ Lucia. Hai ý là lo lắng/giả định, không phải sự kiện đã xảy ra.
+- 00379–00380/00:10 và 00:34: nhóm biểu tình trước thùng xe gọi một con gấu là “chị gấu phương Bắc”; SQLite story000:714 xác nhận liên hệ bear/sister. Giữ hai lượt nói riêng, không nhầm với quan hệ chị em của nhân vật.
+- 00380/03:22: Dre'Quan nói sẽ ra mắt EP trong cuộc gọi. Menu radio và ghi chú Catch Up With Ma là nguồn khác.
