@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:41:20.761Z",
+  "updated_at": "2026-12-16T14:41:24.068Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 183,
+  "new_tag_rows_count": 184,
   "translation_edit_count": 18,
   "files_sample_reviewed": [
     {
@@ -3469,11 +3469,52 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00044.mp4",
+      "source_sha256": "adddc85fa9d5db78565f12ea1aabc524090b679f82c9afcb6584c47549c62fa1",
+      "duration_s": 390.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 971,
+          "key": "0xD27CCE67",
+          "record_id": "story000:842:1824",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–58s Donnie is on the game phone; the latter subtitle text repeats in distinct source groups. At 82s Andy's words are a text message. Save Found Headwear and later strength prompts are UI, not dialogue."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 58,
+          "keys": [
+            "0x7873A2F7",
+            "0xB43DA74D"
+          ],
+          "reason": "Duplicate complete signal lines; distinct source groups."
+        }
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 971,
+          "commit": "e2814d811597652f701f386f50f3f90aee43a019",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00044.mp4"
+    "part_00045.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
