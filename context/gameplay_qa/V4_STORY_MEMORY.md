@@ -69,3 +69,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - Brian nói chuyện mua căn hộ khác, Jason hỏi việc làm rồi tìm cách báo cho Cal. 00130 Jason nói lại rằng anh kể máy bay Donnie hỏng rồi rơi; đây là nội dung Jason đã kể, không coi là sự kiện được xác nhận.
 - Khi Jason đến lấy đồ của Donnie, Aviator gọi đến rồi xuất hiện gắn tag Aviator; không phải Pilot Pete vì cùng làm phi công. Những câu Brian hỏi về lá cờ/túi đồ có nhiều record cùng nguyên văn, chưa chốt nhánh.
 - 00129 04:10: “pester date” là một cuộc hẹn trên Pester. Các mục Pester matches/profile trong SQLite và glossary dự án đều xác nhận tên ứng dụng. Đã sửa đúng record 567:517, không thay hàng loạt những chỗ “pester” là động từ.
+
+## V4 00131–00140: Cal và Lucia
+- Cal chưa thấy đám tang, nghi Jason và Lucia thông đồng với Donnie; câu tiếp gọi Donnie là kẻ chủ mưu. Không thay lời nghi ngờ bằng một kết luận. Khi về lai thuyền sau buổi câu, Cal nói câu về người chị/em gái sau cuộc gọi; chưa chốt cô ấy lớn hay nhỏ tuổi hơn.
+- Trên xe về nhà Jason nói mừng vì Lucia ở bên. Câu đón ở chỗ làm nói trực tiếp với Jason; không mang cách xưng hô của Cal vào cảnh riêng của hai người.
+- Sau cảnh tập luyện và lặn qua Corsair Key, Shoeless Keys, Gambit Bay, Jason ghé Travlis Deep. “Mr. Fancy” là lời mỉa của Locals, không phải danh xưng chính thức.
