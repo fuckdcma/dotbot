@@ -1803,3 +1803,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00225 · 02:47 | — | Đoạn có lời và hình trong màn hình giải trí. Tách nội dung phát lại khỏi thoại trực tiếp, không gán người nói theo HUD. |
 | 00226 · 04:30 | 0x62DC1077 | César nói quyết định tại bàn, đoạn gặp Dre'Quan trước đó là cảnh khác. |
 | 00227 · 00:13 | 0xD2DB5207;0x7975A9F7 | Andrés nói hơi lắp vì không chắc; Jason đáp sau đó. Không biến Rafa thành người dự đối thoại. |
+
+## Gameplay v3 · 228–233
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00228 · 05:34 | 0x65B6C762 | Rafa nói trực tiếp với Lucia, câu cáu không chửi gia đình. |
+| 00229 · 00:44 | 0xD62A5743 | Lucia cảm ơn Rafa; nhóc là cách gọi ở cảnh này, không quy một quan hệ mới. |
+| 00230 · 05:21 | 0x702E3584 | Andrés đùa rằng khoảnh khắc vừa qua hoành tráng, không coi lời kể là mô tả trung lập. |
+| 00231 · 03:38 | 0xB8662657 | Lucia nói với Nate qua điện thoại. Đoạn ở nhà và lời Valentina về Megamundo là cảnh riêng. |
+| 00232 · 00:53 | — | Có chữ trên bảng và HUD xen với thoại; không gán chữ giao diện vào người nói. |
+| 00233 · 00:20 | 0x98C6C749 | Kordell nhắc vụ Sinfrontera khi nói với Nate; giữ đó là lời nhận xét. |
