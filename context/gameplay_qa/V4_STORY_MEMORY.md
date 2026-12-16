@@ -414,3 +414,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00665/21s và 00666/178s Santiago khích đối thủ. 00668/154s Benicio ‘BB’ bỏ dở câu, 298s Ricky ‘Big Rick’ nói riêng. Chỉ dùng các mốc % và /6, /8 để phân biệt trạng thái và lượt đua, không coi là kết quả.
 - 00670/202–226s Lucia mỉa khi nói qua điện thoại. 00670/322–346s lời kêu gọi của Protester ở thủy cung. 00671/154s lời Jason là giả định về một hòn đảo, không phải quyết định đã chốt.
 - 00673/58–274s ‘Wait your turn’ và ‘Take your shot’ thuộc giao diện bida. 00674/322–346s Lucia nói về việc bị lừa và Papa Audacity chào đón cô; dấu mục tiêu ‘Meet Papa Audacity’ không phải câu của Lucia.
+
+### V4 00675–00679: AudaCity, Randy và cửa hàng
+- 00675/322s ‘B-roll’ là cảnh quay chèn. 00676/226s Lucia hỏi mỉa về tiền thật; 298s Papa Audacity muốn duy trì sự chú ý của công chúng; 322s tỷ phú là lời hứa có điều kiện, không phải sự kiện xảy ra.
+- 00677/82–130s Randy gọi Lucia và nhắc khu căn hộ Hathaway. Câu trực tiếp của Locals ở 202s không thuộc tin nhắn Papa Audacity cùng hiển thị. ‘Spice’ ở đây là sự ghê gớm/cá tính, không phải cay theo nghĩa vị giác.
+- 00678/34–130s là giao diện trang phục; 250–274s là màn điện thoại, không gán tag người nói.
