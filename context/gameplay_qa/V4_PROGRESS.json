@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:41:20.775Z",
+  "updated_at": "2026-12-16T22:42:48.404Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1790,
-  "translation_edit_count": 297,
+  "new_tag_rows_count": 1794,
+  "translation_edit_count": 298,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -5314,10 +5314,168 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00964.mp4",
+      "source_sha256": "873cd6def90c2ffb1545e5e35dce2079502215f75d6127ecdaa574fe8b706809",
+      "source_drive_id": "1FnO7dmEqF_zA-yRya5DWK-4CH86ILr-f",
+      "duration_s": 371.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Bản đồ rồi lái xe qua Peacock Bay/North Mariana County đến khu tùy chỉnh xe. Địa danh và menu không phải thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00965.mp4",
+      "source_sha256": "030a11aca17f346371072460a3c1fa0eec14193cdb9ebe824aa0efc778e7d2ed",
+      "source_drive_id": "1g6CWB8i_nZDeVDi55KpZI8cPtdtgnXoQ",
+      "duration_s": 369.733333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 984,
+          "key": "0x617CF664",
+          "record_id": "story000:849:3659",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "250s Jason thốt ‘Oh sweet’ lúc xem xe; đúng key không dấu phẩy. Các dải màu và điểm xe tách khỏi phụ đề."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 984,
+          "commit": "96a1cad888b98488b970187c1435074e3b17562c",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00966.mp4",
+      "source_sha256": "42b3dd854876bd67ad7d7fb0bdec26a1a5f2c9d4d9d401ad473085566ae900de",
+      "source_drive_id": "19l0yaXAwyVFNyMthkNMuHjimkmo9_AoT",
+      "duration_s": 370.834,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1095,
+          "key": "0xB294DB73",
+          "record_id": "story000:1016:658",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "322s Jason hỏi giả định tương lai có nhiều tiền hơn, không khẳng định giàu sẵn. Map Grassrivers và UI sơn thuộc cảnh riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1095,
+          "commit": "1c525aaa1046ae8f42c90d4c6d02e86b24de5e5b",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00967.mp4",
+      "source_sha256": "b49bd1951ce053deb66ad495bae1333640f6a2d8ed0c313ae4de03479b348c53",
+      "source_drive_id": "1Yq2YjtxU7RRb-TTXtE0cuX3QzHFqnzeQ",
+      "duration_s": 370.166667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 961,
+          "key": "0x27A6516F",
+          "record_id": "story000:824:27",
+          "en": "Yard Sale Owner",
+          "vi": "Người bán đồ thanh lý",
+          "timecode_s": 322
+        },
+        {
+          "patch": 961,
+          "key": "0xE5400048",
+          "record_id": "story000:824:11",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "322s Yard Sale Owner mời chọn đồ rồi khen khách; 346s Jason nói lấy đồ. Bỏ xưng ‘cưng’ không có căn cứ, giữ lời khen. Tách cue người bán và khách."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "961",
+          "key": "0x27A6516F",
+          "rec": "story000/824/27",
+          "en": "\"Hey, let me know if you're interested in anything around here. You got a real nice face, by the way.\"",
+          "old": "Này, thích gì quanh đây thì bảo tôi. Mà mặt cưng đẹp đấy.",
+          "vi": "Này, có món nào ưng thì bảo tôi nhé. À, trông ưa nhìn lắm đấy.",
+          "timecode_s": 322,
+          "why": "Người bán thanh lý nói với khách rồi buông lời khen. Giữ câu khen, bỏ ‘cưng’ khi chưa có căn cứ cho lối gọi thân mật.",
+          "commits": [
+            "3d77e95cc1051a098aacc6b6bca716ec19d5e22f",
+            "d9e9549f8f798cac976334022fb697a5a96e286c"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 961,
+          "commit": "e4e0f7850b28ec759b2d0f6ba709089e8d6d915d",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00968.mp4",
+      "source_sha256": "bb09e3eec8bf2a7692442e193a4d589e13e36d722590fb09c530159bb32eb3a1",
+      "source_drive_id": "1-RWo8cKtvTRMNPm-Su28fQLOWkZrMpif",
+      "duration_s": 370.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82–106s menu tạo dáng/biểu cảm trước khi trở lại đường. 226s Greet là nút giao diện, không tự xem là câu nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00964.mp4"
+    "part_00969.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -5639,6 +5797,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 964,
-  "last_sequential_clip": 963
+  "files_sample_reviewed_count": 969,
+  "last_sequential_clip": 968
 }
