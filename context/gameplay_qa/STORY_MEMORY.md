@@ -1649,3 +1649,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00162 · 04:57 | 0xD2E50AB4 | Lucia gọi tắt Jay; câu xuống địa ngục là lời than phóng đại. |
 | 00163 · 00:24 | 0xC040C8DE | Jason nói rẽ trái, chuyển câu tả vị trí thành câu hô đúng cảnh. |
 | 00164 · 01:45 | — | Nicole nói ở cạnh thiết bị; qua cảnh garage rồi cảnh xe ở thành phố, các biến thể ngắn giữ chờ. |
+
+## Gameplay v3 · 165–169
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00165 · 06:25 | 0xAEDF0F0B | DWNPLY nói về khoản trả góp; bình luận livestream không tự thành lời thoại nhân vật. |
+| 00166 · 00:59 | 0x5E051F5B | Andrea đang chỉ/giới thiệu Maria chứ không tự xưng Maria; tiếng cười mờ giữ riêng. |
+| 00167 · 00:12 | 0xB7EC6E59;0xF7B1917E | Phụ đề dùng Monterossa dù SQLite là Monty; về sau Andrea nói ở cảnh khác. |
+| 00168 · 06:28 | 0x6F09F335 | Lucia nhắc Mia không về nhà đó; tên Mia trên cuộc gọi và lời Mia hiện riêng, giữ quan hệ mẹ–con. |
+| 00169 · 04:38 | 0xDD212C0B | Mia hỏi về chuyện làm ăn của đối phương đang bị gây khó dễ; không gộp câu với lời Lucia trước đó. |
