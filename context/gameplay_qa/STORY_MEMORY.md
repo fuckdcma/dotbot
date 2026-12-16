@@ -1881,3 +1881,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00261 · 01:17 | 0xD1891AB5 | Jason nói với Lucia, giữ đây là nhận định về lựa chọn của họ. |
 | 00262 · 03:06 | 0x06CE3944 | Giorgio nói có dấu chuyển tiếng Ý. |
 | 00263 · 04:58 | 0xE9D14E82;0x7914E84E | Mốc Chapter V tách cảnh Giorgio khỏi cuộc trao đổi của Vinny. Không coi chữ tiêu đề là câu thoại. |
+
+## Gameplay v3 · 264–269
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00264 · 05:02 | 0x6604E59B;0x2BCEF130 | Jason nói có thể giúp. Câu đáp mờ tách khỏi tag Jason. Giorgio nói sợ khó xử ở cue kế. |
+| 00265 · 00:14 | 0x8BC14F23 | Kevin hỏi Vinny có làm thật không. Chữ mục tiêu là UI, không ghi thành thoại. |
+| 00266 · 07:47 | 0xCC1F6381 | Giorgio nói về ổ cứng và một kỳ vọng trong tương lai; không coi lời hứa là kết quả. |
+| 00267 · 06:51 | 0x8D501B04 | Lucia hỏi Jason người kia sẽ được đưa về không, chưa khẳng định. |
+| 00268 · 01:03 | 0x4842237C | Vinny quy lo lắng của Lucia cho hoóc-môn, giọng trịch thượng. |
+| 00269 · 00:02 | 0xAD50286B | Giorgio chào bằng tiếng Ý; giữ dấu chuyển ngôn ngữ. |
