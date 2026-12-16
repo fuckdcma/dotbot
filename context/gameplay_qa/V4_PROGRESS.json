@@ -2,23 +2,52 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:03:39.539Z",
+  "updated_at": "2026-12-16T17:08:12.950Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 739,
+    "visible_video_count": 759,
     "observed_range": [
       0,
-      739
+      788
     ],
     "missing_within_observed_range": [
-      1
+      1,
+      740,
+      742,
+      743,
+      744,
+      746,
+      748,
+      749,
+      753,
+      755,
+      759,
+      761,
+      763,
+      765,
+      767,
+      768,
+      769,
+      771,
+      772,
+      774,
+      775,
+      777,
+      778,
+      779,
+      781,
+      782,
+      783,
+      784,
+      785,
+      787
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 677,
-  "translation_edit_count": 87,
+  "new_tag_rows_count": 700,
+  "translation_edit_count": 96,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -13779,11 +13808,476 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00237.mp4",
+      "source_sha256": "b30e479d4f7d0ef90ba5c5997215c879afe23a9134473eef0c37c8ade9727aab",
+      "source_drive_id": "1nzMV606iaJlZKqtC43dWq7ux_qFkzmq3",
+      "duration_s": 398.2,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1068,
+          "key": "0x7A2E5213",
+          "record_id": "story000:892:52",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1068,
+          "key": "0x196B6274",
+          "record_id": "story000:892:74",
+          "en": "Wyman",
+          "vi": "Wyman",
+          "timecode_s": 370
+        },
+        {
+          "patch": 1094,
+          "key": "0x6491C1ED",
+          "record_id": "story000:1016:36",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1068,
+          "key": "0x1AABE525",
+          "record_id": "story000:892:141",
+          "en": "Wyman",
+          "vi": "Wyman",
+          "timecode_s": 364
+        },
+        {
+          "patch": 1094,
+          "key": "0x47B60836",
+          "record_id": "story000:1016:200",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 74
+        },
+        {
+          "patch": 1095,
+          "key": "0xAB7BCFC0",
+          "record_id": "story000:1016:390",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 68
+        },
+        {
+          "patch": 1096,
+          "key": "0xB9756BB3",
+          "record_id": "story000:1016:1093",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 71
+        },
+        {
+          "patch": 1096,
+          "key": "0x55E72498",
+          "record_id": "story000:1016:909",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 77
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1068,
+          "key": "0x0B9CC6D7",
+          "record_id": "story000:892:178",
+          "en": "Wyman",
+          "vi": "Wyman",
+          "timecode_s": 373
+        }
+      ],
+      "observations": [
+        "01:08–01:24 Jason và Lucia đùa về tập cho nhanh, rồi 'tập ở nhà'; giữ từ lặp và ý nói bóng. 02:10 Jason gọi từ khu đua bùn. 06:04–06:13 Wyman đùa với nhóm và gọi Sparky Malarky; nút mua đồ tại quầy là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 5,
+      "translation_changes": [
+        {
+          "patch": "1095",
+          "key": "0xAB7BCFC0",
+          "rec": "story000/1016/390",
+          "en": "Eh... we could always work on our speed.",
+          "old": "Ờ... lúc nào mình cũng tập nhanh hơn được.",
+          "vi": "Ờ... mình vẫn có thể tập để nhanh hơn mà.",
+          "timecode_s": 68,
+          "why": "Jason đề nghị cùng tập cho nhanh hơn; Lucia bám chữ nhanh để trêu riêng anh.",
+          "commits": [
+            "34d90e8fb014e7c554d4669bcf7e41bfbbf62fbd",
+            "9752db91211fefb083003f7347f797201fe470de"
+          ]
+        },
+        {
+          "patch": "1096",
+          "key": "0xB9756BB3",
+          "rec": "story000/1016/1093",
+          "en": "\"Mmm, yeah, well, I definitely think you could work on your speed.\"",
+          "old": "Ừm, ừ, chà, tôi chắc chắn nghĩ cưng nên luyện tốc độ thêm.",
+          "vi": "Ừm, cũng đúng. Em thấy anh thì chắc chắn phải tập cho nhanh hơn đấy.",
+          "timecode_s": 71,
+          "why": "Lucia chuyển từ 'mình' thành trêu riêng Jason, được câu hỏi đáp ngay sau xác nhận.",
+          "commits": [
+            "a7e035ad67cf83651b9a87346f92ea505b86baf0",
+            "f624141c686706e190c24859072c27535351156e"
+          ]
+        },
+        {
+          "patch": "1096",
+          "key": "0x55E72498",
+          "rec": "story000/1016/909",
+          "en": "\"~sl:0:1~I dunno, babe...~sl:0.21:1.63~I might have to uh,~sl:0.23:2.05~run some drills with you at home...~sl:0.23~keep you on point...\"",
+          "old": "~sl:0:1~Không biết nữa, cưng...~sl:0.21:1.63~Có khi tôi phải, ờ,~sl:0.23:2.05~tập vài bài với cưng ở nhà...~sl:0.23~để cưng khỏi lơ là...",
+          "vi": "~sl:0:1~Em cũng không biết nữa, anh à...~sl:0.21:1.63~Chắc em phải, ờ,~sl:0.23:2.05~tập với anh vài bài ở nhà...~sl:0.23~để anh khỏi lơ là...",
+          "timecode_s": 77,
+          "why": "Giữ tiếng ngập ngừng và từ 'tập', để câu đùa còn có nghĩa bóng mà không tự nói ra.",
+          "commits": [
+            "a7e035ad67cf83651b9a87346f92ea505b86baf0",
+            "f624141c686706e190c24859072c27535351156e"
+          ]
+        },
+        {
+          "patch": "1094",
+          "key": "0x47B60836",
+          "rec": "story000/1016/200",
+          "en": "You trying to call me slow?",
+          "old": "Định bảo tôi chậm chạp đấy à?",
+          "vi": "Em định bảo anh chậm đấy à?",
+          "timecode_s": 74,
+          "why": "Jason đáp lại chính Lucia, cùng nhịp trêu nhau ở 01:11.",
+          "commits": [
+            "d3815235b3001eebc07d84d4d09eefb49ce4e1ee",
+            "a52593937de89ec3a71f16247c7dcf25d224ff84"
+          ]
+        },
+        {
+          "patch": "1094",
+          "key": "0x6491C1ED",
+          "rec": "story000/1016/36",
+          "en": "I'm always down to drill...",
+          "old": "Lúc nào tôi cũng sẵn sàng luyện...",
+          "vi": "Tập với em thì lúc nào anh cũng sẵn sàng...",
+          "timecode_s": 82,
+          "why": "Jason nhắc lại từ Lucia đã dùng, giữ lời đáp có thể hiểu hai nghĩa.",
+          "commits": [
+            "d3815235b3001eebc07d84d4d09eefb49ce4e1ee",
+            "a52593937de89ec3a71f16247c7dcf25d224ff84"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1068,
+          "commit": "fc2e76ef8e2773632d692117062897a53dbf21ae",
+          "n": 2
+        },
+        {
+          "patch": 1094,
+          "commit": "f96b5fb54097b9935d09599d334565858246d4b1",
+          "n": 1
+        },
+        {
+          "patch": 1068,
+          "commit": "6073e41ba9d835339e83e6b83b7b4c680a7b9770",
+          "n": 1
+        },
+        {
+          "patch": 1094,
+          "commit": "20c27daefbf139869694d4692099464907f80f46",
+          "n": 1
+        },
+        {
+          "patch": 1095,
+          "commit": "495dc06e32a23119330416839d66a8f750f2cd54",
+          "n": 1
+        },
+        {
+          "patch": 1096,
+          "commit": "82f3f41b59bbad5642468ad62b3127c65136459e",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00238.mp4",
+      "source_sha256": "cf5cb52cea346aa527e40072a1123ea8d4b3771f0ecfa21278a9d7c13fc48f3e",
+      "source_drive_id": "1oAL55PBTQ8-2V9FKKls8CyYGHXPiBD81",
+      "duration_s": 313.606,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1068,
+          "key": "0x5ED9707F",
+          "record_id": "story000:892:9",
+          "en": "Billy",
+          "vi": "Billy",
+          "timecode_s": 10
+        },
+        {
+          "patch": 1068,
+          "key": "0xCE7A5B17",
+          "record_id": "story000:892:88",
+          "en": "Billy",
+          "vi": "Billy",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1068,
+          "key": "0x86E8048E",
+          "record_id": "story000:892:119",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1068,
+          "key": "0x4C8577A2",
+          "record_id": "story000:892:193",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1068,
+          "key": "0xDC6476EB",
+          "record_id": "story000:892:175",
+          "en": "Sam",
+          "vi": "Sam",
+          "timecode_s": 31
+        },
+        {
+          "patch": 1068,
+          "key": "0xBE16BA50",
+          "record_id": "story000:892:64",
+          "en": "Ian",
+          "vi": "Ian",
+          "timecode_s": 36
+        },
+        {
+          "patch": 1068,
+          "key": "0x3E18B93A",
+          "record_id": "story000:892:33",
+          "en": "Billy",
+          "vi": "Billy",
+          "timecode_s": 55
+        },
+        {
+          "patch": 1068,
+          "key": "0x0F32DB6F",
+          "record_id": "story000:892:87",
+          "en": "Billy",
+          "vi": "Billy",
+          "timecode_s": 58
+        },
+        {
+          "patch": 1068,
+          "key": "0x20997E3C",
+          "record_id": "story000:892:160",
+          "en": "Ricardo",
+          "vi": "Ricardo",
+          "timecode_s": 60
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:31–00:36 nhãn Sam, Billy và Ian xuất hiện riêng. Bản ghi Billy khớp dòng mờ “Oh!”, không gán dòng đó cho Billy. 00:58–01:01 Billy nói đừng ngã sấp mặt, Ricardo chơi chữ về vị. 01:22 và 02:10 là Lucia, các mốc vòng đua là HUD."
+      ],
+      "pending_records": [
+        "Người nói dòng mờ 'I never eat shit' chưa được xác nhận; không dùng tag Ricardo cho cả dòng."
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1068",
+          "key": "0x0F32DB6F",
+          "rec": "story000/892/87",
+          "en": "\"Alright, good luck. Don't eat shit out there.\"",
+          "old": "Rồi, chúc may mắn. Đừng ngã sấp mặt đấy.",
+          "vi": "Rồi, chúc may mắn. Đừng có ngã sấp mặt ăn cứt đấy.",
+          "timecode_s": 58,
+          "why": "Billy chúc cả nhóm trước cuộc đua. Ricardo nhặt lại chữ ăn để pha trò ở giây 60, nên giữ cả nghĩa ngã lẫn từ nối sang câu sau.",
+          "commits": [
+            "e71f32fd7e7a400600247ed96206c6324088c6ae",
+            "2bf51dce463ecb43bd44a20135987d5c2c6244e8"
+          ]
+        },
+        {
+          "patch": "1068",
+          "key": "0x20997E3C",
+          "rec": "story000/892/160",
+          "en": "Don't like the taste!~n~~m~I never eat shit.",
+          "old": "Tôi không khoái mùi cứt!~n~~m~Tôi không bao giờ ngã sấp mặt.",
+          "vi": "Không khoái cái vị đó!~n~~m~Tôi có bao giờ ăn cứt đâu.",
+          "timecode_s": 60,
+          "why": "Câu rõ của Ricardo nhại nghĩa ăn thật; câu mờ nối đùa nhưng chưa gán người nói. Giữ ranh giới hai lượt.",
+          "commits": [
+            "e71f32fd7e7a400600247ed96206c6324088c6ae",
+            "2bf51dce463ecb43bd44a20135987d5c2c6244e8"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1068,
+          "commit": "1f81e7fbb7a70c3b553979e399e7f9a07d034499",
+          "n": 4
+        },
+        {
+          "patch": 1068,
+          "commit": "9af6b964240a4e835de049ddc8732bced9a47fa9",
+          "n": 5
+        }
+      ]
+    },
+    {
+      "filename": "part_00239.mp4",
+      "source_sha256": "92449fc3d9f45de540781ea9406b6a1703ec2fef19b91ece1817976005647134",
+      "source_drive_id": "1FanT-i_3agSz09EGRE4BAh8EWCCk3kVQ",
+      "duration_s": 81.5,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1146,
+          "key": "0x10B4A0AD",
+          "record_id": "story000:1200:16",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 53
+        },
+        {
+          "patch": 1147,
+          "key": "0xA0E45CD7",
+          "record_id": "story000:1200:32",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 5
+        },
+        {
+          "patch": 1147,
+          "key": "0xF79B3379",
+          "record_id": "story000:1200:73",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 37
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:05–00:53 là bình luận trực tiếp khi đang đua: đèn xuất phát, khúc cua, mũ bảo hiểm. Tag Announcer không phải người phát stream."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1147",
+          "key": "0xF79B3379",
+          "rec": "story000/1200/73",
+          "en": "\"~sl:0:2.2~Okay, dead man's corner coming up!~sl:0.09:2.65~I mean they all pretty much dead man's corners these days, but yeah!~sl:0.24~Let's see who makes it today!\"",
+          "old": "~sl:0:2.2~Rồi, sắp tới khúc cua tử thần!~sl:0.09:2.65~Ý tôi là dạo này cua nào cũng gần như tử thần, nhưng ừ!~sl:0.24~Xem hôm nay ai qua được!",
+          "vi": "~sl:0:2.2~Rồi, sắp tới khúc cua tử thần!~sl:0.09:2.65~Mà giờ thì cua nào chả gần như cua tử thần, nhỉ!~sl:0.24~Xem hôm nay ai qua được nào!",
+          "timecode_s": 37,
+          "why": "Bình luận viên pha trò vì mọi khúc cua đều khó, nhịp gấp trực tiếp.",
+          "commits": [
+            "37575aba1eab127deb193e9e3be02a0b2d1312a6",
+            "44ed85ec4e5c22ebe20b8584a88c2069b4caa93e"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1146,
+          "commit": "4dc210b74142c7c722f592a949b1395008742200",
+          "n": 1
+        },
+        {
+          "patch": 1147,
+          "commit": "569f6fd71995082a359dbea462711f36e9a1b586",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00240.mp4",
+      "source_sha256": "35e826eccdf72bd244c4076575eabd44c56cd6cf0a43737e9cc70256b8eabdfa",
+      "source_drive_id": "1pJYM6Us1gfZPmcLTd_KE3WZHxAxQbWXT",
+      "duration_s": 328.189333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1146,
+          "key": "0x0A40D8D0",
+          "record_id": "story000:1200:10",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 226
+        },
+        {
+          "patch": 1147,
+          "key": "0xE1718732",
+          "record_id": "story000:1200:72",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1147,
+          "key": "0x3550AFFB",
+          "record_id": "story000:1200:89",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Các mốc HUD cho thấy có đổi lượt đua, không ghép thành một tiến trình duy nhất. 02:10, 03:46 và 04:34 là lời bình luận viên; câu 'damn country' nằm trong lời khen phấn khích."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1147",
+          "key": "0x3550AFFB",
+          "rec": "story000/1200/89",
+          "en": "\"~sl:0:3.63~Kings and queens of the dirt track, y'all. Look at 'em!~sl:0.22~Makes you feel... Makes you feel proud of your damn country.\"",
+          "old": "~sl:0:3.63~Vua và nữ hoàng đường đất, bà con. Nhìn họ đi!~sl:0.22~Làm cho mình... làm mình tự hào về đất nước chết tiệt này.",
+          "vi": "~sl:0:3.63~Các ông hoàng bà chúa đường đất đây, bà con nhìn đi!~sl:0.22~Thấy... thấy tự hào vãi về đất nước mình.",
+          "timecode_s": 274,
+          "why": "Bình luận viên đang phấn khích khen cuộc đua, 'damn' nhấn giọng tự hào chứ không chê đất nước.",
+          "commits": [
+            "762fa2a8ca748628f748aa724068b45a6e2de797",
+            "482c4cf334cb53f2bb8f80c3808a4086892c23d1"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1146,
+          "commit": "91cbe54555666e3151c3d9d5e28d44487fe05c3b",
+          "n": 1
+        },
+        {
+          "patch": 1147,
+          "commit": "2d779a65237ea9975418d1e07ab3be0eb4f43c40",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00237.mp4"
+    "part_00241.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
