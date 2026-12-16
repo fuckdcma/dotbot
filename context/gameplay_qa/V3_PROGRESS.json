@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 143,
+  "completed_clip_count": 148,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 143,
+  "next_file_index": 148,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T06:58:52.766Z",
+  "updated": "2026-12-16T07:01:10.439Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -228,7 +228,14 @@
     "context/gameplay_qa/v3_00138-00142_scene_anchors.tsv",
     "context/gameplay_qa/v3_00138-00142_tag_evidence.tsv",
     "context/gameplay_qa/v3_00138-00142_verified_fixes.tsv",
-    "translated_tagged/american_bot_ready_patch_1102.tsv"
+    "translated_tagged/american_bot_ready_patch_1102.tsv",
+    "context/gameplay_qa/v3_00143-00147_pass01.tsv",
+    "context/gameplay_qa/v3_00143-00147_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00143-00147_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00143-00147_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_713.tsv",
+    "translated_tagged/american_bot_ready_patch_755.tsv",
+    "translated_tagged/american_bot_ready_patch_754.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -241,7 +248,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 240,
+    "verified_english_exact": 246,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -249,12 +256,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T06:51:20+00:00",
     "first_file": 138,
-    "last_file": 142,
-    "clip_count": 5,
-    "source_seconds": 1619.8339990000002,
-    "verified_tags": 7,
-    "total_verified_tags": 240,
-    "verified_translation_fixes": 2,
+    "last_file": 147,
+    "clip_count": 10,
+    "source_seconds": 2837.347999,
+    "verified_tags": 13,
+    "total_verified_tags": 246,
+    "verified_translation_fixes": 4,
     "corrections": [
       {
         "file": 139,
@@ -269,11 +276,25 @@
         "patch": 1103,
         "key": "0xCBADD632",
         "commit": "53965e1345e3fec57d71d160ba0e96ade33a1d57"
+      },
+      {
+        "file": 145,
+        "time_s": 49,
+        "patch": 754,
+        "key": "0x06BC69C7",
+        "commit": "6ce0851c72f54de404654598b040e7155d08d16b"
+      },
+      {
+        "file": 146,
+        "time_s": 9.4,
+        "patch": 754,
+        "key": "0x252C6CC7",
+        "commit": "6ce0851c72f54de404654598b040e7155d08d16b"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 453,
-    "work_elapsed_seconds_to_checkpoint_write": 149,
-    "batch_size_decision": "Nhóm đầu 5 clip sau khi máy sẵn sàng; tiếp từ mốc đã kiểm của lượt trước.",
+    "elapsed_seconds_to_checkpoint_write": 590,
+    "work_elapsed_seconds_to_checkpoint_write": 286,
+    "batch_size_decision": "Nhóm 5 có hai clip ngắn; tăng số ở nhóm sau nếu thời lượng và chốt dữ liệu cho phép.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -311,10 +332,11 @@
     "128:156 lời Lucia gọi Andy trùng bốn key 866/868/872; 131:109.5 trùng hai key 1106. Chưa gán tag cho biến thể chưa khóa được.",
     "133–134 nối cùng bàn, nhưng 134 có outro trước nguồn kế. Không suy lịch cố định hoặc gắn tag cho biến thể chưa xác minh.",
     "Không gộp thoại ngoài khung vào tag hiện trên phụ đề.",
-    "141:69.8 có hai biến thể 0xCE9DA590 và 0xD9AD2BFC chưa xác định key chính xác."
+    "141:69.8 có hai biến thể 0xCE9DA590 và 0xD9AD2BFC chưa xác định key chính xác.",
+    "144:315.8 lời Dre'Quan còn nhiều key giống hệt trong 754; chưa gán tag cho biến thể thiếu căn cứ."
   ],
   "prefetch_next": [
-    143,
-    144
+    148,
+    149
   ]
 }
