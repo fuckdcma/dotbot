@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:09:46.095Z",
+  "updated_at": "2026-12-16T14:10:49.123Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -18,7 +18,7 @@
   },
   "final_line_qa_count": 0,
   "new_tag_rows_count": 61,
-  "translation_edit_count": 3,
+  "translation_edit_count": 5,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -1035,11 +1035,69 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00011.mkv",
+      "source_sha256": "73e056209e60a02b800a7187f5099475671bf7f9622bf06206a6ba126fc6478a",
+      "duration_s": 785.341,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "No verified named game subtitle from the sampled frames; this is mainly phone menus and house improvement gameplay.",
+        "At 106s NAIL and at 490/514s SCREW are action prompts tied to visible tool use; both unique UI records corrected.",
+        "At 586–634s ROLL is paint-roller action. Exact word has five UI records; no unverified key-wide replacement."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 586,
+          "keys": [
+            "0x1C41EC65",
+            "0x1D2873BB",
+            "0x8939CBAD",
+            "0x05BC86FC",
+            "0x3B0609FB"
+          ],
+          "reason": "Paint-roller sense confirmed visually; exact UI record still ambiguous."
+        }
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": 568,
+          "key": "0x291F1895",
+          "rec": "final/898/32670",
+          "en": "Nail",
+          "old": "Móng tay",
+          "vi": "Đóng đinh",
+          "timecode_s": 106,
+          "why": "Nút NAIL hiện trong cảnh Jason thao tác súng đóng đinh sửa nhà, không phải danh từ nail chỉ móng tay; chỉ một UI record chính xác.",
+          "commits": [
+            "e727413fc9c9a8e0f79c30ace7e0fa90867ba6ae"
+          ]
+        },
+        {
+          "patch": 572,
+          "key": "0x77CF85DF",
+          "rec": "final/898/34606",
+          "en": "Screw",
+          "old": "Vít",
+          "vi": "Vặn vít",
+          "timecode_s": 490,
+          "why": "SCREW là lệnh thao tác trên đồ sửa nhà, cần động từ; chỉ một UI record chính xác.",
+          "commits": [
+            "e090bcae9211eb3ef69fab3a53c2aa8942aeb2c0"
+          ]
+        }
+      ],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00011.mkv"
+    "part_00012.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
