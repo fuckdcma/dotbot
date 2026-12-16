@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:37:33.594Z",
+  "updated_at": "2026-12-16T14:37:58.384Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 157,
+  "new_tag_rows_count": 164,
   "translation_edit_count": 14,
   "files_sample_reviewed": [
     {
@@ -2953,11 +2953,116 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00039.mp4",
+      "source_sha256": "7630a1aaa9d7a781bee6abaab279ec65f8430d54a1b4818267fe6581d0bda176",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 968,
+          "key": "0xD7BB82DB",
+          "record_id": "story000:842:72",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 202
+        },
+        {
+          "patch": 971,
+          "key": "0xFCB54DAE",
+          "record_id": "story000:842:1816",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 226
+        },
+        {
+          "patch": 972,
+          "key": "0x4BABDE28",
+          "record_id": "story000:842:2179",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 972,
+          "key": "0x7DBED4AB",
+          "record_id": "story000:842:1982",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 106
+        },
+        {
+          "patch": 972,
+          "key": "0x0C72DC10",
+          "record_id": "story000:842:2130",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 322
+        },
+        {
+          "patch": 973,
+          "key": "0xA0B4F119",
+          "record_id": "story000:842:2635",
+          "en": "Rhonda",
+          "vi": "Rhonda",
+          "timecode_s": 34
+        },
+        {
+          "patch": 973,
+          "key": "0xDE6EEC41",
+          "record_id": "story000:842:2512",
+          "en": "Rhonda",
+          "vi": "Rhonda",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 972,
+          "key": "0xC35FCE18",
+          "record_id": "story000:842:1829",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 346
+        }
+      ],
+      "observations": [
+        "Rhonda, not Ronda from custody scenes, appears at 34/58s. Her 'baby mama' remark is a question directed to Jay; do not infer paternity or treat her assumption as fact.",
+        "106s Jason's tag belongs only to the bright first line, not Oof from the dim response. Brian lists his own roles at 346s; a self-introduction does not make him Jason's father."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 968,
+          "commit": "d391d79b8640fc0c23ac9e42a9a50c908e7cced4",
+          "n": 1
+        },
+        {
+          "patch": 971,
+          "commit": "e30092f9a45d1f4ea5d73fc4d8535608ea32d50b",
+          "n": 1
+        },
+        {
+          "patch": 972,
+          "commit": "78f6fa65a75ceb17205bd49a142b0134b0caca39",
+          "n": 3
+        },
+        {
+          "patch": 973,
+          "commit": "88f60b399cbd260e310e0e23c15f7331064c8d0b",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00039.mp4"
+    "part_00040.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
