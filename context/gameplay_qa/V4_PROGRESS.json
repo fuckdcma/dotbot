@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:58:41.104Z",
+  "updated_at": "2026-12-16T19:00:28.575Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1342,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1112,
-  "translation_edit_count": 192,
+  "new_tag_rows_count": 1119,
+  "translation_edit_count": 194,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -24250,11 +24250,232 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00433.mp4",
+      "source_sha256": "f0a7fd578bf37cba56499b25b5c97079b0645dba74a9034122fb0c3c3016a6ff",
+      "source_drive_id": "1Y3oXv-8E6VQAnzu91dJTBiG7Zs-9CGOE",
+      "duration_s": 344.000666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 127,
+          "key": "0x182D5507",
+          "record_id": "final:154:125",
+          "en": "Cops",
+          "vi": "Cảnh sát",
+          "timecode_s": 250
+        },
+        {
+          "patch": 983,
+          "key": "0x0D6CCC08",
+          "record_id": "story000:849:3037",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 178
+        },
+        {
+          "patch": 987,
+          "key": "0xE9755763",
+          "record_id": "story000:849:5141",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s lời cầu xin không hiện đủ nhãn; 178s Jason tán thành, 226s báo cảnh sát đến. 250s Cops là lời khác; cuối clip Hamlet là địa danh."
+      ],
+      "pending_records": [
+        "154s có bản ghi chữ nhưng chưa chốt tag vì khung chỉ thấy đoạn giữa."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "983",
+          "key": "0x0D6CCC08",
+          "rec": "story000/849/3037",
+          "en": "Uh-huh. Yeah good call.",
+          "old": "Ừ hứ. Ừ, quyết định đúng đấy.",
+          "vi": "Ừm. Ừ, ý hay đấy.",
+          "timecode_s": 178,
+          "why": "Jason tán thành ngắn, không đưa ra phán quyết trang trọng. Giữ nhịp đáp hai vế và không thêm người nghe.",
+          "commits": [
+            "9fea54b1d3fc5bbeeaa24b6d0cda2b8c266f8091",
+            "a543d976e5538ccf2f90e63b4b2c4cc5eb14f5aa"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 127,
+          "commit": "7d27d5896dc51085c17dec0184119099874d73fb",
+          "n": 1
+        },
+        {
+          "patch": 983,
+          "commit": "02c5ae8c789ed4b2c694c717cfbf63d93804677c",
+          "n": 1
+        },
+        {
+          "patch": 987,
+          "commit": "80de79a638c92a6429bbd60754b686edc02669cb",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00434.mp4",
+      "source_sha256": "30fe02cca4a246e1d53108431bcb03e6545f515330350b51d8736d41dd2784d1",
+      "source_drive_id": "1vaPjaMEoBuvdLXh6NaVc06faOjalIb-8",
+      "duration_s": 37.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Bốn mốc mẫu đều là đi đường và chỉ dẫn GPS, không thấy lời thoại rõ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00435.mp4",
+      "source_sha256": "fc805425bbae989e980352ca0cb4dca28b09dd38e34264e36fb680b11cf90d89",
+      "source_drive_id": "1fEspFd05cTwmEQJirJwIov7CpGEaTXi2",
+      "duration_s": 317.04,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 29,
+          "key": "0x6EA0D025",
+          "record_id": "final:18:262",
+          "en": "Hostage",
+          "vi": "Con tin",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s lời Lucia và Jason cùng xuất hiện nhưng khác nhãn. 106s Hostage nói mình quen biết người có thế lực; không xác nhận thân phận nếu chỉ từ lời tự nhận."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 29,
+          "commit": "d6af33b349433a4c0d53445d155cf4b9b0475cf0",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00436.mp4",
+      "source_sha256": "f8968d7f08629cd1f95351e30e11b56db3a571c0f598b40fb12a3cf344c1729e",
+      "source_drive_id": "1fd9otGxeokdjVb-vwf1jdnmmxpIksBAF",
+      "duration_s": 66.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 979,
+          "key": "0x0E0C4CC2",
+          "record_id": "story000:849:1132",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 45
+        },
+        {
+          "patch": 986,
+          "key": "0x566D408F",
+          "record_id": "story000:849:4787",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 37
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "37s Jason và Cops có hai cue chồng; 45s Jason nhờ giúp. Không dùng tiếng nền để gộp các cue."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "979",
+          "key": "0x0E0C4CC2",
+          "rec": "story000/849/1132",
+          "en": "\"Hey, a little help?\"",
+          "old": "Này, giúp một tay?",
+          "vi": "Này, giúp một tay được không?",
+          "timecode_s": 45,
+          "why": "Jason gọi nhờ giúp trong câu hỏi ngắn; giữ yêu cầu và không thêm đại từ vào bản ghi dùng chung.",
+          "commits": [
+            "c7a225f65dc60434eaaedb73f1401f6af180b267",
+            "3f761e6e782d49aa92ee60ad48126034f17304ea"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 979,
+          "commit": "b62d38e34e9805a0701b05fe065ec55141dd0307",
+          "n": 1
+        },
+        {
+          "patch": 986,
+          "commit": "a9e2e7989191747957d9ad2be623d29e9136a9c0",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00437.mp4",
+      "source_sha256": "0e7a53036f39f3d2f69ddf76262e1aefd62e4d34d5d6fb4d0dee2ae68532faa2",
+      "source_drive_id": "1kL3DLFekBcvWPHFABtwy9rVSYfdDB76i",
+      "duration_s": 320.412667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 289,
+          "key": "0x53B159D9",
+          "record_id": "final:359:218",
+          "en": "Staff",
+          "vi": "Nhân viên",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s tin nhắn Lucia khác lời. 130s Staff đuổi người đối diện, không gán cho người gửi tin. 154s VCIA và 178s bản đồ thuộc HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 289,
+          "commit": "b1bc934371842d7c4513c7dd937b559efd5d16cf",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00433.mp4"
+    "part_00438.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
