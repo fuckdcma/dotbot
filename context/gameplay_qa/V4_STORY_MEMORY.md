@@ -29,3 +29,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 | 00057–00059 | Shirley gọi Jason, sau đó Jason và Lucia nói riêng ở nhà. Lucia nhắc chuyện Donnie chỉ nhìn ngực cô khi nói, rồi trêu Jason có mùi sau khi tập. | Giữ câu mỉa và giọng thân mật trong chính cảnh. Hiện thông báo tập cùng lúc không làm nó thành lời của nhân vật. |
 | 00061–00068 | Các đoạn đi thuyền/lặn lặp cùng loại địa hình nhưng có tệp riêng. Jason đến Island Dreams và Kenton chào ở 00068 · 05:46. | Dive/Surface là nút thao tác. Tách nhãn Kenton khỏi một câu chào tương tự của Dook trong nguồn. |
 | 00070 · 00:10–01:22 | Jason giải thích tài khoản tiết kiệm chung. Mục chọn tài khoản thanh toán là UI; gần 00:58 có lời nhạc riêng. | Không gộp tài khoản thanh toán và tiết kiệm. Lời nhạc không dùng tag của Jason hay Lucia. |
+
+## V4 00071–00076: ở nhà, Shirley và Peggy
+- 00071–00072: BuckMe báo đạt mục tiêu Family Savings, tách với thoại; Brian nhắn Jason ra bến du thuyền. Lúc tập ở hiên, Lucia hỏi Jason có nhớ lúc ở một mình không; Jason nhắc căn nhà ban đầu chưa có mái. Chưa đủ căn cứ ở đoạn này để chốt người Lucia nói đến khi dặn báo trước lúc người kia về.
+- 00072–00074: lời than của Shirley ở cổng nối sang đề nghị lấy xe điện của Peggy. Shirley nghĩ Peggy bỏ bê cuộc sống từ khi có xe; đấy là nhận định của Shirley, không phải lời người kể. Hỏi, nhận, từ chối là các lựa chọn tương tác. Peggy nổi giận với Jason khi mất xe. Giữ cách gọi “công chúa nhỏ” ở tương tác với Arugula, không áp cho Lucia.
+- 00075–00076: cảnh di chuyển trên bộ và đường thủy gần Cannon Sound; không suy diễn thoại từ lời stream, tên khu vực hoặc HUD điều hướng.
