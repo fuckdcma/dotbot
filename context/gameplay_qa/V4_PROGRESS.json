@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:11:12.485Z",
+  "updated_at": "2026-12-16T22:12:17.237Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1684,
-  "translation_edit_count": 287,
+  "new_tag_rows_count": 1686,
+  "translation_edit_count": 288,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -18334,10 +18334,138 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00870.mp4",
+      "source_sha256": "78824030ae3b790392aabf62ca4d14c4d89323561e31590537f22dab196afeef",
+      "source_drive_id": "1L4xNYFOgCZD5-zdNwGJn9FM8v73Q1SPa",
+      "duration_s": 364.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Score là điểm bài tập, 82s Hand over drink là nút; 154s Y Relax Spa là tên địa điểm. Cuối clip đi đường."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00871.mp4",
+      "source_sha256": "9d78834af8e5091e97a3433b56078fc6d539faf133fe54524b46bb7cf28f2150",
+      "source_drive_id": "1_gAqwDBwg2muRzMe8jCwnYZ0MHlJ-jA0",
+      "duration_s": 329.34,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1098,
+          "key": "0x77499A26",
+          "record_id": "story000:1018:46",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        },
+        {
+          "patch": 1098,
+          "key": "0x046EB255",
+          "record_id": "story000:1018:45",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Jason không chắc có trung tâm mua sắm; 58s Lucia chọc Jason về tuổi tác trong cảnh hai người. 298s Beat the challenge score là yêu cầu HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1098",
+          "key": "0x046EB255",
+          "rec": "story000/1018/45",
+          "en": "\"~sl:0:1~Excuse me?~sl:1.03~I don't care how old you are, you are not dying while we're having sex.\"",
+          "old": "~sl:0:1~Xin lỗi, gì cơ?~sl:1.03~Tôi không quan tâm cưng bao nhiêu tuổi, đang làm tình với tôi thì không được chết.",
+          "vi": "~sl:0:1~Gì cơ?~sl:1.03~Anh bao nhiêu tuổi em không cần biết. Hai đứa đang làm tình thì anh không được chết.",
+          "timecode_s": 58,
+          "why": "Lucia đang nói đùa trực tiếp với Jason; ‘excuse me?’ là sửng sốt, không phải lời xin lỗi.",
+          "commits": [
+            "de95eaa1d321dc1446fe7cb7dabc6358976d694d",
+            "38023158614caf3fbaf2bbaf2627a819a26f517d"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1098,
+          "commit": "ad08686bd6854240707e4b6bfba47234a0292c92",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00872.mp4",
+      "source_sha256": "b7504900f75129b6212ad52184eca1da33e8f3f37f671ce419c06f7dacdc76b5",
+      "source_drive_id": "1CMW66Tubmut9BmnwRjEI5imGSsV_q8E6",
+      "duration_s": 35.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–29s điểm và thời gian thử thách, ở 29s điểm đặt lại 0. Không phải xếp hạng hay lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00873.mp4",
+      "source_sha256": "4fffd281e6bca0fccf15c213ad353d12388c83c353cdd1deb187a3a3453fc3d6",
+      "source_drive_id": "1N9VopWJAyqv7Btlgq5oMjWCdHFnHVPe7",
+      "duration_s": 329.34,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s đi qua checkpoint để thử lại, 250s mục tiêu vượt điểm; lần thử hiện riêng, không cộng các con số."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00874.mp4",
+      "source_sha256": "16083d4fa98b1fea442945326f524c80cba2dd07d3b18d60f0a4eea5d21c9599",
+      "source_drive_id": "1zs5JmSRHEnijP5QCLQZX13O5OKzIDIii",
+      "duration_s": 35.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–29s HUD điểm/thời gian tiếp tục đổi, không có cue đọc đủ rõ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00870.mp4"
+    "part_00875.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -18633,6 +18761,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 870,
-  "last_sequential_clip": 869
+  "files_sample_reviewed_count": 875,
+  "last_sequential_clip": 874
 }
