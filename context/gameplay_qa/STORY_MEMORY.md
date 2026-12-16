@@ -1894,3 +1894,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00267 · 06:51 | 0x8D501B04 | Lucia hỏi Jason người kia sẽ được đưa về không, chưa khẳng định. |
 | 00268 · 01:03 | 0x4842237C | Vinny quy lo lắng của Lucia cho hoóc-môn, giọng trịch thượng. |
 | 00269 · 00:02 | 0xAD50286B | Giorgio chào bằng tiếng Ý; giữ dấu chuyển ngôn ngữ. |
+
+## Gameplay v3 · 270–274
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00270 · 00:12 | 0xD31F5CC3;0xBD843195 | Lucia nhắc lại câu nói về quan hệ và thứ mình có. Jason xác nhận ngay sau đó. |
+| 00271 · 06:24 | — | Chuyển góc nhìn trong cảnh hoạt động nhóm. Không dùng chỉ dẫn trên giao diện như lời nhân vật. |
+| 00272 · 01:11 | — | Liz đáp một câu rất ngắn, chưa đủ để khóa key. Đoạn sau Vinny nói riêng. |
+| 00273 · 05:58 | — | Liz thốt lên ngắn; không suy lời/ý của người khác từ camera. |
+| 00274 · 06:51 | 0x7B6DB6F9;0x4FD12216 | Đã chuyển sang văn phòng, Giorgio mời hai người vào; sau đó Camila nói trực tiếp với Giorgio. |
