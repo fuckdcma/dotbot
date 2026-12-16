@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:11:23.737Z",
+  "updated_at": "2026-12-16T17:14:06.422Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 759,
@@ -46,8 +46,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 711,
-  "translation_edit_count": 100,
+  "new_tag_rows_count": 717,
+  "translation_edit_count": 102,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -14564,11 +14564,194 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00245.mp4",
+      "source_sha256": "c85bbf032d07f21e62d55ccd45afd6a8c40d5e4ee4dae6753833298612f209fa",
+      "source_drive_id": "1_TSIFYTr_dUk6d1eRUglyze_DvuKTF8_",
+      "duration_s": 50.967333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 652,
+          "key": "0xCE6A7EC8",
+          "record_id": "story000:20:49",
+          "en": "Race Organizer",
+          "vi": "Người tổ chức cuộc đua",
+          "timecode_s": 13
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:13 lời mời của Race Organizer bên đường đua. Lệnh Order thuộc UI; 00:45 hiện tin Wyman về xe đang làm dở, không phải lời nói."
+      ],
+      "pending_records": [
+        "Tin nhắn 'project cars' (550/0x887525F5) nên rà cách diễn đạt ở lượt QA UI."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 652,
+          "commit": "d887b7dd27c4d4c31cebf9c1f84583ffe09eb638",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00246.mp4",
+      "source_sha256": "03c0ed2ac3f121539455f8018bab7686ebceb220ad491e432cb6d9e5282fa701",
+      "source_drive_id": "14wL027sCvqzVpL1TmqsO4G7jnJwjxm72",
+      "duration_s": 85.583333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1146,
+          "key": "0x8450DA74",
+          "record_id": "story000:1199:48",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 13
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:13 lời loa Announcer sau cuộc đua; vui và bật nhạc cho cả đám, không chê bài hát. Mục Eat/Talk và chỉ dẫn chuột không phải thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1146",
+          "key": "0x8450DA74",
+          "rec": "story000/1199/48",
+          "en": "\"Woo, shit! Afternoon at the Mud Park. The only thing more fun than that are these fuckin' songs I'm throwin' on for you!\"",
+          "old": "Hú, địt! Chiều ở Công viên Bùn. Thứ duy nhất vui hơn là mấy bài chết tiệt tôi đang bật cho bà con!",
+          "vi": "Hú, mẹ kiếp! Buổi chiều ở khu đua bùn! Vui hơn thế này chỉ có mấy bài nhạc tôi bật cho bà con quẩy thôi!",
+          "timecode_s": 13,
+          "why": "Lời loa reo vui và giới thiệu nhạc, không chê bài hát. Dùng 'khu đua bùn' nhất quán với cảnh Jason gọi Wyman.",
+          "commits": [
+            "f30facc9b2babbe3368344b332c7db4cc8c4b19e",
+            "0575c456841b6c2d754370292a0d980f50cab378"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1146,
+          "commit": "d3cdc2c5c7e3704f9836df3cd12194149b898e40",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00247.mp4",
+      "source_sha256": "6141d19fbec5f9f07b69ee11660df84a0ccbfcada89ab26958e7e8c7f1555e72",
+      "source_drive_id": "16zUoaeU21HPHvsW4ana9bm7QiKNb0NiQ",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1113,
+          "key": "0x04625328",
+          "record_id": "story000:1060:53",
+          "en": "Chester",
+          "vi": "Chester",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1113,
+          "key": "0xADBF44C4",
+          "record_id": "story000:1060:10",
+          "en": "Chester",
+          "vi": "Chester",
+          "timecode_s": 156
+        },
+        {
+          "patch": 1113,
+          "key": "0xA7F53930",
+          "record_id": "story000:1060:22",
+          "en": "Chester",
+          "vi": "Chester",
+          "timecode_s": 162
+        },
+        {
+          "patch": 1113,
+          "key": "0xB93CBCDA",
+          "record_id": "story000:1060:8",
+          "en": "Shanese",
+          "vi": "Shanese",
+          "timecode_s": 253
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "02:32–02:42 Shanese và Chester trêu nhau về 'tru với trăng', rồi Chester đùa về trần bê tông và mặt trăng giấy. 04:10–04:13 Chester hỏi có nhớ nơi này không, Shanese đáp. Tin nhắn Billy ở 04:13 là overlay riêng."
+      ],
+      "pending_records": [
+        "Bản ghi 0x046B721B có lịch sử tag Resident → Cư dân, nhưng clip này hiện Shanese. Đã ghi cả hai bằng chứng, không đổi nhãn toàn cục.",
+        "154s: 0x046B721B (story000:1060:39) hiện nhãn Shanese; bản đang xuất giữ Resident. Lưu cả hai bằng chứng theo cảnh, không ghi đè."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1113",
+          "key": "0xADBF44C4",
+          "rec": "story000/1060/10",
+          "en": "\"All the time. You gonna have me howling to the moon, girl!~tone~ [howls] ~tone~\"",
+          "old": "Suốt ngày. Bà sẽ làm tôi tru tới tận mặt trăng đó!~tone~ [tru] ~tone~",
+          "vi": "Lúc nào cũng nghĩ. Cô làm tôi tru với trăng mất thôi!~tone~ [tru] ~tone~",
+          "timecode_s": 156,
+          "why": "Chester đáp Shanese rồi nhắc trần bê tông và mặt trăng giấy ở giây 162. Nói 'tru với trăng', không phải tru tới một nơi.",
+          "commits": [
+            "28eb64c13a6883abd706192e911dfab6d7310f59",
+            "65fea9aaa819ca8f290160b3788e812183370578"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1113,
+          "commit": "64f49eecff886773f8e10389f3ee785f8f048d39",
+          "n": 1
+        },
+        {
+          "patch": 1113,
+          "commit": "af9c48ff50341292eaf8a901d18b30053e68db5a",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_00248.mp4",
+      "source_sha256": "9ff25c45eed2d8a886a44310c0414b5c3913219bfb889108c235f7ea80b32b23",
+      "source_drive_id": "1-Jt0egHoCWotxsKbupBqrfMBTTiNa8sp",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đầu đoạn là bản đồ; 03:22 nút lưu đồ đội đầu và tủ quần áo, sau đó điện thoại và bảng trạng thái xe. Không có tag game khớp trong các khung đã rà."
+      ],
+      "pending_records": [
+        "Câu lặp của ASR trong đoạn bản đồ không được dùng để gán thoại."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00245.mp4"
+    "part_00249.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
