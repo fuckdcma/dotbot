@@ -538,3 +538,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00939–00943: cảnh đường phố và nội dung ngoài GTA
 - 00939/82s Local có câu mắng ngắn trùng nhiều bản ghi; 298s Tourist nói câu đùa tăng từ hai lên ba lần (patch 121/0x8687EEF6), không nhập tag với Local.
 - 00942–00943: streamer chiếu nội dung về các game khác và trò chuyện với khán giả. Phụ đề tiếng Anh của video lồng, chat và tiếng stream không dùng để ghép thoại GTA hoặc ghi nội dung cốt truyện.
+
+### V4 00944–00948: trở lại gameplay và hội thoại ngắn
+- 00944 khoảng 250s mới trở lại GTA; trước đó là chat/video lồng. 00945/106s Marv nói mỉa chỗ này chắp vá và 178s Jaylah lên tiếng riêng, không nhập với menu ngoại hình.
+- 00948/10s Yasmani nói trực tiếp với Jason; 250s Lucia nêu Fleeca, Shorefront và Lombank như phỏng đoán, chưa tách được hai key. 322s Vagrant và 346s Staff Member là hai cue khác. Khung 346s xác nhận giao dịch đều dưới 10 nghìn, không phải 50 nghìn.
