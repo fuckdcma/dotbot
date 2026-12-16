@@ -208,3 +208,6 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ## V4 00321–00322: hồi thoại ở Bayside và nhãn luật sư đổi khi tương tác
 - 00321/00:49–01:03: câu gọi Jaylah và đuôi câu felony/couch nối với lời Marv ở 00313/02:58; giữ Kitty Litter là tên được nói trong cảnh. Jason nối lại chuyện với Lucia ở 04:34 rồi nhắc khoản để dành cho Tommy ở 04:45; câu “what was I saying?” thuộc bản ghi dùng chung nên lược đại từ thay vì áp “anh” toàn bộ.
 - 00322/00:34–02:00: mở đầu hiện Dumpster Man, sau khi bắt chuyện hiện Dumpster Lawyer. Cùng mã giọng REA, vẫn giữ hai nhãn đúng từng cue. Ông tự xưng luật sư, nói về thông tin mật và một công tố viên ở Las Venturas. Đó là lời nhân vật, không xác nhận những điều ông kể. 01:14–01:19 lặp hình ảnh táo thối; “from here on out” chỉ từ giờ trở đi.
+
+## V4 00333: đòi bồi thường và lời mời kiểm tra
+- 03:22 tag Local nói mình có thể được bồi thường nhiều tiền; đó là suy đoán của người nói. 04:34 hiện Burned Man, cùng mã giọng, và nhờ người chơi làm chứng; “could be dead” là kết cục giả định đã có thể xảy ra. 05:22 Emergency Responder xuất hiện như lượt riêng, mời kiểm tra. Không gộp người ứng cứu vào lời mặc cả.
