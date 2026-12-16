@@ -74,3 +74,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - Cal chưa thấy đám tang, nghi Jason và Lucia thông đồng với Donnie; câu tiếp gọi Donnie là kẻ chủ mưu. Không thay lời nghi ngờ bằng một kết luận. Khi về lai thuyền sau buổi câu, Cal nói câu về người chị/em gái sau cuộc gọi; chưa chốt cô ấy lớn hay nhỏ tuổi hơn.
 - Trên xe về nhà Jason nói mừng vì Lucia ở bên. Câu đón ở chỗ làm nói trực tiếp với Jason; không mang cách xưng hô của Cal vào cảnh riêng của hai người.
 - Sau cảnh tập luyện và lặn qua Corsair Key, Shoeless Keys, Gambit Bay, Jason ghé Travlis Deep. “Mr. Fancy” là lời mỉa của Locals, không phải danh xưng chính thức.
+
+## V4 00141–00146: Visitor Center và bệnh viện
+- 00141: Local ở ngoài xin thuốc và mời đập tay; không nhập vào đoạn Mattia và Kat giao việc. Kat nói câu tiếng Ý ở dòng sáng; tag không xác nhận người ở dòng mờ.
+- 00142–00144: Jason dặn Lucia để anh lấy túi trong tủ gửi đồ; cảnh cô đã ra tù nhưng vẫn bị giám sát, không dịch thành đang chịu án treo. Hai Tourist trao đổi về Gemma, dù cùng tag. Jason bị thương, Lucia và Cal hỗ trợ; phiên bản câu nói trên thuyền có record trùng, chưa chọn theo suy đoán.
+- 00145–00146: Lucia nói chuyện với Andy, rồi đến thăm Jason; tag Police/Staff Member không đồng nghĩa cùng một người. Lucia gọi Jason tỉnh lại; chỉ xác nhận tag dòng sáng, không quy dòng mờ cho cô.
