@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:14:30.067Z",
+  "updated_at": "2026-12-16T23:14:54.119Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -16,7 +16,7 @@
   },
   "final_line_qa_count": 0,
   "new_tag_rows_count": 1934,
-  "translation_edit_count": 308,
+  "translation_edit_count": 309,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -8814,13 +8814,27 @@
       ],
       "existing_tag_reconfirmed": [],
       "observations": [
-        "106s Randy nói ‘Zero down’ trong mạch danh sách xe. Để kiểm thêm tên xe Zero trước khi coi là số lượng; hiện chỉ xác nhận tag. Andrea khác Stranger nói tiếng Tây Ban Nha."
+        "106s Randy nói ‘Zero down’ trong mạch danh sách xe. Để kiểm thêm tên xe Zero trước khi coi là số lượng; hiện chỉ xác nhận tag. Andrea khác Stranger nói tiếng Tây Ban Nha.",
+        "Đối chiếu bổ sung: cùng key stem với ‘Got it for zero down’ và cue về Banshee; Randy đùa không phải trả trước. Đã sửa và kiểm lại."
       ],
-      "pending_records": [
-        "Patch 794/0xE1AC5D72 cần xem các dòng quanh danh sách xe trước khi chọn nghĩa Zero."
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "794",
+          "key": "0xE1AC5D72",
+          "rec": "story000/361/496",
+          "en": "Zero down. Very good.",
+          "old": "Giờ còn không chiếc nào. Tốt lắm.",
+          "vi": "Không tốn đồng nào trả trước. Tốt lắm.",
+          "timecode_s": 106,
+          "why": "Cùng cụm CON_SHOW_T_SUNPA_CMPLT có ‘Got it for zero down.’ ngay trước, và nhắc mẫu Banshee ở nhánh Lucia; zero down là không trả trước, không phải số xe còn lại.",
+          "commits": [
+            "1c67fd7f1041270ad871d330367a5aa7845a13a0",
+            "79feee243d5e71905519a93acd4cf19292e1e5c1"
+          ]
+        }
       ],
-      "translation_edits": 0,
-      "translation_changes": [],
       "tag_commits": [
         {
           "patch": 683,
