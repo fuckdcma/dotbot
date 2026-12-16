@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:54:43.167Z",
+  "updated_at": "2026-12-16T15:55:40.023Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 438,
+  "new_tag_rows_count": 444,
   "translation_edit_count": 44,
   "files_sample_reviewed": [
     {
@@ -8519,11 +8519,88 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00145.mp4",
+      "source_sha256": "a0fd3939b290e459457a24c3c905166734c496ba42562b1cf7c09b6b3a743ecd",
+      "duration_s": 441.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 704,
+          "key": "0x8A4AE9AC",
+          "record_id": "story000:121:218",
+          "en": "Gang Member",
+          "vi": "Thành viên băng nhóm",
+          "timecode_s": 10
+        },
+        {
+          "patch": 704,
+          "key": "0x88A1F80C",
+          "record_id": "story000:121:190",
+          "en": "Police",
+          "vi": "Cảnh sát",
+          "timecode_s": 154
+        },
+        {
+          "patch": 704,
+          "key": "0xAC3A42E9",
+          "record_id": "story000:121:62",
+          "en": "Police",
+          "vi": "Cảnh sát",
+          "timecode_s": 226
+        },
+        {
+          "patch": 705,
+          "key": "0x4DC15F70",
+          "record_id": "story000:121:343",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        },
+        {
+          "patch": 705,
+          "key": "0x391F8FB8",
+          "record_id": "story000:121:351",
+          "en": "Andy",
+          "vi": "Andy",
+          "timecode_s": 370
+        },
+        {
+          "patch": 705,
+          "key": "0x8B94CF6A",
+          "record_id": "story000:121:338",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 418
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia nói với Andy; hai câu Police thuộc hai mã giọng khác nhau. Lời Lucia về đồ mặc là một lượt, câu mờ dưới không mặc định do Lucia nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 704,
+          "commit": "90147e8c4966fa427a07dd8435504c36b4529e15",
+          "n": 3
+        },
+        {
+          "patch": 705,
+          "commit": "33539c79059cbfc244d28de4734b5e0e5a345bc0",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00145.mp4"
+    "part_00146.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
