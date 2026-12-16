@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:34:05.036Z",
+  "updated_at": "2026-12-16T14:34:43.611Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 145,
+  "new_tag_rows_count": 147,
   "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
@@ -2655,11 +2655,57 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00034.mp4",
+      "source_sha256": "c00957d3ed595136058ae27b655ea2016a0340add84e729d9cbf19193cb351ae",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 877,
+          "key": "0x9456F8EE",
+          "record_id": "story000:588:38",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 10
+        },
+        {
+          "patch": 877,
+          "key": "0xA9F79372",
+          "record_id": "story000:588:26",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Clerk is both HUD prompt and verified caption at 10s; Jason identifies the green stilt house near Peach Palm Drive while speaking inside the shop.",
+        "346s Lucia's Clothes is the inventory/objective label. It confirms clothing, not a speaker; maintain scoped handling by exact UI record."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 226,
+          "reason": "Generic Locals phrase may match multiple source records; no tag guessed."
+        }
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 877,
+          "commit": "ce38869a8a97410e7debca6d6d0c32e6fc31b84f",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00034.mp4"
+    "part_00035.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
