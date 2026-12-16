@@ -467,3 +467,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00786/21s dòng sáng Evelyn hỏi về tượng Venus; câu đáp mờ cùng record không tự gán cho Evelyn. 00787/58s ‘snake’ là lời khinh miệt về một người, ‘loaded’ là giàu. 00788/21s Jason và Lucia có hai tag sáng riêng; 00789/130s Halifax mắng cả hai.
 - 00790/130s lời Staff Member ‘Plastic fantastic’ nằm ở quầy, không phải nút HUD; 346s Locals là cảnh khác. 00793/130s Yasmani gọi Lucia là mima và trêu về cách ăn mặc, không có nghĩa mẹ con.
 - 00795/130s AudaCity Engineer nói về hai sự kiện khác nhau; 00796/10s anh nói dân địa phương không quan tâm biển hiệu. Các bản thoại trùng về hai cảnh này còn mở, không gán chung.
+
+### V4 00800–00809: sân mini-golf
+- 00800/298s Jason mua hai vé chơi trọn sân. ‘For the whole course’ không phải thuê cả sân. 00801–00806 tee là điểm phát bóng, shot là cú đánh; Golf Ball, Change Stance, Wait for Lucia và Leave space for Lucia to play là lời nhắc giao diện.
+- 00807/322s chữ Tây Ban Nha nằm trong giao diện có nút Next Tab, không coi là thoại. 00809/346–370s ‘Part of Ultimate’ thuộc chú thích bộ hình xăm.
