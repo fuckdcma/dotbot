@@ -645,3 +645,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01092–01101: Marv, Nicole và các lượt căng thẳng trong game
 - 01094 Nicole nói ‘cellies’ là giả định thành bạn cùng buồng giam. 01098 Nicole nhắc giữ nhịp; Raul và Police có tag khác nhau. Lời thoại Tây Ban Nha giữ chỉ dấu đúng hàng, HUD nhiệm vụ không mang tag.
 - 01100/130s Jason hỏi về đảo; 202s gọi Lu có hai bản ghi giống nhau, chưa chọn. 346s Raul đang chê chuyện người khác làm.
+
+### V4 01102–01106: tên Walker, nệm mới và Tommy
+- 01103 Valentina giới thiệu ông bà Walker, các lời về sản phẩm thuộc hư cấu. Lucia nói về khả năng rời đi, không chốt quyết định.
+- 01104 Starlet Motel là mốc so sánh; Jason đùa kiểm tra nệm mới, đã xác minh vật được nói đến bằng các lượt cùng hội thoại. 01105 Lucia gọi con, Passenger nói tại một lượt khác; thông báo và Photo Studio không phải thoại.
