@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:13:58.984Z",
+  "updated_at": "2026-12-16T16:15:21.371Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 524,
+  "new_tag_rows_count": 529,
   "translation_edit_count": 53,
   "files_sample_reviewed": [
     {
@@ -10258,11 +10258,84 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00179.mp4",
+      "source_sha256": "c38994c24356b1048c6eba5b38df9fe7630239fa0d04f85c76e550b5e63ffe25",
+      "duration_s": 337.900666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1069,
+          "key": "0xA749EE61",
+          "record_id": "story000:893:198",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        },
+        {
+          "patch": 1069,
+          "key": "0xE9C1998E",
+          "record_id": "story000:893:364",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1069,
+          "key": "0xCEB4D90F",
+          "record_id": "story000:893:353",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 274
+        },
+        {
+          "patch": 1069,
+          "key": "0xC729CD35",
+          "record_id": "story000:893:183",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 298
+        },
+        {
+          "patch": 1069,
+          "key": "0x36F62BE4",
+          "record_id": "story000:893:163",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1069,
+          "key": "0x71A199E7",
+          "record_id": "story000:893:361",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 34
+        }
+      ],
+      "observations": [
+        "Lucia gặp Dunk và nhắc biệt danh 'Bill with the Pill', tách với tag Dr. Bill. Bill nói đã về hưu; không lấy lời Dunk làm sự thật xác nhận."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1069,
+          "commit": "7bd0a5e5924eed99ef0ddfc6e91694edd4e0d739",
+          "n": 5
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00179.mp4"
+    "part_00180.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
