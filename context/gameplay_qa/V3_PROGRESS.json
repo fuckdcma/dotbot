@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 113,
+  "completed_clip_count": 118,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 113,
+  "next_file_index": 118,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T06:32:36.402Z",
+  "updated": "2026-12-16T06:35:52.592Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -186,7 +186,13 @@
     "context/gameplay_qa/v3_00108-00112_tag_evidence.tsv",
     "context/gameplay_qa/v3_00108-00112_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_742.tsv",
-    "translated_tagged/american_bot_ready_patch_678.tsv"
+    "translated_tagged/american_bot_ready_patch_678.tsv",
+    "context/gameplay_qa/v3_00113-00117_pass01.tsv",
+    "context/gameplay_qa/v3_00113-00117_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00113-00117_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00113-00117_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_1097.tsv",
+    "translated_tagged/american_bot_ready_patch_809.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -199,7 +205,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 199,
+    "verified_english_exact": 206,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -207,12 +213,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T06:21:20+00:00",
     "first_file": 93,
-    "last_file": 112,
-    "clip_count": 20,
-    "source_seconds": 6112.013,
-    "verified_tags": 19,
-    "total_verified_tags": 199,
-    "verified_translation_fixes": 4,
+    "last_file": 117,
+    "clip_count": 25,
+    "source_seconds": 8296.018,
+    "verified_tags": 26,
+    "total_verified_tags": 206,
+    "verified_translation_fixes": 6,
     "corrections": [
       {
         "file": 93,
@@ -241,11 +247,25 @@
         "patch": 743,
         "key": "0x5F612224",
         "commit": "a56c8e9b70ba5bf1de1457c84801477c68752de5"
+      },
+      {
+        "file": 113,
+        "time_s": 397,
+        "patch": 1097,
+        "key": "0x72036B6F",
+        "commit": "78b2e928c79faf59bd816f1a71f9c16874f187d1"
+      },
+      {
+        "file": 117,
+        "time_s": 251.5,
+        "patch": 866,
+        "key": "0x609E42E8",
+        "commit": "f44558bdcbd353ccb4e260a504e653c7037d5a51"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 676,
-    "work_elapsed_seconds_to_checkpoint_write": 615,
-    "batch_size_decision": "Nhóm 4: kiểm định dạng MKV và các cue riêng; tiếp tục nhóm kế.",
+    "elapsed_seconds_to_checkpoint_write": 873,
+    "work_elapsed_seconds_to_checkpoint_write": 812,
+    "batch_size_decision": "Nhóm 5: xác minh xưng hô mẹ–con và dì–con riêng từng cảnh.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -276,10 +296,11 @@
     "00093–00097: câu về tiền có ba nhánh trùng; lượt đáp mờ, giọng nền và tên trong HUD để riêng. Tiếp 00098.",
     "00098–00102: biến thể Billy giới thiệu và lượt mờ vẫn chờ đối chiếu. Lời qua điện thoại tách khỏi nhạc nền. Nối 00103.",
     "00103–00107: bài báo Cal và câu hỏi trả phòng có key trùng, chưa chọn. Nối 00108.",
-    "00108–00112: từ đây có MKV xen nguồn; lượt mờ Halifax và giọng ngoài khung chưa đủ để gán. Nối 00113."
+    "00108–00112: từ đây có MKV xen nguồn; lượt mờ Halifax và giọng ngoài khung chưa đủ để gán. Nối 00113.",
+    "00113–00117: tiếng nền, hội thoại người ngoài khung và nhiều cue liên quan cuộc gọi chưa gắn hết. Nối 00118."
   ],
   "prefetch_next": [
-    113,
-    114
+    118,
+    119
   ]
 }
