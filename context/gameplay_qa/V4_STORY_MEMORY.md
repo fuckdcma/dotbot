@@ -578,3 +578,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00992–00996: đoàn quay, Nicole và Roxy/Bae-Luxe
 - 00992/154s Lucia hỏi người ta đang quay gì, xác nhận nghĩa ‘shooting’ theo cảnh đoàn phim. Các cue sáng Director, Sound Operator và Jason tách riêng. 00993/250s Lucia chê kế hoạch rối tung; Nicole nói về kết cấu, còn mốc thời gian là HUD.
 - 00995–00996 Roxy, Dre’Quan, Bae-Luxe, Cash City Gang và DWNPLY không phải cùng giọng dù chat phủ cùng lúc. 00996/178s Bae-Luxe khen Lu; lời kể sau đó được giữ là lời nhân vật, không tự xác nhận diễn biến ngoài cảnh.
+
+### V4 00997–01001: cuộc gọi và Rosebud
+- 00999/10s Jason nói với người trong cảnh riêng, 58s Staff Member yêu cầu lùi. 01000/154s Mia và 298s Shayna là cuộc gọi khác nhau; không dùng họa tiết HUD để suy người đối thoại.
+- 01000/346s ảnh rõ: ‘bonding batter’ là cách Rosebud gọi hỗn hợp mồi cá nồng. Bản 554 và 804/805 dùng cụm khác nhau, để QA thuật ngữ thống nhất khi đã phân được variant. 01001 Rosebud kể về orca theo niềm tin của cô; Lucia đáp và Security Guard tự nhận ăn chay, tách người nói và mức chắc.
