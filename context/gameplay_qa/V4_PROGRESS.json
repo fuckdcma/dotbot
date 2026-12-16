@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:01:25.580Z",
+  "updated_at": "2026-12-16T17:03:39.539Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 674,
-  "translation_edit_count": 85,
+  "new_tag_rows_count": 677,
+  "translation_edit_count": 87,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -13628,11 +13628,162 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00233.mp4",
+      "source_sha256": "65fa987e8d98b7ea7415774c73291ae65c1b7955e99ac1ec309cda8bc4194121",
+      "source_drive_id": "1hnJ9z8WzPDoPQcNZUA3EZNMkkMEpElhC",
+      "duration_s": 36.1,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Clip ngắn xe Futo đang di chuyển; thông số Access, Security, Tracker và Sell Value là bảng xe. Không có câu thoại đã xác minh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00234.mp4",
+      "source_sha256": "8e892a1ea2e371e3ab520bbb2a07fe33e5a11eaee80cc012a2a9ff6201c4158c",
+      "source_drive_id": "13K8RteqkT9vC1-V3r6V_W47XbqMahW_w",
+      "duration_s": 393.934,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 792,
+          "key": "0x7492AC17",
+          "record_id": "story000:359:191",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "05:22 Moses nhận xét về chiếc Futo. 00231–00233 và final/898/10000 nối chiếc xe với Hải quan Leonida tại đảo Draper. Bản dịch không để Customs như tên riêng của xưởng."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "792",
+          "key": "0x7492AC17",
+          "rec": "story000/359/191",
+          "en": "Gotta see why Customs lost they mind over this old thing.",
+          "old": "Phải xem vì sao bên Customs phát cuồng vì cái đồ cổ này.",
+          "vi": "Phải xem cái xe cũ này có gì mà bên hải quan làm ầm lên thế.",
+          "timecode_s": 322,
+          "why": "00231–00233 xác nhận mục tiêu Futo đời ’85 trên đảo Draper; final/898/10000, key 0xDEC231C9, nêu rõ Leonida Customs giữ chiếc Futo. Đây là hải quan, không phải tên xưởng độ.",
+          "commits": [
+            "7ef1edd17bd50b662405469723bfaa41b85aed2b",
+            "95a3f1a96fb432dbd91ba7309e603c86b8f925e3"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 792,
+          "commit": "b0ee4caeb933af79474737a031c56a46b344bcd0",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00235.mp4",
+      "source_sha256": "293a6dc3fbb888d64e1f50352ace2a9289b9251ced5a85f44d75ac27890bf2cf",
+      "source_drive_id": "15WMlUJQcGNkGYO7aFCBX55rP7MR_28wh",
+      "duration_s": 400.700667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 225,
+          "key": "0xECA8A574",
+          "record_id": "final:283:108",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 394
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mẫu phụ kiện/hình xăm và tùy chọn màu thuộc menu. 06:34 Local hỏi về cân nặng, đúng bản ghi, chưa thấy rõ vật được hỏi."
+      ],
+      "pending_records": [
+        "Không tự điền vật hoặc quan hệ giữa họ."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 225,
+          "commit": "43113d2afc89614917a962ad896f0bc59cc317af",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00236.mp4",
+      "source_sha256": "1c1f74bc4d59c87a9cb47da5da8f0663dfaeba0b4ad5b82d31c3b01eab62fde7",
+      "source_drive_id": "1EffnNimkW_djqoiW_zLKJlwXOuSVLKsm",
+      "duration_s": 391.966667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 226,
+          "key": "0xF572FABC",
+          "record_id": "final:283:232",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:34 Locals bộc phát và lắp bắp; cùng một mã giọng có thể hiện nhãn khác ở clip trước. 02:58 Jason bắt đầu cuộc gọi, không nhầm câu mời với giao diện điện thoại."
+      ],
+      "pending_records": [
+        "Câu hỏi 'Hey, wanna do something?' có hai bản ghi giống nhau; để chờ dấu hiệu nhánh."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "226",
+          "key": "0xF572FABC",
+          "rec": "final/283/232",
+          "en": "\"Bro! You.... You, fuck, bro! What the shit?\"",
+          "old": "\"Ông bạn! Mày... Mày, đụ má ông bạn! Cái quái gì?\"",
+          "vi": "\"Ê, ông bạn! Mày... mày... đụ má! Cái quái gì vậy?\"",
+          "timecode_s": 34,
+          "why": "Người nói giật mình và lắp bắp. Tách tiếng chửi bộc phát khỏi lời gọi, giữ lực câu và tag Locals hiển thị.",
+          "commits": [
+            "d38baa07ea90044e801d9cd99c3a1a05c0ae9a81",
+            "b320456335f7f93030e5c843bb6828a23b6e1cf5"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 226,
+          "commit": "488f4000e0d705013d42812baf5eac187eb32230",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00233.mp4"
+    "part_00237.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
