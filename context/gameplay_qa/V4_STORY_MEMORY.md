@@ -637,3 +637,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01082–01086: Jeff, Dodo và bác sĩ thú y
 - Jeff nói với dodo và gọi nó ‘little one’; không gán tiếng đáp mờ hoặc tiếng kêu cho Jeff. Jason trấn an Dodo ở 01085/37s.
 - 01084/250s vet là bác sĩ thú y ở Capri; 01086/82s chính Jason hỏi về quyên góp, không dùng bản ghi gần giống của Lucia. Lời về quyên góp là lời nhân vật.
+
+### V4 01087–01091: Local/Yvonne và cuộc gọi Dre’Quan
+- 01088 lời khen ‘Jason Dodo’ xuất hiện dưới Local; cue sau mới có Yvonne. Giữ nhãn theo khung, không dùng nhãn sau để sửa ngược. 01089 Dre’Quan hỏi thăm Jason, nhắc Boobie chứ không phải Boobie lên tiếng.
+- 01090 Jason xác nhận vụ ngân hàng đã chốt, không phải đã làm. 01091 Kenton mô tả dự định cho thuyền, không coi là trang bị đã có.
