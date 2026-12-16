@@ -1599,3 +1599,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00140 · 01:22 | 0xCBADD632 | Karim nói ngập ngừng và lặp tiếng cảm ơn; đừng xóa sắc thái. |
 | 00141 · 01:10 | — | Lucia hỏi Jason có phải địa điểm Raul đã nhắc đến; hai key câu trùng chưa khóa được. |
 | 00142 · 03:50 | 0xA575699B;0xA848DFEB | Nghe thoại qua cửa thì nhãn Stranger; cảnh nói chuyện sau có tag Valentina. Không áp tên cho mọi đoạn hoặc gom lời Jason. |
+
+## Gameplay v3 · 143–147
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00143 · 02:27 | 0x5C7B6ED8;0xA0B1E79D | Hai cue ở các đoạn riêng: Lucia hỏi về ổ cứng; Jason hỏi vị trí mã A726. |
+| 00144 · 03:58 | 0xA54B3024 | Nhân vật bán giày nói kiểu quảng cáo. Subtitle Local khác nhãn Clerk trên UI; lời Dre'Quan ở VIP là đoạn riêng. |
+| 00145 · 00:49 | 0x06BC69C7 | Dre'Quan thỏa thuận ở cửa Jagua Club, đề nghị mình đứng ngoài để Jason vào. |
+| 00146 · 00:09 | 0x252C6CC7 | Levi chế giễu người thứ ba bằng ẩn dụ vị thế thấp và anh hùng bàn phím; không gán người nghe theo HUD. |
+| 00147 · 00:02 | 0xD2F02E87 | Dre'Quan nói với Jason về người quen ở Speedshop; các câu của DWNPLY là lượt khác. |
