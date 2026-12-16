@@ -1429,3 +1429,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00078 · 04:33–04:37 | 0x6C92EBD6 | Vicki đáp Lucia ở trong nhà, cùng tag ở hai cue. Dòng chào tiếng Pháp của Frankie có nhiều biến thể. |
 | 00079 · 01:57 | 0xC03F6E81 | Lucia hỏi Vicki về nơi kiếm quần áo. Nguồn không nói phải mua. Sau đó là cảnh đến bến khác. |
 | 00080 · 02:48 | 0x9FA031F7 | Dunk nói về cuộc hẹn. Cảnh cửa hàng và giao diện sau đó tách khỏi hội thoại. Nối 00081. |
+
+## Gameplay v3 · 81–85
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00081 · 05:23 | 0xADBF44C4 | Chester nói với Shanese theo SQLite; nhân vật người chơi là Lucia. Cụm howling to the moon chỉ tiếng tru hướng lên trăng. |
+| 00082 · 01:58–06:20 | 0x9597046E;0x613AD870 | Moses nói với Lucia ở xưởng, Lucia đáp trong lần trao đổi sau. Không lấy mục tiêu HUD làm phụ đề. |
+| 00083 · 00:13–06:17 | 0x7B4B12B5 | Cuộc gọi Lucia có biến thể trùng, để mở. Trong phòng cô nói với Jason về người quen bác sĩ. |
+| 00084 · 00:13–01:04 | 0x0CA637A1 | Lucia nhờ chuyển lời qua điện thoại; chưa gán người ở đầu dây từ một câu. Cuộc gọi Dunk là cuộc riêng. |
+| 00084 · 06:13–07:20 | — | Lucia đến xưởng, các tên xe và menu sửa xe không phải tag thoại. |
+| 00085 · 00:57–05:33 | 0x71A199E7;0x7D61B8BA | Dunk giật mình khi Lucia tới. Cảnh với Dr. Bill có dòng sáng và lượt đáp mờ chưa gán; giữ riêng. Nối 00086. |
