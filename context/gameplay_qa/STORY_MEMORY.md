@@ -1611,3 +1611,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00145 · 00:49 | 0x06BC69C7 | Dre'Quan thỏa thuận ở cửa Jagua Club, đề nghị mình đứng ngoài để Jason vào. |
 | 00146 · 00:09 | 0x252C6CC7 | Levi chế giễu người thứ ba bằng ẩn dụ vị thế thấp và anh hùng bàn phím; không gán người nghe theo HUD. |
 | 00147 · 00:02 | 0xD2F02E87 | Dre'Quan nói với Jason về người quen ở Speedshop; các câu của DWNPLY là lượt khác. |
+
+## Gameplay v3 · 148–153
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00148 · 04:42 | 0x891279AC | Jason đáp lời Lucia, next_key_hash xác nhận đúng một biến thể câu ngắn. |
+| 00149 · 02:25 | 0xA8D5F0BB | Lucia nhắc vị trí ở ngay gần, có thể đi bộ; sửa câu dịch cứng. |
+| 00150 · 00:10 | 0xB35196D4 | Evelyn hỏi về tượng Venus; lượt đáp mờ khác người nói, không gộp. |
+| 00151 · 00:11 | 0x0E0B1472 | Lucia gọi Jason; dùng HUD nhận ra người nghe, giữ thành ngữ. |
+| 00152 · 04:44 | — | Randy gọi Lucia, nói quà chào mừng; nhiều key có cùng cả ba vế, chưa chốt biến thể. |
+| 00153 · 03:56 | 0xCF999F0A | Trong gara, Randy nói với Lucia về xe; hai vế chung một nhãn Randy. |
