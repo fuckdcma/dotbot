@@ -554,3 +554,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00959–00963: thương lượng và cách gọi trong cuộc gọi
 - 00959: Raul nói ‘maybe’ với mức phần trăm cho cả hai; các hàng lặp nguồn không chứng minh lời đề nghị đã thành thỏa thuận. 00960/13s là tin Dre’Quan; 37s Lucia dùng ‘papi’ như lời trêu riêng.
 - 00961/10 và 58s tách Vagrant khỏi Local; Lucia 202–226s nhắc lại lời người khác về nghỉ hưu, không phải giận dữ đã xác nhận. 00963/250s Criminal là nhãn xuất hiện theo cue, không phải danh tính.
+
+### V4 00964–00968: gara và người bán thanh lý
+- 00965/250s là Jason khen chiếc xe; 00966/322s ‘rolling in it’ nói giả định sẽ nhiều tiền hơn, không phải nghĩa lăn bánh dù khung đang có xe.
+- 00967/322–346s người bán thanh lý mời và khen, rồi Jason đáp sẽ lấy đồ. Patch 961 bỏ ‘cưng’ thiếu căn cứ và giữ ý khen. Không áp dụng xưng hô người quen cho các chủ quầy khác.
