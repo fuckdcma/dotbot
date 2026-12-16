@@ -49,3 +49,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - Trước khi Alan Coleman tự giới thiệu, phụ đề hiện Stranger; Jason là người chơi trong lần này. Bản có Lucia là biến thể riêng. Alan lo cho Janet và chỉ nghi có băng nhóm; Las Venturas là chuyện Alan nhắc lại, không phải địa điểm hiện tại.
 - 00092 00:58: câu về cửa hàng quà ở Marlowe Vineyards hiện Alan. SQLite và cột Actor nguồn ở record `story000:782:191` lại ghi Jason; giữ hai loại dữ liệu riêng. Cùng key có record khác ở patch 990, không được gộp. Phần bị banner stream che chưa được xác minh.
 - 00093–00094 chủ yếu xem đồ lưu niệm, thay đồ, luyện tập, xem bản đồ rồi di chuyển. Các nhãn giao diện không tính là tag thoại.
+
+## V4 00097–00106: Cottonmouth Lake, chuyện gia đình ở hiên và quán
+- 00097–00103: đi qua Cottonmouth Lake, bến và cánh đồng; giữ tên loài/địa điểm và nút tương tác ngoài tag. Driver và các cụm lặp ambient phải có đúng record, không dò bằng một phần câu rồi gán đại.
+- 00104: Jason thấy Lucia đeo dây chuyền anh tặng; hai người nói về con chung và dự tính đón con từ bang Liberty. “Booster seat” là ghế nâng trẻ em trên ô tô. Lời Jason nhắc cho Dolores ăn không phải nhãn giao diện cùng chữ.
+- 00106: Brian đang uống Bushwacker; người ở quầy có tag hiển thị Patron (Khách) dù SQLite đặt tên Aussie. Lời Brian cảm ơn là đáp lại khách, không phải khen Jason.
