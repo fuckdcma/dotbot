@@ -2,48 +2,23 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:48:31.002Z",
+  "updated_at": "2026-12-16T18:53:26.256Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 1312,
+    "visible_video_count": 1342,
     "observed_range": [
       0,
-      1337
+      1342
     ],
     "missing_within_observed_range": [
-      1,
-      1237,
-      1255,
-      1275,
-      1280,
-      1288,
-      1302,
-      1307,
-      1308,
-      1309,
-      1310,
-      1311,
-      1317,
-      1318,
-      1319,
-      1320,
-      1321,
-      1322,
-      1323,
-      1324,
-      1329,
-      1331,
-      1333,
-      1334,
-      1335,
-      1336
+      1
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1087,
-  "translation_edit_count": 189,
+  "new_tag_rows_count": 1097,
+  "translation_edit_count": 192,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -23520,12 +23495,279 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00413.mp4",
+      "source_sha256": "1ba1a8938f2fa4bb9bb6033d65c3fdcf8428092cb695020f3195444d75ce8468",
+      "source_drive_id": "1U6au3hUdo4MugNg5sLUvcUdvyrpiTbZ1",
+      "duration_s": 328.806,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 218,
+          "key": "0x7BAAA6BD",
+          "record_id": "final:272:130",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 10
+        },
+        {
+          "patch": 958,
+          "key": "0xCF60F765",
+          "record_id": "story000:811:101",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 82
+        },
+        {
+          "patch": 958,
+          "key": "0xBDE95476",
+          "record_id": "story000:811:65",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 85
+        },
+        {
+          "patch": 958,
+          "key": "0x73B8401D",
+          "record_id": "story000:811:0",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 87
+        },
+        {
+          "patch": 1094,
+          "key": "0xC6FCCC2C",
+          "record_id": "story000:1016:291",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        },
+        {
+          "patch": 1094,
+          "key": "0xE4DA87E7",
+          "record_id": "story000:1016:190",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 304
+        },
+        {
+          "patch": 1095,
+          "key": "0x542D0FB9",
+          "record_id": "story000:1016:392",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 286
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 985,
+          "key": "0xFFA517F6",
+          "record_id": "story000:849:4168",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        }
+      ],
+      "observations": [
+        "10s Tourist nói đùa về sân golf mini. 82–87s Stranger tìm lại đồ và phàn nàn màn hình nứt. 286–310s Jason hỏi rồi Lucia kể đã có thể nói với mẹ chuyện anh không muốn có con; đây là lời kể dè dặt của Lucia, không xác nhận ý Jason. 322s Jason hỏi lại mình nói gì."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1094",
+          "key": "0xC6FCCC2C",
+          "rec": "story000/1016/291",
+          "en": "\"~sl:0:3.45~Well, I was pregnant and she wanted me to call you,~sl:0~I didn't want to, so I might'a told her you didn't want kids.\"",
+          "old": "~sl:0:3.45~Chà, lúc đó em mang thai và bà muốn em gọi anh,~sl:0~em không muốn, nên có lẽ em bảo bà là anh không muốn có con.",
+          "vi": "~sl:0:3.45~Lúc đó em đang mang thai, mẹ em muốn em gọi anh,~sl:0~mà em không muốn, nên hình như em đã bảo mẹ là anh không muốn có con.",
+          "timecode_s": 298,
+          "why": "PTFR_CHAT_MIA_POST xác định đoạn nói về mẹ Lucia. Đây là Lucia kể điều cô có thể đã nói với mẹ, không phải Jason xác nhận không muốn có con.",
+          "commits": [
+            "50a7d2f909374334220bea320f30a3fc31c7af83",
+            "3af12f359e0b73a0866b06ecf74bb82e72156bba"
+          ]
+        },
+        {
+          "patch": "1094",
+          "key": "0xE4DA87E7",
+          "rec": "story000/1016/190",
+          "en": "\"~sl:0:1.98~And then she really wanted me to call you,~sl:0:2.33~was really dick-riding me about it...~sl:0~so I might've said I called you.\"",
+          "old": "~sl:0:1.98~Rồi bà thật sự muốn tôi gọi cho cưng,~sl:0:2.33~cứ thúc tôi chết đi được...~sl:0~nên có khi tôi đã bảo bà là gọi rồi.",
+          "vi": "~sl:0:1.98~Sau đó mẹ nhất quyết muốn em gọi anh,~sl:0:2.33~cứ thúc em đến phát bực...~sl:0~nên có khi em đã bảo mẹ là em gọi rồi.",
+          "timecode_s": 304,
+          "why": "Nối trực tiếp đoạn Lucia nhắc mẹ, giữ em–anh và lời thú nhận còn dè dặt; ‘dick-riding’ ở đây nghĩa thúc ép.",
+          "commits": [
+            "50a7d2f909374334220bea320f30a3fc31c7af83",
+            "3af12f359e0b73a0866b06ecf74bb82e72156bba"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 218,
+          "commit": "0f3eca20c1daf5ed3bda3c017706a42b8162da13",
+          "n": 1
+        },
+        {
+          "patch": 958,
+          "commit": "4468a82eac2b5cdad1829b88abda67cbbcd2133d",
+          "n": 3
+        },
+        {
+          "patch": 1094,
+          "commit": "414fb6c199b5c77d770202b91911e6ea29d36dea",
+          "n": 2
+        },
+        {
+          "patch": 1095,
+          "commit": "7f8deac642f7d6a2b1aa2b1bd33763185c6a4ce1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00414.mp4",
+      "source_sha256": "2c44943f2792110332ceb3715666b8cc3876f40c7f7dddd26e8967e160da4d9c",
+      "source_drive_id": "1c9hFCpgacoTTtIOmKgINbhbyvUqfrfO5",
+      "duration_s": 48.934,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s hiện câu Yeah của Lucia quá ngắn để xác định bản ghi; 13s thông báo Santiago không phải lời thoại, phần chữ bị che. Bảng kiểu đồ là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00415.mp4",
+      "source_sha256": "02138d117e004845366d2cc31af905f5bb0df3b19f277f485aaa0aa8e05aab78",
+      "source_drive_id": "1Ude5DKZkmcJWnfohtHjTm-GV5PeS81Fz",
+      "duration_s": 382.200667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 953,
+          "key": "0x0D967F02",
+          "record_id": "story000:796:234",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s lời Lucia nêu khả năng, không khẳng định; 250s Stranger tự xưng Caden O nhưng tag viết Stranger, không đổi nhãn."
+      ],
+      "pending_records": [
+        "Hai bản ghi ‘Mmm, he could’ve’ giống nguyên văn; không chọn chỉ theo nhãn."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 953,
+          "commit": "dcd882f1f288678df7248726b41e9cc1ce0a310d",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00416.mp4",
+      "source_sha256": "5cf1ff3f2918cbbd4fb71abef0cfac0192b03c99b4999654c5dd52c1030b81ae",
+      "source_drive_id": "1TzBFxnT85my5SJ0WfInPAl1UnOl713vw",
+      "duration_s": 381.900667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 930,
+          "key": "0x7E916E8C",
+          "record_id": "story000:730:114",
+          "en": "Criminal",
+          "vi": "Tội phạm",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s có lượt Criminal tách khỏi nút Cash; các mốc sau chủ yếu giao diện xe và cảnh di chuyển."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 930,
+          "commit": "be5bb884d344eb9dae2e51387fb928d5c8403c9a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00417.mp4",
+      "source_sha256": "9195a69edf6e20fc2610ca2d4990cc68d37a19e6a88e6b71f2fd2e3974b6594e",
+      "source_drive_id": "1OB-A-qWz-RTgfpp_7ERukJGTBvyB94VM",
+      "duration_s": 378.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1095,
+          "key": "0x95A3943F",
+          "record_id": "story000:1016:504",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Jason nhận ra đã ra ngoài lâu, không nói đúng một phút. 178s Select vehicle và 298s Jason's Emerus là UI, không phải câu thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1095",
+          "key": "0x95A3943F",
+          "rec": "story000/1016/504",
+          "en": "\"Wow, what time is it? We've been we've been out for minute, huh?\"",
+          "old": "Uầy, mấy giờ rồi? Mình ra ngoài được một lúc rồi nhỉ?",
+          "vi": "Uầy, mấy giờ rồi? Mình ra ngoài lâu phết rồi nhỉ?",
+          "timecode_s": 82,
+          "why": "Jason ngạc nhiên vì đã ở ngoài lâu; for a minute là khẩu ngữ, không đo thời lượng cụ thể.",
+          "commits": [
+            "2ec802f526f201e8c938876ab3cbf5ec78ae04aa",
+            "2a9ccb4ae24ca6406ae463154fdd99fcca9fbc34"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1095,
+          "commit": "ba079d36fb1c7974a5a7c57a67e34f513b2c6496",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00413.mp4",
-    "part_00414.mp4"
+    "part_00418.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
