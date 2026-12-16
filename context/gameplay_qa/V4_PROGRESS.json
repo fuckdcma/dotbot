@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:41:19.073Z",
+  "updated_at": "2026-12-16T18:43:24.563Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1262,
@@ -40,8 +40,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1061,
-  "translation_edit_count": 183,
+  "new_tag_rows_count": 1074,
+  "translation_edit_count": 186,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -22889,11 +22889,312 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00401.mp4",
+      "source_sha256": "8bb3ad31bf25ef5e0527439da74f371df1eedb0fa5598e63f06a992fdcf4bd5f",
+      "source_drive_id": "1ow2HhTRVmAj5EBDOVLbeZhEKFjS-Audc",
+      "duration_s": 380.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 217,
+          "key": "0x2FBCD2F3",
+          "record_id": "final:271:54",
+          "en": "Tourists",
+          "vi": "Du khách",
+          "timecode_s": 202
+        },
+        {
+          "patch": 867,
+          "key": "0xF28A5E47",
+          "record_id": "story000:567:1463",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        },
+        {
+          "patch": 867,
+          "key": "0xF56463FB",
+          "record_id": "story000:567:1535",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 178
+        },
+        {
+          "patch": 1031,
+          "key": "0xA0820133",
+          "record_id": "story000:867:7509",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 370
+        },
+        {
+          "patch": 1097,
+          "key": "0xCA41BD3A",
+          "record_id": "story000:1016:1500",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s Lucia mỉa Jason, 178s Jason biện giải, nhận định của nhân vật chứ không phải thông tin y tế. 202s có lời Tourists riêng. 250s Lucia nêu điều kiện lo cho con; 370s hỏi mua quà là bản ghi ambient chưa khóa người nghe."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "867",
+          "key": "0xF28A5E47",
+          "rec": "story000/567/1463",
+          "en": "You? You are helping clean up the streets? You were a trafficker a minute ago.",
+          "old": "Cậu á? Đang giúp làm sạch đường phố à? Mới phút trước còn đi buôn hàng cấm.",
+          "vi": "Anh á? Anh giúp dọn sạch đường phố cơ à? Mới nãy còn đi buôn hàng cấm cơ mà.",
+          "timecode_s": 154,
+          "why": "Lucia mỉa Jason trong cuộc đáp qua lại. ‘A minute ago’ chỉ nói mới đây, và dùng anh đúng quan hệ.",
+          "commits": [
+            "7c1da7e7e60ca037e186a6c9f39f6736aa8fc65e",
+            "ab375bd525b2d6f4138f9c04c02e23f0253f709e"
+          ]
+        },
+        {
+          "patch": "867",
+          "key": "0xF56463FB",
+          "rec": "story000/567/1535",
+          "en": "~sl:0:3.72~This is different. This is these synthetic highs that make junkies crazy.~sl:0.23~I've seen it... it's bad. These are the bad drugs.",
+          "old": "~sl:0:3.72~Cái này khác. Ma túy tổng hợp làm con nghiện điên lên ấy.~sl:0.23~Tôi thấy rồi... tệ lắm. Toàn thứ độc.",
+          "vi": "~sl:0:3.72~Cái này khác. Ma túy tổng hợp làm con nghiện điên lên ấy.~sl:0.23~Anh thấy tận mắt rồi... tệ lắm. Loại này mới thật sự độc.",
+          "timecode_s": 178,
+          "why": "Jason đáp lại Lucia và cố phân biệt thứ anh đang nói với hàng trước đó; giữ đây là nhận định nhân vật và giữ hai thẻ thời gian.",
+          "commits": [
+            "7c1da7e7e60ca037e186a6c9f39f6736aa8fc65e",
+            "ab375bd525b2d6f4138f9c04c02e23f0253f709e"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 217,
+          "commit": "1220c0fe55ee45871b7063c19aaf907a5b68a4b6",
+          "n": 1
+        },
+        {
+          "patch": 867,
+          "commit": "4cce8ebc58da8030e471d662688e8915584b8609",
+          "n": 2
+        },
+        {
+          "patch": 1031,
+          "commit": "21ecf2a68e83c33624e0de8c24b0102207a25d1e",
+          "n": 1
+        },
+        {
+          "patch": 1097,
+          "commit": "5538ff4374c0267207b5fb286326f4c82f00a616",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00402.mp4",
+      "source_sha256": "66bc1ce60eefdd6cef5595ab130c162479f170f607b3e900921749694c49b9f0",
+      "source_drive_id": "1fbUII6cV6efHRijn5xw6JyFdLAe34ii2",
+      "duration_s": 346.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 340,
+          "key": "0xA3820125",
+          "record_id": "final:430:28",
+          "en": "Cops",
+          "vi": "Cảnh sát",
+          "timecode_s": 82
+        },
+        {
+          "patch": 996,
+          "key": "0x569E8780",
+          "record_id": "story000:849:9628",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        },
+        {
+          "patch": 25,
+          "key": "0xFFB3CAE7",
+          "record_id": "final:14:185",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s lời Jason và 82s lời Cops thuộc hai lượt. 250s bảng Jason’s Emerus là tên xe. 322s Local hỏi móc riêng, không gán sang cảnh trong nhà."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 340,
+          "commit": "885bf9bae4f78a2a9d0db2db6f147fb9f54c2ca0",
+          "n": 1
+        },
+        {
+          "patch": 996,
+          "commit": "62f873bcc0204731012471c10b2f851224d73e5f",
+          "n": 1
+        },
+        {
+          "patch": 25,
+          "commit": "0c5e032d8f11b50397876d1e5b71cc71b4650e00",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00403.mp4",
+      "source_sha256": "6a2955824422f74d2786233d77c4c627499b9e83e8e750c6fcede24005916937",
+      "source_drive_id": "1bLgBBmmf7MvcO6C7ncbmKvClE7NowkvZ",
+      "duration_s": 36.867333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Khung mẫu lái xe và chỉ đường, không có lời thoại đủ rõ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00404.mp4",
+      "source_sha256": "0521b0ad0191985522bd86825e147b90227aa5ea6c8c6d7b62377d324ddec505",
+      "source_drive_id": "1DJOA2gIoN_mKetWqu1y9K93qqO_0CELB",
+      "duration_s": 336.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1093,
+          "key": "0x830677C2",
+          "record_id": "story000:1013:368",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        },
+        {
+          "patch": 1093,
+          "key": "0xD11F5F26",
+          "record_id": "story000:1013:472",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        },
+        {
+          "patch": 1094,
+          "key": "0x4BA9C6B5",
+          "record_id": "story000:1016:153",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1096,
+          "key": "0xE082F06D",
+          "record_id": "story000:1016:1187",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82–106s Lucia nhắc Yasmani và Jason đáp cô, chuyện người kia nhờ gì chỉ là suy đoán. 274–298s Jason nói không thể khất mãi; Lucia nhớ lại mẹ cô gặp Jason khi anh đợi trên mô tô."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1096",
+          "key": "0xE082F06D",
+          "rec": "story000/1016/1187",
+          "en": "\"Eh. I just assume he's asking me to steal some shit, or shit talking me.\"",
+          "old": "Ờ. Tôi cứ nghĩ ông ấy đang nhờ chôm gì đó, hoặc đang nói xấu tôi.",
+          "vi": "Ờ. Anh cứ tưởng ông ấy nhờ anh chôm cái gì, hoặc đang chửi xéo anh.",
+          "timecode_s": 106,
+          "why": "Jason đáp Lucia vừa nhắc Yasmani. ‘Assume’ là suy đoán, ‘shit talking’ là chửi xéo, không xác nhận lời người thứ ba.",
+          "commits": [
+            "b9c43deab4f19ec06d726e73ff33368fbb96579d",
+            "1812e3ae987cbd55dc90e2b68815ea6133d2ca61"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1093,
+          "commit": "3ed7f3a6ee32034d9fa796b5883965e283fc0aa4",
+          "n": 2
+        },
+        {
+          "patch": 1094,
+          "commit": "81c4d14c8ee2351bf5a8ffc7e3a879b589d37caf",
+          "n": 1
+        },
+        {
+          "patch": 1096,
+          "commit": "38360b966e362dfc9c694eef7234798d62ee08eb",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00405.mp4",
+      "source_sha256": "f4df6b86643f5a20d402cf97d2a3cadf23f1d2baf2f336427c8f7ca98f3678c9",
+      "source_drive_id": "1hOjxRnQRwx_k7jAwTcErUQ-JUBo7DDQi",
+      "duration_s": 43.4,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 916,
+          "key": "0xB592F3FB",
+          "record_id": "story000:689:107",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 13
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s Staff Member nhắc người nghe đang khiến cả hàng phải chờ. 37s Jason’s Emerus là nhãn xe chứ không chứng minh ai được gọi ‘ma’am’."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 916,
+          "commit": "67af92a4db8fdf2428f2c141a08c69d7e0db2993",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00401.mp4"
+    "part_00406.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
