@@ -211,3 +211,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 
 ## V4 00333: đòi bồi thường và lời mời kiểm tra
 - 03:22 tag Local nói mình có thể được bồi thường nhiều tiền; đó là suy đoán của người nói. 04:34 hiện Burned Man, cùng mã giọng, và nhờ người chơi làm chứng; “could be dead” là kết cục giả định đã có thể xảy ra. 05:22 Emergency Responder xuất hiện như lượt riêng, mời kiểm tra. Không gộp người ứng cứu vào lời mặc cả.
+
+## V4 00343–00347: phòng thu, chỗ ở và tiệm đồ cổ
+- 00343/04:10 Dre'Quan nói bản thu cần chạm đến người nghe. 00344/00:10–00:58 Jason cảm ơn vì chỗ ở, Boobie kể việc club chi cho phòng thu; đây là lời Boobie. 03:46 Jason rủ Dre'Quan ghé chơi; dùng xưng hô quen theo đoạn, không áp cho Tyrone.
+- 00346/01:22 tiền thiếu/tiền giả là câu hỏi giả định; ví von giấy vệ sinh màu xanh không khẳng định đó là thứ đang có. 05:46 Jason gọi Cal; không gán lời bực ở dòng mờ cho Jason. 06:10 Lucia lo lộ vỏ bọc.
+- 00347/01:22 Jason nói lẩn ngay trước mắt, không cần “đám đông”; anh đang trấn an Lucia, không chứng minh họ an toàn. 04:34 Lucia gọi Jay và nói không tới tiệm đồ cổ một mình. 05:22 cô dự tính giá tượng đồng, giữ đúng đơn vị tiền và “có khi” trong câu kết.
