@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:04:20.160Z",
+  "updated_at": "2026-12-16T16:04:30.085Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 494,
+  "new_tag_rows_count": 496,
   "translation_edit_count": 50,
   "files_sample_reviewed": [
     {
@@ -9517,11 +9517,56 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00160.mp4",
+      "source_sha256": "5c2a2334db92c7afd55f25501bba50f237cc1e94941e0f8c470031787360bd09",
+      "duration_s": 402.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 459,
+          "key": "0x3C2F19CD",
+          "record_id": "final:588:385",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 322
+        },
+        {
+          "patch": 874,
+          "key": "0x718181EF",
+          "record_id": "story000:571:34",
+          "en": "Stylist",
+          "vi": "Thợ làm tóc",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mục kiểu tóc/trang điểm là UI. 'Stylist' và 'Staff Member' là hai nhãn thoại ở hai khung khác nhau. Tin Linda và Cal phần bị QR che, không khôi phục từ suy đoán."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 459,
+          "commit": "e4b0cb5410dc115c753219868ca8231097e44d0b",
+          "n": 1
+        },
+        {
+          "patch": 874,
+          "commit": "243ffc0ee76b9474222e527caa8842fa791dcd7a",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00160.mp4"
+    "part_00161.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
