@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 56,
+  "completed_clip_count": 61,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 56,
+  "next_file_index": 61,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T05:57:45.949Z",
+  "updated": "2026-12-16T05:59:49.818Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -109,7 +109,14 @@
     "context/gameplay_qa/v3_00051-00055_tag_evidence.tsv",
     "context/gameplay_qa/v3_00051-00055_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_1114.tsv",
-    "translated_tagged/american_bot_ready_patch_885.tsv"
+    "translated_tagged/american_bot_ready_patch_885.tsv",
+    "context/gameplay_qa/v3_00056-00060_pass01.tsv",
+    "context/gameplay_qa/v3_00056-00060_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00056-00060_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00056-00060_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_702.tsv",
+    "translated_tagged/american_bot_ready_patch_703.tsv",
+    "translated_tagged/american_bot_ready_patch_704.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -122,7 +129,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 130,
+    "verified_english_exact": 137,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -130,12 +137,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T05:51:20+00:00",
     "first_file": 46,
-    "last_file": 55,
-    "clip_count": 10,
-    "source_seconds": 3759.5153339999997,
-    "verified_tags": 14,
-    "total_verified_tags": 130,
-    "verified_translation_fixes": 2,
+    "last_file": 60,
+    "clip_count": 15,
+    "source_seconds": 4948.3893339999995,
+    "verified_tags": 21,
+    "total_verified_tags": 137,
+    "verified_translation_fixes": 4,
     "corrections": [
       {
         "file": 46,
@@ -150,11 +157,25 @@
         "patch": 1116,
         "key": "0x7349DA89",
         "commit": "47703a73edec5b67247519e0ad1322d8860d4523"
+      },
+      {
+        "file": 56,
+        "time_s": 28.9,
+        "patch": 702,
+        "key": "0xD16ECBD9",
+        "commit": "86fe7fa4fde3dadbe5375bf52e77808b18fc4b0c"
+      },
+      {
+        "file": 60,
+        "time_s": 179.6,
+        "patch": 704,
+        "key": "0x06FE7C8C",
+        "commit": "ad04b16ec1fe63c0484ae2d222ec45d64f424345"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 386,
-    "work_elapsed_seconds_to_checkpoint_write": 308,
-    "batch_size_decision": "Nhóm 2: tiếp tục theo nhóm, đã kiểm tag và phân biệt lời ngoài khung.",
+    "elapsed_seconds_to_checkpoint_write": 510,
+    "work_elapsed_seconds_to_checkpoint_write": 432,
+    "batch_size_decision": "Nhóm 3: giữ nhịp, tiếp tục nhóm liền kề vì còn ngân sách.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -173,10 +194,11 @@
     "00037–00041: lời chồng ở quán và trước cửa chưa gắn hết. Cảnh chuyển và trang phục không xác định trật tự toàn game. Tiếp 00042.",
     "00042–00045: giữ các cue nhóm, ngoài khung và vài câu qua điện thoại chưa khớp biến thể. Tiếp 00046.",
     "00046–00050: các lời nền, người ngoài khung và SMS chưa gắn hết; tiếp 00051.",
-    "00051–00055: để chờ cue ngoài khung và nhãn nhóm ở các đoạn chuyển nhanh. Tiếp 00056."
+    "00051–00055: để chờ cue ngoài khung và nhãn nhóm ở các đoạn chuyển nhanh. Tiếp 00056.",
+    "00056–00060: các lượt mờ và đoạn nói chồng ở bữa tiệc chưa gắn cá nhân. Tiếp 00061."
   ],
   "prefetch_next": [
-    56,
-    57
+    61,
+    62
   ]
 }
