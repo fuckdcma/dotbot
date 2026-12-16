@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:36:30.392Z",
+  "updated_at": "2026-12-16T22:38:01.044Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1750,
-  "translation_edit_count": 295,
+  "new_tag_rows_count": 1771,
+  "translation_edit_count": 296,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -20763,10 +20763,340 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00949.mp4",
+      "source_sha256": "0fce01b016995b026869b5590b260dac05b671a1b39c777297bfd2578bd0ef5d",
+      "source_drive_id": "1nPHwcEKP1eXpqS6kqOgB0jqeg43A1q6u",
+      "duration_s": 371.267333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 696,
+          "key": "0xF129D0DA",
+          "record_id": "story000:109:251",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 178
+        },
+        {
+          "patch": 697,
+          "key": "0x3EB15F7D",
+          "record_id": "story000:109:489",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 10
+        },
+        {
+          "patch": 697,
+          "key": "0x31DE75F0",
+          "record_id": "story000:109:327",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Raul, Jason và Staff Member xen lượt; 178s lời gọi Ricky là của Staff Member. Tên Polilla Negra thuộc lời Raul; lời gần nhau trùng variant không tự ghép."
+      ],
+      "pending_records": [
+        "274/298/322s: patch 696/697 có các biến thể giống chữ của lời nhắc Nicole, mời vào văn phòng và phản ứng Raul."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 696,
+          "commit": "ecb478632bd85f977aa6f07876ab96c3fd87e1d0",
+          "n": 1
+        },
+        {
+          "patch": 697,
+          "commit": "95b3216bdf3959c1cd0e8a732de4093b4f30411d",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00950.mp4",
+      "source_sha256": "49c6975db35040128461af6d104dbd9b54cd90ea2fc1e437845132aa4d5a9653",
+      "source_drive_id": "1OD2yGUuX3fFWmI7mY26vzQrDrkqEiMnG",
+      "duration_s": 371.166667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 692,
+          "key": "0x41A92AB8",
+          "record_id": "story000:107:272",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 692,
+          "key": "0xE849C62C",
+          "record_id": "story000:107:150",
+          "en": "Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 106
+        },
+        {
+          "patch": 692,
+          "key": "0xC547F221",
+          "record_id": "story000:107:492",
+          "en": "Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 130
+        },
+        {
+          "patch": 692,
+          "key": "0xC3EBF225",
+          "record_id": "story000:107:481",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 346
+        },
+        {
+          "patch": 693,
+          "key": "0x99E67A69",
+          "record_id": "story000:107:715",
+          "en": "Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 202
+        },
+        {
+          "patch": 693,
+          "key": "0x8810F711",
+          "record_id": "story000:107:629",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        },
+        {
+          "patch": 693,
+          "key": "0x1DA53B9B",
+          "record_id": "story000:107:753",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–226s giữ riêng Lucia và các lượt Guard có chỉ dẫn tiếng Tây Ban Nha, kể cả hai tag sáng tại 130s. ‘Lucky I was there’ đúng biến thể Lucia ở 298s. Jason 370s hỏi nhờ Karim về ổ cứng, chưa khẳng định đã giải mã."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 692,
+          "commit": "6fd1582aa2d3d6629ae1f33857ea9f24411bb4b0",
+          "n": 4
+        },
+        {
+          "patch": 693,
+          "commit": "d7f19f3c99c9c204803a01b45171675220f76784",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_00951.mp4",
+      "source_sha256": "6a5ca0da772d36db4f897e2bf83b90c0d2d9d94b7b76d9378bdc8fcfe70aafe8",
+      "source_drive_id": "1IEVYXLm5C4mrHXkppOErRdnAHmTzfEP0",
+      "duration_s": 368.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 691,
+          "key": "0x498B8025",
+          "record_id": "story000:107:0",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 250
+        },
+        {
+          "patch": 692,
+          "key": "0xC65B0D08",
+          "record_id": "story000:107:329",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        },
+        {
+          "patch": 692,
+          "key": "0xC91B2F81",
+          "record_id": "story000:107:404",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        },
+        {
+          "patch": 692,
+          "key": "0x3FB564B9",
+          "record_id": "story000:107:104",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 178
+        },
+        {
+          "patch": 692,
+          "key": "0xA2BEABF6",
+          "record_id": "story000:107:283",
+          "en": "Nicole",
+          "vi": "Nicole",
+          "timecode_s": 202
+        },
+        {
+          "patch": 692,
+          "key": "0x10EA0CFB",
+          "record_id": "story000:107:309",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 298
+        },
+        {
+          "patch": 693,
+          "key": "0xCB7CFFCE",
+          "record_id": "story000:107:877",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 154
+        },
+        {
+          "patch": 693,
+          "key": "0x73E7D3FD",
+          "record_id": "story000:107:523",
+          "en": "Nicole",
+          "vi": "Nicole",
+          "timecode_s": 226
+        },
+        {
+          "patch": 693,
+          "key": "0x686B3AC4",
+          "record_id": "story000:107:720",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia 10s đoán ý người khác, không xác nhận phản bội. Tại 154–298s Raul và Nicole đối thoại riêng; ‘account's empty’ nói hết tiền chứ không nói tài khoản bị xóa. Giữ tiếng Tây Ban Nha."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "691",
+          "key": "0x498B8025",
+          "rec": "story000/107/0",
+          "en": "\"The bank account's empty, Nicole.\"",
+          "old": "Tài khoản ngân hàng trống rỗng rồi, Nicole.",
+          "vi": "Tài khoản hết tiền rồi, Nicole.",
+          "timecode_s": 250,
+          "why": "Raul đáp thẳng chuyện số tiền Nicole nghĩ mình còn; dùng cách nói về số dư, không dịch empty như một vật chứa.",
+          "commits": [
+            "d83e15d198fba2fc45d6773a0f121884421669a1",
+            "1e0990a14cfec23892767962b934100608c2a6d6"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 691,
+          "commit": "f64d2dadd35864a252bda291e458c8cf49e5b8e3",
+          "n": 1
+        },
+        {
+          "patch": 692,
+          "commit": "c0d3700987cff82caafa4879acde98272179ef01",
+          "n": 5
+        },
+        {
+          "patch": 693,
+          "commit": "ec489c64ebe0e53a47570b576bbb86c41605958f",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_00952.mp4",
+      "source_sha256": "fd8b7d3cb9895fa801f6253b8b95f35e72dbc19b06b23b832d11d36d0bc270d6",
+      "source_drive_id": "1rxlNs6lWCkKFL6N_8LpL8Km0268taQQj",
+      "duration_s": 370.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 458,
+          "key": "0xBFD123EE",
+          "record_id": "final:588:47",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Staff Member chào ‘superstar’ trong phòng tập. Điểm, reps và tay phải là chỉ số gameplay, không dịch như hội thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 458,
+          "commit": "99b6101fe4dabaebb1f819330c6a58bc7247f731",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00953.mp4",
+      "source_sha256": "bf166e299ab1ea0d532745d023c70cbc0f41154d3178acf7ed6cc6565556c607",
+      "source_drive_id": "1nYF6DaUeDrNasJpK88a2Eg4tab0RIUya",
+      "duration_s": 370.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 868,
+          "key": "0xB1A87AD3",
+          "record_id": "story000:567:1902",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Raul hỏi tiến độ phần cứng qua liên lạc, tách lớp điện thoại và cảnh di chuyển. 10s từ ngắn ở đầu clip không đủ nhận diện bản ghi."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 868,
+          "commit": "c3a0fc6676936c52027646f95104f89950ea15cf",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00949.mp4"
+    "part_00954.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -21080,6 +21410,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 949,
-  "last_sequential_clip": 948
+  "files_sample_reviewed_count": 954,
+  "last_sequential_clip": 953
 }
