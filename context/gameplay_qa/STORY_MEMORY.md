@@ -1156,3 +1156,17 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 - 00:31.2 và 00:32.7: tag `Cop` trên dòng sáng; hai lời đáp mờ là hai lượt khác, từ Jason rồi Lucia theo cảnh và chú giải của Tung.
 - 00:50.9 và 00:58.7: `Stranger` là nhãn hiện hình cho Lucia và Jason khi chưa quen. Câu về xe của mẹ là lời mỉa. Tách lượt đáp mờ, không lấy bản ghi người nói SQLite làm nhãn thứ hai.
 - Sau 00:59 có thêm đối thoại, đoạn tên ê-kíp xen cảnh, rồi chuyển sang Lucia tại trại giam; chưa khớp các tag còn lại với key. Đây là thứ tự trong clip, không phải timeline chung.
+
+### Gameplay v3 · 00000–00001 (rà mẫu, chưa QA từng câu)
+
+| Clip · mốc | Key hoặc đầu mối | Ghi chú |
+| --- | --- | --- |
+| 00000 · 00:59–02:40 | 0x00A3B97E | Cảnh mở đầu xen chữ ê-kíp: Jason và Lucia vẫn hiện Stranger ở lượt trong xe. Câu trộm cho mẹ nối lời mỉa lúc trước; chưa gắn mọi biến thể. |
+| 00000 · 03:00–03:43 | 0x4864692A; 0x4EA3F5A9; 0xE90E3761 | Lượt nói Jason/Lucia đã gọi bằng tên. Câu tay trộm xe là trêu nhau khi đã sống chung; không bê xưng hô ở đây về cảnh Stranger. |
+| 00000 · 05:20–06:20 | — | Ghi nhận chuyển cảnh Lucia và cuộc gọi; lời qua máy, nhân viên quán và tên ê-kíp không gán tag cho nhau. |
+| 00000 · 06:25–07:47 | 0x0B68C554; 0x09B8A34A; 0x0CCA9062; 0x47E5869B | Cảnh Prologue trong trại: Yolanda qua cửa sổ, Lucia nói với Zoey cạnh giường, rồi Wilson trả lời ngoài khung. Reigns bị sa thải là lời Wilson, không suy thêm. |
+| 00001 · 00:00–02:05 | — | Nối hành lang từ 00000. Thoại Wilson, các nhân vật ở phòng sinh hoạt và lời nền hành lang là các lượt khác nhau. |
+| 00001 · 02:08–02:55 | 0x630854EF; 0xE7E94BFC; 0xF686E937; 0x6CFBD67F | Buổi hỏi của Stefanie; Lucia và Stefanie xưng tôi–cô. Bàn về ra tù có giám sát, không phải quyết định đã có. Câu hỏi gọi tên Lucia có nhiều bản nguồn, chưa chọn key. |
+| 00001 · 03:00–05:56 | — | Chèn hồi tưởng với góc nhìn Lucia; không gán lời của cảnh đó cho Stefanie đang nói trong buổi gặp. |
+| 00001 · 06:00–06:55 | 0xE358F94F; 0x4BBC48DC | Quay về buổi gặp. Hồ sơ nêu địa chỉ dự định; không coi câu hỏi giữa hai người là xác nhận thủ tục đã xong. Lời kế sau câu hỏi của Lucia bị ASR nghe không rõ, để mở. |
+| 00001 · 07:00–07:48 | 0xC2FEAF58 | Chuyển sang chương Gone Fishing; Cal xuất hiện cùng Jason trên thuyền. Nối 00002 từ đoạn này, không coi số thứ tự clip là timeline chung. |
