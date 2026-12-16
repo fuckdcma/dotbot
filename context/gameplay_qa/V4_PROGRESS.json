@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:40:54.081Z",
+  "updated_at": "2026-12-16T16:42:22.425Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 625,
-  "translation_edit_count": 69,
+  "new_tag_rows_count": 629,
+  "translation_edit_count": 70,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -12374,11 +12374,110 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00213.mp4",
+      "source_sha256": "68ce642847c5d36761136f8c4e5bb9247b8964728ebeff3be361ee4883518221",
+      "source_drive_id": "1PpMRP9TK5yTTbGG4x9Of5Fktpz3CGETM",
+      "duration_s": 397,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 456,
+          "key": "0x8ED73D8E",
+          "record_id": "final:585:458",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Các khung chủ yếu là mua và xem trang bị; 04:58 có lời đệm ngắn của Lucia, 06:10 nhân viên nói câu chúc riêng."
+      ],
+      "pending_records": [
+        "Không ghép key cho 'Hm...' chỉ từ câu đệm."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 456,
+          "commit": "2651acab3126786c338e833f45b231f50dbd2816",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00214.mp4",
+      "source_sha256": "e15fbe6b8204d969dd63cf8ea072f88a6cc0f3da09c16373689187138189259c",
+      "source_drive_id": "1BG54TygUbI1KXiQ8K0uMKEGSCHEiXcgi",
+      "duration_s": 395.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 912,
+          "key": "0x8133AD42",
+          "record_id": "story000:676:163",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 250
+        },
+        {
+          "patch": 912,
+          "key": "0x09867DB6",
+          "record_id": "story000:676:153",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 274
+        },
+        {
+          "patch": 912,
+          "key": "0x28942E45",
+          "record_id": "story000:676:173",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "02:58 tin nhắn hiện từ Jason, không phải tag thoại. 04:10 Stranger đang nhắc đến đồ ăn theo câu trước trong cùng record; 04:34 Clerk gọi Dick bằng tên. Tag Clerk cùng mã giọng ở 05:22 và giữ cách dịch nhãn Nhân viên đã dùng trước đây."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "912",
+          "key": "0x09867DB6",
+          "rec": "story000/676/153",
+          "en": "\"Dick! You got that look in your eye, Dick!\"",
+          "old": "Dick! Mắt mày lại có cái vẻ đó rồi, Dick!",
+          "vi": "Dick! Tao lại thấy cái ánh mắt đó của mày rồi, Dick!",
+          "timecode_s": 274,
+          "why": "Clerk gọi Dick bằng tên ở đầu và cuối, không phải nói từ chửi. Sửa cách diễn đạt ánh mắt cho ra lời nói tự nhiên.",
+          "commits": [
+            "90e576cff52f6c5191c492f05e7a0950ba40a729",
+            "5c42d47aef931fb1fe8a7364a7b4d28ea51be6be"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 912,
+          "commit": "528b76019a498fd74193f3ebd47bdd233c1deb51",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00213.mp4"
+    "part_00215.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
