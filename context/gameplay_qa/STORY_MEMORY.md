@@ -1111,3 +1111,16 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00183 · 14:55–15:22 | 0x15FF5D06; 0x3C5629B3; 0xBF2BAF5C; 0xE0E4F2CE | Giorgio đón cả Jason và Lucia trong văn phòng; chuyển cận Jason không đổi người nghe. Bốn câu đều hướng tới hai người, gồm lời nói đùa về món quà và tự do. |
 | 00183 · 15:22–17:55 | 0x88CD1411; 0x7490EB95 | Camila ở đầu bên kia cuộc gọi, khác với hai người ngồi trước bàn. Tách lời hứa của Giorgio khỏi tình trạng đã được xác nhận. |
 | 00183 · 20:30–22:10 | 0xE5B9423D; 0x1BD82E7A; 0x20887F93 | Trong xe đỏ, câu chuyện hang động và penthouse là chuyện ví von/đùa. Không coi nghi ngờ về Gigi là sự kiện. Cuối clip Lucia xuống xe trước Lucretia Law Group; kiểm nối đầu 00184. |
+
+## Gameplay v2 · 00184 · Rà mẫu và đối chiếu SQLite (chưa QA từng câu)
+
+| Clip · Mốc | Key / ứng viên | Ngữ cảnh |
+|---|---|---|
+| 00184 · 00:00–01:29 | 0x15B612BA; 0x7C8ABE1A; 0xCC65DDCF | Nối cửa Lucretia Law Group từ 00183. Tách lễ tân với Abe trong phòng; Abe mỉa cả Jason lẫn Lucia khi nói về Giorgio và Camila. |
+| 00184 · 01:35–03:20 | 0xC3EFCA23; 0xCFB5E1AF | Abe nói về thỏa thuận và châm chọc; Lucia nhấn mạnh chỉ cần Tommy, con của họ. Lời nhân vật về ân xá không phải xác nhận đã có kết quả. |
+| 00184 · 05:45–06:49 | 0x9A6F13AA | Cuộc gọi Abe qua HUD tách khỏi cảnh thang máy: Lucia nói với Jason là hai người sẽ chăm Tommy dù ra sao. |
+| 00184 · 09:30–10:15 | 0x9F5282F9 / 0xDF156204 (lời trùng); 0xDEDBF44A | Trước văn phòng, Lucia hình dung cuộc sống với Tommy: bóng chày và làm bài tập. Chưa chọn key trùng cho câu bỏ đời phạm tội. |
+| 00184 · 10:20–13:20 | — | Lượt làm việc với Abe và Sandy khác nhau; các sự kiện quá khứ được kể lại trong hồ sơ, không coi là cảnh đang diễn ra. |
+| 00184 · 13:43–15:16 | 0xA92D8A04; 0xDC81F0AC | Trong xe đỏ, Jason trấn an về tiền, Lucia mong con không thiếu những thứ cần thiết. Các địa điểm mới là ý định, chưa phải nơi họ đã chuyển đến. |
+| 00184 · 15:42–19:39 | — | Về lại căn hộ và gặp Giorgio bên bàn bi-a. Tách lời qua điện thoại, ví von và giao diện bi-a. Lời khẳng định của Giorgio không xác thực kết quả thỏa thuận. |
+| 00184 · 19:43–23:07 | — | Cảnh Jason bên khu bờ nước xen với Lucia trong căn hộ; không để góc máy gán nhầm lời cuộc gọi. Cuối clip còn ở trong căn hộ, cần kiểm nối 00185. |
