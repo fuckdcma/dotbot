@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 22,
+  "completed_clip_count": 27,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 22,
+  "next_file_index": 27,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T05:25:54.916Z",
+  "updated": "2026-12-16T05:28:10.394Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -66,7 +66,12 @@
     "context/gameplay_qa/v3_00017-00021_scene_anchors.tsv",
     "context/gameplay_qa/v3_00017-00021_tag_evidence.tsv",
     "context/gameplay_qa/v3_00017-00021_verified_fixes.tsv",
-    "translated_tagged/american_bot_ready_patch_777.tsv"
+    "translated_tagged/american_bot_ready_patch_777.tsv",
+    "context/gameplay_qa/v3_00022-00026_pass01.tsv",
+    "context/gameplay_qa/v3_00022-00026_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00022-00026_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00022-00026_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_818.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -79,7 +84,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 77,
+    "verified_english_exact": 79,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -87,12 +92,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T05:21:20+00:00",
     "first_file": 17,
-    "last_file": 21,
-    "clip_count": 5,
-    "source_seconds": 1398.012,
-    "verified_tags": 7,
-    "total_verified_tags": 77,
-    "verified_translation_fixes": 1,
+    "last_file": 26,
+    "clip_count": 10,
+    "source_seconds": 2730.0299999999997,
+    "verified_tags": 9,
+    "total_verified_tags": 79,
+    "verified_translation_fixes": 2,
     "corrections": [
       {
         "file": 17,
@@ -100,11 +105,18 @@
         "patch": 876,
         "key": "0x72DD9729",
         "commit": "23949c80487171009ac07bd92857044f1856687b"
+      },
+      {
+        "file": 26,
+        "time_s": 275,
+        "patch": 818,
+        "key": "0x01534190",
+        "commit": "1737138bf8eea638db8e34f4eba96cc9efe0f03d"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 275,
-    "work_elapsed_seconds_to_checkpoint_write": 163,
-    "batch_size_decision": "Nhóm 1 của lượt tăng tải: 5 clip, đã chốt để chạy tiếp nhóm kế nếu còn ngân sách.",
+    "elapsed_seconds_to_checkpoint_write": 410,
+    "work_elapsed_seconds_to_checkpoint_write": 298,
+    "batch_size_decision": "Nhóm 2: thêm 5 clip, sau khi xác minh nhóm trước; tiếp tục miễn còn thời gian.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -116,10 +128,11 @@
     "00008–00010: tin nhắn Joey, một số lời trong cửa hàng và câu hỏi động cơ còn biến thể trùng. Cuộc điện thoại Brian và các cue chồng/ngoài khung chưa gắn theo dòng. Nối 00011 từ giao diện điện thoại; chưa QA từng dòng.",
     "00011–00013: lời ở đầu cuộc gọi Brian có câu gần trùng, gắn tag chỉ cho key đã khớp. Trong cuộc nói chuyện với Cal, không biến giả thuyết của Cal thành tiểu sử Jason. Cuộc gọi Brian cuối 00013 và các tiếng nền còn cue chưa gắn. Nối 00014; chưa QA từng dòng.",
     "00014–00016: còn biến thể câu chào tổng đài Taxi, lời hỏi Joey và lời Bert về bồn rửa. Không gán theo đúng một câu trùng; Mandy nói với Bert không đồng nhất với nhân vật đang hiện. Nối 00017 trong nhà; chưa QA từng dòng.",
-    "00017–00021: lượt mờ sau dòng Brian, giọng nền ở cảnh chuyển và một số cuộc gọi chưa khớp key; nối 00022."
+    "00017–00021: lượt mờ sau dòng Brian, giọng nền ở cảnh chuyển và một số cuộc gọi chưa khớp key; nối 00022.",
+    "00022–00026: NPC nền chưa đủ chứng cứ; tên Juliana trong cuộc nói chuyện Kenton chưa chốt đối tượng; giữ riêng lời mờ sau Jeremy. Tiếp 00027."
   ],
   "prefetch_next": [
-    22,
-    23
+    27,
+    28
   ]
 }
