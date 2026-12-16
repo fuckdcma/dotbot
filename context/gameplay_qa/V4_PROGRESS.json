@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:36:20.737Z",
+  "updated_at": "2026-12-16T23:38:12.927Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2013,
-  "translation_edit_count": 316,
+  "new_tag_rows_count": 2021,
+  "translation_edit_count": 317,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -10983,10 +10983,205 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01107.mp4",
+      "source_sha256": "4b5486425f9e5c42138bfebf2ab81e248179520e162edb1614a84e508ff055b1",
+      "source_drive_id": "1QFgomziqwuhW_l3FRFj1XDQfFm9Mr5KC",
+      "duration_s": 383.1,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Chủ yếu menu tủ đồ và lựa chọn màu/họa tiết, không có tag thoại trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01108.mp4",
+      "source_sha256": "74f16d82e02a9b17ce96ef5ba14e12268f5ce7e945591d84a6d9df0f7edce328",
+      "source_drive_id": "1wNXFvpe3e5Y5BdsdVxfxDNAtTaMgRjq-",
+      "duration_s": 379.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 737,
+          "key": "0x0928C723",
+          "record_id": "story000:236:135",
+          "en": "Guest",
+          "vi": "Khách",
+          "timecode_s": 250
+        },
+        {
+          "patch": 737,
+          "key": "0x9915A067",
+          "record_id": "story000:236:2",
+          "en": "Celine",
+          "vi": "Celine",
+          "timecode_s": 322
+        },
+        {
+          "patch": 737,
+          "key": "0x6E3C9D8B",
+          "record_id": "story000:236:100",
+          "en": "Celine",
+          "vi": "Celine",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Tin nhắn Santino tách khỏi thoại. Khung 250s hiện Guest dù SQLite biết Celine; sau đó tag mới hiện Celine. Chỉnh lời gọi lại đồ uống, không đổi tag theo suy luận."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "737",
+          "key": "0x0928C723",
+          "rec": "story000/236/135",
+          "en": "\"Hey, Pablo, um, can I get, err... Can I get another one of whatever I was drinking?\"",
+          "old": "Này, Pablo, ừm, cho tôi, ờ... Cho thêm một ly thứ tôi vừa uống được không?",
+          "vi": "Này Pablo, ừm, cho tôi, ờ... Cho tôi thêm một ly như ly vừa rồi nhé?",
+          "timecode_s": 250,
+          "why": "Khách gọi lại đồ uống mà mình không nhớ tên. Giữ ngập ngừng nhưng tránh cách nói ‘một ly thứ’ cứng.",
+          "commits": [
+            "b2831539c5eed4f6417735b21666dd9340abfd23",
+            "debabb52cbe25042752fa4ef27ea128f9cdcd3d2"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 737,
+          "commit": "cea49b0c944c0872eadb117196a9fb0ea8b34fe6",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_01109.mp4",
+      "source_sha256": "1dc6296604395ab51b83ec7ac72d969c539462e11071fc356479c7ff3cb72866",
+      "source_drive_id": "1SQo_8jIo2Hlz7BCAd93SMHG17o96kZrt",
+      "duration_s": 375.934,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 737,
+          "key": "0x3B46B15D",
+          "record_id": "story000:236:20",
+          "en": "Celine",
+          "vi": "Celine",
+          "timecode_s": 10
+        },
+        {
+          "patch": 737,
+          "key": "0xDDE0914B",
+          "record_id": "story000:236:19",
+          "en": "Celine",
+          "vi": "Celine",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Celine nói về cú va và gọi Pablo; sau đó Score và Reps là HUD phòng tập, không đọc như thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 737,
+          "commit": "b48c6cc8f9d1dce495f14f21ea0e9945c874b925",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01110.mp4",
+      "source_sha256": "53c585fc520f7c175a34e4fef10de2ea161b9b0579841247c2b1d2ab79247251",
+      "source_drive_id": "11k0ucklkPpfB1b5JYMdHtMz9Zmil0WY7",
+      "duration_s": 380.966667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Fitness Attendant cảm ơn, 106s Locals nói một câu ngắn có nhiều bản ghi; không chọn theo vị trí camera. Các menu sau là giao diện salon."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01111.mp4",
+      "source_sha256": "0f3715b1d2255a1a4b88a8fcc5f131e619e605206a905eab3952205d8a9024d0",
+      "source_drive_id": "1FC1VCfsI4BuLdSmvSnkqFr0tdv_fobp_",
+      "duration_s": 377.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1050,
+          "key": "0x8256606C",
+          "record_id": "story000:877:14",
+          "en": "Salesman",
+          "vi": "Nhân viên bán hàng",
+          "timecode_s": 226
+        },
+        {
+          "patch": 1050,
+          "key": "0x472D2314",
+          "record_id": "story000:877:79",
+          "en": "Rob",
+          "vi": "Rob",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1051,
+          "key": "0x08F25A1C",
+          "record_id": "story000:877:662",
+          "en": "Santino",
+          "vi": "Santino",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Santino chào ở Y; câu welcome có nhiều bản ghi. Nhãn Salesman 226s, Rob 250s xuất đúng theo khung, không dùng tên Rob cho cue trước. Specs xe là HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1050,
+          "commit": "6bc80ff1f6c4f3556348178f31b96d5a06aec9a0",
+          "n": 2
+        },
+        {
+          "patch": 1051,
+          "commit": "4866556acbe992b735c2453114997c76a05e2480",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01107.mp4"
+    "part_01112.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -11344,6 +11539,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1107,
-  "last_sequential_clip": 1106
+  "files_sample_reviewed_count": 1112,
+  "last_sequential_clip": 1111
 }
