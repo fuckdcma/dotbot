@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:09:43.361Z",
+  "updated_at": "2026-12-16T14:09:46.095Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 57,
+  "new_tag_rows_count": 61,
   "translation_edit_count": 3,
   "files_sample_reviewed": [
     {
@@ -968,11 +968,78 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00010.mkv",
+      "source_sha256": "d7f4125bf1441fff96a058db5d0e4e3e5722d6ff9f8afaa5dfd072d948501d6e",
+      "duration_s": 785.354,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 866,
+          "key": "0x633F3C4A",
+          "record_id": "story000:567:964",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 538
+        },
+        {
+          "patch": 867,
+          "key": "0x30BC5741",
+          "record_id": "story000:567:1355",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 552
+        },
+        {
+          "patch": 867,
+          "key": "0x3BAB6D1F",
+          "record_id": "story000:567:1683",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 562
+        },
+        {
+          "patch": 870,
+          "key": "0xE224BA13",
+          "record_id": "story000:567:2900",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 546
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "537–561s shows Brian calling and Jason replying at 552s while the HUD contact remains Brian.",
+        "The Brian message at 610s is in-game SMS about a next-morning meeting, distinct from the call. No speaker tag added to the text-message record."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 866,
+          "commit": "1ff91fb9eb7462aeee06d6bc86dd42668034a8ba",
+          "n": 1
+        },
+        {
+          "patch": 867,
+          "commit": "fb45ea1ac2ae8625f97e5596159629be81444025",
+          "n": 2
+        },
+        {
+          "patch": 870,
+          "commit": "e4fe2dbd3b6bb4723bba391086ed5aeb79f4852c",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00010.mkv"
+    "part_00011.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
