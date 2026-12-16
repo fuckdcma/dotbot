@@ -385,3 +385,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - Anh đã bổ sung clip còn thiếu. Khung 298s là lời của Quản lý ngay sau khi trước đó có người báo về em bé; “it” chỉ đứa bé, không phải một món đồ. Không xác nhận người quản lý nói với giới tính nào.
 - 322–346s Lucia hỏi có được đón Tomás về nếu được thả có giám sát; Stefanie tách quyền nuôi con khỏi việc thả và đọc địa chỉ của cha đứa bé. Đó là câu hỏi về quyền nuôi, không phải thông báo đã được trả con.
 - Cảnh tiếp theo có Cal và Donnie; giữ biệt danh vô tuyến Manatee One/Flamingo Six là lời thoại có tag, tách khỏi nhắc nhiệm vụ trên HUD.
+
+### 00615–00622: Lời cổ vũ, thứ hạng tức thời và điện thoại Randy
+- 00618/21s Yago cổ vũ Jason thắng cuộc, thành ngữ “kick some ass” không có hành vi đá người.
+- 00620/5s HUD đang ở 55% và 6/6, nên Lucia nói ‘đang đứng bét’ chứ không chốt là ‘về bét’. Lưu bài học phân biệt thứ hạng đang chạy với kết quả cuối.
+- 00622/298–322s Randy gọi Lucia; không nhập vào lời người ở cửa hàng trước đó. Phần nhãn vật phẩm là HUD.
