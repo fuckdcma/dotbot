@@ -1259,3 +1259,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00020 · 00:00–03:40 | — | Phần chơi bên bờ nước; sau đó chuyển cảnh khác. Không coi âm thanh nền là cuộc đối thoại liên tục với clip trước. |
 | 00020 · 04:16–06:06 | 0x26CB3637;0x6953BCA7 | Brian nói ở dòng sáng, lượt đáp mờ giữ riêng. Sau đó Kenton mời Jason ghé tiệm. |
 | 00021 · 00:00–01:06 | — | Jason về nhà và thử giao diện tập thể lực. Không tìm thấy ứng viên thoại trong cửa sổ ASR; HUD không phải thoại. |
+
+## Gameplay v3 · 22–26
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00022 · 00:06–06:24 | — | Jason tập thể lực, đọc lại SMS Donnie rồi ở nhà trước khi ra đường. Các nút trên HUD và tên người trong SMS không tính tag thoại. |
+| 00023 · 00:00–01:18 | — | Jason rời xe đi vào khu cây cối; ASR không cho ứng viên thoại. Không suy lời từ hành động. |
+| 00024 · 00:06–05:58 | — | Chuyển cảnh rồi tới khu ven nước; đoạn chơi xen tiếng ngoài khung và HUD. Không xác định người nói/biến thể từ âm thanh rời. |
+| 00025 · 00:00–01:49 | — | Nối khu ven nước rồi đổi sang di chuyển trên nước. Ứng viên giọng nền không đủ căn cứ gắn hàng. |
+| 00026 · 00:00–03:45 | — | Jason tiếp tục về bờ, có giao diện sửa xe và cuộc gọi ngắn; các thông báo trạng thái không phải lời. |
+| 00026 · 04:35–05:20 | 0x01534190;0xC392C3D0 | Kenton nói với Jason về Bancroft, rồi Jeremy đùa ở dòng sáng. Dòng mờ giữ riêng; chưa xác định người nói. Sau đó theo nhóm ra biển tới clip 00027. |
