@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:01:01.384Z",
+  "updated_at": "2026-12-16T21:02:10.719Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1523,
-  "translation_edit_count": 270,
+  "new_tag_rows_count": 1528,
+  "translation_edit_count": 271,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -12165,10 +12165,187 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00670.mp4",
+      "source_sha256": "4b054a17507865f227407306c883c0b458eb08e9fb783c54c8d0126777d30c4d",
+      "source_drive_id": "1G2K2V2miUTKh-t6SR-1voQ0Tt4pPK2K2",
+      "duration_s": 350,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 805,
+          "key": "0xF299B827",
+          "record_id": "story000:382:2",
+          "en": "Protester",
+          "vi": "Người biểu tình",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "202–226s Lucia mỉa kẻ lừa qua điện thoại; 298s hai dòng cạnh nhau không đủ để gán một người. 322–346s Protester chuyển sang chủ đề cá voi sát thủ tại thủy cung."
+      ],
+      "pending_records": [
+        "202s, 226s và 346s mỗi cue có bản ghi trùng câu, chưa xuất theo suy đoán."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "805",
+          "key": "0xF299B827",
+          "rec": "story000/382/2",
+          "en": "\"Well, the world has enough \"\"watchers\"\", what we need is action, so get involved, or get lost.\"",
+          "old": "Chà, thế giới đủ người “đứng xem” rồi, thứ ta cần là hành động. Tham gia hoặc biến đi.",
+          "vi": "Thế giới đủ người đứng xem rồi. Giờ là lúc hành động. Tham gia đi, không thì biến.",
+          "timecode_s": 322,
+          "why": "Lời thúc giục của người biểu tình trong cảnh thủy cung, không phải lời bình trung lập.",
+          "commits": [
+            "5e69fa2fee4b03ce117b174cc15ba03d82f3b5d9",
+            "6073654c233e6695a60de05631366ba971a62b22"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 805,
+          "commit": "0b276b8f6612523effa92c23a2c073776b8adf09",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00671.mp4",
+      "source_sha256": "15dc7234739b9e3bb172733ebaad52f1e16fc45d018b8ba2b622f6f21912a805",
+      "source_drive_id": "1upklx8lIahPnMzQFggTRTe0HfWmJmyF4",
+      "duration_s": 354.833333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 391,
+          "key": "0x2EAED0CF",
+          "record_id": "final:494:20",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10–34s Protester, sau đó chuyển cảnh. 154s Jason nói giả định về giá đảo; 178s Local tự nói làm cho chính quyền, không phải xác minh nghề nghiệp."
+      ],
+      "pending_records": [
+        "154s ba mục cùng thoại, không chốt biến thể."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 391,
+          "commit": "fcf67bc7acbcdaaea5174c6463aa6a827f6724ce",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00672.mp4",
+      "source_sha256": "a064cfe486f884a30470e421d744bd31b81222a063921de3cce607c7ccda1955",
+      "source_drive_id": "1agvGkEPpO3hGdFCrKC4gaXTkBsr_A3ey",
+      "duration_s": 352.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–82s SCORE và 154–178s REPS hiển thị bài tập; 250s Workout Complete là thông báo, không phải người nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00673.mp4",
+      "source_sha256": "207be584bc7cae5f6d0e560da025dfc7c824eaa5380869b2cbdef81e544d1368",
+      "source_drive_id": "1mzQyOc9JHM2vixLWgD1tXIXAFtmj2d_H",
+      "duration_s": 350.733979,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Good Shot và Wait your turn, 178s Take your shot là UI bida. 298s Jason trêu đối phương, không mang nghĩa xin lỗi nghiêm chỉnh."
+      ],
+      "pending_records": [
+        "298s hai mục trùng; ngữ cảnh loại nhóm đua nhưng vẫn cần thêm bằng chứng biến thể."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00674.mp4",
+      "source_sha256": "2a54b7e6b0f706adf422d20cb8f4d6875e69f21983f48039a6caaf7460f1e4c4",
+      "source_drive_id": "1ygJlsbdBo_aP5y3qNWaB7XNP2KLAx1Ge",
+      "duration_s": 354.933333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 817,
+          "key": "0x2DD3DDD2",
+          "record_id": "story000:401:330",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        },
+        {
+          "patch": 817,
+          "key": "0x4DD435A2",
+          "record_id": "story000:401:131",
+          "en": "Papa Audacity",
+          "vi": "Papa Audacity",
+          "timecode_s": 346
+        },
+        {
+          "patch": 1098,
+          "key": "0x2A7F3B5C",
+          "record_id": "story000:1018:65",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154–178s Jason và Driver có các tag riêng; 274s Jason nói về lượng tối thiểu; 322–346s Lucia và Papa Audacity có lượt riêng, ‘Meet Papa Audacity’ là chỉ dẫn HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 817,
+          "commit": "2ccafa390d9d8d40a365137b3c023b15aff0901a",
+          "n": 2
+        },
+        {
+          "patch": 1098,
+          "commit": "5777a8bc130d2dfaae913509a8551328aabeb395",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00670.mp4"
+    "part_00675.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -12428,6 +12605,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 670,
-  "last_sequential_clip": 669
+  "files_sample_reviewed_count": 675,
+  "last_sequential_clip": 674
 }
