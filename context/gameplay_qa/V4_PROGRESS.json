@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:25:27.606Z",
+  "updated_at": "2026-12-16T14:26:38.653Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,8 +47,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 108,
-  "translation_edit_count": 11,
+  "new_tag_rows_count": 111,
+  "translation_edit_count": 12,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -1912,11 +1912,92 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00021.mkv",
+      "source_sha256": "6c00ffb1d992fe025d36e4f9674e1a7a4deb12d88cf0beca36afb42817b5d901",
+      "duration_s": 785.354,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 931,
+          "key": "0x5B5F90C6",
+          "record_id": "story000:735:16",
+          "en": "Kingfishers",
+          "vi": "Kingfishers",
+          "timecode_s": 490
+        },
+        {
+          "patch": 931,
+          "key": "0xB740319D",
+          "record_id": "story000:735:37",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 538
+        },
+        {
+          "patch": 76,
+          "key": "0xF2EE15D7",
+          "record_id": "final:79:320",
+          "en": "Stylist",
+          "vi": "Thợ làm tóc",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Staff Member is an in-store subtitle; repeated identical source lines leave key unresolved.",
+        "346s Stylist is a game caption over the haircut menu; wording now asks whether the stylist should choose the look. Hair/beard styles and repair instruction are distinct UI.",
+        "490/538s Kingfishers and Stranger have distinct game labels. The scene-specific source table and neighboring context distinguish otherwise generic words."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 34,
+          "keys": [
+            "0x973AB39E",
+            "0x0D1A8E9C",
+            "0x2685FE6A",
+            "0x38627677"
+          ],
+          "reason": "Identical shown text across multiple voice records."
+        }
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "076",
+          "key": "0xF2EE15D7",
+          "rec": "final/79/320",
+          "en": "You got any requests? Or should I just wing it?",
+          "old": "Có yêu cầu gì không? Hay để tôi tùy cơ ứng biến?",
+          "vi": "Có yêu cầu gì không? Hay để tôi tự chọn kiểu nhé?",
+          "timecode_s": 346,
+          "why": "Tag Stylist hiện trong menu chọn kiểu tóc. Wing it là hỏi khách có để thợ tự quyết kiểu không; dùng cách nói tự nhiên trong tiệm.",
+          "commits": [
+            "1f51bc72f3984c67e4e4aea4256da4a1a4fdd047",
+            "aeb47faaa146a43469f0abc5f8e3b5f0addb3db0"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 931,
+          "commit": "78cb91027fb7d0c399172dd562578b09acfa336c",
+          "n": 2
+        },
+        {
+          "patch": 76,
+          "commit": "505834be62fac73ac30fc103ea5a1262ecb15fb9",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00021.mkv"
+    "part_00022.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
