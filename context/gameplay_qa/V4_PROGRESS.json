@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:04:46.135Z",
+  "updated_at": "2026-12-16T16:04:49.618Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 496,
+  "new_tag_rows_count": 497,
   "translation_edit_count": 50,
   "files_sample_reviewed": [
     {
@@ -9579,11 +9579,43 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00162.mp4",
+      "source_sha256": "b812582ab36de7d569aa1f2962181a60088028231e20eccd5372d286a076a58c",
+      "duration_s": 408.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 793,
+          "key": "0x3305B9C1",
+          "record_id": "story000:359:433",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia quay lại Watkins Auto Parts; Moses nói cần chỉnh đôi chút. Tách các chỉ số kho đồ, xe và dấu trên bản đồ khỏi thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 793,
+          "commit": "7b3b03bbf94d780482c983eefa747015a1eee94c",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00162.mp4"
+    "part_00163.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
