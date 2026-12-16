@@ -1272,3 +1272,18 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00025 · 00:00–01:49 | — | Nối khu ven nước rồi đổi sang di chuyển trên nước. Ứng viên giọng nền không đủ căn cứ gắn hàng. |
 | 00026 · 00:00–03:45 | — | Jason tiếp tục về bờ, có giao diện sửa xe và cuộc gọi ngắn; các thông báo trạng thái không phải lời. |
 | 00026 · 04:35–05:20 | 0x01534190;0xC392C3D0 | Kenton nói với Jason về Bancroft, rồi Jeremy đùa ở dòng sáng. Dòng mờ giữ riêng; chưa xác định người nói. Sau đó theo nhóm ra biển tới clip 00027. |
+
+## Gameplay v3 · 27–31
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00027 · 00:12–00:20 | 0x72B30BCE;0xE13F68E5 | Jeremy hỏi về vùng nước, Kyle đáp. Câu liền trước phân biệt biến thể với nhánh nhắc tới bể cá. |
+| 00028 · 01:45–02:35 | 0x9769A46F;0x2A1D95D7 | Trong chuyến lặn nhóm tiệc độc thân, Dobbs đùa mình dẫn đoàn rồi hỏi lấy đồ lưu niệm. |
+| 00028 · 04:15–05:55 | 0xA978E9AA;0xE46CF780 | Jeremy gọi Kyle; sau đó Kyle đùa chuyện lên mạng. Không trộn lời lồng tiếng liên lạc với người trong khung. |
+| 00029 · 02:05 | 0xE4BDBF22 | Sau khi lên thuyền, Dobbs nói chưa đi hết chuyến tham quan. |
+| 00029 · 03:00–07:48 | — | Chuyển từ ở ngoài sang về nhà Jason. Cal và Jason nói về sắp xếp đồ đạc; không nối chung với lời ở thuyền. |
+| 00030 · 01:10–07:30 | 0x3DEF0AAA;0x7AEDDFAB | Cal gợi ý hoa; hai người chơi/xem nội dung Tenebrae Lux. Phần đen trắng là nội dung trong game, không phải đoạn đời của Jason. |
+| 00031 · 02:05–03:00 | 0x2A141699;0xF3BB30A7 | Zoe là tag của giọng trong minigame lồng, không phải Zoey ở trại giam. Đối chiếu đúng pack minigame000. |
+| 00031 · 06:40–07:48 | 0x4336420D | Trở lại phòng khách; Jason nói với Cal, không phải thoại của minigame. Nối sang 00032. |
