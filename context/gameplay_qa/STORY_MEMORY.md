@@ -1743,3 +1743,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00200 · 00:13 | 0x305EE72D;0xEA480C8A | Dre'Quan nói về lịch gặp, Bae-Luxe lên tiếng ở đoạn khác. Lời HUD không ghép với thoại. |
 | 00201 · 01:04 | 0x1FEAFEDD | Bae-Luxe nói trước đó không biết vật là thật, giữ lời kể là nhận thức của nhân vật. |
 | 00202 · 06:03 | 0xE9E31908 | Nate kể về mức tạ lúc mới tập; phân biệt cân nặng cơ thể với khối lượng tạ. |
+
+## Gameplay v3 · 203–207
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00203 · 06:12 | 0x85CFCB4B | Jason gọi Lucia, nói mình đợi bên ngoài; ở cảnh này dùng anh với Lucia. |
+| 00204 · 06:12 | 0xE04ADE9D | Omar đang xem hồ sơ, nói về lỗi đánh máy ở địa chỉ nhà; giọng công việc, không gọi hắn. |
+| 00205 · 06:12 | 0x3397A140 | Omar nói về biên bản kỷ luật khi hướng dẫn công việc. |
+| 00206 · 03:38 | 0x6F8B5735 | Nhân viên quầy nhận xét chiếc đồng hồ. Đoạn sau Dre'Quan nói với Jason riêng. |
+| 00207 · 04:23 | 0x378D9A34 | KD đổi người nghe từ DQ sang Jason ngay trong một cue; nói về ngành giải trí về đêm. |
