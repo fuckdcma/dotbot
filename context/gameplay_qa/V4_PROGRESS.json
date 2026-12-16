@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:25:38.856Z",
+  "updated_at": "2026-12-16T17:27:30.192Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 920,
@@ -41,8 +41,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 737,
-  "translation_edit_count": 108,
+  "new_tag_rows_count": 745,
+  "translation_edit_count": 112,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -15276,11 +15276,261 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00258.mp4",
+      "source_sha256": "097b3e12ccb68c687ea8b0a80db61c9cf30fe5ecbd3b13d0f19dbda67f5baa10",
+      "source_drive_id": "1X_DpSlfmf-Ugos-lDc9lVf1ZBVcX113A",
+      "duration_s": 50.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 989,
+          "key": "0xF0A5A95B",
+          "record_id": "story000:849:6323",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:29 Jason nói xem xưởng làm được gì với xe, khớp đúng variant 5. Bản đồ Orchard Ave và chỉ dẫn là UI, không phải từ nhân vật."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 989,
+          "commit": "14788831b42f5f3d26434bfae30205b76002fe69",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00259.mp4",
+      "source_sha256": "7ed886fb0fe9da3c50bcdd82d30acb87a7d410fa7b4c3f66a6505fa2f6be031f",
+      "source_drive_id": "1YtQGFPqNiaaeCHwRedjfI-wqkYh7qSOj",
+      "duration_s": 385.067333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 986,
+          "key": "0x29AD3EC6",
+          "record_id": "story000:849:4757",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 58
+        },
+        {
+          "patch": 1095,
+          "key": "0x23E29680",
+          "record_id": "story000:1016:558",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        },
+        {
+          "patch": 1097,
+          "key": "0x948D7914",
+          "record_id": "story000:1016:1402",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:58 Jason đổi kế hoạch. 02:34 Lucia nói đến Aldo Méndez trong câu về ổ cứng; 03:22 cô sợ điều có thể xảy ra nếu họ bị phát hiện. Đây là phán đoán và điều kiện trong lời Lucia. Menu xe và cảnh tủ đồ tách riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 3,
+      "translation_changes": [
+        {
+          "patch": "986",
+          "key": "0x29AD3EC6",
+          "rec": "story000/849/4757",
+          "en": "Actually... new plan.",
+          "old": "Thật ra... đổi kế hoạch.",
+          "vi": "Khoan... đổi kế hoạch.",
+          "timecode_s": 58,
+          "why": "Jason vừa định tới xưởng rồi đổi ý trên đường, 'actually' đánh dấu sửa ý ngay lúc nói.",
+          "commits": [
+            "d7e0f7e133c167cbc6f42c694bdf196d45906401",
+            "065e5a53adc1d437e8181b526306169e91598ef8"
+          ]
+        },
+        {
+          "patch": "1095",
+          "key": "0x23E29680",
+          "rec": "story000/1016/558",
+          "en": "\"~sl:0:3.45~Yeah. It's just, those cops, the way they acted?~sl:0.36:1.44~Something on that drive~sl:0~is something Aldo Méndez does not want the public to know about.\"",
+          "old": "~sl:0:3.45~Ừ. Chỉ là cách đám cớm cư xử ấy?~sl:0.36:1.44~Trong ổ đó có thứ~sl:0~Aldo Méndez không muốn công chúng biết.",
+          "vi": "~sl:0:3.45~Ừ. Chỉ là... anh thấy bọn cớm hành xử thế nào rồi đấy.~sl:0.36:1.44~Trong cái ổ đó có thứ~sl:0~Aldo Méndez không muốn công chúng biết.",
+          "timecode_s": 154,
+          "why": "Lucia nối phản ứng của cảnh sát với nghi vấn về ổ cứng. Giữ cách nói của cô với Jason, không biến thành lời dẫn khách quan.",
+          "commits": [
+            "610d1f9397e3111c23b96ae908b8dd983ad850c8",
+            "9ee4e90079cf86328e1904af3a7db99df9987122"
+          ]
+        },
+        {
+          "patch": "1097",
+          "key": "0x948D7914",
+          "rec": "story000/1016/1402",
+          "en": "\"~sl:0:2.65~Yeah, I did, and I do think that.~sl:0~It's just scary to think what they could do if they found us.\"",
+          "old": "~sl:0:2.65~Ừ, tôi nói rồi, và tôi thật sự nghĩ thế.~sl:0~Chỉ là nghĩ tới việc chúng có thể làm nếu tìm ra mình thì sợ.",
+          "vi": "~sl:0:2.65~Ừ, em đã nói thế, và em vẫn nghĩ thế.~sl:0~Chỉ là nghĩ tới chuyện chúng có thể làm gì nếu tìm ra mình, em thấy sợ.",
+          "timecode_s": 202,
+          "why": "Lucia nói điều cô lo với Jason. Điều kiện nếu họ bị tìm thấy chưa phải sự kiện đã xảy ra.",
+          "commits": [
+            "60fd0d1abdf913af298f2d5672f3150aa4353535",
+            "b72521d12ee92473540cf0ab80540f7119e0637d"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 986,
+          "commit": "680f21c8f83fa0feb9dd9544dd760a79bbb2b82b",
+          "n": 1
+        },
+        {
+          "patch": 1095,
+          "commit": "c8cce608014324ed5d2436baef009708f1e5fe76",
+          "n": 1
+        },
+        {
+          "patch": 1097,
+          "commit": "6e204313d894e9f492f841ac15e4b670359d6a96",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00260.mp4",
+      "source_sha256": "005fcc6f5af6da1c66d22b2c7862f6c96ed19537a312564ca6c5a407924812a2",
+      "source_drive_id": "1vyRJ8r7JBvGlzHtnaVdPtEbhrw2rmo5g",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 915,
+          "key": "0x948B933F",
+          "record_id": "story000:684:33",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 994,
+          "key": "0xEF123863",
+          "record_id": "story000:849:8474",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 82
+        }
+      ],
+      "observations": [
+        "01:22 gặp lại câu Jason hỏi Lucia có muốn ra ngoài, xác nhận lại bản trước. 04:34 hai dòng cùng tag Lucia xuất hiện; câu dài về việc ai đó có nhắc họ khớp nguồn. Các thao tác quầy hàng thuộc UI."
+      ],
+      "pending_records": [
+        "Chưa chọn bản ghi cho 'What's that about?' khi có nhiều câu trùng."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 915,
+          "commit": "190c9ab8dd97449afa52ee8b565f464339dbdbdb",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00261.mp4",
+      "source_sha256": "f059c8ceaad4b529b475bbb40f00d310d4504c35184bd35f4136637c007cdb0f",
+      "source_drive_id": "1LYZ1g7-8uPW57tI4n9C9aBBn3cj8z5Ey",
+      "duration_s": 385.067333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1063,
+          "key": "0x01244511",
+          "record_id": "story000:887:130",
+          "en": "Frankie",
+          "vi": "Frankie",
+          "timecode_s": 322
+        },
+        {
+          "patch": 1063,
+          "key": "0x7247C884",
+          "record_id": "story000:887:231",
+          "en": "Mario",
+          "vi": "Mario",
+          "timecode_s": 346
+        },
+        {
+          "patch": 1064,
+          "key": "0x9C3C1C70",
+          "record_id": "story000:887:753",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "04:34 Lucia nói cần người xem hậu trường, sau đó các lượt Frankie, Mario và Jason có tag riêng. Mario hỏi về người diễn thay chứ không bảo ai dùng chất. Lời Local trong khu khách và các thao tác sửa/sơn xe ở đầu đoạn là các nguồn khác."
+      ],
+      "pending_records": [
+        "Câu Lucia về hậu trường trùng hai bản ghi (887/656 và 887/770); chưa chọn nhánh."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1063",
+          "key": "0x7247C884",
+          "rec": "story000/887/231",
+          "en": "\"I mean, you don't even have an understudy for when somebody ODs?\"",
+          "old": "Ý tôi là, lỡ có người chơi quá liều thì cũng chẳng có ai diễn thay à?",
+          "vi": "Ý tôi là, lỡ có người dùng quá liều thì chẳng có lấy ai diễn thay à?",
+          "timecode_s": 346,
+          "why": "Mario hỏi về người diễn thay khi có người quá liều; giữ câu cà khịa và không tự điền chất hay tình trạng của ai.",
+          "commits": [
+            "4f569b5e3e550e19a61afc7b970cb846fb238f99",
+            "3135e9324b6527c241a63aee477b38d84adbc837"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1063,
+          "commit": "263137e16e6091fc4b5a1c80c0491d66f17e7a0d",
+          "n": 2
+        },
+        {
+          "patch": 1064,
+          "commit": "ef2d92602410bbe90339bdd02ed1c915cccb0fc1",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00258.mp4"
+    "part_00262.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
