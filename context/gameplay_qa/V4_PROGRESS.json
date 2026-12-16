@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:14:19.243Z",
+  "updated_at": "2026-12-16T14:15:59.408Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 81,
-  "translation_edit_count": 7,
+  "new_tag_rows_count": 90,
+  "translation_edit_count": 10,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -1481,11 +1481,181 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00018.mkv",
+      "source_sha256": "8ffa16ed6774154e7242b93d13ac8bd3901c1d22cdc16fec60beca1058c71f89",
+      "duration_s": 704.274,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 818,
+          "key": "0x368DAC04",
+          "record_id": "story000:404:231",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 274
+        },
+        {
+          "patch": 818,
+          "key": "0x4C4F5427",
+          "record_id": "story000:404:390",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 298
+        },
+        {
+          "patch": 818,
+          "key": "0x1117EB11",
+          "record_id": "story000:404:220",
+          "en": "Dobbs",
+          "vi": "Dobbs",
+          "timecode_s": 418
+        },
+        {
+          "patch": 818,
+          "key": "0xD4FDA914",
+          "record_id": "story000:404:187",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 442
+        },
+        {
+          "patch": 818,
+          "key": "0x66DD6DE0",
+          "record_id": "story000:404:269",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 538
+        },
+        {
+          "patch": 818,
+          "key": "0xE6C4A78B",
+          "record_id": "story000:404:149",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 538
+        },
+        {
+          "patch": 819,
+          "key": "0xBCA0166A",
+          "record_id": "story000:404:422",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 610
+        },
+        {
+          "patch": 819,
+          "key": "0xD0C71CAA",
+          "record_id": "story000:404:533",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 634
+        },
+        {
+          "patch": 961,
+          "key": "0x7F2A33E3",
+          "record_id": "story000:824:77",
+          "en": "Local",
+          "vi": "Người dân",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "202s randomized Local subtitle versus 226s Donnie message overlay; only the game subtitle assigned a tag.",
+        "250–634s: boat/dive group. First trip since Juliana and dislodged objects refer to Hurricane Juliana, independently named in in-game news final:898:877. Corrected two equivalent first-trip variants and the unique later line, without assigning a tag to ambiguous first-trip variants.",
+        "274s Kenton tag only applies to bright first span, not the untagged Who's Bancroft? response. At 538s Kyle and Kenton have both independently labeled subtitles; the boat activity heading is HUD."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 250,
+          "keys": [
+            "0x1E720803",
+            "0xDDC89115"
+          ],
+          "reason": "Same meaning and route confirmed, mixed timing record unresolved for tag assignment."
+        },
+        {
+          "timecode_s": 274,
+          "key": "0x368DAC04",
+          "reason": "Dim response speaker not verified."
+        },
+        {
+          "timecode_s": 418,
+          "key": "0x1117EB11",
+          "reason": "Possible intentional word-order joke; defer style adaptation."
+        }
+      ],
+      "translation_edits": 3,
+      "translation_changes": [
+        {
+          "patch": 818,
+          "key": "0x1E720803",
+          "rec": "story000/404/156",
+          "timecode_s": 250,
+          "en": "\"~sl:0:1.24~Just in time, too.~sl:0.05~First trip out since beautiful Juliana came through.\"",
+          "old": "~sl:0:1.24~Vừa đúng lúc.~sl:0.05~Chuyến đầu tiên từ khi Juliana xinh đẹp ghé qua.",
+          "vi": "~sl:0:1.24~Vừa đúng lúc.~sl:0.05~Chuyến đầu tiên ra khơi từ khi bão Juliana “xinh đẹp” quét qua.",
+          "why": "Kenton nói chuyến ra khơi và vật bị đánh bật. Mẩu báo trong game final:898:877 gọi rõ Hurricane Juliana. Giữ sắc thái nhân hóa nhưng làm rõ đây là cơn bão.",
+          "commits": [
+            "983c5aad20c3c2cea2da9c908b0147f7e5b51b3b",
+            "610c0a303a5d2faf4ed0e71362cbf79cdf41c8df"
+          ]
+        },
+        {
+          "patch": 818,
+          "key": "0xDDC89115",
+          "rec": "story000/404/335",
+          "timecode_s": 250,
+          "en": "\"Just in time, too. First trip out since beautiful Juliana came through.\"",
+          "old": "Vừa đúng lúc. Chuyến đầu tiên từ khi Juliana xinh đẹp ghé qua.",
+          "vi": "Vừa đúng lúc. Chuyến đầu tiên ra khơi từ khi bão Juliana “xinh đẹp” quét qua.",
+          "why": "Kenton nói chuyến ra khơi và vật bị đánh bật. Mẩu báo trong game final:898:877 gọi rõ Hurricane Juliana. Giữ sắc thái nhân hóa nhưng làm rõ đây là cơn bão. Sửa nghĩa ở biến thể tương đương; không gán tag cho biến thể chưa phân biệt.",
+          "commits": [
+            "a6ff2b3a587e92c5aacca560d5395cccc8783bcc",
+            "be6f5c0488aefe210df026750aeeeaacfb281a76"
+          ]
+        },
+        {
+          "patch": 819,
+          "key": "0xD0C71CAA",
+          "rec": "story000/404/533",
+          "timecode_s": 634,
+          "en": "\"~sl:0:1.47~Take your time, see what you can find.~sl:0:2.12~Juliana should have knocked a few things loose.~sl:0.16~And bring this...\"",
+          "old": "~sl:0:1.47~Cứ từ từ, xem tìm được gì.~sl:0:2.12~Juliana chắc đã làm vài thứ bong ra.~sl:0.16~Và mang cái này theo...",
+          "vi": "~sl:0:1.47~Cứ từ từ, xem tìm được gì.~sl:0:2.12~Bão Juliana chắc đã đánh bật vài thứ.~sl:0.16~Và mang cái này theo...",
+          "why": "Kenton nói chuyến ra khơi và vật bị đánh bật. Mẩu báo trong game final:898:877 gọi rõ Hurricane Juliana. Giữ sắc thái nhân hóa nhưng làm rõ đây là cơn bão.",
+          "commits": [
+            "cda11129321c54d28ce97c8ec878f6fa8a46857c",
+            "347a0ba955ce5ef61c170c8fe039324ec57a170b"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 818,
+          "commit": "0f01aaf994e855072d8080c71ac92fe05bb3a496",
+          "n": 6
+        },
+        {
+          "patch": 819,
+          "commit": "7850d36697df6a5fa8ff982d9adab215a0869da1",
+          "n": 2
+        },
+        {
+          "patch": 961,
+          "commit": "b9512a341434e426a6fc9648a215a5ee5712a4ea",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00018.mkv"
+    "part_00019.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
