@@ -2,13 +2,13 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T19:05:08.427Z",
+  "updated_at": "2026-12-16T19:08:10.794Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 1342,
+    "visible_video_count": 1399,
     "observed_range": [
       0,
-      1342
+      1399
     ],
     "missing_within_observed_range": [
       1
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1128,
-  "translation_edit_count": 198,
+  "new_tag_rows_count": 1135,
+  "translation_edit_count": 199,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -24845,11 +24845,215 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00448.mp4",
+      "source_sha256": "48f00460d2166258f08c0f41d3b66e27510a31baac772a2132494398a5d6026e",
+      "source_drive_id": "1F8MTy0Aj2TPRvFrG_xjIjpImfZ25vf0P",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 992,
+          "key": "0x5759FA1F",
+          "record_id": "story000:849:7540",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s Jason đồng ý, khớp bản ngắn của Jason chứ không lấy biến thể Lucia dài hơn. 298–370s tóc/trang điểm là menu."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "992",
+          "key": "0x5759FA1F",
+          "rec": "story000/849/7540",
+          "en": "\"Hell yeah, I'm down.\"",
+          "old": "Quá được, tôi tham gia.",
+          "vi": "Được chứ, chơi luôn!",
+          "timecode_s": 154,
+          "why": "Jason đồng ý hào hứng, không nói trang trọng ‘tôi tham gia’. Bản ghi dùng chung nên không gán đại từ cho người nghe.",
+          "commits": [
+            "6b5b0a2b409e034ee12be4fa5e0d7c210388cb5f",
+            "fac85da10ae59a9c8aab9e9ae679b0205756aac5"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 992,
+          "commit": "937604d5fbeb1b7f4294f344a99e92caf34fa68d",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00449.mp4",
+      "source_sha256": "28c3e3b9f6abb9a4b0718b6aadbee9a7d2836b43868594a4943c06e963f58c8e",
+      "source_drive_id": "1rd_crIpvfDEGlTMRAltJMECrNi42DbFG",
+      "duration_s": 380,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Local cự, 322s Stranger báo xong trong tiệm; cả hai đều câu ngắn phổ biến. 130–298s giao diện ngoại hình."
+      ],
+      "pending_records": [
+        "Hai cue ngắn chưa chọn giữa nhiều bản ghi."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00450.mp4",
+      "source_sha256": "1e129e909957786a1b721956057b9008e7635a3482551707fc9f6d891ce7fcb2",
+      "source_drive_id": "1YjBKDIbwCZjG8aYlZC-UtOxqYwY_lW0n",
+      "duration_s": 339.472667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 761,
+          "key": "0x0C663574",
+          "record_id": "story000:296:22",
+          "en": "San4San",
+          "vi": "San4San",
+          "timecode_s": 34
+        },
+        {
+          "patch": 977,
+          "key": "0x2A5C052F",
+          "record_id": "story000:849:85",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 226
+        },
+        {
+          "patch": 996,
+          "key": "0x922A8CCA",
+          "record_id": "story000:849:9688",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s tag San4San gọi Dre, không suy danh tính từng người. 226s và 298s Jason là lượt riêng. Mục vật phẩm là HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 761,
+          "commit": "be0bb7e9216a5878c6e0387ffe94c44366956d97",
+          "n": 1
+        },
+        {
+          "patch": 977,
+          "commit": "d7089939705b582929a11d458f9a53230ed88dab",
+          "n": 1
+        },
+        {
+          "patch": 996,
+          "commit": "d181290e4698c233fec9e87796f1429530336a0a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00451.mp4",
+      "source_sha256": "142fa7dcce7c62640f917514e6c101c9ac67a22e30b89eb8cc53e75ca00b1dd2",
+      "source_drive_id": "1xd8w1NS34wgE2Wg1FaYzkfTIrcIhV1Dz",
+      "duration_s": 45.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Các khung mẫu chủ yếu lái xe và bảng thông số, không có lời đủ căn cứ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00452.mp4",
+      "source_sha256": "c9d63e767b60479072c1d58f7c1d5dda01b2c80fcb52335a18efe09ca3bf5234",
+      "source_drive_id": "1ND1Rqgy2mvaIWgwnXKKqSHcQV0Tl7tav",
+      "duration_s": 385.067333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 995,
+          "key": "0xBF4E5A35",
+          "record_id": "story000:849:8959",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        },
+        {
+          "patch": 1095,
+          "key": "0x66EA5A7B",
+          "record_id": "story000:1016:635",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        },
+        {
+          "patch": 1096,
+          "key": "0x2DD0E849",
+          "record_id": "story000:1016:987",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Jason nói ‘I think’ nên chưa khẳng định người kia được quý. 322s nói chán vì chẳng có gì làm; 346s Lucia hỏi anh thấy mình đã tự quyết định được chưa. Các tên phố 226/250s là bản đồ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 995,
+          "commit": "5c7de3819725b4b8a96cd8a3b3e16579e124ab84",
+          "n": 1
+        },
+        {
+          "patch": 1095,
+          "commit": "c6464ab7db690015f726448eb635ddae5a744f10",
+          "n": 1
+        },
+        {
+          "patch": 1096,
+          "commit": "72561300e95478bf60e08b22e25304d33f50015b",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00448.mp4"
+    "part_00453.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
