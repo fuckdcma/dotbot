@@ -2,46 +2,17 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:46:33.193Z",
+  "updated_at": "2026-12-16T14:47:40Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 241,
+    "visible_video_count": 363,
     "observed_range": [
       0,
-      271
+      364
     ],
     "missing_within_observed_range": [
       1,
-      193,
-      195,
-      232,
-      234,
-      236,
-      237,
-      238,
-      242,
-      247,
-      248,
-      249,
-      251,
-      252,
-      253,
-      254,
-      255,
-      256,
-      257,
-      259,
-      260,
-      261,
-      262,
-      263,
-      264,
-      265,
-      266,
-      267,
-      268,
-      269,
-      270
+      331
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
@@ -2382,6 +2353,65 @@
       ]
     },
     {
+      "filename": "part_00028.mkv",
+      "source_sha256": "fb441aedc4cfaacba6bff2ff2c33805b3ad20f284d75d7b2ce809970d382807c",
+      "duration_s": 785.354,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 200,
+          "key": "0xE8FB0859",
+          "record_id": "final:246:193",
+          "en": "Local",
+          "vi": "Người dân",
+          "timecode_s": 130
+        },
+        {
+          "patch": 865,
+          "key": "0xDF2D172C",
+          "record_id": "story000:567:406",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 754
+        },
+        {
+          "patch": 934,
+          "key": "0x5CE67622",
+          "record_id": "story000:742:131",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Tourist and 130s Local are ambient dialogue, not quest narration. The 322s message names Lucia using Yolanda's phone; do not assign it to Yolanda.",
+        "At 754s Jason is the game subtitle even while Kenton is the named contact. The underwater section mostly shows diving HUD in sampled frames."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 200,
+          "commit": "5483b68929985f15805ad4373474a6d8f9d81853",
+          "n": 1
+        },
+        {
+          "patch": 865,
+          "commit": "1d04db44dd303025a058632a4b023034164503bd",
+          "n": 1
+        },
+        {
+          "patch": 934,
+          "commit": "a01671f06bce60a23ad8a563155479cb7e581e8b",
+          "n": 1
+        }
+      ]
+    },
+    {
       "filename": "part_00029.mkv",
       "source_sha256": "413b695853b78020e91a12bdc2840be82fb5c6f3e9db11b1767f2a73e4875779",
       "duration_s": 780.281,
@@ -2510,65 +2540,6 @@
           "patch": 934,
           "commit": "359053e5ad6d49572e6c5211169412d19f3e6a57",
           "n": 3
-        }
-      ]
-    },
-    {
-      "filename": "part_00028.mkv",
-      "source_sha256": "fb441aedc4cfaacba6bff2ff2c33805b3ad20f284d75d7b2ce809970d382807c",
-      "duration_s": 785.354,
-      "scope": "sample_pass_not_line_complete",
-      "frame_evidence": "timeline frames and targeted subtitle crops",
-      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
-      "new_exported_tags": [
-        {
-          "patch": 200,
-          "key": "0xE8FB0859",
-          "record_id": "final:246:193",
-          "en": "Local",
-          "vi": "Người dân",
-          "timecode_s": 130
-        },
-        {
-          "patch": 865,
-          "key": "0xDF2D172C",
-          "record_id": "story000:567:406",
-          "en": "Jason",
-          "vi": "Jason",
-          "timecode_s": 754
-        },
-        {
-          "patch": 934,
-          "key": "0x5CE67622",
-          "record_id": "story000:742:131",
-          "en": "Tourist",
-          "vi": "Du khách",
-          "timecode_s": 58
-        }
-      ],
-      "existing_tag_reconfirmed": [],
-      "observations": [
-        "58s Tourist and 130s Local are ambient dialogue, not quest narration. The 322s message names Lucia using Yolanda's phone; do not assign it to Yolanda.",
-        "At 754s Jason is the game subtitle even while Kenton is the named contact. The underwater section mostly shows diving HUD in sampled frames."
-      ],
-      "pending_records": [],
-      "translation_edits": 0,
-      "translation_changes": [],
-      "tag_commits": [
-        {
-          "patch": 200,
-          "commit": "5483b68929985f15805ad4373474a6d8f9d81853",
-          "n": 1
-        },
-        {
-          "patch": 865,
-          "commit": "1d04db44dd303025a058632a4b023034164503bd",
-          "n": 1
-        },
-        {
-          "patch": 934,
-          "commit": "a01671f06bce60a23ad8a563155479cb7e581e8b",
-          "n": 1
         }
       ]
     },
@@ -3332,7 +3303,7 @@
         }
       ],
       "observations": [
-        "58s Lumia/Brian overlays are two game speakers; Lucia addressing Cal about the woman's age is not a literal family relationship.",
+        "58s Lucia/Brian overlays are two game speakers; Lucia addressing Cal about the woman's age is not a literal family relationship.",
         "226s Mattia tag belongs only to the bright span; Can I get a picture? is a dim separate voice. At 298s Kat's grazie remains Italian."
       ],
       "pending_records": [
@@ -3797,21 +3768,41 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-16T13:51:20Z",
-    "started_at": "2026-12-16T13:51:37.339733Z",
-    "recorded_at": "2026-12-16T14:17:00Z",
-    "run_wall_seconds": 1523,
-    "seconds_from_schedule": 1540,
-    "source_seconds": 10113.331,
-    "clips_sampled": 18,
-    "new_exported_tag_rows": 90,
+    "scheduled_for": "2026-12-16T14:21:20Z",
+    "started_at": "2026-12-16T14:22:58.892010+00:00",
+    "recorded_at": "2026-12-16T14:47:40Z",
+    "run_wall_seconds": 1481,
+    "seconds_from_schedule": 1580,
+    "source_seconds": 14235.954,
+    "clips_sampled": 36,
+    "new_exported_tag_rows": 99,
     "translation_edits": 10,
     "prefetched": [
-      "part_00019.mkv",
-      "part_00020.mkv"
+      "part_00055.mp4",
+      "part_00056.mp4"
     ],
-    "next_scheduled_for": "2026-12-16T14:21:20Z",
-    "end_reason": "Preserve the two-minute non-overlap buffer; next group needs room for reviewing, committing and verifying, beyond the time remaining after evidence and cache readback.",
-    "limits": "Sampled images and subtitles plus local ASR for navigation; not complete listening or line-by-line QA."
-  }
+    "next_scheduled_for": "2026-12-16T14:51:20Z",
+    "end_reason": "Next two clips are verified and staged. Stopped to complete repo readback and preserve the two-minute non-overlap buffer.",
+    "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
+  },
+  "run_history": [
+    {
+      "scheduled_for": "2026-12-16T13:51:20Z",
+      "started_at": "2026-12-16T13:51:37.339733Z",
+      "recorded_at": "2026-12-16T14:17:00Z",
+      "run_wall_seconds": 1523,
+      "seconds_from_schedule": 1540,
+      "source_seconds": 10113.331,
+      "clips_sampled": 18,
+      "new_exported_tag_rows": 90,
+      "translation_edits": 10,
+      "prefetched": [
+        "part_00019.mkv",
+        "part_00020.mkv"
+      ],
+      "next_scheduled_for": "2026-12-16T14:21:20Z",
+      "end_reason": "Preserve the two-minute non-overlap buffer; next group needs room for reviewing, committing and verifying, beyond the time remaining after evidence and cache readback.",
+      "limits": "Sampled images and subtitles plus local ASR for navigation; not complete listening or line-by-line QA."
+    }
+  ]
 }
