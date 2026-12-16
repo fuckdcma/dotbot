@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:17:23.741Z",
+  "updated_at": "2026-12-16T16:17:31.108Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 541,
+  "new_tag_rows_count": 542,
   "translation_edit_count": 55,
   "files_sample_reviewed": [
     {
@@ -10558,11 +10558,43 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00184.mp4",
+      "source_sha256": "e880bd4e8e62c62bc1ac65f1a9a25da907b91d2447d2f04f677ce069fb96ae52",
+      "duration_s": 52.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1069,
+          "key": "0x68317BB5",
+          "record_id": "story000:893:390",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 21
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cảnh chờ ngoài tiệm nối lượt gặp Bill; Lucia nói trực tiếp với Dunk. Dunk nói sẽ tự mở lời. Chỉ chọn câu ghép an toàn, không gắn key theo một phần phụ đề."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1069,
+          "commit": "0a1b46b4511880d15c9dee822e8151bbb3705898",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00184.mp4"
+    "part_00185.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
