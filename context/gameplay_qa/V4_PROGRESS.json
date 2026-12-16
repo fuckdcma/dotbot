@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:29:29.475Z",
+  "updated_at": "2026-12-16T14:29:33.840Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 127,
+  "new_tag_rows_count": 129,
   "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
@@ -2279,11 +2279,66 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00026.mkv",
+      "source_sha256": "4e254f862d888a3ae13976f45729f548db5c2ac10a92c18475045525fb90928d",
+      "duration_s": 608.008,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 228,
+          "key": "0xAC4C2995",
+          "record_id": "final:286:227",
+          "en": "Tourists",
+          "vi": "Du khách",
+          "timecode_s": 298
+        },
+        {
+          "patch": 877,
+          "key": "0xEA7B61D1",
+          "record_id": "story000:587:45",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Andy's message and 490s Jason-to-Bret Vogel message are UI text. Outfit means the operation, not clothing in that message; existing Vietnamese is compatible.",
+        "At 298s the ambient label says Tourists (plural), while 322s flower vendor speaks with Clerk label. Did not apply the label to generic unlinked farewells."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 514,
+          "keys": [
+            "0x44D79D9F",
+            "0xA8BB0553"
+          ],
+          "reason": "Generic short line with duplicate English; retained as evidence without guessing."
+        }
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 228,
+          "commit": "6ef58ecc0e97e35ddd0363a0190a599e35bccd9f",
+          "n": 1
+        },
+        {
+          "patch": 877,
+          "commit": "639b524d2a92d8982719c15b3867fb2beb8cf363",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00026.mkv"
+    "part_00027.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
