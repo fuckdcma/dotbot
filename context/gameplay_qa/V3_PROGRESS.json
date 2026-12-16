@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 183,
+  "completed_clip_count": 188,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 183,
+  "next_file_index": 188,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T07:23:49.499Z",
+  "updated": "2026-12-16T07:26:56.591Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -282,7 +282,16 @@
     "context/gameplay_qa/v3_00178-00182_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_688.tsv",
     "translated_tagged/american_bot_ready_patch_687.tsv",
-    "translated_tagged/american_bot_ready_patch_689.tsv"
+    "translated_tagged/american_bot_ready_patch_689.tsv",
+    "context/gameplay_qa/v3_00183-00187_pass01.tsv",
+    "context/gameplay_qa/v3_00183-00187_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00183-00187_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00183-00187_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_1056.tsv",
+    "translated_tagged/american_bot_ready_patch_1055.tsv",
+    "translated_tagged/american_bot_ready_patch_1123.tsv",
+    "translated_tagged/american_bot_ready_patch_926.tsv",
+    "translated_tagged/american_bot_ready_patch_871.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -295,7 +304,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 288,
+    "verified_english_exact": 295,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -303,12 +312,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T07:21:20+00:00",
     "first_file": 178,
-    "last_file": 182,
-    "clip_count": 5,
-    "source_seconds": 1677.0800000000002,
-    "verified_tags": 4,
-    "total_verified_tags": 288,
-    "verified_translation_fixes": 2,
+    "last_file": 187,
+    "clip_count": 10,
+    "source_seconds": 3515.7873320000003,
+    "verified_tags": 11,
+    "total_verified_tags": 295,
+    "verified_translation_fixes": 3,
     "corrections": [
       {
         "file": 179,
@@ -323,11 +332,18 @@
         "patch": 689,
         "key": "0x7316457C",
         "commit": "68a5c4621175803839f413eb73806b88f8134d15"
+      },
+      {
+        "file": 184,
+        "time_s": 385.3,
+        "patch": 1123,
+        "key": "0x105B527C",
+        "commit": "08498f2ed333868cfdaba4c642d32e29872795ee"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 149,
-    "work_elapsed_seconds_to_checkpoint_write": 159,
-    "batch_size_decision": "Nhóm 5, có 1 clip 61 giây. Giữ khoảng an toàn trước lượt 14:51 và chỉ chốt mốc sau khi kiểm đủ dữ liệu.",
+    "elapsed_seconds_to_checkpoint_write": 337,
+    "work_elapsed_seconds_to_checkpoint_write": 347,
+    "batch_size_decision": "Nhóm 5, tách cặp xưng hô tùy người nghe trong hai cảnh liền.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -373,10 +389,11 @@
     "168:338.8 mới có giữa cue Jason 0x7B2BFB68, chưa dùng làm căn cứ đổi xưng hô cả hàng.",
     "175:384.1 câu hỏi của Jason trùng bốn key tại bảng 277 nên chưa ghi tag key. Không lấy xưng hô của Mia áp sang Viper.",
     "Giữ lời ẩn ngoài khung chưa có cue xác minh cho QA sau.",
-    "178 lời Felipe, 181 lời Raul và 182 tiền ứng có nhiều key giống; chưa ghi tag hàng nếu thiếu variant."
+    "178 lời Felipe, 181 lời Raul và 182 tiền ứng có nhiều key giống; chưa ghi tag hàng nếu thiếu variant.",
+    "186 câu dài Lucia ở hồ không dùng một cue lẻ để sửa toàn hàng."
   ],
   "prefetch_next": [
-    183,
-    184
+    188,
+    189
   ]
 }
