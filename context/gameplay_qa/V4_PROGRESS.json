@@ -2,49 +2,22 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:25:02.188Z",
+  "updated_at": "2026-12-16T16:26:11.501Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 690,
+    "visible_video_count": 739,
     "observed_range": [
       0,
-      717
+      739
     ],
     "missing_within_observed_range": [
-      1,
-      632,
-      640,
-      646,
-      679,
-      683,
-      685,
-      686,
-      687,
-      689,
-      690,
-      691,
-      694,
-      696,
-      697,
-      698,
-      700,
-      701,
-      702,
-      706,
-      707,
-      708,
-      710,
-      711,
-      712,
-      713,
-      715,
-      716
+      1
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 561,
+  "new_tag_rows_count": 566,
   "translation_edit_count": 60,
   "files_sample_reviewed": [
     {
@@ -11015,11 +10988,106 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00189.mp4",
+      "source_sha256": "a849a1b5b9258b58d2ba33cb2a3e218e7eba592fd9d59cb97bef08fdb46628e6",
+      "duration_s": 50.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 796,
+          "key": "0xC240D50A",
+          "record_id": "story000:367:122",
+          "en": "DJ",
+          "vi": "DJ",
+          "timecode_s": 21
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:21 tag DJ sur la radio pendant le trajet, bukan lời người trong xe. Câu khớp variant 2 trong table 367; không áp sang lời NPC cùng cụm 'right on time'."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 796,
+          "commit": "9b8e26f37d3ff3aed0eafbbc11173a60d40897ae",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00190.mp4",
+      "source_sha256": "f54accec1e55a1380c6c8a96d877ba2ebb1f64271a9a21515f107888240921d4",
+      "duration_s": 335.206,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 134,
+          "key": "0x72C87B3B",
+          "record_id": "final:161:584",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 58
+        },
+        {
+          "patch": 914,
+          "key": "0xD34582B0",
+          "record_id": "story000:681:64",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 10
+        },
+        {
+          "patch": 914,
+          "key": "0x41803C4D",
+          "record_id": "story000:681:301",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 34
+        },
+        {
+          "patch": 914,
+          "key": "0x421EAF9E",
+          "record_id": "story000:681:404",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:10 Local nói với cảnh sát trong lúc Lucia có một câu riêng qua cuộc gọi; 00:34 Local trả lời. 00:58 hai dòng tag Cop riêng, không đồng nhất người nói hoặc người nghe. 01:46 chỉ dẫn tìm trong nhà xe là HUD."
+      ],
+      "pending_records": [
+        "00:58 chưa xác nhận người nghe của 'You and me are done, okay?', không đổi đại từ theo nhân vật đang điều khiển."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 134,
+          "commit": "7e7b266913a7ad10cf5b080554a673dc25f129bb",
+          "n": 1
+        },
+        {
+          "patch": 914,
+          "commit": "a767e3b63836f1c562750ed3c4afea0a899dc945",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00189.mp4"
+    "part_00191.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
