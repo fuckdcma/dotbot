@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:05:50.927Z",
+  "updated_at": "2026-12-16T14:05:53.487Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -667,11 +667,34 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00006.mkv",
+      "source_sha256": "736b8c405dd4a06caf6b24f16c42ef2fb25cf41b50c87b58e5ee54c8c57cf34f",
+      "duration_s": 91.214,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "11 timeline frames and cropped subtitles",
+      "audio_evidence": "two local ASR windows, no direct listening claimed",
+      "new_exported_tags": [],
+      "observations": [
+        "At 5s subtitle shows Clerk while objective appears independently. At 85s Brian is displayed as a phone contact being dialed, not as a speaking subtitle."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 5,
+          "keys": [
+            "0xFF2DEA72",
+            "0x5BB86CE7"
+          ],
+          "reason": "Two identical candidate records in same scene; tag present visually, variant unverified."
+        }
+      ],
+      "translation_edits": 0
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00006.mkv"
+    "part_00007.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
