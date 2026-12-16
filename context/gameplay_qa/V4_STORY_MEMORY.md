@@ -519,3 +519,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 
 ### V4 00919–00923: Bret gọi Duval
 - 00923/38–41s: Bret Vogel gọi Duval khi nhân vật vào khu chế biến, rồi nhắc mang đồ vào kho lạnh. Tag xuất ở patch 789/0x21B40B0D, tái xác minh cue patch 790/0xE30A18D4 của 00899. ‘Duval’ là người được gọi trong cue này; không dùng cảnh này để cố định nhãn động hoặc xưng hô ngoài cảnh.
+
+### V4 00924–00928: truyền thông TMi, giày DWNPLY và chặng Jason–Dre’Quan
+- 00924/130–178s: Vypertec và DWNPLY trên đoạn TMi; dòng mờ ‘The Rage God!’ không mặc định do DWNPLY nói. 250–346s là cảnh sau, Dre’Quan và Jason bàn chuyện đôi giày, xe và video; không nhập với tiếng chương trình.
+- 00925–00926: Local trong cửa hàng gắn từng cue; hai dòng sáng Local ở 00925/346s có hai lượt đối đáp. ERIS và các lựa chọn đồ là giao diện. ‘Reps’ chỉ giày nhái.
+- 00927/154s: DWNPLY nêu ví dụ lời nhắn để ký lên đôi giày. ‘Stay in school’ là ‘đừng bỏ học’, không phải chỉ nhắc đi học đủ buổi. 298s Cash City Gang là nhãn hiển thị, không xác định danh tính cá nhân.
+- 00928/34–130s: Dre’Quan nói về Speedshop, và DWNPLY xen lời; tách theo tag. 178–226s là điện thoại, không gán thông tin màn hình cho người đang nói.
