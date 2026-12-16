@@ -1731,3 +1731,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00195 · 00:13 | 0x084CDAF3 | Lucia chọn chiếc xe; đoạn Jason nhận xét và cuộc gọi Valentina sau đó có biến thể, không chốt key. |
 | 00196 · 01:56 | 0x39B14D62 | Elonzo lên tiếng sau lời giới thiệu của Valentina; giữ từng tag riêng. |
 | 00197 · 00:13 | 0xB85DFA40;0xA6FDCB90 | Valentina giới thiệu với Petra. Andrés nói với Jason ở cảnh sau; giữ chính tả dấu và lượt thoại. |
+
+## Gameplay v3 · 198–202
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00198 · 07:04 | 0x7C1F1999 | Valentina phản bác câu không sao của Lucia, đang nói bộ đồ liền thân đã hỏng. |
+| 00199 · 04:30 | 0x465E1599 | Nhân viên pha chế hỏi, câu đáp mờ là lượt khác; đoạn Dre'Quan sau đó riêng. |
+| 00200 · 00:13 | 0x305EE72D;0xEA480C8A | Dre'Quan nói về lịch gặp, Bae-Luxe lên tiếng ở đoạn khác. Lời HUD không ghép với thoại. |
+| 00201 · 01:04 | 0x1FEAFEDD | Bae-Luxe nói trước đó không biết vật là thật, giữ lời kể là nhận thức của nhân vật. |
+| 00202 · 06:03 | 0xE9E31908 | Nate kể về mức tạ lúc mới tập; phân biệt cân nặng cơ thể với khối lượng tạ. |
