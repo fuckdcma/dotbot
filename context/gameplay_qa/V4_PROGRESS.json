@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:24:57.792Z",
+  "updated_at": "2026-12-16T16:25:02.188Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 690,
@@ -44,8 +44,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 558,
-  "translation_edit_count": 58,
+  "new_tag_rows_count": 561,
+  "translation_edit_count": 60,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -10926,11 +10926,100 @@
           "n": 4
         }
       ]
+    },
+    {
+      "filename": "part_00188.mp4",
+      "source_sha256": "ecaf6c12a8931a17d26f05bdde1bb3ecef7214be1533c10bdb1cc2bca45a75fc",
+      "duration_s": 353.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 865,
+          "key": "0x67171CA9",
+          "record_id": "story000:567:495",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 34
+        },
+        {
+          "patch": 866,
+          "key": "0xFBEC438E",
+          "record_id": "story000:567:1077",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 12
+        },
+        {
+          "patch": 869,
+          "key": "0xE42D9411",
+          "record_id": "story000:567:2287",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 6
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:04–00:12/cuộc gọi Dunk–Lucia: câu về niêm phong thùng và hỏi thăm bạn trai thuộc Dunk, còn 'I bet' là Lucia. 00:34 Dunk hẹn nhắn vài địa điểm; tin nhắn sau cuộc gọi là UI. 01:46 mô tả sơn xe là giao diện, không phải thoại."
+      ],
+      "pending_records": [
+        "00:10 'I bet' có nhiều record, không chọn chỉ bằng câu ngắn. 01:46 câu UI patch 537 / 0xC1B3CF1C có thể bỏ 'trong game' khi QA bảng UI; không có bản tagged để áp dụng cùng lượt này."
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "865",
+          "key": "0x67171CA9",
+          "rec": "story000/567/495",
+          "en": "\"~sl:0:3.35~Gonna text you a few spots you might wanna check out...~sl:0~Y'know, just in case.\"",
+          "old": "~sl:0:3.35~Tôi sẽ nhắn vài chỗ có thể cậu muốn xem qua...~sl:0~Biết đấy, để phòng thôi.",
+          "vi": "~sl:0:3.35~Tôi sẽ nhắn cô vài chỗ đáng ghé qua...~sl:0~Phòng khi cần ấy mà.",
+          "timecode_s": 34,
+          "why": "Dunk gọi cho Lucia đang lái xe rồi gửi tin sau cuộc gọi. Giữ tôi–cô của cảnh, tách tin nhắn khỏi câu nói.",
+          "commits": [
+            "7a6d4f1f38934d76e840eb44633b19dcab386a8a",
+            "e87062565f423de42385dfba2f3db99f1b0df159"
+          ]
+        },
+        {
+          "patch": "866",
+          "key": "0xFBEC438E",
+          "rec": "story000/567/1077",
+          "en": "Hope your man is doing okay?",
+          "old": "Mong là bạn trai cậu vẫn ổn?",
+          "vi": "Bạn trai cô vẫn ổn chứ?",
+          "timecode_s": 12,
+          "why": "Dunk hỏi Lucia qua điện thoại sau khi cô đáp ở giây 10; giữ xưng hô 'cô' của cuộc gọi.",
+          "commits": [
+            "5f40073f15ebc55b8887ed3a084ce304010ceed7",
+            "d05446a547c87a098e0b59c8eac6eb4d5a6b4b1c"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 865,
+          "commit": "331251fc7c27a0ff203ea8764e7d2f39e113d499",
+          "n": 1
+        },
+        {
+          "patch": 866,
+          "commit": "95d68f400d3d1baba97a68074ad9258050e96be6",
+          "n": 1
+        },
+        {
+          "patch": 869,
+          "commit": "a6c6ddfdc7e1cd2a20878908652908c77660b2d7",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00188.mp4"
+    "part_00189.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
