@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:07:33.568Z",
+  "updated_at": "2026-12-16T15:09:04.074Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,8 +18,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 231,
-  "translation_edit_count": 23,
+  "new_tag_rows_count": 238,
+  "translation_edit_count": 24,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -4809,11 +4809,111 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00083.mp4",
+      "source_sha256": "484861b823283782ca2e800d7cf07671dd56403b49ed21fb7389817f29afb03c",
+      "duration_s": 391.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 776,
+          "key": "0x773446CB",
+          "record_id": "story000:338:165",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 188
+        },
+        {
+          "patch": 776,
+          "key": "0x69692B39",
+          "record_id": "story000:338:288",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 205
+        },
+        {
+          "patch": 777,
+          "key": "0xAE93B589",
+          "record_id": "story000:338:539",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 178
+        },
+        {
+          "patch": 777,
+          "key": "0xD3C67FEE",
+          "record_id": "story000:338:779",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 184
+        },
+        {
+          "patch": 777,
+          "key": "0x7F2C56BF",
+          "record_id": "story000:338:566",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 202
+        },
+        {
+          "patch": 777,
+          "key": "0x4998FAB7",
+          "record_id": "story000:338:665",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 260
+        },
+        {
+          "patch": 777,
+          "key": "0x5FDB5F5A",
+          "record_id": "story000:338:774",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 272
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Brian giao Jason lấy kiện ở Leonida Bay và chia điểm thả; Brian nói thẳng giao việc cho Jason, không phải Donnie. Riêng Cal bảo Jason dùng vòi áp lực rửa thuyền; xác nhận vệt bẩn trên thân thuyền. Tin nhắn động viên của Lucia không phải phụ đề."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "777",
+          "key": "0x4998FAB7",
+          "rec": "story000/338/665",
+          "en": "\"~sl:0:3.14~Grab the hose, man. Plenty of deep-sea skidmarks to go around.\"",
+          "old": "~sl:0:3.14~Cầm vòi đi ông bạn. Còn cả đống vệt bẩn dưới đáy biển cho cả hai.",
+          "vi": "~sl:0:3.14~Cầm vòi đi, ông bạn. Thân thuyền còn cả đống vệt bẩn, tha hồ mà xịt.",
+          "timecode_s": 260,
+          "why": "Mục tiêu hiện yêu cầu dùng vòi áp lực rửa thuyền; đó là vết bám trên thuyền, không phải vết dưới đáy biển.",
+          "commits": [
+            "8310e248405e3dc38db704fdd30140ec8a4f5b5e",
+            "1e97cd510460e79cffc4b1e02eaeb32b8c7d1ceb"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 776,
+          "commit": "4245e6e4a51122372ef5d02789321335392db0af",
+          "n": 2
+        },
+        {
+          "patch": 777,
+          "commit": "422b14b903f500b2fc9e8ed53332859a072a02a4",
+          "n": 5
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00083.mp4"
+    "part_00084.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
