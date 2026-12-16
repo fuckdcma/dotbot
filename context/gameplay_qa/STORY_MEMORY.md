@@ -1918,3 +1918,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00277 · 05:01 | 0xC8BF3210 | Giorgio nói với người chơi ở bàn bi-a, là cách nói trong cảnh. |
 | 00278 · 02:04–02:10 | 0xDA940483 | Cùng hàng nhưng nhãn chuyển Stranger → Statewide Prosecutor sau khi tự giới thiệu. Ghi riêng theo mốc; không gán nhãn cả hàng. |
 | 00279 · 02:08 | 0x01D318BC | Abe nói vế sáng, lời đáp về Jason là vế mờ. Bị giam không đồng nghĩa đã chịu án tù. |
+
+## Gameplay v3 · 280–284
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00280 · 00:13 | — | Chuyển đổi Jason và Lucia, lời thốt và UI xen kẽ; không gán theo góc quay. |
+| 00281 · 00:19 | — | Đoạn ngắn tiếp cảnh thời tiết xấu, chưa khóa một key thoại đủ rõ. |
+| 00282 · 03:04 | 0xC0BC78CA;0x2C1834CC | Jason hỏi còn bản sao lưu không; Cal ở đoạn sau xin lượt xem trước, không phải một cuộc thoại nối liền. |
+| 00283 · 01:54 | — | Chữ trong màn hình máy tính là lớp UI; không lấy làm lời nhân vật. |
+| 00284 · 00:38 | 0x7E848F31 | Lucia gọi Jason giúp, giữ mức gấp và cặp xưng hô ở hiện tại. |
