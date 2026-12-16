@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 285,
+  "completed_clip_count": 289,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 285,
+  "next_file_index": 289,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T08:30:00.854Z",
+  "updated": "2026-12-16T08:32:10.642Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -408,7 +408,11 @@
     "context/gameplay_qa/v3_00280-00284_tag_evidence.tsv",
     "context/gameplay_qa/v3_00280-00284_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_707.tsv",
-    "translated_tagged/american_bot_ready_patch_706.tsv"
+    "translated_tagged/american_bot_ready_patch_706.tsv",
+    "context/gameplay_qa/v3_00285-00288_pass01.tsv",
+    "context/gameplay_qa/v3_00285-00288_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00285-00288_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00285-00288_verified_fixes.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -421,20 +425,20 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 413,
+    "verified_english_exact": 417,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
-  "prefetch_verified_count": 2,
+  "prefetch_verified_count": 73,
   "last_batch": {
     "scheduled_for": "2026-12-16T08:21:20+00:00",
     "first_file": 270,
-    "last_file": 284,
-    "clip_count": 15,
-    "source_seconds": 6654.012,
-    "verified_tags": 13,
-    "total_verified_tags": 413,
-    "verified_translation_fixes": 6,
+    "last_file": 288,
+    "clip_count": 19,
+    "source_seconds": 7683.371999999999,
+    "verified_tags": 17,
+    "total_verified_tags": 417,
+    "verified_translation_fixes": 8,
     "corrections": [
       {
         "file": 270,
@@ -477,12 +481,26 @@
         "patch": 706,
         "key": "0x7E848F31",
         "commit": "eca6b2eacd1fc17ae2d24113d8452a0f6d9d6ba6"
+      },
+      {
+        "file": 285,
+        "time_s": 395,
+        "patch": 701,
+        "key": "0x7DD2C285",
+        "commit": "e17bcaff246c6df6885acb78a717495d4bac4101"
+      },
+      {
+        "file": 287,
+        "time_s": 70.8,
+        "patch": 706,
+        "key": "0xD95D27BF",
+        "commit": "b2e82d81bbee8464e332211917252eaf1d895f4e"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 521,
-    "work_elapsed_seconds_to_checkpoint_write": 564,
-    "batch_size_decision": "Nhóm 5 có hai clip ngắn, xử lý liên tục đến nhóm kết v3.",
-    "status": "tagged_gameplay_sample_pass_not_line_complete"
+    "elapsed_seconds_to_checkpoint_write": 651,
+    "work_elapsed_seconds_to_checkpoint_write": 694,
+    "batch_size_decision": [],
+    "status": "tagged_gameplay_sample_pass_complete_not_line_complete"
   },
   "pending": [
     "00000: trước 00:31 và trong các đoạn chuyển cảnh/qua điện thoại còn biến thể chưa gắn đúng key; chưa QA từng dòng.",
@@ -546,10 +564,10 @@
     "264 lời Ah, good hiển thị mờ chưa gán. Các lượt tác vụ trên UI không tính là thoại.",
     "Các câu rất ngắn ở 271–273 chưa khóa biến thể; cảnh thay đổi góc nhìn nên không lấy nhân vật trên màn hình thay speaker.",
     "278 row 0xDA940483 có hai tag theo từng vế, bỏ trống cột cho cả hàng; cân nhắc xưng tôi–cô ở QA từng dòng, giữ tình trạng truy tố dự kiến.",
-    "281 và 283 không thêm tag nếu chưa định danh đủ. 282 câu Méndez dài chỉ kiểm được vế cuối trong mẫu."
+    "281 và 283 không thêm tag nếu chưa định danh đủ. 282 câu Méndez dài chỉ kiểm được vế cuối trong mẫu.",
+    "Rà mẫu v3 đã qua đủ 289 file, chưa QA từng dòng. Chờ đúng nguồn v4 do Tung cấp; giữ các biến thể và lời mờ chưa có bằng chứng."
   ],
-  "prefetch_next": [
-    285,
-    286
-  ]
+  "prefetch_next": "Hoàn tất v3; đoạn cuối là outro, không mở nguồn khác nếu chưa có link v4.",
+  "sample_pass_status": "complete",
+  "awaiting_v4_source": true
 }
