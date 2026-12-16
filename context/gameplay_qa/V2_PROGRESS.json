@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 184,
+  "completed_sample_pass_count": 185,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 185,
+  "next_file_index": 186,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -332,7 +332,10 @@
     "context/gameplay_qa/v2_00183-00183_verified_fixes.tsv",
     "context/gameplay_qa/v2_00184-00184_pass01.tsv",
     "context/gameplay_qa/v2_00184-00184_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00184-00184_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00184-00184_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00185-00185_pass01.tsv",
+    "context/gameplay_qa/v2_00185-00185_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00185-00185_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -520,72 +523,52 @@
     "00181: biến thể trùng của cuộc gọi bệnh viện chưa xác định; đoạn trên tàu còn giọng qua bộ đàm, câu chồng và tiếng ngoài khung.",
     "00182: phụ đề Vinny: và SQLite ghi Jason tại 0x3C2F1AE5 chưa thống nhất; cue podcast và các giọng bộ đàm chưa khoá người nói/biến thể.",
     "00183: tiếng hiệu ứng lấn thoại ở nửa đầu, chưa gán đủ lời radio/ngoài khung; tên người nói trong cuộc gọi và biến thể được xem riêng.",
-    "00184: câu bỏ đời phạm tội có key trùng; phân biệt hồi tưởng được kể lại, tiếng cuộc gọi và các vai giữa Abe/Sandy. Chưa gán hết lời chồng cuối clip."
+    "00184: câu bỏ đời phạm tội có key trùng; phân biệt hồi tưởng được kể lại, tiếng cuộc gọi và các vai giữa Abe/Sandy. Chưa gán hết lời chồng cuối clip.",
+    "00185: câu hỏi ân xá có hai nguồn trùng; lời ngoài khung và thoại lẫn hiệu ứng cuối clip chưa gán."
   ],
-  "updated": "2026-12-16T00:54:33.000Z",
+  "updated": "2026-12-16T01:22:47.000Z",
   "last_batch": {
-    "scheduled_for": "2026-12-16T00:51:20+00:00",
-    "first_file": 184,
-    "last_file": 184,
+    "scheduled_for": "2026-12-16T01:21:20+00:00",
+    "first_file": 185,
+    "last_file": 185,
     "clip_count": 1,
-    "source_seconds": 1386.673,
-    "elapsed_seconds_to_checkpoint_write": 193,
-    "work_elapsed_seconds_to_checkpoint_write": 143,
-    "batch_size_decision": "00184+00185 gần 50 phút; rà riêng 00184 nhiều hội thoại. 00185 và 00186 tổng gần 49 phút nên ưu tiên 00185 riêng; cả hai đã tải và đối chiếu SHA.",
+    "source_seconds": 1593.148,
+    "elapsed_seconds_to_checkpoint_write": 87,
+    "work_elapsed_seconds_to_checkpoint_write": 123,
+    "batch_size_decision": "00185 và 00186 gần 49 phút nên rà riêng 00185. 00186–00187 đã tải, khớp SHA; cộng 34:29, có thể rà cùng lượt nếu đủ thời gian xác minh.",
     "open_cue_categories": [
       "key thoại trùng",
-      "lời kể so với cảnh hiện tại",
-      "nhiều lượt thoại qua điện thoại"
+      "thoại lẫn hiệu ứng",
+      "cuộc gọi kể lại cảnh trước"
     ],
     "corrections": [
       {
-        "file": 184,
-        "patch": 705,
-        "key": "0x7C8ABE1A",
-        "commit": "5e0587bcd4c3902fa1224c42f3eec662a72f6593",
-        "report": "context/gameplay_qa/v2_00184-00184_verified_fixes.tsv"
+        "file": 185,
+        "patch": 709,
+        "key": "0xDA940483",
+        "commit": "c22809ffc538131f1fced5b3cd3e64ab7e98aca0",
+        "report": "context/gameplay_qa/v2_00185-00185_verified_fixes.tsv"
       },
       {
-        "file": 184,
-        "patch": 705,
-        "key": "0xCC65DDCF",
-        "commit": "5e0587bcd4c3902fa1224c42f3eec662a72f6593",
-        "report": "context/gameplay_qa/v2_00184-00184_verified_fixes.tsv"
+        "file": 185,
+        "patch": 712,
+        "key": "0xF5813A5D",
+        "commit": "bf0a3ece40e5a3a6a43fae4de4dc2dd33f9ad80d",
+        "report": "context/gameplay_qa/v2_00185-00185_verified_fixes.tsv"
       },
       {
-        "file": 184,
+        "file": 185,
         "patch": 710,
-        "key": "0xA92D8A04",
-        "commit": "c45663e505096d11d4613a29d53f791224e6e9ec",
-        "report": "context/gameplay_qa/v2_00184-00184_verified_fixes.tsv"
-      },
-      {
-        "file": 184,
-        "patch": 711,
-        "key": "0xDEDBF44A",
-        "commit": "8339da102db19f2b8ea9dbfeb4da99e7fe77da32",
-        "report": "context/gameplay_qa/v2_00184-00184_verified_fixes.tsv"
-      },
-      {
-        "file": 184,
-        "patch": 711,
-        "key": "0xDC81F0AC",
-        "commit": "8339da102db19f2b8ea9dbfeb4da99e7fe77da32",
-        "report": "context/gameplay_qa/v2_00184-00184_verified_fixes.tsv"
-      },
-      {
-        "file": 184,
-        "patch": 865,
-        "key": "0x9A6F13AA",
-        "commit": "dfeea186e0e6904192848f18bf4d257c4180d3a9",
-        "report": "context/gameplay_qa/v2_00184-00184_verified_fixes.tsv"
+        "key": "0xE0C5D1F3",
+        "commit": "8047290322055d425a274fdd14ddc23f34ced5d5",
+        "report": "context/gameplay_qa/v2_00185-00185_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete",
     "sqlite_check": {
       "joined_on": "pack/table_index/entry_index/key_hash",
-      "english_exact": 6,
-      "notes": "Khớp văn bản và người nói cả sáu dòng. Câu về Tommy 0xDC81F0AC có cả Lucia và Jason VERIFIED; các câu còn lại đối chiếu người nghe bằng hình/phụ đề."
+      "english_exact": 3,
+      "notes": "Ba câu khớp nguồn; định danh công tố viên bằng cảnh tự giới thiệu, SQLite giữ mã thoại DERIVED. Hai câu của Lucia có speaker VERIFIED."
     }
   },
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
