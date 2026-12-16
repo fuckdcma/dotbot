@@ -1332,3 +1332,18 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00044 · 00:48–04:49 | — | Di chuyển trên nước, trở về khu nhà và có cuộc gọi khác. Màn hình subscribe cuối clip là của người đăng, không phải nội dung game. |
 | 00045 · 01:35–04:05 | 0x0721FA1E | Jason vào ngân hàng Fleeca, nói với nhân viên về ứng dụng; giao diện và lời nhân vật là hai nguồn riêng. |
 | 00045 · 04:55–06:20 | 0xCAEF7F22 | Jason nói với Lucia ở nhà về dự tính đi Liberty State. Đây là dự tính trong cảnh, không xác nhận hai người đã đi. Nối 00046. |
+
+## Gameplay v3 · 46–50
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00046 · 00:10–02:17 | — | Nối cảnh ở nhà rồi Jason gặp Brian. Tách TV trong phòng và lời người đang đứng trong phòng. |
+| 00046 · 03:45 | 0x0C346BDC | Cal mời Jason một chai bia, gọi Jay. Không coi one là vật chưa xác định trong câu này. |
+| 00047 · 00:10–06:20 | 0x755AAAE3 | Jason và Lucia nói trong chuyến bay, có cuộc gặp trên nước; tên SMS Jason trên HUD không đổi tag Lucia. |
+| 00048 · 00:10–02:59 | 0xCF7FBC49;0x997D51C0 | Lucia nói riêng với Jason. Điều kể về người có thế lực là lời Lucia, không khẳng định độc lập. |
+| 00048 · 05:05 | 0x69B17CF0 | Cán bộ giám sát hỏi Jason về Lucia. Lấy đúng Tagname_EN là Parole Officer, không đoán tên. |
+| 00049 · 00:11–02:18 | 0x6F25A4EE;0x7349DA89 | Tách lời Lucia với cán bộ khỏi tranh luận riêng với Jason trong bếp; xưng hô đổi theo người nghe. |
+| 00050 · 00:10–05:06 | — | Jason đi qua nhiều cảnh; SMS, cảnh báo HUD và lời ngoài khung riêng, không gán cá nhân từ nhãn Kingfishers. |
+| 00050 · 05:48 | 0x7F504D6E | Brian nói lúc Jason tới gặp, không gộp lời của khách trước đó. Nối 00051. |
