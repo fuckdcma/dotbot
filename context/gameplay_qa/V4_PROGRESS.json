@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:23:09.352Z",
+  "updated_at": "2026-12-16T18:24:30.471Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1175,
@@ -45,8 +45,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 979,
-  "translation_edit_count": 161,
+  "new_tag_rows_count": 985,
+  "translation_edit_count": 163,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -20768,11 +20768,209 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00356.mp4",
+      "source_sha256": "3dddf3830b58c8f51d20eda7f145536a92b0a37681a8ab36111e3906e520a6c1",
+      "source_drive_id": "1Bs-ekFf1jge2iwW0a-Ge9b56NhtVOyTh",
+      "duration_s": 394.366667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 240,
+          "key": "0xE9365F75",
+          "record_id": "final:303:457",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 274
+        },
+        {
+          "patch": 279,
+          "key": "0x3D3DF8AC",
+          "record_id": "final:347:344",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 272
+        },
+        {
+          "patch": 427,
+          "key": "0x875A97EE",
+          "record_id": "final:536:346",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 268
+        },
+        {
+          "patch": 427,
+          "key": "0x05B9B33F",
+          "record_id": "final:536:293",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 270
+        },
+        {
+          "patch": 994,
+          "key": "0x982E34D6",
+          "record_id": "story000:849:8432",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "268–274s nhiều lượt cùng nhãn Kolt & Associates nhưng màu khác; không suy danh tính chung. 340–346s Jason báo cảnh sát đang tới; nút Pills là UI."
+      ],
+      "pending_records": [
+        "270s Don't let 'em take nothing trùng 3 bản ghi; không gán chỉ theo nhãn."
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "240",
+          "key": "0xE9365F75",
+          "rec": "final/303/457",
+          "en": "\"Bet, bitch!\"",
+          "old": "Chuẩn, đồ chó!",
+          "vi": "Được thôi, đồ chó!",
+          "timecode_s": 274,
+          "why": "Câu đáp gắt trong đối đầu, không phải công nhận một thông tin đúng; giữ lực chửi hiện có.",
+          "commits": [
+            "d96f0c2cec836f7ae66476f18e99fb6524173eba",
+            "848b63316b3359eeaa6f5df3a17a267a6f044c20"
+          ]
+        },
+        {
+          "patch": "994",
+          "key": "0x982E34D6",
+          "rec": "story000/849/8432",
+          "en": "Bunch of cops pullin' up!",
+          "old": "Cả đám cảnh sát vừa tới!",
+          "vi": "Cả đám cảnh sát đang tới!",
+          "timecode_s": 346,
+          "why": "Câu Jason báo họ đang kéo đến, nối ‘They’re comin!’ ở 340s, không báo sự việc đã xảy ra xong.",
+          "commits": [
+            "7507a1e4b6fd882d8843f91df58881076f0e9178",
+            "25bcb68f2cd9b0f899e6769ef40b21aba74de615"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 240,
+          "commit": "ec65b76e9d123113079d80f7bc6b4cd44c140515",
+          "n": 1
+        },
+        {
+          "patch": 279,
+          "commit": "ccab8ccfa9ca7c3817dc02c8f2387a1c82246864",
+          "n": 1
+        },
+        {
+          "patch": 427,
+          "commit": "60978dd581126f590c5e0aa88a4e1c140b9dd9bc",
+          "n": 2
+        },
+        {
+          "patch": 994,
+          "commit": "9945f98f53251a7aa9d7c3cd82483eaf38928843",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00357.mp4",
+      "source_sha256": "7ba3e877fd1cfa6fa3512b4dfea7231dfbf2d9f0f594e19f9c9c75920bcbb8aa",
+      "source_drive_id": "1TVeeVHhJF_A-vm7rY_JQQ82mLzkstG50",
+      "duration_s": 312.98,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s hiện Jason chửi bộc phát; Goddammit! có nhiều biến thể, không chọn key. Các mốc còn lại chủ yếu là lái xe và chuyển cảnh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00358.mp4",
+      "source_sha256": "b9f82447fb14b13764ac31313f42b39e33ae21caf3a8353bbdff014a3ea7fe19",
+      "source_drive_id": "1uP70HSjnZQTvB_74vC9kvcRRCLjLkVGN",
+      "duration_s": 84.100667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 996,
+          "key": "0xB47E8C81",
+          "record_id": "story000:849:9689",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 13
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s Jason nói nếu còn ở quanh đây thì cần đổi diện mạo; không xác nhận hai người đã quyết định ở lại. 77s Gulf of Leonida/Butternut Rd là nhãn bản đồ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 996,
+          "commit": "c488014cd705f278545bd18578dec190a66bcfcc",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00359.mp4",
+      "source_sha256": "898eebc5c0eb9d733dc2df2d49f4746a8d026448baa31e8217f1238d504d8972",
+      "source_drive_id": "1v3JGXkPXnK3lkGzPR_olwEkR22iXn6rP",
+      "duration_s": 307.233333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Các khung lấy mẫu chủ yếu lái xe, chỉ dẫn GPS và HUD; không có phụ đề đủ căn cứ để gán lời."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00360.mp4",
+      "source_sha256": "0bf2b37a255eb4dc328ada203f158bc478e8b93172611c4fa0dbdb867c3a32c6",
+      "source_drive_id": "1BxY5xfpFJvewwMGQUW0xAjZezAX2Y329",
+      "duration_s": 88.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s giao diện chỉ số; 21–61s cảnh dưới nước và lên bờ, không có phụ đề đủ căn cứ trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00356.mp4"
+    "part_00361.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
