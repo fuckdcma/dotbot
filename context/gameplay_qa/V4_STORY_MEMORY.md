@@ -665,3 +665,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01122–01126: Kordell, ổ cứng và Kyle
 - 01122 Jason thuật lại lời về Kordell trước khi chính Kordell có cue. Lucia nêu khả năng tiếp cận; 01123 cô nói chưa rõ ổ cứng có gì. Không chuyển giả thuyết thành kết luận.
 - 01124/202s lời gọi Kyle mang tag Jason; bản ghi Lucia trùng English giữ riêng. Lectro/Stanier là tên xe, không phải tag giọng.
+
+### V4 01127–01131: lời mỉa tài xế và cuộc nói chuyện về luật sư
+- 01128/370s Driver mắng người chắn đường; ‘get off on’ là lời mỉa ‘khoái’, không phải miêu tả hưng phấn. Lucia khen Jay ở cue trước có hai bản ghi trùng, giữ nguyên.
+- 01131 Lucia nói không báo cho mẹ và nêu điều kiện liên quan luật sư, không phải việc đã chắc; các mẫu xe và mục tiêu trên map không phải thoại.
