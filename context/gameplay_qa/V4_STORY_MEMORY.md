@@ -452,3 +452,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00735/34s Kenton báo mình bị kẹt khi nước tràn vào, không nói riêng về chân. 00736/37s Kenton lại nói sau khi nổi lên; 00737/58s Jason hỏi thăm anh, khác tin nhắn cho Lu tại 154s.
 - 00738/178s nhân viên và Jason có hai tag sáng riêng; 274s ‘heat’ trong câu Lucia là cảnh sát. 00739/202s Yasmani chuyển mã Gracias/tío; không suy rộng đâu là cách xưng hô thường trực.
 - 00740/178s khách du lịch trách suýt bị xe tông, không nói đã bị cán. 00743/346s Staff Member nói lương không đáng để ở lại; Locals hiện ở một câu độc lập.
+
+### V4 00745–00764: lượt đi chơi, quầy và Kenton
+- 00746/298s Lucia diễn đạt mong họ nhìn thấy, không phải ‘chắc chắn họ thấy’. 00748/154s chưa định danh ‘she’ chỉ từ một câu. 00752/10s Stranger là tag hiển thị của hồ sơ Marv; 82s Papa Audacity là tin nhắn, khác câu Lucia ở 154s.
+- 00754/37s Clerk chào khách ở Tropik Haze, không trách khách. 00755/10s Yasmani trấn an. 00757/250–298s hồi tưởng của Lucia và Jason tách theo lượt; cuối cảnh chuyển sang nói đi chơi thảnh thơi.
+- 00760/29s ‘I’m down!’ là đồng ý. 00761/322s Kenton nói về lặn tự do. 00762/21s và 00763/34s Vice City Sign xuất hiện trong tin nhắn hoặc điện thoại, không phải tag.
