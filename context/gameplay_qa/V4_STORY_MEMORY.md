@@ -550,3 +550,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00954–00958: Brian, Pete, các biến thể của cảnh
 - 00954/346s Brian nói mỉa, chưa chọn giữa hai bản ghi gần giống. 00955 Brian giới thiệu Pete và nói về tổ chức bí mật theo kiểu gợi hỏi, không khẳng định tên thật.
 - 00956/154s Pete reo vì phấn khích; bỏ cách gọi ‘cưng’ vì ‘baby’ là tiếng đệm ở đây (patch 686). 00957/13s là Lucia. Trong 00958/178s Jason sáng tên ở câu đáp, khác biến thể một hàng có phần đáp mờ sau lời Pete. 274s Lucia nói đồ thuộc Brian; câu Felipe 226s còn hai variant.
+
+### V4 00959–00963: thương lượng và cách gọi trong cuộc gọi
+- 00959: Raul nói ‘maybe’ với mức phần trăm cho cả hai; các hàng lặp nguồn không chứng minh lời đề nghị đã thành thỏa thuận. 00960/13s là tin Dre’Quan; 37s Lucia dùng ‘papi’ như lời trêu riêng.
+- 00961/10 và 58s tách Vagrant khỏi Local; Lucia 202–226s nhắc lại lời người khác về nghỉ hưu, không phải giận dữ đã xác nhận. 00963/250s Criminal là nhãn xuất hiện theo cue, không phải danh tính.
