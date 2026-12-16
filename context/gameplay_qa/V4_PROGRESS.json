@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:27:40.263Z",
+  "updated_at": "2026-12-16T21:29:02.058Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1600,
-  "translation_edit_count": 279,
+  "new_tag_rows_count": 1605,
+  "translation_edit_count": 280,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -14645,10 +14645,190 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00740.mp4",
+      "source_sha256": "5916956bb0fac6b184b4cfa2bea0bd930303d56bcfa40abd24edbc94495cecb7",
+      "source_drive_id": "1tpE4v5hEAdDqKsVAHYL1tZQMafvdr_YU",
+      "duration_s": 378.85,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 119,
+          "key": "0xB67D4BC6",
+          "record_id": "final:143:212",
+          "en": "Tourist",
+          "vi": "Khách du lịch",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "178s Tourist phàn nàn suýt bị xe tông; Stockyard là HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "119",
+          "key": "0xB67D4BC6",
+          "rec": "final/143/212",
+          "en": "What the hell? You almost ran me over!",
+          "old": "Cái quái gì thế? Suýt cán qua tôi đấy!",
+          "vi": "Cái quái gì thế? Suýt tông trúng tôi rồi đấy!",
+          "timecode_s": 178,
+          "why": "Khách du lịch phàn nàn suýt bị xe tông; không nói đã bị cán.",
+          "commits": [
+            "34a93af1c19e6b6b9725df239785c402cf7ea65e",
+            "154ebd15d50228f7d65fc425293fd1b0a1903687"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 119,
+          "commit": "43d5a27dd80f1a52882fdd34ddaf7e36223bc9ef",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00741.mp4",
+      "source_sha256": "00ef4de1ec971bbb27be96fd40b77c187ad9fa9d4a82e6fadf028795261663c8",
+      "source_drive_id": "1mL0DzyVTQY3CTjYnh00d-7f6cyA1MYQN",
+      "duration_s": 374.933333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 793,
+          "key": "0x49AFCC3B",
+          "record_id": "story000:361:219",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Randy xem xe. Sau 82s chủ yếu bản đồ rồi giao diện xem thử/khôi phục."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 793,
+          "commit": "f7e8a81e13cddefa91f2f15c76d09531d166da63",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00742.mp4",
+      "source_sha256": "a2a569ab91b574aee93b1d38f2221f8228bd3fc2c4b58ae3389cf46e1713c8d5",
+      "source_drive_id": "1ZT5iJU-Hyw3BwnDe2ZiiL-rq-itI86Fq",
+      "duration_s": 374.934,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Tourist nói cạnh màn hình điện thoại; 154s Schafter S là tên xe trên ứng dụng, 370s NW 15th St là đường."
+      ],
+      "pending_records": [
+        "106s câu ngắn, chưa chọn ID."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00743.mp4",
+      "source_sha256": "18f8623c284ebe5b106c60c10e6a191be139d924c3023e1b2028e04fa3fbd091",
+      "source_drive_id": "1x1KVrWKg2EnRAHOBuDEFVeP3wNT3yDoa",
+      "duration_s": 380.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 277,
+          "key": "0x678ACC69",
+          "record_id": "final:345:295",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 346
+        },
+        {
+          "patch": 952,
+          "key": "0x1344531F",
+          "record_id": "story000:794:70",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "274s Local đổi ý, 346s Staff Member nói lương không đáng để ở lại đồng thời Locals là tag sáng riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 277,
+          "commit": "e0044070701d1b6580ab1920fef898281dc1a250",
+          "n": 1
+        },
+        {
+          "patch": 952,
+          "commit": "3d7c1dd7228d3dd5179f668b5338a645b3001b98",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00744.mp4",
+      "source_sha256": "9aed1802e00e8d34fa992c4c746571f364456bcf202abea6c2275d4022909aae",
+      "source_drive_id": "162akVZOUUoNKL2yf3gspKivgKY3RypqG",
+      "duration_s": 319.200666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 794,
+          "key": "0x990CA242",
+          "record_id": "story000:361:596",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Driver cảm thán lặp, 202s Randy hỏi tình trạng xe; 226s Reminders là UI, 298s Salton là địa danh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 794,
+          "commit": "31094975109f68a03126fa2f87d68f01efe89384",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00740.mp4"
+    "part_00745.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -14926,6 +15106,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 740,
-  "last_sequential_clip": 739
+  "files_sample_reviewed_count": 745,
+  "last_sequential_clip": 744
 }
