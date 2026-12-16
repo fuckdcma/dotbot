@@ -516,3 +516,6 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00914–00918: câu trêu khi vượt và Locals
 - 00914/10s, 178s: Silas Price nói ‘Later!’ trong cuộc đua. Bản ghi 1145/0x8BB18CC3 có key overtaking và khớp actor với cue 00910; dịch ‘Gặp sau nhé!’ như lời trêu khi bỏ xa, tách khỏi lời chào gặp mặt ở 00910.
 - 00917/13s: Locals là nhãn động khi xe đi ngang; chưa phân được hai bản ghi ambient trùng English nên giữ bản dịch và tag hiện hành, không đẩy thay đổi hàng loạt.
+
+### V4 00919–00923: Bret gọi Duval
+- 00923/38–41s: Bret Vogel gọi Duval khi nhân vật vào khu chế biến, rồi nhắc mang đồ vào kho lạnh. Tag xuất ở patch 789/0x21B40B0D, tái xác minh cue patch 790/0xE30A18D4 của 00899. ‘Duval’ là người được gọi trong cue này; không dùng cảnh này để cố định nhãn động hoặc xưng hô ngoài cảnh.
