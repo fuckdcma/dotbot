@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:09:04.074Z",
+  "updated_at": "2026-12-16T15:09:47.952Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,8 +18,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 238,
-  "translation_edit_count": 24,
+  "new_tag_rows_count": 245,
+  "translation_edit_count": 25,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -4909,11 +4909,118 @@
           "n": 5
         }
       ]
+    },
+    {
+      "filename": "part_00084.mp4",
+      "source_sha256": "7484b8d7d203d2789142d2b6ce2bf4e1293f87606e82b4136dd949c7b8f38689",
+      "duration_s": 394.033333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 775,
+          "key": "0x1454A151",
+          "record_id": "story000:338:25",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        },
+        {
+          "patch": 775,
+          "key": "0xAC91A0F7",
+          "record_id": "story000:338:20",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 130
+        },
+        {
+          "patch": 776,
+          "key": "0xA871B2FC",
+          "record_id": "story000:338:472",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        },
+        {
+          "patch": 776,
+          "key": "0x2FFA27C6",
+          "record_id": "story000:338:199",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        },
+        {
+          "patch": 776,
+          "key": "0xCACFC277",
+          "record_id": "story000:338:50",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        },
+        {
+          "patch": 777,
+          "key": "0x4F0E5677",
+          "record_id": "story000:338:561",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 58
+        },
+        {
+          "patch": 777,
+          "key": "0x0F741B82",
+          "record_id": "story000:338:695",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia và Jason trên Dodo: Jason nói rõ 'cái que' là cần ga, Lucia hỏi đùa 'ngài phi công'; không gộp biến thể 'Sticky thing?' chưa phân biệt. 'Piece' là khẩu dự phòng trong thoại này; HUD và các dòng mờ là nguồn riêng."
+      ],
+      "pending_records": [
+        "Câu 'Sticky thing?' có ba record trùng hệt; chỉ lưu cần đối chiếu, chưa gắn tag key."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "776",
+          "key": "0xA871B2FC",
+          "rec": "story000/338/472",
+          "en": "\"So why you never took me out flying before, Mr. Pilot Man?\"",
+          "old": "Vậy sao trước giờ chưa chở tôi bay bao giờ, ngài phi công?",
+          "vi": "Thế sao trước giờ anh chưa chở em đi bay lần nào, thưa ngài phi công?",
+          "timecode_s": 106,
+          "why": "Lúc cùng bay trên Dodo, Lucia hỏi Jason bằng giọng trêu; ngữ cảnh cùng nhiệm vụ và lời Jason nói trực tiếp với Lucia dùng anh–em.",
+          "commits": [
+            "5cfd8ab3598a482e017f98d57debc3d0eb547e08",
+            "bba0047d81fcbac07e049875da53c0e848b3bddc"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 775,
+          "commit": "448845e898c17600bc0ec3284b2297a0e81978ab",
+          "n": 2
+        },
+        {
+          "patch": 776,
+          "commit": "311c326a1f36ab6eb4457987c44194e708e38fde",
+          "n": 3
+        },
+        {
+          "patch": 777,
+          "commit": "e07d9beafab19890ceb9739d645da462f909636d",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00084.mp4"
+    "part_00085.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
