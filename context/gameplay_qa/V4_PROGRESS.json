@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:05:53.487Z",
+  "updated_at": "2026-12-16T14:07:06.980Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,7 +17,7 @@
     "note": "Uploading; no final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 43,
+  "new_tag_rows_count": 46,
   "translation_edit_count": 2,
   "files_sample_reviewed": [
     {
@@ -690,11 +690,89 @@
         }
       ],
       "translation_edits": 0
+    },
+    {
+      "filename": "part_00007.mkv",
+      "source_sha256": "cebf037404fc3bde66aba8698b64ab36a0325a8ad4cf065299885e23fba2efd9",
+      "duration_s": 684.014,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation only; no direct listening claimed",
+      "new_exported_tags": [
+        {
+          "patch": 775,
+          "key": "0x593E1480",
+          "record_id": "story000:337:71",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 682
+        },
+        {
+          "patch": 869,
+          "key": "0x7DDFA11B",
+          "record_id": "story000:567:2508",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 442
+        },
+        {
+          "patch": 870,
+          "key": "0x09F0B907",
+          "record_id": "story000:567:2883",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 466
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 775,
+          "key": "0x28C4B552",
+          "record_id": "story000:337:80",
+          "en": "Mandy",
+          "vi": "Mandy",
+          "timecode_s": 634
+        }
+      ],
+      "observations": [
+        "370s Brian's Thanks son is in a text notification. Do not add a subtitle tag or infer paternity.",
+        "442s Jason and 466s Brian speak on the call; the phone contact does not replace the speaker label.",
+        "634s Mandy addresses Bert (subtitle plus SQLite listener). By 682s Jason asks about the kitchen sink, not Bert."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 658,
+          "keys": [
+            "0x7A188111",
+            "0x4EBFD66F",
+            "0xF192A679"
+          ],
+          "reason": "Same visible span in multiple branch records."
+        }
+      ],
+      "translation_edits": 0,
+      "tag_commits": [
+        {
+          "patch": 775,
+          "commit": "805ac03cc56c9d1732a211470d0d626dc9d03bf6",
+          "n": 1
+        },
+        {
+          "patch": 869,
+          "commit": "4217c1c2719efe26bf5127fc49b9fdd8d22f3222",
+          "n": 1
+        },
+        {
+          "patch": 870,
+          "commit": "ca43fd7b5c824139662d63b1672c297772096cf4",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00007.mkv"
+    "part_00008.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
