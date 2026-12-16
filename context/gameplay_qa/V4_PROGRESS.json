@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:10:20.387Z",
+  "updated_at": "2026-12-16T15:10:23.927Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,8 +18,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 247,
-  "translation_edit_count": 25,
+  "new_tag_rows_count": 252,
+  "translation_edit_count": 26,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -5061,11 +5061,102 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00086.mp4",
+      "source_sha256": "e23a5a665c6dea646930c0fda7f418f82d8218992d8a8777a68fb32b57f89c9a",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 775,
+          "key": "0x79D76087",
+          "record_id": "story000:338:18",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        },
+        {
+          "patch": 776,
+          "key": "0xF3842C7A",
+          "record_id": "story000:338:306",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 34
+        },
+        {
+          "patch": 776,
+          "key": "0xFD70C2F0",
+          "record_id": "story000:338:64",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        },
+        {
+          "patch": 776,
+          "key": "0xE55423D1",
+          "record_id": "story000:338:82",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        },
+        {
+          "patch": 777,
+          "key": "0x05C75938",
+          "record_id": "story000:338:631",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cùng nhiệm vụ Dodo chơi lại: Jason dặn Lucia nghe hiệu lệnh, Lucia hỏi về giá và phí môi giới; Jason phát hiện thuyền và chỉnh hướng cho Lu. Liên kết lời dặn lúc lên máy bay với lúc ở cạnh thuyền."
+      ],
+      "pending_records": [
+        "Câu Donnie dạy lái có hai record trùng hệt; tạm không gắn tag nếu chưa ghép được nhánh."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "775",
+          "key": "0x79D76087",
+          "rec": "story000/338/18",
+          "en": "\"Lu, remember what I said about doing nothing?\"",
+          "old": "Lu, nhớ tôi đã bảo đừng làm gì không?",
+          "vi": "Lu, em nhớ anh dặn đừng làm gì không?",
+          "timecode_s": 298,
+          "why": "Jason gọi Lucia là Lu và nhắc lại lời dặn ở bến trước khi lên Dodo; đúng người nghe và xưng hô anh–em đã có trong câu dặn cùng lần chơi.",
+          "commits": [
+            "a47ed9eb6db8c1417769369f00f5f27ac8625ef9",
+            "c57f69945af886a65cf0605c5fc3e979061228bd"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 775,
+          "commit": "58e93b1eda28fb398c15f54459db9deb1276d4a9",
+          "n": 1
+        },
+        {
+          "patch": 776,
+          "commit": "31e5f5ed355dcd25178544f41de4eb068b67f010",
+          "n": 3
+        },
+        {
+          "patch": 777,
+          "commit": "10dc8a9c4cf88d7e17100e50da0e4b78f708480d",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00086.mp4"
+    "part_00087.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
