@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:10:31.307Z",
+  "updated_at": "2026-12-16T16:11:55.156Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 514,
+  "new_tag_rows_count": 518,
   "translation_edit_count": 52,
   "files_sample_reviewed": [
     {
@@ -10018,11 +10018,77 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00173.mp4",
+      "source_sha256": "91c968269f2b00ff9ba79400ecb0752f933e4977dd29a80cf371d9b0a7b694ff",
+      "duration_s": 405.667333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 355,
+          "key": "0x4715D97C",
+          "record_id": "final:449:247",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1113,
+          "key": "0x046B721B",
+          "record_id": "story000:1060:39",
+          "en": "Resident",
+          "vi": "Cư dân",
+          "timecode_s": 298
+        },
+        {
+          "patch": 1113,
+          "key": "0x3D4563D2",
+          "record_id": "story000:1060:66",
+          "en": "Resident",
+          "vi": "Cư dân",
+          "timecode_s": 322
+        },
+        {
+          "patch": 53,
+          "key": "0x47783FB0",
+          "record_id": "final:44:411",
+          "en": "Security Guard",
+          "vi": "Nhân viên an ninh",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Security Guard và Cop xuất hiện cùng khung, không đồng nhất với vai trong SQLite. Hai câu Resident khớp Shanese nói với Chester, giữ tag hiển thị Resident thay vì đổi tên."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 355,
+          "commit": "599042bd0c75a75fe5e8ef7c690bf16939260da2",
+          "n": 1
+        },
+        {
+          "patch": 1113,
+          "commit": "1748e87668f56ca7ae6a10c593a8da0499d1c95b",
+          "n": 2
+        },
+        {
+          "patch": 53,
+          "commit": "1a8fd1f39f19ebb5d1b8f4dc5317e9464e1415b4",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00173.mp4"
+    "part_00174.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
