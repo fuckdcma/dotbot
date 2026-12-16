@@ -104,3 +104,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - Dunk gặp lại Lucia; cả hai nhắc “Bill with the Pill”, là biệt danh chứ không phải tag hiển thị. Bill nói đã về hưu. Peaches là chó của Bill; không gán tên đó cho Lucia.
 - Bill vừa hỏi tên người lái là Lucia, sau đó đáp câu của Dunk về “tận nguồn”. Xưng hô trong câu đáp nhắm Dunk, dù Lucia vẫn lái xe. Bill nói nhóm Kolt & Associates đang căng thẳng, không miêu tả họ giật mình.
 - Hai người nói chuyện trên đường về; Lucia dặn không vòng vèo nữa. Các lần phát lại cảnh gặp Dunk ở 00183–00184 không phải diễn biến mới, không đếm lại tag đã khớp.
+
+## V4 00185–00188: sau cuộc gặp Kolt và cuộc gọi Dunk
+- 00185 02:07–02:58: Dunk hỏi về nơi họ sắp vào và sau đó hỏi vì sao Bill cư xử kỳ lạ; Bill lần lượt đáp, rồi nhắc đến Peaches. Không đổi người nghe sang Lucia chỉ vì cô đang lái. Kolt & Associates là nhãn hiển thị, không tự đồng nhất các giọng mang nhãn nhóm.
+- 00186: Bill van xin vì lo cho Peaches. Dunk nói với Lucia về lời hứa và sau đó bảo cô kiếm xe cho cả hai (06:10), không phải chỉ cho Dunk. Không gán câu có hai biến thể trùng chữ khi chưa chọn được nhánh.
+- 00187: Dunk nói nhóm kia ẩn trong khu bowling cũ; Lucia nói anh đã giúp đủ. 00188 00:04–00:34: Dunk gọi hỏi thăm bạn trai Lucia rồi hẹn nhắn các địa điểm. Người đáp ngắn là Lucia; không nhầm lời trong điện thoại với tin nhắn HUD hay streamer.
