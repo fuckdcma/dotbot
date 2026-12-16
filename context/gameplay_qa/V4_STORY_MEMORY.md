@@ -59,3 +59,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00107–00110: Brian thuật lại lời phàn nàn về số hàng. Pilot Pete và Dispatcher là hai giọng khác nhau; giữ NL74573. Donnie nói với đầu mối ở nhà chứa máy bay trước khi chuyện đổ bể. Sau đó về nhà lắp đồ là cảnh riêng: Lucia trêu Jason xem ai nhanh hơn; dòng mờ gọi Donnie không phải lời Donnie.
 - 00112–00116: tin nhắn về Kat và Mattia không phải phụ đề. Cảnh Mattia nói đến FLAM và tác phẩm gấu là quãng đi thuyền; tách lời trầm trồ của Jason và lời nói tiếng Ý của Mattia. Trên du thuyền giữ Maleek Rivers riêng và không gộp những người cùng mang nhãn Stranger.
 - 00117–00118: ở cửa quán, Local hỏi về một người không đến; Mattia chỉ hai nhóm ba khách, không đếm đồ vật. Người dẫn vào khu VIP nói 'Your table'; Mattia hát riêng, không nhập vào lời streamer hoặc HUD.
+
+## V4 00119–00124: Brian, Lori và Doug
+- Mattia nhắc chuyến đi với Kat; sau chuyển cảnh Jason nhận cuộc gọi riêng của Brian rồi Lucia. Tại bến Lori hỏi việc ổn định; Brian đánh giá thái độ của Jason, không phải Lori.
+- Câu “bố nói với mẹ” nằm trong phép ví với Donnie như đứa trẻ bị bắt thò tay vào lọ bánh. Không ghi quan hệ cha mẹ hoặc danh tính người mẹ từ phép ví.
+- Lori nói với Brian rồi dặn cả hai cẩn thận, Brian trao đổi riêng với Jason và Doug. Brian báo Donnie đã chết; ghi là lời Brian trong cảnh, không lấy lời khiêu khích trước đó của Doug làm xác nhận độc lập. Dòng mờ sau câu Lori nói mình ổn chưa xác định người nói.
