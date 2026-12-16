@@ -1442,3 +1442,17 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00084 · 00:13–01:04 | 0x0CA637A1 | Lucia nhờ chuyển lời qua điện thoại; chưa gán người ở đầu dây từ một câu. Cuộc gọi Dunk là cuộc riêng. |
 | 00084 · 06:13–07:20 | — | Lucia đến xưởng, các tên xe và menu sửa xe không phải tag thoại. |
 | 00085 · 00:57–05:33 | 0x71A199E7;0x7D61B8BA | Dunk giật mình khi Lucia tới. Cảnh với Dr. Bill có dòng sáng và lượt đáp mờ chưa gán; giữ riêng. Nối 00086. |
+
+## Gameplay v3 · 86–90
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00086 · 00:15 | 0xC70CDEE2 | Dunk nói với bác sĩ Bill trong xe; tag nhóm ở đoạn sau không đủ để đặt tên cá nhân. |
+| 00087 · 00:10–07:48 | — | Tiếp cuộc gặp và đổi sang phần chơi tối. Câu Dunk nói với Bill có hai key cùng chữ, giữ chờ. |
+| 00088 · 00:13 | 0xDE4EB8E5 | Lucia gọi Dunk bằng biệt danh trêu. Con số trong lời là lời nhân vật, không phải mốc xử lý. |
+| 00088 · 04:33–07:09 | — | Jason trong phòng, rồi cảnh ban ngày riêng. Không kéo tag từ cảnh trước. |
+| 00089 · 00:13–03:41 | 0xDCC80151;0x5B1185C8 | Nhân vật ban đầu hiện Stranger, sau mới hiện Kyle. Giữ đúng tag từng thời điểm; nhánh cảm ơn trong clip này nói với Lucia. |
+| 00089 · 07:09 | 0xC2E39FF3 | Jason nói với Lucia sau chuyển cảnh về phòng. |
+| 00090 · 00:11–06:30 | 0x63401E94 | Lucia nhắc lâu chưa đi ăn ngoài cùng Jason. Phần chơi sau đó tách khỏi lời riêng này. Nối 00091. |
