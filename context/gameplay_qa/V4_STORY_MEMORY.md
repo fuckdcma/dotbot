@@ -457,3 +457,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00746/298s Lucia diễn đạt mong họ nhìn thấy, không phải ‘chắc chắn họ thấy’. 00748/154s chưa định danh ‘she’ chỉ từ một câu. 00752/10s Stranger là tag hiển thị của hồ sơ Marv; 82s Papa Audacity là tin nhắn, khác câu Lucia ở 154s.
 - 00754/37s Clerk chào khách ở Tropik Haze, không trách khách. 00755/10s Yasmani trấn an. 00757/250–298s hồi tưởng của Lucia và Jason tách theo lượt; cuối cảnh chuyển sang nói đi chơi thảnh thơi.
 - 00760/29s ‘I’m down!’ là đồng ý. 00761/322s Kenton nói về lặn tự do. 00762/21s và 00763/34s Vice City Sign xuất hiện trong tin nhắn hoặc điện thoại, không phải tag.
+
+### V4 00765–00784: thuyền, Max Manhours và chuyện làm bố
+- 00765/274s Lure Fish là UI; 00767/10s và 226s Kenton’s Sea Enchantress là tên thuyền, không phải thoại Kenton. 00772/10s Cardio Workout +5% là thông báo. 00774/82s Capri Sound là nhãn địa điểm.
+- 00778/130–154s Marv theo hồ sơ, Stranger trên màn hình; lời than là nước nóng lúc có lúc không. 00780–00781 Northern Albino Raccoon là nhãn động vật.
+- 00782–00783 Max Manhours Bro nhại ngôn ngữ cày cuốc/khởi nghiệp. Giữ điều châm biếm, không đọc các lời khoe thành dữ kiện. 00784/10s Cal trấn an về vai trò làm bố nhưng có hai mục nguồn trùng. 178s Jason nói sẽ cho cậu bé kẹo, chưa làm.
