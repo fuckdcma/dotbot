@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:59:43.061Z",
+  "updated_at": "2026-12-16T16:00:51.576Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 470,
+  "new_tag_rows_count": 472,
   "translation_edit_count": 48,
   "files_sample_reviewed": [
     {
@@ -9123,11 +9123,53 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00154.mp4",
+      "source_sha256": "b39b8c39c4e6bca33c499b8b1fc98e41dc9503a23bb99fb05c9488244c48b5e7",
+      "duration_s": 406.966667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1065,
+          "key": "0xEE8BA49D",
+          "record_id": "story000:888:112",
+          "en": "Vicki",
+          "vi": "Vicki",
+          "timecode_s": 202
+        },
+        {
+          "patch": 1065,
+          "key": "0xCF72EC46",
+          "record_id": "story000:888:300",
+          "en": "Vicki",
+          "vi": "Vicki",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Vicki nói về tiệm làm đẹp trước giờ làm và đề nghị giúp tiền như cách làm hòa. Không chọn nhánh có chữ trùng nếu phụ đề không chứng minh record."
+      ],
+      "pending_records": [
+        "Các câu về thuốc, lời hỏi lại, và cần sa có nhiều record, chưa gắn tag theo nhánh."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1065,
+          "commit": "4da3388a5cfb4752408ca84c130659aaff42c9bc",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00154.mp4"
+    "part_00155.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
