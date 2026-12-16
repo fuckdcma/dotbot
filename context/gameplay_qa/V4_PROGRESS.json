@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T19:02:43.297Z",
+  "updated_at": "2026-12-16T19:05:08.427Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1342,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1122,
-  "translation_edit_count": 195,
+  "new_tag_rows_count": 1128,
+  "translation_edit_count": 198,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -24619,11 +24619,237 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00443.mp4",
+      "source_sha256": "e1ac947e3b70029942ae51228f0c0d655e706ac0e4ab188e4adcfd44a4ff35e9",
+      "source_drive_id": "1Ail7bkiUhNcmTqIar5c0oPieCU_k1Csn",
+      "duration_s": 349.600666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s tùy chọn áo, 82s Hand Over Drink là nút, 154s Downtown là tên khu. Không gán âm nền cho nhân vật nếu không có đối chiếu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00444.mp4",
+      "source_sha256": "9d259bfc4544d9dca28955401febd2eb2589200577a4a6c9bf8bcdb1b6304007",
+      "source_drive_id": "13rrT1HCJ6Oe2AOObv0mEpzF7SeQXphc9",
+      "duration_s": 35.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 650,
+          "key": "0xCC9038A3",
+          "record_id": "story000:11:13",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 5
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s Lucia nhắc Jason về đồ bổ trợ trước buổi tập, đúng mạch ACGYM_FIRST_INSTANCE. 29s Zenith là nhãn trên bản đồ, không nhập vào câu."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "650",
+          "key": "0xCC9038A3",
+          "rec": "story000/11/13",
+          "en": "Hope you took your pre-workout.",
+          "old": "Mong đã uống đồ trước khi tập.",
+          "vi": "Hy vọng anh đã uống đồ bổ trợ trước buổi tập rồi nhé.",
+          "timecode_s": 5,
+          "why": "Lucia đang nói với Jason (ACGYM_FIRST_INSTANCE). Pre-workout là đồ bổ trợ trước buổi tập, chứ không phải đồ uống bất kỳ; không suy loại cụ thể.",
+          "commits": [
+            "66877e21da50fd32a9a47436260ae88066efdcc2",
+            "68cc3e5649d61c97f3542ee1c2d5165935ea0700"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 650,
+          "commit": "a2e41ba89ec072e982d02d0709a30ca3a89bfcc3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00445.mp4",
+      "source_sha256": "422296aec8fb961638469dbc155708e550fc55093ff7c9707c1b211029e596d9",
+      "source_drive_id": "1dDJVukKksDALXztMgTA5NV6UOTR2qr00",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–154s Gangs thống kê theo nhóm. Operation Goods Stolen hiển thị giá trị tiền, không phải một hành động hay tên cơ sở. 178s Contacts là tab khác; 322s bộ đếm phòng tập."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "504",
+          "key": "0xF698283F",
+          "rec": "final/898/693",
+          "en": "Operation Goods Stolen",
+          "old": "Đã lấy trộm hàng của cơ sở",
+          "vi": "Giá trị hàng đã lấy từ băng nhóm",
+          "timecode_s": 34,
+          "why": "Mục ở bảng GANGS cho mỗi băng nhóm, hiển thị số tiền $ chứ không phải tên thao tác hoặc địa điểm.",
+          "commits": [
+            "56adf1be6f3857271fbf0ef62810093bd92d65df"
+          ],
+          "scope": "canonical_only_no_tagged_export_exists"
+        }
+      ],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00446.mp4",
+      "source_sha256": "663b4e172dd8626888701f8dda93bda2d56497a78a23d2b6be784ac71fc66482",
+      "source_drive_id": "1SQxrYldriAGEK1yFGgB8LD3mDJoLe8Z8",
+      "duration_s": 380,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Deadlifts là tên bài, 178–226s Score là điểm bài tập, 346s Calorie Balance là trang trong điện thoại, không đọc thành thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00447.mp4",
+      "source_sha256": "ee9a35521efaed4a7f9e2e209b8d54eb00fa14df3182cbee1f2599c93bfbbd1b",
+      "source_drive_id": "1rzA4sU1yE1vb3L1O0P2JdI4F4rLqpLcV",
+      "duration_s": 385.067333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 344,
+          "key": "0x7069B145",
+          "record_id": "final:435:27",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 226
+        },
+        {
+          "patch": 728,
+          "key": "0xB529A811",
+          "record_id": "story000:175:118",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 346
+        },
+        {
+          "patch": 1093,
+          "key": "0x1292FB00",
+          "record_id": "story000:1013:417",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        },
+        {
+          "patch": 1095,
+          "key": "0x48705F9B",
+          "record_id": "story000:1016:769",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        },
+        {
+          "patch": 1096,
+          "key": "0x8D53E951",
+          "record_id": "story000:1016:1010",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 729,
+          "key": "0xCAF4D3A7",
+          "record_id": "story000:175:303",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 346
+        }
+      ],
+      "observations": [
+        "202s Lucia nhắc bữa tối Brian/Lori, đúng biến thể Lucia chứ không phải tin nhắn/Jason. 274–298s Lucia suy đoán ổ cứng chứa chuyện khuất tất, Jason đưa giả thuyết về tiền; không xác nhận. 346s cùng tag Stranger nhưng hai lượt của Marv và Jaylah; lần này khóa riêng đáp ngắn của Jaylah."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1095",
+          "key": "0x48705F9B",
+          "rec": "story000/1016/769",
+          "en": "\"~sl:0:2.97~Hey... You know, the more I think about it,~sl:0.29~the more I'm sure it's dirt on the hard drive.\"",
+          "old": "~sl:0:2.97~Này... biết không, càng nghĩ,~sl:0.29~tôi càng chắc ổ cứng chứa chuyện bẩn của ai đó.",
+          "vi": "~sl:0:2.97~Này anh... em càng nghĩ,~sl:0.29~càng chắc ổ cứng chứa chuyện khuất tất của ai đó.",
+          "timecode_s": 274,
+          "why": "Lucia đang nói với Jason và suy đoán dữ liệu có thể làm lộ chuyện xấu, không nói thấy tận mắt. Giữ xưng hô và hai đoạn định giờ.",
+          "commits": [
+            "c74bbd767b4b2cd6df619431a2aecc46449e031d",
+            "aaa831cd4467e43d970fe12ad8d26525d3e074a8"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 344,
+          "commit": "043f82abdb84a6d3334107721b3e1681593b0b28",
+          "n": 1
+        },
+        {
+          "patch": 728,
+          "commit": "c7034b1ccc2b5ad851d1e1b79e6e8595e0a353e6",
+          "n": 1
+        },
+        {
+          "patch": 1093,
+          "commit": "b30c35dfbb3d52827068b01c32a928e1e5187c12",
+          "n": 1
+        },
+        {
+          "patch": 1095,
+          "commit": "250dd17b4753271314d189c2e85faed8ccbb9c12",
+          "n": 1
+        },
+        {
+          "patch": 1096,
+          "commit": "79e80f649f8f98ee0d5281a5ff2fa70dbe841846",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00443.mp4"
+    "part_00448.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
