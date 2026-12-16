@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:29:16.055Z",
+  "updated_at": "2026-12-16T23:31:10.860Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1984,
-  "translation_edit_count": 312,
+  "new_tag_rows_count": 1992,
+  "translation_edit_count": 314,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -10179,10 +10179,239 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01087.mp4",
+      "source_sha256": "b2f0dc722408e76aa2ceea757793c759e0c7a80a2ccb8ae120e6778ebe9634cb",
+      "source_drive_id": "1tBoiHQqIwKWZ4-3DsuRZdouH4cqP0u3t",
+      "duration_s": 64.767333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 124,
+          "key": "0xBEC8D6DF",
+          "record_id": "final:151:137",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 21
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "21s Local nói tiếng Tây Ban Nha; giữ tag và dấu chỉ ngôn ngữ, không gán lời cho người trong xe vì vị trí camera."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 124,
+          "commit": "e7985ff6c3cc777aa75b3971ece2b5c87aecbdaf",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01088.mp4",
+      "source_sha256": "b8764c1e9b713530b181ff589b1ddfbfc0e890a4bbb50d36ad8c764e3b82ebe5",
+      "source_drive_id": "1q6Kp17ZaSahjlaerCzoOgFTKPQX5Dg9D",
+      "duration_s": 336.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 801,
+          "key": "0xF70181BF",
+          "record_id": "story000:377:48",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "250s tag Local ở câu khen ‘Jason Dodo’; từ 274s Yvonne. Không đổi tag cũ theo nhân vật mới. Sửa ‘are a marvel’ thành lời khen tự nhiên."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "801",
+          "key": "0xF70181BF",
+          "rec": "story000/377/48",
+          "en": "\"You, Jason Dodo, are a marvel! And so are you...\"",
+          "old": "Mày, Jason Dodo, đúng là một kỳ quan! Và cậu cũng vậy...",
+          "vi": "Cậu thật tuyệt vời, Jason Dodo! Cậu đây cũng thế...",
+          "timecode_s": 250,
+          "why": "Lời khen người trước mặt là thành ngữ, không phải gọi là kỳ quan. Giữ biệt danh và tránh cách gọi ‘mày’ không có căn cứ ở cue.",
+          "commits": [
+            "b48f8fe43381cc0d993f789273c3d3a1c902a2e3",
+            "fc3bd4512946f6a8c4499b26e45a911507d58ffb"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 801,
+          "commit": "e6aa11efb5db86b93e6241aaf0c8f5caa1a0e82d",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01089.mp4",
+      "source_sha256": "f3a65fd68f7d69af1eb3d6c5ed5fa63181db0de7593f1ee2f542f602854752df",
+      "source_drive_id": "1NJ2UmXDBnZmaZ1JilV9LJzHe2K6g-PAW",
+      "duration_s": 68.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 866,
+          "key": "0xC80D44CE",
+          "record_id": "story000:567:1088",
+          "en": "Dre'Quan",
+          "vi": "Dre'Quan",
+          "timecode_s": 45
+        },
+        {
+          "patch": 871,
+          "key": "0x53F6DC77",
+          "record_id": "story000:567:3400",
+          "en": "Dre'Quan",
+          "vi": "Dre'Quan",
+          "timecode_s": 21
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Dre’Quan gọi hỏi thăm; Jason đáp riêng ở 29s. Đại từ số nhiều thuộc cuộc nói chuyện này; không suy Boobie đang có mặt."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 866,
+          "commit": "b3fdb0edfaaee6bc6ceaae61ba45c3a8d2bfc8ee",
+          "n": 1
+        },
+        {
+          "patch": 871,
+          "commit": "93ac698b59a62ab22e17b0140f9a16d564cb6891",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01090.mp4",
+      "source_sha256": "4d914f1b399fa281e4894cc39ce8209588ae163f70f2cd7e6e5a637ec7b7245c",
+      "source_drive_id": "1y-WMrVQGL5Z90BBINXL9jsnfXeRLjeIS",
+      "duration_s": 351.206,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 802,
+          "key": "0x6616DD7C",
+          "record_id": "story000:377:780",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        },
+        {
+          "patch": 870,
+          "key": "0x7564BEEE",
+          "record_id": "story000:567:2951",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Lucia nêu điều bố mình sẽ nói, không phải trích lời ông vừa nói. 202s Jason xác nhận vụ ngân hàng đã chốt, không phải đã thực hiện."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "870",
+          "key": "0x7564BEEE",
+          "rec": "story000/567/2951",
+          "en": "Look at that. We're on for the bank.",
+          "old": "Nhìn kìa. Vụ ngân hàng làm được rồi.",
+          "vi": "Nhìn kìa. Vụ ngân hàng chốt rồi.",
+          "timecode_s": 202,
+          "why": "We’re on for là việc đã sẵn sàng/chốt lịch, không phải nói đã làm xong hay mới biết có khả năng làm.",
+          "commits": [
+            "520db9a0cb60f12b300a77de434e17387ff058ef",
+            "d385d8c9b7b4fc0e4868572725d3c73b821785ff"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 802,
+          "commit": "24be157216debcae3ff9ce5f3030adff75d2f47a",
+          "n": 1
+        },
+        {
+          "patch": 870,
+          "commit": "5c6800f7629d3a053d77558b1c9a281e106326f5",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01091.mp4",
+      "source_sha256": "09aa3257453f3387c2998130e55bf73a0bad86feab0429c6582cd0db4a286126",
+      "source_drive_id": "1Sv53sPcFdE-ew65TzekddvzIUtB3yHv6",
+      "duration_s": 51.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 791,
+          "key": "0xAC5E6382",
+          "record_id": "story000:358:95",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 13
+        },
+        {
+          "patch": 791,
+          "key": "0x0CFAF874",
+          "record_id": "story000:358:210",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 45
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Kenton 13s chào và 45s kể điều mong muốn trên thuyền; không trình bày như đã có. Jason chen lượt riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 791,
+          "commit": "9ba0bfbbf2e141a118cbef449c1822cd1a655538",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01087.mp4"
+    "part_01092.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -10540,6 +10769,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1087,
-  "last_sequential_clip": 1086
+  "files_sample_reviewed_count": 1092,
+  "last_sequential_clip": 1091
 }
