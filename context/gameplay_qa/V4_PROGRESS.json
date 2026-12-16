@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:35:18.040Z",
+  "updated_at": "2026-12-16T15:36:29.125Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,8 +19,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 358,
-  "translation_edit_count": 36,
+  "new_tag_rows_count": 364,
+  "translation_edit_count": 37,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -7022,11 +7022,127 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00119.mp4",
+      "source_sha256": "4caf966fc48942e76a8a8605ed02ae1c70a37202292235575d2e5dd6f9665a70",
+      "duration_s": 391.833333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 702,
+          "key": "0x58371252",
+          "record_id": "story000:120:396",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 10
+        },
+        {
+          "patch": 703,
+          "key": "0x64ADB37E",
+          "record_id": "story000:120:1091",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 58
+        },
+        {
+          "patch": 867,
+          "key": "0x64AA662E",
+          "record_id": "story000:567:1574",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 178
+        },
+        {
+          "patch": 963,
+          "key": "0x3AF76D78",
+          "record_id": "story000:838:345",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        },
+        {
+          "patch": 963,
+          "key": "0x1BFD30DC",
+          "record_id": "story000:838:433",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 370
+        },
+        {
+          "patch": 964,
+          "key": "0x39CA750E",
+          "record_id": "story000:838:566",
+          "en": "Lori",
+          "vi": "Lori",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 704,
+          "key": "0x06FE7C8C",
+          "record_id": "story000:120:1268",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 82
+        }
+      ],
+      "observations": [
+        "Mattia kể chuyến đi với Kat; Jason nêu điều anh lo. Sau chuyển cảnh, Brian gọi Jason ra bến, cuộc gọi Lucia riêng. Lori hỏi Jason đã sẵn sàng ổn định chưa; Brian tán thành thái độ làm việc của Jason, không gộp với lời Lori."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "963",
+          "key": "0x1BFD30DC",
+          "rec": "story000/838/433",
+          "en": "\"Good, that's the attitude I've been lookin' for.\"",
+          "old": "Tốt, đó là thái độ tôi đang tìm.",
+          "vi": "Tốt. Tôi muốn thấy cậu có tinh thần như thế đấy.",
+          "timecode_s": 370,
+          "why": "Brian hài lòng với thái độ của Jason ngay sau khi Jason hỏi ông cần mình làm gì; thay câu dịch sát chữ.",
+          "commits": [
+            "8f9aed46d49e71f550e9dae23294a77c11e72304",
+            "4b62c6ad7f71b1b8e06bd05f1254cb2f054e3195"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 702,
+          "commit": "1478fb55332beddf6ce4d97bae791326f7340a1d",
+          "n": 1
+        },
+        {
+          "patch": 703,
+          "commit": "993acbff3659214be4d1b13a764e5ae9b163438b",
+          "n": 1
+        },
+        {
+          "patch": 867,
+          "commit": "617b473d95415f05a62cb62650aa138dd18f7ab7",
+          "n": 1
+        },
+        {
+          "patch": 963,
+          "commit": "6cb2b8bd0f7f348072f75e22227a8435ed5fb4b3",
+          "n": 2
+        },
+        {
+          "patch": 964,
+          "commit": "707b7cc7b60a654aab72b05140a25301a7baff7e",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00119.mp4"
+    "part_00120.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
