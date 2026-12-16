@@ -653,3 +653,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01107–01111: Celine ở Y và nhãn người bán xe
 - 01108/250s người gọi đồ uống là Guest theo phụ đề, dù SQLite biết Celine. 322s trở đi mới dùng Celine ở các cue xác minh. 01109 Score/Reps là HUD phòng tập.
 - 01111 Santino nói với ông bà Walker. Người bán xe đổi từ Salesman sang Rob theo từng cue hiển thị, không dùng nhãn sau để sửa ngược. Canis Kamacho là tên mẫu xe.
+
+### V4 01112–01116: xe, ông bà Walker và cuộc gặp Abe
+- 01112 Jason trêu lúc chạy xe, 298s Lucia đáp theo anh–em trong riêng cảnh này. 01113 tin Valentina là giao diện, câu hỏi valet của Stranger là thoại riêng.
+- 01115 Jason vào gặp Abraham Gonzalez theo hẹn. Abe nêu điều kiện và các phương án, không phải giao kèo đã chốt. 01116 Sandy nhắc hợp đồng Megamundo; lời Jason về người ra vào phòng vẫn là lời nhân vật, không chứng minh đang bị theo dõi.
