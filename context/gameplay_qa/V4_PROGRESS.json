@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:26:50.239Z",
+  "updated_at": "2026-12-16T14:27:45.735Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 120,
+  "new_tag_rows_count": 124,
   "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
@@ -2126,11 +2126,95 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00023.mkv",
+      "source_sha256": "ad6986b7db05d2492fbee66a361213b0d1ed4ba0ae16200ecc5ffdb1b5f4bc92",
+      "duration_s": 785.348,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 780,
+          "key": "0x7C0EF1EC",
+          "record_id": "story000:347:23",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 490
+        },
+        {
+          "patch": 780,
+          "key": "0x91A46018",
+          "record_id": "story000:347:0",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 538
+        },
+        {
+          "patch": 780,
+          "key": "0xE85CA65D",
+          "record_id": "story000:347:113",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 682
+        },
+        {
+          "patch": 1158,
+          "key": "0xF1679E6A",
+          "record_id": "minigame000:2:468",
+          "en": "Zoe",
+          "vi": "Zoe",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 780,
+          "key": "0x4336420D",
+          "record_id": "story000:347:35",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 514
+        },
+        {
+          "patch": 780,
+          "key": "0xD8DE315E",
+          "record_id": "story000:347:16",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 658
+        }
+      ],
+      "observations": [
+        "Opening motifs transition between in-world minigames and room scene. 82s Zoe is the minigame label keyed in minigame000:2, not assumed to be a person in the main story.",
+        "490–538s Cal and Jason discuss the room and personal choices. The call at 658–682s resumes main story; Lucia is the speaking subtitle, Hamlet Correctional is caller HUD. Holding pattern means waiting for paperwork, preserved."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 706,
+          "reason": "Short 'Mommy...' cue has more than one possible occurrence; no tag or relationship inference."
+        }
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 780,
+          "commit": "404af63bc34eac7e63fc19b2106eaa03e8a64a25",
+          "n": 3
+        },
+        {
+          "patch": 1158,
+          "commit": "421628bde3424de383d902b72015c5e25bf2d4b8",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00023.mkv"
+    "part_00024.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
