@@ -1829,3 +1829,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00237 · 02:04 | 0x0CB18EE2 | Andrea kể vừa đủ điều mình biết. Mốc mục tiêu giao diện không phải lời của Andrea. |
 | 00238 · 06:00 | 0x86CE8C80 | Arlo trấn an Kordell, không hiểu I got you là đã bắt được ai. |
 | 00239 · 00:12 | 0x73A5CB71;0x3909B44A | Lucia nhấn phải làm cùng; câu sau hỏi cách trả tiền theo lệ. |
+
+## Gameplay v3 · 240–244
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00240 · 01:08 | 0x251C28C1 | Raul gọi tên KG, không phải KG đang nói. |
+| 00241 · 06:34 | 0x08200965 | Lucia nói với Jason về trách nhiệm khi có con; tách khỏi lời Raul ở cảnh trước. |
+| 00242 · 02:59 | 0xA75E799D | Dre'Quan nói với Royce, không lẫn trao đổi ở phần biểu diễn. |
+| 00243 · 06:32 | 0x49DC8483 | Lucia nói và nhắc Jimmy De Santa; tên trên HUD là nhãn tương tác riêng. |
+| 00244 · 00:55 | 0x20A4CFCB;0x8E858B5F | Giữ tag Sexyy Red trong game như nguồn, phân biệt lúc Dre'Quan gọi cả nhóm và gọi riêng Loony. |
