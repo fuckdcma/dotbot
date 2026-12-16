@@ -673,3 +673,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01132–01136: tiệc Megamundo và phát biểu
 - Valentina giới thiệu người quen; Andrés nói networking là mở rộng quan hệ, Elonzo đáp riêng. Rolo, Petra và Gustavo không gộp với người nói trước.
 - 01134 César nói ở lễ khánh thành trụ sở Megamundo. 01136 Andrés nhắc sự nghiệp; Gustavo nói về quyền điều hành, dòng phản bác mờ chưa quy người nói. Cop lấy lời khai ở cue khác. Các điều kiện và diễn biến chỉ là hư cấu trong game.
+
+### V4 01137–01141: Abe, khách sạn và cuộc trao đổi về Tommy
+- 01137/34s Abe nói phương án hợp túi tiền hơn; 250s Jason hỏi có muốn rút, không nhập với Celine ở 298s.
+- 01138/82s Lucia phỏng đoán khoản chi tiêu, không khẳng định. 202–226s Andre ở Casa Andre; 346s Ceecee quản lý dịch vụ đỗ xe cho khách sạn, nói trong biến thể gặp cả ông bà Walker (1131/0x2D7CD28D).
+- 01140/154–202s Lucia kể lại một đề nghị liên quan Jason, tên của cô và Tommy; đây là kể lại rồi trêu Jason, không phải một thỏa thuận đã ký. Khóa 1093/0x64CBC98A, 0x7F6B38DD, 0x077AC8FA đã được gắn tag; rà cách xưng hô cả chuỗi khi làm QA từng dòng.
