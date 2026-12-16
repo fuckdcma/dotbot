@@ -542,3 +542,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00944–00948: trở lại gameplay và hội thoại ngắn
 - 00944 khoảng 250s mới trở lại GTA; trước đó là chat/video lồng. 00945/106s Marv nói mỉa chỗ này chắp vá và 178s Jaylah lên tiếng riêng, không nhập với menu ngoại hình.
 - 00948/10s Yasmani nói trực tiếp với Jason; 250s Lucia nêu Fleeca, Shorefront và Lombank như phỏng đoán, chưa tách được hai key. 322s Vagrant và 346s Staff Member là hai cue khác. Khung 346s xác nhận giao dịch đều dưới 10 nghìn, không phải 50 nghìn.
+
+### V4 00949–00953: Nicole, Raul và ổ cứng
+- 00949/178s Staff Member gọi Ricky, cùng lúc Raul có dòng riêng. Nicole Park thuộc cuộc hẹn; các câu văn phòng/hẹn bị trùng variant vẫn chờ. 00950 phân riêng các guard nói tiếng Tây Ban Nha; cuối đoạn Jason chỉ nêu khả năng nhờ Karim, không xác nhận kết quả với ổ cứng.
+- 00951/10s Lucia nêu giả thuyết bị gài, không phải tình tiết đã xảy ra. 250s Raul đáp về tài khoản hết tiền của Nicole (patch 691); các đoạn Raul/Nicole được tách theo tag. 00952 chào ở phòng tập; 00953 tiếp cuộc liên lạc của Raul, không lấy HUD làm danh xưng.
