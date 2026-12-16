@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:00:58.740Z",
+  "updated_at": "2026-12-16T16:01:32.296Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 477,
+  "new_tag_rows_count": 480,
   "translation_edit_count": 48,
   "files_sample_reviewed": [
     {
@@ -9229,11 +9229,66 @@
           "n": 5
         }
       ]
+    },
+    {
+      "filename": "part_00156.mp4",
+      "source_sha256": "11e033a9749aefd760154c1b4381ed6f696bbd2b8a54aafca47cde0e6a5377a1",
+      "duration_s": 353.44,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1065,
+          "key": "0x5499153F",
+          "record_id": "story000:888:478",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 346
+        },
+        {
+          "patch": 1066,
+          "key": "0xCED09830",
+          "record_id": "story000:888:552",
+          "en": "Vicki",
+          "vi": "Vicki",
+          "timecode_s": 178
+        },
+        {
+          "patch": 1066,
+          "key": "0xA7CD7E68",
+          "record_id": "story000:888:699",
+          "en": "Vicki",
+          "vi": "Vicki",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Vicki nói về Dunk và mời tới Scampi Night ở Delights; giữ tên địa điểm và phân biệt lời Vicki với lời Dunk trong cùng khung. Dunk nói về chuyện tìm thuốc bằng hình ảnh xứ sở kẹo, không phải nơi bán kẹo."
+      ],
+      "pending_records": [
+        "Ba câu Dunk cảm ơn/trêu về Gellhorn có biến thể gần hoặc trùng nguyên văn; chưa chọn key."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1065,
+          "commit": "35729b2f608486bc2e0ad578786c13304c271529",
+          "n": 1
+        },
+        {
+          "patch": 1066,
+          "commit": "23e6fba911eafa1eb7d8b0d27e1d868d257c6e6f",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00156.mp4"
+    "part_00157.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
