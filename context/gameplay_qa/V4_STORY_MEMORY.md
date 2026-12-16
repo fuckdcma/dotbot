@@ -566,3 +566,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00974–00978: salon và cuộc gọi Boobie
 - 00975/10s Local nói trễ giờ mài da; 298s Lucia là cue riêng. 00977/250s nhân viên hỏi khách cần gì, bỏ cách gọi ‘đằng ấy’ (patch 335).
 - 00978/154–202s nhãn Boobie thuộc người gọi; Dre’Quan được nhắc nhưng không phải người đang nói. ‘Run my damn check’ đòi khoản tiền phải trả, không phải kiểm tra hồ sơ; giữ bản dịch hiện có.
+
+### V4 00979–00983: tên loài và cách Bret gọi Duval
+- 00979/106s Piebald Whitetail Buck là nhãn HUD về hươu đuôi trắng đực có đốm lang; các bản dịch đốm lang/đốm loang/loang được ghi để thống nhất khi QA thuật ngữ, không chọn tùy tiện variant.
+- 00983/10s Bret Vogel gọi Duval ‘What’s going on, dude?’, khác câu hỏi ‘You all good?’ ở 00923; khớp patch 790/0x909A68D8.
