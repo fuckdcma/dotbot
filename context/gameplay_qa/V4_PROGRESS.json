@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:38:23.086Z",
+  "updated_at": "2026-12-16T15:38:59.000Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 379,
+  "new_tag_rows_count": 383,
   "translation_edit_count": 38,
   "files_sample_reviewed": [
     {
@@ -7369,11 +7369,72 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00123.mp4",
+      "source_sha256": "184123c66c95cd03dbd7af9ae532db38cfbd406624117f01bcd708e6aa543524",
+      "duration_s": 324.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 963,
+          "key": "0x1C7463E3",
+          "record_id": "story000:838:98",
+          "en": "Doug",
+          "vi": "Doug",
+          "timecode_s": 58
+        },
+        {
+          "patch": 963,
+          "key": "0x44596E9F",
+          "record_id": "story000:838:378",
+          "en": "Lori",
+          "vi": "Lori",
+          "timecode_s": 298
+        },
+        {
+          "patch": 964,
+          "key": "0x8B22B523",
+          "record_id": "story000:838:562",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 202
+        },
+        {
+          "patch": 964,
+          "key": "0xDD891663",
+          "record_id": "story000:838:595",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Doug nhắc Donnie bằng câu khiêu khích, không dùng riêng câu đó để kết luận sự kiện. Brian gọi Jason đưa Lori về; lời Lori ở cảnh riêng, không gán người nghe chỉ theo HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 963,
+          "commit": "9dcea3500509d4a246698adb73ffdc724ad34279",
+          "n": 2
+        },
+        {
+          "patch": 964,
+          "commit": "4dc62eaa0fe6604337e4aa2759ba6abc10303326",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00123.mp4"
+    "part_00124.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
