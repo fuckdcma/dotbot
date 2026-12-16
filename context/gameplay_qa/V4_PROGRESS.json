@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:02:39.675Z",
+  "updated_at": "2026-12-16T15:03:05.504Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 205,
+  "new_tag_rows_count": 210,
   "translation_edit_count": 22,
   "files_sample_reviewed": [
     {
@@ -4298,11 +4298,87 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00072.mp4",
+      "source_sha256": "c92db6ebba7d4812a2360c817297ed2363af941255bfa286a2142d05b0d9770f",
+      "duration_s": 344.54,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 731,
+          "key": "0x1B0D1A7C",
+          "record_id": "story000:187:260",
+          "en": "Shirley",
+          "vi": "Shirley",
+          "timecode_s": 335
+        },
+        {
+          "patch": 1024,
+          "key": "0x0D650625",
+          "record_id": "story000:867:3804",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 80
+        },
+        {
+          "patch": 1115,
+          "key": "0x40E2EEAB",
+          "record_id": "story000:1080:380",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 9
+        },
+        {
+          "patch": 1115,
+          "key": "0xB264D1B5",
+          "record_id": "story000:1080:452",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 12
+        },
+        {
+          "patch": 1115,
+          "key": "0x7CBF6667",
+          "record_id": "story000:1080:147",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 25
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason tập ở hiên: Lucia hỏi chuyện ở một mình; Jason nhắc hồi mới đến nhà chưa có mái; Lucia dặn báo trước khi người kia về. Tag Lucia ở câu nhận xét trời đẹp; tình huống riêng với Shirley nối sang clip sau."
+      ],
+      "pending_records": [
+        "Không gán key cho 'Yeah.' vì quá nhiều biến thể. Chưa xác nhận người được Shirley nhắc ở cuối clip trong mẫu này."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 731,
+          "commit": "e3963b65f52f824a5a4ab15e33d7e2c6a7085e4e",
+          "n": 1
+        },
+        {
+          "patch": 1024,
+          "commit": "de32278d7cc746db9b65063ad1a56693e308e533",
+          "n": 1
+        },
+        {
+          "patch": 1115,
+          "commit": "e80eb27208bdeef7450ebdb1441f07ad3243a47f",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00072.mp4"
+    "part_00073.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
