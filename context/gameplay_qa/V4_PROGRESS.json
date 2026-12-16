@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:09:47.952Z",
+  "updated_at": "2026-12-16T15:10:20.387Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 245,
+  "new_tag_rows_count": 247,
   "translation_edit_count": 25,
   "files_sample_reviewed": [
     {
@@ -5016,11 +5016,56 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00085.mp4",
+      "source_sha256": "c6e22bcfc9d101129a7a7f8e7089be6a174975d8ec6fcd4c6c3cecdaaf4a078e",
+      "duration_s": 390.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 775,
+          "key": "0xAC094069",
+          "record_id": "story000:338:2",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        },
+        {
+          "patch": 777,
+          "key": "0x06C4FFC9",
+          "record_id": "story000:338:778",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "V3/V4 có thể phát lại cùng cảnh; lần chơi V4 này trở lại bến Brian và lặp lời giao việc đã chốt, chỉ thêm tag cho câu Jason nhận việc và Brian hỏi liệu Donnie có thả hàng ngoài giờ. Không xem lời hỏi là bằng chứng Donnie đã làm."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 775,
+          "commit": "16ba252f92717b5cbc0166b343fdfa1c303c656a",
+          "n": 1
+        },
+        {
+          "patch": 777,
+          "commit": "d08552057ff4e1d1bb43603f57fb3556be1f5949",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00085.mp4"
+    "part_00086.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
