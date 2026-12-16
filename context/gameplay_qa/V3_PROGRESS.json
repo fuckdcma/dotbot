@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 270,
+  "completed_clip_count": 275,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 270,
+  "next_file_index": 275,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T08:18:24.422Z",
+  "updated": "2026-12-16T08:23:46.005Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -388,7 +388,14 @@
     "context/gameplay_qa/v3_00264-00269_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_763.tsv",
     "translated_tagged/american_bot_ready_patch_699.tsv",
-    "translated_tagged/american_bot_ready_patch_762.tsv"
+    "translated_tagged/american_bot_ready_patch_762.tsv",
+    "context/gameplay_qa/v3_00270-00274_pass01.tsv",
+    "context/gameplay_qa/v3_00270-00274_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00270-00274_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00270-00274_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_768.tsv",
+    "translated_tagged/american_bot_ready_patch_767.tsv",
+    "translated_tagged/american_bot_ready_patch_766.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -401,130 +408,39 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 400,
+    "verified_english_exact": 404,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
   "prefetch_verified_count": 2,
   "last_batch": {
-    "scheduled_for": "2026-12-16T07:51:20+00:00",
-    "first_file": 222,
-    "last_file": 269,
-    "clip_count": 48,
-    "source_seconds": 17163.470688,
-    "verified_tags": 59,
-    "total_verified_tags": 400,
-    "verified_translation_fixes": 15,
+    "scheduled_for": "2026-12-16T08:21:20+00:00",
+    "first_file": 270,
+    "last_file": 274,
+    "clip_count": 5,
+    "source_seconds": 2562,
+    "verified_tags": 4,
+    "total_verified_tags": 404,
+    "verified_translation_fixes": 2,
     "corrections": [
       {
-        "file": 223,
-        "time_s": 8.3,
-        "patch": 1054,
-        "key": "0xFCC3E559",
-        "commit": "46c04b7bab8738ab3eafde6194fd1c3ed5c73ec7"
+        "file": 270,
+        "time_s": 12.2,
+        "patch": 768,
+        "key": "0xD31F5CC3",
+        "commit": "8b4b06ef5bf3220d09c90fe61d3bb5d1ef7dea3a"
       },
       {
-        "file": 222,
-        "time_s": 368.5,
-        "patch": 1054,
-        "key": "0x03DE714E",
-        "commit": "46c04b7bab8738ab3eafde6194fd1c3ed5c73ec7"
-      },
-      {
-        "file": 223,
-        "time_s": 35,
-        "patch": 1054,
-        "key": "0xE3CFB469",
-        "commit": "46c04b7bab8738ab3eafde6194fd1c3ed5c73ec7"
-      },
-      {
-        "file": 227,
-        "time_s": 12.8,
-        "patch": 1057,
-        "key": "0xD2DB5207",
-        "commit": "af7fbfd47a3fa605dd88bc334534124d9dfdf8c7"
-      },
-      {
-        "file": 228,
-        "time_s": 333.5,
-        "patch": 1056,
-        "key": "0x65B6C762",
-        "commit": "92624618c20916f2399e310305487df7e855ed83"
-      },
-      {
-        "file": 231,
-        "time_s": 218.2,
-        "patch": 865,
-        "key": "0xB8662657",
-        "commit": "d6b137eb1a57c205ea6920a5fa98642d860fe21c"
-      },
-      {
-        "file": 236,
-        "time_s": 20.5,
-        "patch": 674,
-        "key": "0x054E3F29",
-        "commit": "ae9684b4310b48a772789a164ae86643e4906f47"
-      },
-      {
-        "file": 238,
-        "time_s": 360.1,
-        "patch": 668,
-        "key": "0x86CE8C80",
-        "commit": "ab1af4416784b5f7d1bfdc5deb573fa4e4451927"
-      },
-      {
-        "file": 244,
-        "time_s": 50,
-        "patch": 749,
-        "key": "0x20A4CFCB",
-        "commit": "a36d641173b444b101356a768cd5a6735c3011b8"
-      },
-      {
-        "file": 247,
-        "time_s": 123,
-        "patch": 750,
-        "key": "0x487E2303",
-        "commit": "e3255deb96ea16606cda6c0a93b1361363390b5a"
-      },
-      {
-        "file": 249,
-        "time_s": 123,
-        "patch": 665,
-        "key": "0xCAB1AA44",
-        "commit": "af269815175dbf954f8611de64ccab96a96111c2"
-      },
-      {
-        "file": 254,
-        "time_s": 21.7,
-        "patch": 663,
-        "key": "0x07C48652",
-        "commit": "40b0bfdea61e85d80ed54a83fd2270e669caae80"
-      },
-      {
-        "file": 261,
-        "time_s": 77.3,
-        "patch": 700,
-        "key": "0xD1891AB5",
-        "commit": "9c5d8730f5fc7c45a674c1a7ed6453f2a46661c0"
-      },
-      {
-        "file": 264,
-        "time_s": 302,
-        "patch": 764,
-        "key": "0x2BCEF130",
-        "commit": "fde2e4e9a9eb994c225129c4a60c8550e3c51862"
-      },
-      {
-        "file": 268,
-        "time_s": 63.3,
-        "patch": 762,
-        "key": "0x4842237C",
-        "commit": "d404d0a721428929d6acebb8f0ba94c56351ce61"
+        "file": 274,
+        "time_s": 410.8,
+        "patch": 767,
+        "key": "0x7B6DB6F9",
+        "commit": "dac5d760bf42fecd097f1d36652bbf369805fd6f"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1624,
-    "work_elapsed_seconds_to_checkpoint_write": 1517,
-    "batch_size_decision": "Nhóm 6 với 269 ngắn; đóng lượt khi còn đệm trước 15:21.",
+    "elapsed_seconds_to_checkpoint_write": 146,
+    "work_elapsed_seconds_to_checkpoint_write": 189,
+    "batch_size_decision": "Nhóm 5 clip dài, giữ đủ bao phủ trước khi chuyển nhóm cuối của v3.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -586,10 +502,11 @@
     "Các câu qua nhiều lớp bối cảnh ở sân bay không dùng để suy chức năng ngoài ngữ cảnh; chỉ ghi lời đã xác minh.",
     "252 thán từ vùng nói tiếng Tây Ban Nha chưa khóa key; giữ chữ/biến thể nguồn.",
     "260 giữ các biến thể của Andrea chưa khóa; 258 không tự gán phần mờ.",
-    "264 lời Ah, good hiển thị mờ chưa gán. Các lượt tác vụ trên UI không tính là thoại."
+    "264 lời Ah, good hiển thị mờ chưa gán. Các lượt tác vụ trên UI không tính là thoại.",
+    "Các câu rất ngắn ở 271–273 chưa khóa biến thể; cảnh thay đổi góc nhìn nên không lấy nhân vật trên màn hình thay speaker."
   ],
   "prefetch_next": [
-    270,
-    271
+    275,
+    276
   ]
 }
