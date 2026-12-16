@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:05:52.450Z",
+  "updated_at": "2026-12-16T21:07:11.391Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1545,
-  "translation_edit_count": 273,
+  "new_tag_rows_count": 1552,
+  "translation_edit_count": 274,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -12886,10 +12886,214 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00690.mp4",
+      "source_sha256": "d628cea5cd67619ee1066e02cc5cf01f9f0fd785161c85f3c3b6cf8bff6f92ed",
+      "source_drive_id": "1XojHx-y67-EONxAWr9m6UbX4HwVYF7Qh",
+      "duration_s": 353.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s bộ chọn vật phẩm là UI; 106s chuyển sang cảnh đi bộ với hai người, các ảnh trong nhà không có tag thoại đủ rõ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00691.mp4",
+      "source_sha256": "df35d76d517e679bcec2d0d1ff032289d4cbc6751b7435be0d6a3177898e6681",
+      "source_drive_id": "1KpSU16t-f7Iw63WRGceDLFt3osKzSggz",
+      "duration_s": 317.012688,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 303,
+          "key": "0x544E62B7",
+          "record_id": "final:376:75",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Local trách chuyện chiếc xe; 82s Add Marker trên bản đồ không thuộc lời nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 303,
+          "commit": "98a8cb6db7c6ca16fb9e62ae3e4a524cab4812d2",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00692.mp4",
+      "source_sha256": "c8f4bb2dad4df9763413c9bd29ad543a48ddc8c8d3190fd4b52e2521a799ab84",
+      "source_drive_id": "1ONMimebHz6OA6cHgnUDf39BhILofJkZ8",
+      "duration_s": 37,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 794,
+          "key": "0x9E468DF3",
+          "record_id": "story000:361:255",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 21
+        },
+        {
+          "patch": 1100,
+          "key": "0xB4016BAD",
+          "record_id": "story000:1033:271",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "21–29s Randy mời đúng Jason và Lucia vào rồi hỏi đùa tình cảm; không dịch ‘paradise’ thành địa danh."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "794",
+          "key": "0x9E468DF3",
+          "rec": "story000/361/255",
+          "en": "\"Hey, guys. Welcome in.\"",
+          "old": "Chào mọi người. Mời vào.",
+          "vi": "Chào hai người. Vào đi.",
+          "timecode_s": 21,
+          "why": "Randy đón Jason và Lucia, xác nhận ở câu kế dùng ‘you guys’ khi hỏi hai người.",
+          "commits": [
+            "3697ed2891620ca0603c8cbd975981bca3bb1e1b",
+            "6ddb1367da828833f53e6eaf358c1419a5802c39"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 794,
+          "commit": "6c909689bee26baa4f8ab9dceffeb8e454553a48",
+          "n": 1
+        },
+        {
+          "patch": 1100,
+          "commit": "3910531b8f9783695ef9020ba2c60acd01d4cd15",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00693.mp4",
+      "source_sha256": "2c714796c46d089cdfc6cd4b0213d3305eb19ec362bf7f52c088e09b01dc4bad",
+      "source_drive_id": "1Q0vBcjKEgg5qkuRO7oJ-s2q8VnC3iV1B",
+      "duration_s": 340.65,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 785,
+          "key": "0xE9192337",
+          "record_id": "story000:355:535",
+          "en": "Yasmani",
+          "vi": "Yasmani",
+          "timecode_s": 202
+        },
+        {
+          "patch": 793,
+          "key": "0x7FF3C011",
+          "record_id": "story000:361:5",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        },
+        {
+          "patch": 794,
+          "key": "0x653E12E5",
+          "record_id": "story000:361:328",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Jason hỏi loại xe Randy tìm; 34s Randy khen quán Cuba từng được giới thiệu; 202s câu Yasmani là nhận định của nhân vật trong game, không phải dữ kiện pháp lý. 274s chat ngoài game."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 785,
+          "commit": "d5acc16cefca3031b9e74567ff385a7c6f4a2897",
+          "n": 1
+        },
+        {
+          "patch": 793,
+          "commit": "e273cf5dd5242d57bad7459551e889c36125213f",
+          "n": 1
+        },
+        {
+          "patch": 794,
+          "commit": "577facc4f2deefbd671f2eaf177c2740d57d2693",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00694.mp4",
+      "source_sha256": "0f11c2f8eacc882055911ac939fa7bcaa95ca375171617151f8a988a099dfc59",
+      "source_drive_id": "1HUTatTG678wRmk0wfg0Mn7E7743oSszX",
+      "duration_s": 327.467333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 904,
+          "key": "0x0721F2D8",
+          "record_id": "story000:650:79",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "202s Lucia suy đoán vừa rút khoản lớn từ cái túi; giữ sắc thái suy đoán, không biến thành khoản tiền đã xác minh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 904,
+          "commit": "f986bb37ddd313ed4cc42b207530257682646807",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_00690.mp4"
+    "part_00695.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -13149,6 +13353,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 690,
-  "last_sequential_clip": 689
+  "files_sample_reviewed_count": 695,
+  "last_sequential_clip": 694
 }
