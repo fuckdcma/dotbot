@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 275,
+  "completed_clip_count": 280,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 275,
+  "next_file_index": 280,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T08:23:46.005Z",
+  "updated": "2026-12-16T08:27:30.413Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -395,7 +395,14 @@
     "context/gameplay_qa/v3_00270-00274_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_768.tsv",
     "translated_tagged/american_bot_ready_patch_767.tsv",
-    "translated_tagged/american_bot_ready_patch_766.tsv"
+    "translated_tagged/american_bot_ready_patch_766.tsv",
+    "context/gameplay_qa/v3_00275-00279_pass01.tsv",
+    "context/gameplay_qa/v3_00275-00279_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00275-00279_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00275-00279_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_705.tsv",
+    "translated_tagged/american_bot_ready_patch_711.tsv",
+    "translated_tagged/american_bot_ready_patch_710.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -408,7 +415,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 404,
+    "verified_english_exact": 410,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -416,12 +423,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T08:21:20+00:00",
     "first_file": 270,
-    "last_file": 274,
-    "clip_count": 5,
-    "source_seconds": 2562,
-    "verified_tags": 4,
-    "total_verified_tags": 404,
-    "verified_translation_fixes": 2,
+    "last_file": 279,
+    "clip_count": 10,
+    "source_seconds": 5118,
+    "verified_tags": 10,
+    "total_verified_tags": 410,
+    "verified_translation_fixes": 4,
     "corrections": [
       {
         "file": 270,
@@ -436,11 +443,25 @@
         "patch": 767,
         "key": "0x7B6DB6F9",
         "commit": "dac5d760bf42fecd097f1d36652bbf369805fd6f"
+      },
+      {
+        "file": 275,
+        "time_s": 467.5,
+        "patch": 705,
+        "key": "0x9B3678B1",
+        "commit": "0d5316aa9ec789aca00ea3f473dc63351585019e"
+      },
+      {
+        "file": 279,
+        "time_s": 127.5,
+        "patch": 710,
+        "key": "0x01D318BC",
+        "commit": "8518ec778b0e622142410643228acb38dff4cf1e"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 146,
-    "work_elapsed_seconds_to_checkpoint_write": 189,
-    "batch_size_decision": "Nhóm 5 clip dài, giữ đủ bao phủ trước khi chuyển nhóm cuối của v3.",
+    "elapsed_seconds_to_checkpoint_write": 370,
+    "work_elapsed_seconds_to_checkpoint_write": 413,
+    "batch_size_decision": "Nhóm 5, lưu ngoại lệ nhãn đổi trong một hàng theo timecode thay vì ép một tag.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -503,10 +524,11 @@
     "252 thán từ vùng nói tiếng Tây Ban Nha chưa khóa key; giữ chữ/biến thể nguồn.",
     "260 giữ các biến thể của Andrea chưa khóa; 258 không tự gán phần mờ.",
     "264 lời Ah, good hiển thị mờ chưa gán. Các lượt tác vụ trên UI không tính là thoại.",
-    "Các câu rất ngắn ở 271–273 chưa khóa biến thể; cảnh thay đổi góc nhìn nên không lấy nhân vật trên màn hình thay speaker."
+    "Các câu rất ngắn ở 271–273 chưa khóa biến thể; cảnh thay đổi góc nhìn nên không lấy nhân vật trên màn hình thay speaker.",
+    "278 row 0xDA940483 có hai tag theo từng vế, bỏ trống cột cho cả hàng; cân nhắc xưng tôi–cô ở QA từng dòng, giữ tình trạng truy tố dự kiến."
   ],
   "prefetch_next": [
-    275,
-    276
+    280,
+    281
   ]
 }
