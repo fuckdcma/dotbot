@@ -1506,3 +1506,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00106 · 00:59–01:05 | 0x15EA1118 | Lucia đáp Jason và than mệt khi lên căn hộ. Giữ cách nói thân mật. |
 | 00106 · 06:14–07:06 | — | Cảnh phòng thu có Bae-Luxe và Dre'Quan; không gộp với lời ở căn hộ. |
 | 00107 · 00:22–01:32 | 0x7BD2FFE0;0x4CB62F73 | Boobie nói về Jack of Hearts và đáp Jason. Màn hình người đăng ở cuối không phải nội dung trò chơi. Nối 00108. |
+
+## Gameplay v3 · 108–112
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00108 · 03:27–05:04 | 0x19B475C2;0x7D1C8738 | Tyrone nói với Dre'Quan, sau đó Dre'Quan gọi Dook. Không mặc định Jason là người nghe chỉ vì camera theo anh. |
+| 00109 · 00:10–06:06 | — | Jason đi cùng Dre'Quan, rồi phần chơi ngoài phố. Câu HUD và lời ngoài khung tách riêng. |
+| 00110 · 00:41–00:42 | 0x5F612224 | Dre'Quan nói đã có phần của Boobie và một phần thêm cho Jason; tên trong HUD cuộc gọi không thay tag. |
+| 00111 · 01:50 | 0xAC442223 | Cal nói Brian biết người được nhắc, còn mình chưa gặp. Không tự chốt danh tính từ riêng câu. |
+| 00111 · 05:53–07:17 | — | Lucia nói dự tính trên xe; không coi điều kiện bán được đồ là đã thành. |
+| 00112 · 03:24 | 0xB346DF0A | Halifax nhận xét Capri ở dòng sáng. Lượt đáp mờ không tự gán Halifax. Cuối clip có cảnh cầu thang; nối 00113. |
