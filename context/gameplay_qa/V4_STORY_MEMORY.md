@@ -669,3 +669,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01127–01131: lời mỉa tài xế và cuộc nói chuyện về luật sư
 - 01128/370s Driver mắng người chắn đường; ‘get off on’ là lời mỉa ‘khoái’, không phải miêu tả hưng phấn. Lucia khen Jay ở cue trước có hai bản ghi trùng, giữ nguyên.
 - 01131 Lucia nói không báo cho mẹ và nêu điều kiện liên quan luật sư, không phải việc đã chắc; các mẫu xe và mục tiêu trên map không phải thoại.
+
+### V4 01132–01136: tiệc Megamundo và phát biểu
+- Valentina giới thiệu người quen; Andrés nói networking là mở rộng quan hệ, Elonzo đáp riêng. Rolo, Petra và Gustavo không gộp với người nói trước.
+- 01134 César nói ở lễ khánh thành trụ sở Megamundo. 01136 Andrés nhắc sự nghiệp; Gustavo nói về quyền điều hành, dòng phản bác mờ chưa quy người nói. Cop lấy lời khai ở cue khác. Các điều kiện và diễn biến chỉ là hư cấu trong game.
