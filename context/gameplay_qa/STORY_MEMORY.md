@@ -1492,3 +1492,17 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00101 · 06:14–06:21 | 0x07EF75B3 | Vicki gọi nhóm Lucia và Jason, nói về Delight's. Lời của Vicki là đề xuất, không phải kết quả chắc chắn. |
 | 00102 · 00:13–06:15 | — | Các đoạn ở quán, ngoài phố và cuộc gặp không gộp thành một lượt nói. |
 | 00102 · 07:07–07:09 | 0x7EBCB8E3 | Lucia nói với Jason chưa hiểu vì sao phải gặp ở đây. Không tự xác định động cơ. Nối 00103. |
+
+## Gameplay v3 · 103–107
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00103 · 00:11–01:40 | — | Lucia kể lại tin từ Cal rồi chuyển vào cảnh trả phòng với Linda. Cả hai có biến thể trùng; không tự chọn key. |
+| 00104 · 00:00–01:12 | — | Tiếp phần chơi ngoài phố. Tiếng nhân vật ngoài khung và câu HUD giữ riêng. |
+| 00105 · 01:57 | 0x3D602A10 | Dre'Quan đã ngắt máy trên HUD. Lucia hỏi Jason về việc ngủ nhờ. |
+| 00105 · 05:25 | 0xAA8DCF01 | Boobie tự giới thiệu ở câu lạc bộ, giữ nguyên biệt danh. |
+| 00106 · 00:59–01:05 | 0x15EA1118 | Lucia đáp Jason và than mệt khi lên căn hộ. Giữ cách nói thân mật. |
+| 00106 · 06:14–07:06 | — | Cảnh phòng thu có Bae-Luxe và Dre'Quan; không gộp với lời ở căn hộ. |
+| 00107 · 00:22–01:32 | 0x7BD2FFE0;0x4CB62F73 | Boobie nói về Jack of Hearts và đáp Jason. Màn hình người đăng ở cuối không phải nội dung trò chơi. Nối 00108. |
