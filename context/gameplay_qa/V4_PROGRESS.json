@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:24:26.206Z",
+  "updated_at": "2026-12-16T14:25:27.606Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,8 +47,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 97,
-  "translation_edit_count": 10,
+  "new_tag_rows_count": 108,
+  "translation_edit_count": 11,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -1768,11 +1768,155 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00020.mkv",
+      "source_sha256": "fe0172846c51cd5564193fe2347895211b1c62caeb164684afee0a33c9eb7799",
+      "duration_s": 780.281,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 818,
+          "key": "0x432DEA90",
+          "record_id": "story000:404:212",
+          "en": "Dobbs",
+          "vi": "Dobbs",
+          "timecode_s": 58
+        },
+        {
+          "patch": 818,
+          "key": "0x61BD721F",
+          "record_id": "story000:404:356",
+          "en": "Jeremy",
+          "vi": "Jeremy",
+          "timecode_s": 274
+        },
+        {
+          "patch": 818,
+          "key": "0x4AB4242A",
+          "record_id": "story000:404:86",
+          "en": "Jeremy",
+          "vi": "Jeremy",
+          "timecode_s": 298
+        },
+        {
+          "patch": 818,
+          "key": "0x35DD607C",
+          "record_id": "story000:404:7",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        },
+        {
+          "patch": 818,
+          "key": "0x825EE456",
+          "record_id": "story000:404:79",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 466
+        },
+        {
+          "patch": 818,
+          "key": "0xD540093B",
+          "record_id": "story000:404:178",
+          "en": "Cameron",
+          "vi": "Cameron",
+          "timecode_s": 490
+        },
+        {
+          "patch": 818,
+          "key": "0x617B21AF",
+          "record_id": "story000:404:31",
+          "en": "Todd",
+          "vi": "Todd",
+          "timecode_s": 514
+        },
+        {
+          "patch": 818,
+          "key": "0xFC7DED42",
+          "record_id": "story000:404:253",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 538
+        },
+        {
+          "patch": 818,
+          "key": "0x97E82578",
+          "record_id": "story000:404:100",
+          "en": "Dobbs",
+          "vi": "Dobbs",
+          "timecode_s": 562
+        },
+        {
+          "patch": 818,
+          "key": "0xDF3747D9",
+          "record_id": "story000:404:146",
+          "en": "Dobbs",
+          "vi": "Dobbs",
+          "timecode_s": 586
+        },
+        {
+          "patch": 819,
+          "key": "0xC9335DEB",
+          "record_id": "story000:404:557",
+          "en": "Jeremy",
+          "vi": "Jeremy",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Diving rescue and return to the boat. At 514s the game display tag is Todd although SQLite names the character Todd Bancroft.",
+        "At 562s Dobbs labels only the bright request for refund, not the dim reply. At 585–588s Dobbs explicitly personifies dry land after coming ashore; the ocean comparison is not addressed to a woman."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 562,
+          "key": "0x97E82578",
+          "reason": "Dim reply not assigned."
+        },
+        {
+          "timecode_s": 586,
+          "key": "0xD9912971",
+          "reason": "Kyle's close variant not the caption seen; no change or tag."
+        }
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 818,
+          "key": "0xDF3747D9",
+          "rec": "story000/404/146",
+          "en": "\"You're so much better than the ocean,\"",
+          "old": "Em tốt hơn biển nhiều lắm,",
+          "vi": "Đất liền ơi, mày hơn đứt biển cả,",
+          "timecode_s": 586,
+          "why": "585s Dobbs vừa reo vì trở lại đất liền, rồi nói tiếp ở 586/588s như đang nói với đất. Không phải lời dành cho phụ nữ; giữ cách nói nhân hóa và không sửa biến thể Kyle chưa xác minh.",
+          "commits": [
+            "2615e73b18a69688ff9390e78ee6da455966b885",
+            "4aa5b76a7e09737a33c25eee6d059365ce47ad33"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 818,
+          "commit": "165b10ada11cba243790ad8edfa28e755dd0b2bf",
+          "n": 10
+        },
+        {
+          "patch": 819,
+          "commit": "1ccf05e16677be4088e6f7e11f86f85f0650046c",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00020.mkv"
+    "part_00021.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
