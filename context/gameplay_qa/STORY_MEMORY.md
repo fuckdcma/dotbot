@@ -1124,3 +1124,15 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00184 · 13:43–15:16 | 0xA92D8A04; 0xDC81F0AC | Trong xe đỏ, Jason trấn an về tiền, Lucia mong con không thiếu những thứ cần thiết. Các địa điểm mới là ý định, chưa phải nơi họ đã chuyển đến. |
 | 00184 · 15:42–19:39 | — | Về lại căn hộ và gặp Giorgio bên bàn bi-a. Tách lời qua điện thoại, ví von và giao diện bi-a. Lời khẳng định của Giorgio không xác thực kết quả thỏa thuận. |
 | 00184 · 19:43–23:07 | — | Cảnh Jason bên khu bờ nước xen với Lucia trong căn hộ; không để góc máy gán nhầm lời cuộc gọi. Cuối clip còn ở trong căn hộ, cần kiểm nối 00185. |
+
+### Gameplay v2 · 00185 (rà mẫu, chưa QA từng câu)
+
+| Clip · mốc | Key hoặc đầu mối | Ghi chú |
+| --- | --- | --- |
+| 00185 · 00:00–00:28 | 0xBBB9F7FC; 0xD403288E / 0x7065AF8D | Nối căn hộ từ 00184. Giorgio nói với Lucia; câu hỏi ân xá có hai bản nguồn trùng, không gán một cách võ đoán. |
+| 00185 · 01:07–01:21 | 0xF5813A5D; 0xDA940483 | Lucia đáp tiếng cười, rồi công tố viên tự giới thiệu và đáp với Lucia. Hai lượt nói tách biệt; kiểm phụ đề và SQLite. |
+| 00185 · 02:43–02:55 | 0xD2763554; 0xE0C5D1F3 | Công tố viên nêu khả năng miễn truy tố cho mẹ con Lucia; Lucia hỏi Jason có phải gánh hết tội. Đây là đề nghị, không phải kết quả đã xảy ra. |
+| 00185 · 03:33–06:16 | — | Chuyển sang Jason trong phòng hỏi cung và khu tạm giữ. Không gán lời ngoài khung theo nhân vật đang điều khiển. |
+| 00185 · 09:26–10:59 | 0x8C3370C6; 0x34B03F4D | Lucia gọi điện kể lại đề nghị trong căn hộ. Đây là cuộc gọi, không phải cảnh gặp lần thứ hai. Radioactive là ẩn dụ chỉ tình thế của cô. |
+| 00185 · 13:28–21:55 | — | Trở lại Jason; lời trực tiếp, tiếng điện thoại và HUD cần tách theo tín hiệu từng câu. |
+| 00185 · 22:10–26:33 | — | Đổi sang Lucia ở khu nhà thấp tầng. Lời ngoài khung chồng hiệu ứng chưa gán; nối tiếp ở 00186. |
