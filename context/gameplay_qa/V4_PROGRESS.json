@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:17:41.958Z",
+  "updated_at": "2026-12-16T18:18:01.332Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1164,
@@ -20708,7 +20708,8 @@
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00354.mp4"
+    "part_00354.mp4",
+    "part_00355.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -20717,21 +20718,21 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-16T17:21:20Z",
-    "started_at": "2026-12-16T17:22:59.379Z",
-    "recorded_at": "2026-12-16T17:48:52.259Z",
-    "run_wall_seconds": 1553,
-    "seconds_from_schedule": 1652,
-    "source_seconds": 13112.591,
-    "clips_sampled": 43,
-    "new_exported_tag_rows": 99,
-    "translation_edits": 25,
+    "scheduled_for": "2026-12-16T17:51:20Z",
+    "started_at": "2026-12-16T17:52:09.215Z",
+    "recorded_at": "2026-12-16T18:18:01.332Z",
+    "run_wall_seconds": 1552,
+    "seconds_from_schedule": 1601,
+    "source_seconds": 17721.149,
+    "clips_sampled": 57,
+    "new_exported_tag_rows": 154,
+    "translation_edits": 31,
     "prefetched": [
-      "part_00297.mp4",
-      "part_00298.mp4"
+      "part_00354.mp4",
+      "part_00355.mp4"
     ],
-    "next_scheduled_for": "2026-12-16T17:51:20Z",
-    "end_reason": "Next group would not fit verification and the two-minute buffer. The two next media files are checksum-verified.",
+    "next_scheduled_for": "2026-12-16T18:21:20Z",
+    "end_reason": "Đã rà các nhóm liên tiếp 00297–00353, giữ lại 00354–00355 đã tải và đối chiếu để nối ngay lượt sau. Không mở nhóm nữa vì cần đệm xác minh, chốt bản ghi và tránh chồng lượt. Drive vẫn chưa có xác nhận đã tải đủ.",
     "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
   },
   "run_history": [
@@ -20841,6 +20842,24 @@
       ],
       "next_scheduled_for": "2026-12-16T17:21:20Z",
       "end_reason": "Stopped after 00253 after verifying two prefetched files. A further group would not fit with evidence checks, checkpoint and the two-minute buffer.",
+      "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
+    },
+    {
+      "scheduled_for": "2026-12-16T17:21:20Z",
+      "started_at": "2026-12-16T17:22:59.379Z",
+      "recorded_at": "2026-12-16T17:48:52.259Z",
+      "run_wall_seconds": 1553,
+      "seconds_from_schedule": 1652,
+      "source_seconds": 13112.591,
+      "clips_sampled": 43,
+      "new_exported_tag_rows": 99,
+      "translation_edits": 25,
+      "prefetched": [
+        "part_00297.mp4",
+        "part_00298.mp4"
+      ],
+      "next_scheduled_for": "2026-12-16T17:51:20Z",
+      "end_reason": "Next group would not fit verification and the two-minute buffer. The two next media files are checksum-verified.",
       "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
     }
   ]
