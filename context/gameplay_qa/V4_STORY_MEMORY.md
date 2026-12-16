@@ -328,3 +328,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### 00543–00547: Jason–Lucia và cuộc nói chuyện với người đi xe đạp
 - 00544/82–106s và 00546/274–322s: Jason nói riêng với Lucia, gọi Lu. Dùng anh–em cho cuộc đối thoại này, kể cả khi họ nhắc lại chuyện cũ; không áp mặc định cho mọi cảnh của hai người.
 - 00547/106–226s: người đi xe đạp yêu cầu bên kia nói lời xin lỗi, rồi lên lớp và dọa hội sẽ liên hệ. Tag hiện lần lượt Local và Stranger; không gộp các nhãn hoặc coi lời đe dọa là việc đã xảy ra.
+
+### 00548–00557: Cách gọi bên đường và lời gọi tập ở phòng gym
+- 00548/250s mami là cách xưng hô ở lời trêu của Tourists. 00549/298s Douchebag tự khen theo giọng phát triển bản thân; không hiểu là lên hạng. 00554/10s ba lời hiện cùng nhãn Tourists nhưng ba màu và ba record, không gộp người nói.
+- 00551/21–29s Lucia nói quá về diễu hành/quà sinh nhật; Jason đáp lại. Không rút ra sự kiện thực tế từ lời nói quá.
+- 00557/202s Lucia vào bài tập, bản ACGYM có người nghe Jason theo SQLite; record ambient cùng giọng không mặc định có cùng người nghe.
