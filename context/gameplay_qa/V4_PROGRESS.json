@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:33:35.339Z",
+  "updated_at": "2026-12-16T22:35:12.136Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1743,
+  "new_tag_rows_count": 1745,
   "translation_edit_count": 295,
   "files_sample_reviewed": [
     {
@@ -20485,10 +20485,132 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00939.mp4",
+      "source_sha256": "5f5bb014e5a84695fcfba6f328638a3bf05aa2f846a9da72e589ad68dda0fe2a",
+      "source_drive_id": "131kT_DW9lCkLXQlZXSzBDYSsObBHQ3Py",
+      "duration_s": 319.946,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 121,
+          "key": "0x8687EEF6",
+          "record_id": "final:146:320",
+          "en": "Tourist",
+          "vi": "Khách du lịch",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Local mắng giữa lúc di chuyển; 298s Tourist chửi rồi tự sửa hai thành ba lần, khớp patch 121. Hai nhãn là hai cue riêng."
+      ],
+      "pending_records": [
+        "82s Grow the fuck up! có nhiều bản ghi chính xác; chưa phân variant."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 121,
+          "commit": "df0010aa52c1c7df91ec90a37c6513d232c6e3dd",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00940.mp4",
+      "source_sha256": "29f821cb02cd7cf89529c738bec094732af930cc020e96312261f36db133a5c4",
+      "source_drive_id": "1snb5enYUh-WkkKt6ajhPVESNAB_Hzd_T",
+      "duration_s": 54.1,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Rời xe và vào khu trong nhà quanh 53s; không thấy subtitle có tag ở mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00941.mp4",
+      "source_sha256": "956b317b9c1161215549bd84a7569e40d310ce1787e7ebe66a1081e7ad79fdcc",
+      "source_drive_id": "1_nCgMNCHhG6IyIZafLvJEb0ZZL-bScHk",
+      "duration_s": 370.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 899,
+          "key": "0x650C4DE6",
+          "record_id": "story000:639:83",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Little Cuba là địa danh; 202s Stranger phàn nàn, khớp patch 899. 346s màn hình chuyển sang giao diện stream có chat."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 899,
+          "commit": "e8b258f328e9c3e396ad58ba93657b4cda33cff6",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00942.mp4",
+      "source_sha256": "7f5ce20d442bb37e76998683916849b71e158709e80756dbd1735a2c831bc22f",
+      "source_drive_id": "11HMWRZWVy2b5Z2EB6W9aSL5cTgERAUv8",
+      "duration_s": 369.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đoạn stream chuyển sang trình chiếu video về các game khác; phụ đề giới thiệu Radio Rain, chat và lớp phủ không thuộc GTA. Rà loại khỏi nguồn phụ đề dịch."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00943.mp4",
+      "source_sha256": "66ecf71566ea5fdbdff2d25a534aca1744b24e5b88f5466efa29a8a3dde9481b",
+      "source_drive_id": "1w3U_oNCEXtwShCZRIjKAU1HkMQLZxFQA",
+      "duration_s": 369,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Tiếp video giới thiệu game ngoài GTA và giao diện chat; không trộn các cue Oliver với hồ sơ nhân vật."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00939.mp4"
+    "part_00944.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -20802,6 +20924,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 939,
-  "last_sequential_clip": 938
+  "files_sample_reviewed_count": 944,
+  "last_sequential_clip": 943
 }
