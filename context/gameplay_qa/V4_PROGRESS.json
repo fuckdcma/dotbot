@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:29:39.619Z",
+  "updated_at": "2026-12-16T15:30:18.164Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 319,
+  "new_tag_rows_count": 326,
   "translation_edit_count": 33,
   "files_sample_reviewed": [
     {
@@ -6367,11 +6367,96 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00109.mp4",
+      "source_sha256": "2831d67d24b50d7861629a8108ca4c16a37646751dd982dcae325d0157f006fb",
+      "duration_s": 387,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 967,
+          "key": "0x9A782E70",
+          "record_id": "story000:841:274",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 82
+        },
+        {
+          "patch": 967,
+          "key": "0x46FC91AC",
+          "record_id": "story000:841:342",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 130
+        },
+        {
+          "patch": 967,
+          "key": "0x1A0955F3",
+          "record_id": "story000:841:404",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 154
+        },
+        {
+          "patch": 967,
+          "key": "0xE46A1420",
+          "record_id": "story000:841:395",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 226
+        },
+        {
+          "patch": 967,
+          "key": "0x89822F4C",
+          "record_id": "story000:841:290",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        },
+        {
+          "patch": 967,
+          "key": "0x49AA312C",
+          "record_id": "story000:841:328",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 370
+        },
+        {
+          "patch": 968,
+          "key": "0xBA089815",
+          "record_id": "story000:841:458",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đoạn tìm và đưa Donnie ra ngoài; có câu Donnie kêu người trong nhóm và nhiều câu nói thẳng với Jason. Jason mỉa 'nương tay'; không gán lời của Jason cho Donnie theo HUD nhiệm vụ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 967,
+          "commit": "9cae105e6d733d47096f1dca7a0a154c891399d6",
+          "n": 6
+        },
+        {
+          "patch": 968,
+          "commit": "e2564d31e406fd60e018867a8f38c57ac0c47a74",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00109.mp4"
+    "part_00110.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
