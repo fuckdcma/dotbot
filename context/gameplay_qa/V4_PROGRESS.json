@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:42:10.748Z",
+  "updated_at": "2026-12-16T14:42:13.657Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,8 +47,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 184,
-  "translation_edit_count": 18,
+  "new_tag_rows_count": 186,
+  "translation_edit_count": 19,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -3527,11 +3527,71 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00046.mp4",
+      "source_sha256": "a6065bbbdd1ebf158fe173f1904f11c869c6ef6b77f15ae5129f6bfabb7be122",
+      "duration_s": 60.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 869,
+          "key": "0xF6689E87",
+          "record_id": "story000:567:2465",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 53
+        },
+        {
+          "patch": 870,
+          "key": "0x49CCC54E",
+          "record_id": "story000:567:3054",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 45
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "After a short boat transition, Lucia calls to ask about the bank account. Her 45s caption and Jason's 53s caption are independent even though the HUD continues to show Lucia. The reply now keeps the adjacent anh/em register."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 869,
+          "key": "0xF6689E87",
+          "rec": "story000/567/2465",
+          "en": "My bank account?",
+          "old": "Tài khoản ngân hàng của tôi à?",
+          "vi": "Tài khoản ngân hàng của anh à?",
+          "timecode_s": 53,
+          "why": "Jason đáp ngay trong cuộc gọi Lucia vừa xưng em và gọi anh; giữ cách xưng hô trong đúng cảnh.",
+          "commits": [
+            "806a1b8098e6ce7bffb796970190882d2fd64e68",
+            "14c86d23ac4b30ace105d16c3edde2b06c336cf0"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 869,
+          "commit": "8b9838ea1cdbba3bc9b1e01ee5d366c7df010844",
+          "n": 1
+        },
+        {
+          "patch": 870,
+          "commit": "d0ea226145a01c9a4abf0ddc8a0503018f096aea",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00046.mp4"
+    "part_00047.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
