@@ -291,3 +291,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00480/274s: “Kenton says...” là Jason thuật lại lời Kenton, không phải Kenton đang nói.
 - 00481/34s và 250s: Tourist và Staff Member xuất hiện ở hai cảnh khác nhau; nhân viên nói lắp, thuận theo khi bị ép.
 - 00483/37s và 00484/10s: PTT Youngins là nhãn nhóm ở nhiều lượt thoại. Các dòng xác minh bằng record riêng và không định danh từng người chỉ từ nhãn chung.
+
+### 00485–00489: Lucia nhại Jason; Jenny và Mitch
+- 00486/154–204s: Lucia chọc Jason vì lúc nào cũng diễn vẻ tỉnh bơ. “Cool” là một câu đáp mẫu, không phải chữ “ngầu”; đoạn Lucia nhại “I'm just being normal, Lu” vẫn là lời Lucia. Sửa nhất quán anh–em trong đúng cuộc thoại, không áp dụng toàn bộ.
+- 00488/322s và 00489/82s: Jenny gọi tên Mitch ở hai lượt; tại 00489 là phản ứng hoảng, không phải câu chửi Mitch. Câu nhại/thách ở 00488/346s chưa định danh được người nghe.
