@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:23:34.575Z",
+  "updated_at": "2026-12-16T16:23:38.480Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 690,
@@ -44,8 +44,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 549,
-  "translation_edit_count": 56,
+  "new_tag_rows_count": 554,
+  "translation_edit_count": 58,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -10753,11 +10753,128 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00186.mp4",
+      "source_sha256": "5e3881000344f540ce45e99a4a8395840ca00d8fdcab22098f585d95c803d5d8",
+      "duration_s": 409,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1068,
+          "key": "0xEA9FC136",
+          "record_id": "story000:893:16",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1069,
+          "key": "0x8408C61A",
+          "record_id": "story000:893:101",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 82
+        },
+        {
+          "patch": 1069,
+          "key": "0x93DDCA9E",
+          "record_id": "story000:893:154",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 178
+        },
+        {
+          "patch": 1069,
+          "key": "0x8E41D1BB",
+          "record_id": "story000:893:244",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 346
+        },
+        {
+          "patch": 1069,
+          "key": "0xE819FED3",
+          "record_id": "story000:893:444",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1069,
+          "key": "0xB0AC5ED4",
+          "record_id": "story000:893:446",
+          "en": "Dr. Bill",
+          "vi": "Bác sĩ Bill",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1069,
+          "key": "0x996E09A2",
+          "record_id": "story000:893:143",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 58
+        }
+      ],
+      "observations": [
+        "00:34 Bill van xin cho chó Peaches. 01:22 Dunk mỉa Bill bằng lời về thuốc; 02:58 Dunk nói với Lucia về lời hứa; 04:10 quay lại lấy thuốc; 05:22 hai nhãn Dunk và Lucia hiện riêng; 06:10 Dunk giục Lucia kiếm xe cho cả hai."
+      ],
+      "pending_records": [
+        "06:34 Hai biến thể trailer trùng nguyên văn, chưa có căn cứ chọn bản ghi."
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1069",
+          "key": "0xB0AC5ED4",
+          "rec": "story000/893/446",
+          "en": "\"~sl:0:4.27~Wait, wait... what about my dog? What about Peaches? Please, please.~sl:0~She's got doggie IBS! Please.\"",
+          "old": "~sl:0:4.27~Khoan, khoan... còn chó của tôi? Còn Peaches? Làm ơn, làm ơn.~sl:0~Nó bị hội chứng ruột kích thích ở chó! Làm ơn.",
+          "vi": "~sl:0:4.27~Khoan, khoan... còn con chó của tôi? Còn Peaches thì sao? Làm ơn, làm ơn.~sl:0~Nó bị hội chứng ruột kích thích! Làm ơn.",
+          "timecode_s": 34,
+          "why": "Dr. Bill van xin cho Peaches; chủ thể đã rõ, không cần lặp 'ở chó'.",
+          "commits": [
+            "22ef6f71b05d30ce01de638a6a6ceed3ede95963",
+            "1819185dd7635b2e0f052c4b25b8b1005c15d5f0"
+          ]
+        },
+        {
+          "patch": "1069",
+          "key": "0xE819FED3",
+          "rec": "story000/893/444",
+          "en": "\"Hey, didn't you say the cops were comin'? Get us a car, gangster girl!\"",
+          "old": "Này, không phải cô bảo cảnh sát sắp tới à? Kiếm xe đi, cô em giang hồ!",
+          "vi": "Này, chẳng phải cô bảo cảnh sát sắp tới à? Kiếm cho hai đứa mình cái xe đi, cô em giang hồ!",
+          "timecode_s": 370,
+          "why": "Dunk thúc Lucia kiếm xe để cả hai đi; bản cũ thiếu 'us'.",
+          "commits": [
+            "07f37f337da63f029cd926915d011a3e31d9af43",
+            "207cfc3ba1c29d043ca5a81a12da70ad511221a5"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1068,
+          "commit": "bb5c5d1db98a62b70fe8657f2092dd568b200aa4",
+          "n": 1
+        },
+        {
+          "patch": 1069,
+          "commit": "6b2d04ce70d62363ad1cc0eaa46b8175161cd6c7",
+          "n": 4
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00186.mp4"
+    "part_00187.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
