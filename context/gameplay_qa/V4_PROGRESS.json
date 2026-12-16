@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:00:34.771Z",
+  "updated_at": "2026-12-16T15:00:38.439Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 204,
+  "new_tag_rows_count": 205,
   "translation_edit_count": 22,
   "files_sample_reviewed": [
     {
@@ -4246,11 +4246,44 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00070.mp4",
+      "source_sha256": "c47348f18cbb5402124af35989b76969fad58297ad6ceb5a84d911aa52f33fc6",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1115,
+          "key": "0xBE23C589",
+          "record_id": "story000:1080:139",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "At 10s Jason talks specifically about a joint savings account; the on-screen option at 58–82s is a checking/payment account, not the same kind.",
+        "58s music lyric is shown with musical-note marks and matches the in-game movie asset rather than Jason or Lucia."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1115,
+          "commit": "b0bb6b98afa2fcaf1daf74f3459b7a1de298d2ef",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00070.mp4"
+    "part_00071.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
