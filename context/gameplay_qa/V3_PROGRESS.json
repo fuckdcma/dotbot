@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 234,
+  "completed_clip_count": 240,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 234,
+  "next_file_index": 240,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T07:59:06.610Z",
+  "updated": "2026-12-16T08:01:50.583Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -347,7 +347,14 @@
     "context/gameplay_qa/v3_00228-00233_tag_evidence.tsv",
     "context/gameplay_qa/v3_00228-00233_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_1117.tsv",
-    "translated_tagged/american_bot_ready_patch_673.tsv"
+    "translated_tagged/american_bot_ready_patch_673.tsv",
+    "context/gameplay_qa/v3_00234-00239_pass01.tsv",
+    "context/gameplay_qa/v3_00234-00239_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00234-00239_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00234-00239_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_674.tsv",
+    "translated_tagged/american_bot_ready_patch_667.tsv",
+    "translated_tagged/american_bot_ready_patch_668.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -360,7 +367,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 357,
+    "verified_english_exact": 365,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -368,12 +375,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T07:51:20+00:00",
     "first_file": 222,
-    "last_file": 233,
-    "clip_count": 12,
-    "source_seconds": 4158.018,
-    "verified_tags": 16,
-    "total_verified_tags": 357,
-    "verified_translation_fixes": 6,
+    "last_file": 239,
+    "clip_count": 18,
+    "source_seconds": 5755.811,
+    "verified_tags": 24,
+    "total_verified_tags": 365,
+    "verified_translation_fixes": 8,
     "corrections": [
       {
         "file": 223,
@@ -416,11 +423,25 @@
         "patch": 865,
         "key": "0xB8662657",
         "commit": "d6b137eb1a57c205ea6920a5fa98642d860fe21c"
+      },
+      {
+        "file": 236,
+        "time_s": 20.5,
+        "patch": 674,
+        "key": "0x054E3F29",
+        "commit": "ae9684b4310b48a772789a164ae86643e4906f47"
+      },
+      {
+        "file": 238,
+        "time_s": 360.1,
+        "patch": 668,
+        "key": "0x86CE8C80",
+        "commit": "ab1af4416784b5f7d1bfdc5deb573fa4e4451927"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 467,
-    "work_elapsed_seconds_to_checkpoint_write": 360,
-    "batch_size_decision": "Nhóm 6 có hai clip ngắn, rà đối chiếu cả bối cảnh xưng hô và lời trên điện thoại.",
+    "elapsed_seconds_to_checkpoint_write": 631,
+    "work_elapsed_seconds_to_checkpoint_write": 524,
+    "batch_size_decision": "Nhóm 6 có ba đoạn ngắn hơn; soi lại cách dùng thành ngữ và giữ tên riêng.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -476,10 +497,11 @@
     "215 Jason nói cần light chưa đủ để quyết giữa nghĩa đen và bóng; giữ bản hiện tại.",
     "221 câu Is he alright có hai biến thể, giữ chưa khóa.",
     "225 chưa gán tag cho nội dung phát lại trong cảnh; giữ các lớp tiếng riêng.",
-    "232 không lấy chữ trên bảng/Giao diện làm thoại; tiếp tục kiểm biến thể khi cần."
+    "232 không lấy chữ trên bảng/Giao diện làm thoại; tiếp tục kiểm biến thể khi cần.",
+    "238 câu hỏi rất ngắn của Arlo trước đó nổi nhiều biến thể; chỉ lưu key đã khóa."
   ],
   "prefetch_next": [
-    234,
-    235
+    240,
+    241
   ]
 }
