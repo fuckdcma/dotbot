@@ -1,0 +1,72 @@
+{
+  "schema": "dotbot.gameplay.v3.1",
+  "phase": "v3",
+  "source": "https://drive.google.com/drive/folders/10tJ_1jWup1cxPLc6SVA2beJyu-YShdwS",
+  "total_files": 289,
+  "catalog": {
+    "first_index": 0,
+    "last_index": 288,
+    "mp4": 262,
+    "mkv": 27,
+    "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
+  },
+  "completed_clip_count": 0,
+  "full_dialogue_qa_count": 0,
+  "next_file_index": 0,
+  "next_timecode_s": 59,
+  "updated": "2026-12-16T01:57:30.308Z",
+  "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
+  "active_file": {
+    "number": 0,
+    "filename": "part_00000.mp4",
+    "sha256": "048fb402bb7a105b5a4e88dc0d57046e0d6f8b6e475fb7fc4c6691ebe6b58ae9",
+    "size_bytes": 149671682,
+    "source_seconds": 467.807,
+    "scan": {
+      "seconds": 467.7935,
+      "audio_windows": 6,
+      "asr_candidates": 119,
+      "visual_frames": 23,
+      "ocr_samples": 234,
+      "elapsed_s": 158
+    },
+    "verified_window_s": [
+      31.2,
+      58.7
+    ],
+    "status": "partial_tag_verification_not_line_complete",
+    "pending": [
+      "Cụm mở đầu trước 00:31 và phần giữa các tag mẫu chưa đối chiếu hết; giữ đầu mối, không coi các key ngoài 4 mẫu đã QA.",
+      "Nối từ 00:59; cụm trên xe, cuộc gọi và trại giam có tag cần khớp theo key. Tách tên ê-kíp, HUD và lượt thoại."
+    ]
+  },
+  "reports": [
+    "translated_tagged/american_bot_ready_patch_863.tsv",
+    "translated_tagged/american_bot_ready_patch_864.tsv",
+    "context/gameplay_qa/v3_00000_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00000_verified_fixes.tsv"
+  ],
+  "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
+  "tag_output": {
+    "path": "translated_tagged/",
+    "strategy": "compatibility_export",
+    "columns_appended": [
+      "Tagname_EN",
+      "Tagname_VI"
+    ],
+    "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ."
+  },
+  "sqlite": {
+    "verified_english_exact": 4,
+    "join": "pack/table_index/entry_index/key_hash",
+    "read_only": true
+  },
+  "prefetch_verified_count": 1,
+  "last_batch": {
+    "scheduled_for": "2026-12-16T01:51:20+00:00",
+    "clip_index": 0,
+    "verified_tags": 4,
+    "verified_translation_fixes": 1,
+    "status": "partial_v3_after_v2_completion"
+  }
+}
