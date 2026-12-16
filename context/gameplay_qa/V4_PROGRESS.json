@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:30:18.164Z",
+  "updated_at": "2026-12-16T15:30:34.139Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,8 +19,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 326,
-  "translation_edit_count": 33,
+  "new_tag_rows_count": 329,
+  "translation_edit_count": 34,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -6452,11 +6452,81 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00110.mp4",
+      "source_sha256": "a4749b6e0cd1765c790016f9f67df49d17a0411ae82adbbe703957d44be7635d",
+      "duration_s": 390.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 780,
+          "key": "0x556C5E58",
+          "record_id": "story000:346:101",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        },
+        {
+          "patch": 780,
+          "key": "0xCC73E2E3",
+          "record_id": "story000:346:37",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        },
+        {
+          "patch": 967,
+          "key": "0xD91AA4E2",
+          "record_id": "story000:841:82",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Sau khi rời đi cùng Donnie, cảnh chuyển sang Jason và Lucia lắp đồ ở nhà. Lucia trêu ai làm nhanh hơn; Jason dùng từ bực bội để chỉ các bộ phận, không chửi Lucia."
+      ],
+      "pending_records": [
+        "Câu Donnie hứa sẽ lo có hai record trùng; dòng mờ 'Donnie.' là lượt gọi riêng, không nhận tag Donnie. Câu 'I just gotta think' cũng có hai record."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "780",
+          "key": "0x556C5E58",
+          "rec": "story000/346/101",
+          "en": "~sl:0:1.75~Technique? Pfft...~sl:0.46~Bet I'm faster than you.",
+          "old": "~sl:0:1.75~Kỹ thuật á? Xì...~sl:0.46~Cá là tôi nhanh hơn.",
+          "vi": "~sl:0:1.75~Kỹ thuật á? Xì...~sl:0.46~Cá là em nhanh hơn anh.",
+          "timecode_s": 154,
+          "why": "Hai người đang đùa trực tiếp trong cảnh lắp đồ ở nhà; giữ sắc thái thách vui và đúng người nghe.",
+          "commits": [
+            "72a256190341fe80fa8b51305bb5095b98eda431",
+            "cf05c4685c6d23d06cb03c1dc9372323341d18be"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 780,
+          "commit": "d4d23af2f06eb641ef72034f9970ff46d9396f5c",
+          "n": 2
+        },
+        {
+          "patch": 967,
+          "commit": "339ffee6cbc6a4fc6f9ed5321c3a23efcc91e768",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00110.mp4"
+    "part_00111.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
