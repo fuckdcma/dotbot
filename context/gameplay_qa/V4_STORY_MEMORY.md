@@ -84,3 +84,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00147–00148: Lucia đùa với Jason về cấp cứu đường không, sau đó họ bàn chuyện laptop/đồ ăn ở chỗ nghỉ. Tách bản tin có Méndez khỏi đối thoại. Chester nói chuyện hầm trú với Linda; không lấy lời từ hai cảnh làm lượt nói liền nhau.
 - 00149–00152: Lucia tìm thuốc cho Jason. Addict là tag thật trên hình dù metadata đề xuất Paramedic. Người ở cửa chuyển từ Stranger sang Zach khi chỉ phòng Vicki. Hai chỗ Lucia gọi nhầm Vicki là “anh” đã sửa; “anh ấy” vẫn chỉ Jason, bạn trai đang bị thương.
 - 00153–00155: Delights là địa điểm, Frankie Delight là tên nhân vật. Vicki nói về chia tiền boa và hỏi liệu Jason có phải bố đứa bé; chưa coi câu hỏi là sự xác nhận.
+
+## V4 00156–00162: Dunk, Moses và Watkins Auto Parts
+- Vicki nhắc Scampi Night ở Delights; Dunk nói về Gellhorn bằng lối ví von. Tại chỗ Dunk, Vicki hỏi anh ấy có nuôi mèo không, có câu đáp của Dunk tách riêng; không gọi người nghe là “cô”. Không lấy dòng mờ làm tag Vicki.
+- Lucia đến Watkins Auto Parts nói chuyện với Moses. Phí Moses miễn là **đăng ký xe lần này**, không phải tặng xe; xác minh bằng lời trước đó trong cùng cảnh. Cuộc gọi Lucia cho Jason và các thông báo của Linda/Cal không phải lời Moses.
+- Thợ làm tóc và Nhân viên là hai nhãn thoại khác nhau; màn hình trang điểm/quần áo, thông số xe và bản đồ là giao diện.
