@@ -1415,3 +1415,17 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00073 · 01:57–07:48 | — | Đổi từ đối thoại sang phần chơi, rồi ra bến. Người điều khiển và giọng nói không đồng nhất. |
 | 00074 · 05:25–06:17 | 0x9D139A19;0x778BD5E0 | Tag Cop và Local ngoài khung ở các mốc khác nhau; thông báo Andy riêng với hai câu phụ đề. |
 | 00075 · 02:48 | 0xEA38CE49 | Jason phản ứng ngoài khung, rồi chuyển sang phần chơi trong công trình. Không lấy người trên hình làm người nói. Nối 00076. |
+
+## Gameplay v3 · 76–80
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00076 · 00:13–06:19 | — | Nối cảnh trong công trình, rồi chuyển sang Jason nghỉ trong phòng. Lời cảnh sát ngoài khung không gán thành lời Jason. |
+| 00076 · 07:11 | 0x52693370 | Linda ở quầy nhắc trả trước tiền phòng; không phải lời của người trong góc máy. |
+| 00077 · 01:05 | 0x87A14496 | Lucia cầm vật không có nhãn trong phòng và đáp Jason. |
+| 00077 · 03:41 | — | Linda nói ở quầy. SQLite ghi Chester là người nghe cho cả hai dòng trùng; chưa chọn key và không xưng hô theo Lucia chỉ vì thấy cô trong khung. |
+| 00078 · 04:33–04:37 | 0x6C92EBD6 | Vicki đáp Lucia ở trong nhà, cùng tag ở hai cue. Dòng chào tiếng Pháp của Frankie có nhiều biến thể. |
+| 00079 · 01:57 | 0xC03F6E81 | Lucia hỏi Vicki về nơi kiếm quần áo. Nguồn không nói phải mua. Sau đó là cảnh đến bến khác. |
+| 00080 · 02:48 | 0x9FA031F7 | Dunk nói về cuộc hẹn. Cảnh cửa hàng và giao diện sau đó tách khỏi hội thoại. Nối 00081. |
