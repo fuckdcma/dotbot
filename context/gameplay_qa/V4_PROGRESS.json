@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:10:49.123Z",
+  "updated_at": "2026-12-16T14:12:17.123Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -1093,11 +1093,34 @@
         }
       ],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00012.mkv",
+      "source_sha256": "b1e4414b1be0104922ea3de76d577a31b0bd0f98ed453ba228cc061293b9e629",
+      "duration_s": 704.288,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Workout controls Reps and Rerack (154–226s) align with Số lần and Cất tạ lên giá; no change.",
+        "Settings, item use, wardrobe and Shirley interaction prompt are UI. Shirley appears as a HUD interaction label at 634s, not a timestamped line of dialogue."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 274,
+          "reason": "RELEASE has more than one UI key; preserve unchanged global mappings."
+        }
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00012.mkv"
+    "part_00013.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
