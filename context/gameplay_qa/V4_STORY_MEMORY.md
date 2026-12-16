@@ -641,3 +641,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 01087–01091: Local/Yvonne và cuộc gọi Dre’Quan
 - 01088 lời khen ‘Jason Dodo’ xuất hiện dưới Local; cue sau mới có Yvonne. Giữ nhãn theo khung, không dùng nhãn sau để sửa ngược. 01089 Dre’Quan hỏi thăm Jason, nhắc Boobie chứ không phải Boobie lên tiếng.
 - 01090 Jason xác nhận vụ ngân hàng đã chốt, không phải đã làm. 01091 Kenton mô tả dự định cho thuyền, không coi là trang bị đã có.
+
+### V4 01092–01101: Marv, Nicole và các lượt căng thẳng trong game
+- 01094 Nicole nói ‘cellies’ là giả định thành bạn cùng buồng giam. 01098 Nicole nhắc giữ nhịp; Raul và Police có tag khác nhau. Lời thoại Tây Ban Nha giữ chỉ dấu đúng hàng, HUD nhiệm vụ không mang tag.
+- 01100/130s Jason hỏi về đảo; 202s gọi Lu có hai bản ghi giống nhau, chưa chọn. 346s Raul đang chê chuyện người khác làm.
