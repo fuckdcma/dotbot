@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:34:43.611Z",
+  "updated_at": "2026-12-16T14:35:27.547Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 147,
+  "new_tag_rows_count": 148,
   "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
@@ -2701,11 +2701,61 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00035.mp4",
+      "source_sha256": "a464e5641947fd610adbbd6af32e37fe0d040f50602f353ca3a49493926bcc04",
+      "duration_s": 344.54,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 926,
+          "key": "0x83D62B20",
+          "record_id": "story000:718:71",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "The Clerk at the service station speaks in a distinct context from the prior jewelry counter. The lines about fuel and tank are literal here, not a person or figurative vehicle reference.",
+        "The visible Stranger label is a separate street exchange; the line has duplicate variants."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 106,
+          "keys": [
+            "0x89B19227",
+            "0x527EEB3E"
+          ],
+          "reason": "Two service-station cue variants differ by timings/voice; no single exact choice from seen span."
+        },
+        {
+          "timecode_s": 154,
+          "keys": [
+            "0xBD8E6ABD",
+            "0x55C2ABE0"
+          ],
+          "reason": "Same subtitle words in duplicate records."
+        }
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 926,
+          "commit": "c105df649c88b52cd075315bd42954b27512d770",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00035.mp4"
+    "part_00036.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
