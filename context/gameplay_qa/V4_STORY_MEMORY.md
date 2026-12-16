@@ -530,3 +530,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00929/298s: Tourists hoảng hốt và Jason lên tiếng riêng. Hai tag sáng cùng lúc, không phải dòng mờ của một người.
 - 00930/154s: Randy đánh dấu Dubsta đã xong rồi chê tên đó. Patch 793/0x8B024C95 chỉnh trạng thái hoàn tất và đối tượng bị chê.
 - 00931/154s: Lucia gọi về két sắt, bản ghi có lời đệm ’Ey! (patch 1033), không lẫn bản 1041. 00932/178s hai người cùng nhãn Stranger không mặc định là một giọng.
+
+### V4 00934–00938: đổi xe, PTT Youngins và hai bản ghi Jason/Lucia
+- Lucia ở 00934/154s là lời nhận xét trong lúc tùy chỉnh xe, không phải lựa chọn menu; Jason ở 00935/34s nói việc từ thiện và chấm cuộc thi chó. 00935/250s hai cue PTT Youngins trong cửa hàng, chưa tách được biến thể F/G giống chữ.
+- 00938/154s Lucia nói về tiền: đúng patch 1017, không truyền tag sang key trùng tiếng Anh của Jason ở patch 993. 202s Locals bực vì bị lợi dụng tính hay chiều người; sửa thành lời dứt khoát, không suy người nghe. 346s Lucia nói đem đồ bán.
