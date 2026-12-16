@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:07:09.681Z",
+  "updated_at": "2026-12-16T14:09:43.361Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 52,
-  "translation_edit_count": 2,
+  "new_tag_rows_count": 57,
+  "translation_edit_count": 3,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -853,11 +853,126 @@
           "n": 6
         }
       ]
+    },
+    {
+      "filename": "part_00009.mkv",
+      "source_sha256": "fbca1b350f9e68331e4f1049ef1a03fd9ff764392d4861a6c8666068cf35afba",
+      "duration_s": 780.281,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 409,
+          "key": "0x66672C97",
+          "record_id": "final:516:354",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 586
+        },
+        {
+          "patch": 774,
+          "key": "0xEB75DB07",
+          "record_id": "story000:334:67",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 298
+        },
+        {
+          "patch": 774,
+          "key": "0xEADF661D",
+          "record_id": "story000:334:50",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 322
+        },
+        {
+          "patch": 774,
+          "key": "0x6F1D2C8B",
+          "record_id": "story000:334:17",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 346
+        },
+        {
+          "patch": 775,
+          "key": "0x2F7787B6",
+          "record_id": "story000:337:124",
+          "en": "Bert",
+          "vi": "Bert",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 774,
+          "key": "0x0F594B55",
+          "record_id": "story000:334:72",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 418
+        }
+      ],
+      "observations": [
+        "Early segment shows the stream avatar over a static screen; no game-caption attribution during that sampled part.",
+        "Bert speaks first, then Cal and Jason converse in a separate scene. 310–322s show Cal's pickup from front and rear; corrected type, not inferred from truck alone.",
+        "Brian at 658/682s fits multiple records; no tag propagation."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 658,
+          "keys": [
+            "0xD981256A",
+            "0xD4D6B1BF"
+          ]
+        },
+        {
+          "timecode_s": 682,
+          "keys": [
+            "0xA1DD361F",
+            "0x1DC2C396"
+          ]
+        }
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 774,
+          "key": "0xEB75DB07",
+          "rec": "story000/334/67",
+          "timecode_s": 298,
+          "en": "\"I knew there was something. Okay, let's take my truck.\"",
+          "old": "Biết ngay là có chuyện mà. Được rồi, đi xe tải của tôi.",
+          "vi": "Biết ngay là có chuyện mà. Được rồi, đi xe bán tải của tôi.",
+          "why": "Từ 05:10–05:22 thấy rõ xe bán tải cabin đơn và thùng sau trong chính cảnh Cal nói my truck.",
+          "commits": [
+            "31d98674a35be27f3ace5a55cd904365d4934967",
+            "e8d1f426cc339646701335ba4e9f7d187b902693"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 409,
+          "commit": "94cff98fcf4c4cd4b6bffd13808bf39095c31bc1",
+          "n": 1
+        },
+        {
+          "patch": 774,
+          "commit": "848dc333d60f4e390cce2949f3d87be8f6a7e787",
+          "n": 3
+        },
+        {
+          "patch": 775,
+          "commit": "36360af05c348a2c49b8163ff68765d3a4323c42",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00009.mkv"
+    "part_00010.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
