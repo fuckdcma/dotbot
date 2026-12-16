@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:37:29.189Z",
+  "updated_at": "2026-12-16T14:37:33.594Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,8 +47,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 152,
-  "translation_edit_count": 13,
+  "new_tag_rows_count": 157,
+  "translation_edit_count": 14,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -2847,11 +2847,117 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00038.mp4",
+      "source_sha256": "4d51e731f8925e87620d30835ac916d24cb7697a384712d5e6f92b08112a8c12",
+      "duration_s": 392.633333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 971,
+          "key": "0x8A7B3CC6",
+          "record_id": "story000:842:1420",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        },
+        {
+          "patch": 971,
+          "key": "0xD4D9BEDF",
+          "record_id": "story000:842:1464",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 972,
+          "key": "0x91B8D5E0",
+          "record_id": "story000:842:2003",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        },
+        {
+          "patch": 972,
+          "key": "0xE046E336",
+          "record_id": "story000:842:2293",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 370
+        },
+        {
+          "patch": 973,
+          "key": "0x3E867010",
+          "record_id": "story000:842:2610",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 970,
+          "key": "0x704BA96C",
+          "record_id": "story000:842:979",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        }
+      ],
+      "observations": [
+        "Lucia explains her post-release travel limits and a possible lead; neighboring subtitles mention money and Kat. Corrected the wording without making the lead a confirmed job.",
+        "82s/178s Cal SMS is separate from the game subtitle. Cal and Donnie have separate introductions; Donnie's papi is an address in code-switched dialogue, not a kinship fact.",
+        "At 296–298s Aviator appears as a visible ambient caption distinct from Cal and Jason. Role/name interpretation unresolved; no Vietnamese tag export for it this time."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 298,
+          "key": "0xCC3FE679",
+          "reason": "Aviator differs from SQLite runtime suggestion; displayed label observed, interpretation deferred."
+        }
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 971,
+          "key": "0xD4D9BEDF",
+          "rec": "story000/842/1464",
+          "en": "\"Oh, I got us a lead on a job.\"",
+          "old": "Ồ, tôi có một mối việc cho mình.",
+          "vi": "À, em có một mối làm ăn cho hai đứa mình.",
+          "timecode_s": 130,
+          "why": "Lucia nói riêng với Jason sau khi bàn tiền tiết kiệm và trước khi kể chuyện Kat giới thiệu mối. Giữ lead là đầu mối chưa chốt và us là chung hai người; không tự biến thành lời mời tuyển dụng.",
+          "commits": [
+            "c468a803386489cbd35d04f4c6bc195f56704511",
+            "e862a378d35838bd85c79e2153db656e5e52d8bd"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 971,
+          "commit": "8052ca1c87ffc285f621e5f4daf83779a3fe6196",
+          "n": 2
+        },
+        {
+          "patch": 972,
+          "commit": "8236198d667777e5f97de2538bbcaa1768053fec",
+          "n": 2
+        },
+        {
+          "patch": 973,
+          "commit": "5bfd2bdf39885fc7e4aadfd458d8b17dfb2feec5",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00038.mp4"
+    "part_00039.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
