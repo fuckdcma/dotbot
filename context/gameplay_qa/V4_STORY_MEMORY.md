@@ -167,3 +167,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00261–00262: Mario hỏi về người diễn thay, Frankie giới thiệu người thay cho Mario ở 00262/00:21. Câu “Okay!” là dòng mờ khác, không tự gán cho Frankie. Lời giới thiệu trên sân khấu không phải lời Lucky nói gần đó. 00263: lúc trở về, lời Jason than và lời Lucia bảo thay đồ ở nhà nghỉ là hai lượt giữa họ.
 - 00264/00:53–01:24: Vicki đùa về Jason và Ladies' Night, Jason nhắc tiền boa, rồi Vicki hỏi về tiền khi gặp lại và Lucia trao phần của cô. “Tips” không phải lời khuyên; người nhận “For now, this is yours” là Vicki, không phải Jason. Không coi biệt danh đùa là xác nhận vai trò gia đình.
 - 00264/02:34–02:36: “they” trong câu hỏi của Lucia chỉ những hình xăm Jason vừa nhắc, không phải một nhóm người. 00265 có nhiều biến thể Billy giống nguyên văn, chưa chốt chỉ dựa vào nhãn tên.
+
+## V4 00266–00269: nhóm Billy và cuộc gọi về Ambrosia
+- 00266–00267: EJ gọi Billy, sau đó Ricky và Billy có tag riêng. Ở 00267/01:01, câu hỏi của Billy và lời đáp mờ phải tách. Lời bảo vệ ở 00266/02:58 nói cảnh sát đang tới, không xác nhận đã đến.
+- 00268/04:54–05:22: Lucia gọi báo tin Cal gửi về Ambrosia. Jason hỏi liệu có liên quan người của Mattia không; cả hai đoán chứ chưa biết. Jason đề cập khả năng đi Vice sau khi giải quyết việc còn lại, không phải thông báo đã đi. Các phiên bản câu trùng chữ chưa được chọn theo key.
