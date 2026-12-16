@@ -162,3 +162,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00255/00:44–01:10: Jason hỏi ai giới thiệu Moses. Lucia nhắc chính Moses đã đổi biển số Tulip cho hai người. Lời Moses về chiếc xe để cạnh tiệm thuộc lượt khác.
 - 00256/01:46 và 02:10: Lucia trêu Jason rằng mẹ cô sẽ đòi một căn phụ nếu họ phất lên, rồi nói mẹ không ghét anh, chỉ muốn bảo vệ cô. Đây không phải bằng chứng đã cưới hay mẹ đã chuyển đến. 00257/04:10 lời Jason rủ Lucia đi lấy xe và lời Moses cùng hiện nhưng thuộc hai nguồn riêng.
 - 00259/02:34 và 03:22: Lucia cho rằng có thứ Aldo Méndez muốn giấu và lo điều có thể xảy ra nếu họ bị tìm ra. Đây là nhận định của Lucia, không phải dữ kiện xác nhận về nội dung ổ cứng.
+
+## V4 00260–00265: Delights, tiền boa và hình xăm
+- 00261–00262: Mario hỏi về người diễn thay, Frankie giới thiệu người thay cho Mario ở 00262/00:21. Câu “Okay!” là dòng mờ khác, không tự gán cho Frankie. Lời giới thiệu trên sân khấu không phải lời Lucky nói gần đó. 00263: lúc trở về, lời Jason than và lời Lucia bảo thay đồ ở nhà nghỉ là hai lượt giữa họ.
+- 00264/00:53–01:24: Vicki đùa về Jason và Ladies' Night, Jason nhắc tiền boa, rồi Vicki hỏi về tiền khi gặp lại và Lucia trao phần của cô. “Tips” không phải lời khuyên; người nhận “For now, this is yours” là Vicki, không phải Jason. Không coi biệt danh đùa là xác nhận vai trò gia đình.
+- 00264/02:34–02:36: “they” trong câu hỏi của Lucia chỉ những hình xăm Jason vừa nhắc, không phải một nhóm người. 00265 có nhiều biến thể Billy giống nguyên văn, chưa chốt chỉ dựa vào nhãn tên.
