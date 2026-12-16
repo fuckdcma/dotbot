@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:31:56.566Z",
+  "updated_at": "2026-12-16T14:32:00.233Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,7 +47,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 134,
+  "new_tag_rows_count": 140,
   "translation_edit_count": 13,
   "files_sample_reviewed": [
     {
@@ -2429,11 +2429,94 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00030.mkv",
+      "source_sha256": "f81687f0447d2282c81615affffa392cc5216c64042d7fa669ae62c47db2f266",
+      "duration_s": 449.354,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 791,
+          "key": "0x956A7214",
+          "record_id": "story000:358:60",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 106
+        },
+        {
+          "patch": 820,
+          "key": "0xB09E0BA1",
+          "record_id": "story000:406:62",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 10
+        },
+        {
+          "patch": 820,
+          "key": "0xEE6B84E3",
+          "record_id": "story000:406:8",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 58
+        },
+        {
+          "patch": 934,
+          "key": "0x716F629C",
+          "record_id": "story000:742:46",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 250
+        },
+        {
+          "patch": 934,
+          "key": "0xC227B088",
+          "record_id": "story000:742:8",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 298
+        },
+        {
+          "patch": 934,
+          "key": "0x2651F3D2",
+          "record_id": "story000:742:72",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Opening samples 0–18s confirm Kenton is asking Todd to spend energy on dives rather than being angry at the two men. Burnt up is frustration, not literal fire. Another Kenton scene uses a tiny goblet as a find.",
+        "Late Tourist narration is what the character claims; scooter is described as a mobility aid by context, not a claim verified through camera. The phone response and menu remain separate."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 791,
+          "commit": "b261b53e4934767f077d9e5be2a572c87e626f76",
+          "n": 1
+        },
+        {
+          "patch": 820,
+          "commit": "f9063e99c38cea46f67f6d9147de80cb837b1411",
+          "n": 2
+        },
+        {
+          "patch": 934,
+          "commit": "359053e5ad6d49572e6c5211169412d19f3e6a57",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00030.mkv"
+    "part_00031.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
