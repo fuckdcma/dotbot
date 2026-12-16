@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:53:47.556Z",
+  "updated_at": "2026-12-16T17:54:57.140Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1108,
@@ -41,8 +41,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 828,
-  "translation_edit_count": 131,
+  "new_tag_rows_count": 836,
+  "translation_edit_count": 133,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -17484,11 +17484,167 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00299.mp4",
+      "source_sha256": "7055b7f1c195d401fed41ab427246a908a11179da993f94bae5d9a869805e949",
+      "source_drive_id": "1H7J9B74ZYxTQC-c5Fr7N1-DHVmwt20nD",
+      "duration_s": 390.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 463,
+          "key": "0x5FC5683F",
+          "record_id": "final:593:129",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 370
+        },
+        {
+          "patch": 51,
+          "key": "0xC967C4BD",
+          "record_id": "final:42:106",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "346s nút ORDER là UI. 370s Staff Member yêu cầu ra ngoài, Local nói không đáng đi tù; hai tag hiển thị cùng lúc nhưng là hai lượt nói riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "051",
+          "key": "0xC967C4BD",
+          "rec": "final/42/106",
+          "en": "You know what? I'm not going to jail over this...",
+          "old": "Biết gì không? Tôi không vào tù vì chuyện này đâu...",
+          "vi": "Thôi, tôi không vào tù vì vụ này đâu...",
+          "timecode_s": 370,
+          "why": "Người địa phương xuống giọng rút lui trong cuộc cãi vã, không hỏi người kia biết gì; giữ hệ quả ‘vào tù’.",
+          "commits": [
+            "bc632aa242d3bf6c2acf233d459fc4dd75ccda18",
+            "dc82d413f2326e5f6d4937f31db10b945012f706"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 463,
+          "commit": "09e98b029bd07afa4eb50581977e1405cf1d758d",
+          "n": 1
+        },
+        {
+          "patch": 51,
+          "commit": "e3770fd9eb71212300813a6b735ba458be8db458",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00300.mp4",
+      "source_sha256": "bee5040fc617c851c3f7db2a63bf878b73da03a1911d1a2ab3c302f374d20927",
+      "source_drive_id": "1d1oXVurprpTAx-r_GyYsTkwjpZk6uOQs",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 922,
+          "key": "0x54C61562",
+          "record_id": "story000:711:116",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 370
+        },
+        {
+          "patch": 922,
+          "key": "0x6EAE124E",
+          "record_id": "story000:711:50",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 357
+        },
+        {
+          "patch": 922,
+          "key": "0xDAD12176",
+          "record_id": "story000:711:26",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 361
+        },
+        {
+          "patch": 922,
+          "key": "0x821FF015",
+          "record_id": "story000:711:5",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 364
+        },
+        {
+          "patch": 922,
+          "key": "0x87FB476C",
+          "record_id": "story000:711:157",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 373
+        },
+        {
+          "patch": 922,
+          "key": "0xF982C889",
+          "record_id": "story000:711:188",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 378
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "346s/353s Stranger gọi bên đường; 357–378s người này kể có tai nạn và cần giúp chồng, Jason đáp trấn an riêng. SQLite liên hệ Wendy theo bản ghi nhưng tag ở cảnh này vẫn là Stranger."
+      ],
+      "pending_records": [
+        "346s Help!, 353s Hey!: câu ngắn có nhiều biến thể; chỉ xác minh nhãn và mạch, chưa chọn key."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "922",
+          "key": "0x87FB476C",
+          "rec": "story000/711/157",
+          "en": "\"Whoa okay, I'll help, alright?\"",
+          "old": "Khoan, được rồi, tôi giúp, được chưa?",
+          "vi": "Được rồi, bình tĩnh. Tôi sẽ giúp, nhé?",
+          "timecode_s": 373,
+          "why": "Jason đáp lời người lạ đang hoảng sợ xin giúp chồng; ‘alright?’ là trấn an, không phải gắt ‘được chưa?’.",
+          "commits": [
+            "ab446e2d4375a2b5fdc8b82479c6d03855797b66",
+            "11c63697821998140d63837fe79df0d2cbdfbf1e"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 922,
+          "commit": "013b8b1f3d785bb0d7caf94193dd48bd82651ed5",
+          "n": 1
+        },
+        {
+          "patch": 922,
+          "commit": "96c301d12113eac225e146004c4eb1442b9dc8ad",
+          "n": 5
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00299.mp4"
+    "part_00301.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
