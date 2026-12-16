@@ -390,3 +390,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00618/21s Yago cổ vũ Jason thắng cuộc, thành ngữ “kick some ass” không có hành vi đá người.
 - 00620/5s HUD đang ở 55% và 6/6, nên Lucia nói ‘đang đứng bét’ chứ không chốt là ‘về bét’. Lưu bài học phân biệt thứ hạng đang chạy với kết quả cuối.
 - 00622/298–322s Randy gọi Lucia; không nhập vào lời người ở cửa hàng trước đó. Phần nhãn vật phẩm là HUD.
+
+### V4 00630–00639: đoạn đường, cảnh địa phương và Guardia Brothers
+- 00631/34–58s: Lucia hỏi nơi định bán; Thief đáp không biết thêm gì. 00633/274s là tin nhắn của Jason về một địa điểm gần Blood Center, không phải phụ đề thoại.
+- 00635/154s và 00638/226s: hai tag sáng khác nhau xuất hiện đồng thời. Đây là hai lượt khác người, không áp quy tắc dòng mờ cho hai tag sáng.
+- 00636/250s: Local nói ‘Be my guest’ khi thách đối phương đánh, không phải lời mời lịch sự. 00637/10s: ‘my wheels’ là xe của Jason.
+- 00638/346s và 00639/10s: Guardia Brothers là nhãn nhóm. Câu Victim ở 00639/34s có hai hồ sơ cùng thoại và cùng voice, chưa đủ cơ sở xác nhận biến thể.
