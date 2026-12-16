@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:46:37.635Z",
+  "updated_at": "2026-12-16T22:47:35.745Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1803,
+  "new_tag_rows_count": 1808,
   "translation_edit_count": 300,
   "files_sample_reviewed": [
     {
@@ -5898,10 +5898,133 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00984.mp4",
+      "source_sha256": "c95313a6bbcf3511f68837f966fb319e1fb94549320803be98d8882930dce3bc",
+      "source_drive_id": "1L5t7LIsC3M4ArrohreXQjSA3KSYQjJIs",
+      "duration_s": 354.667333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1092,
+          "key": "0x997E4958",
+          "record_id": "story000:1011:27",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 92,
+          "key": "0x00B7CA2B",
+          "record_id": "final:103:221",
+          "en": "Tourist",
+          "vi": "Khách du lịch",
+          "timecode_s": 274
+        },
+        {
+          "patch": 19,
+          "key": "0x03D037CD",
+          "record_id": "final:6:965",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s Lucia xác nhận sẽ tới trong cuộc gọi; 274s Tourist và 298s Local là hai câu của người qua đường, không cùng tag hay cùng mức giận."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1092,
+          "commit": "27cf127700e2fdb48146cbabe6b4a612965d9a08",
+          "n": 1
+        },
+        {
+          "patch": 92,
+          "commit": "8236ca4278aba0122813ebeca64db3a7b2857ebf",
+          "n": 1
+        },
+        {
+          "patch": 19,
+          "commit": "50d476b9c9e3556ac1e0dca0ba49ed6f9abd32ee",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00985.mp4",
+      "source_sha256": "4c6b0197b3f77560e7169369da8d64c05a92c1412d430ed911f9c2fc450cc396",
+      "source_drive_id": "1NaAqKkbZVamwOvYIkg_K-iKVsFwYPdct",
+      "duration_s": 349.600667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1018,
+          "key": "0xB2282DD7",
+          "record_id": "story000:867:648",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        },
+        {
+          "patch": 1030,
+          "key": "0x7C85D02F",
+          "record_id": "story000:867:6791",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "298s Lucia nói Tracker trong ngữ cảnh giao diện/chiếc xe; 322s ‘New clothes, who this’ là câu đùa về bộ mới, không phải không nhận ra danh tính. Gắn tag Lucia ở hai câu khớp."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1018,
+          "commit": "cd9223a1956160cec08772dd638ff894a42d3bcb",
+          "n": 1
+        },
+        {
+          "patch": 1030,
+          "commit": "728dd0ce90634ac5a265ca0a4bc9135795ac676e",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00986.mp4",
+      "source_sha256": "d4afe9d9b957d1885bbf496a2edcf3a92f4affb60376ce2e6b304e3ea79afff8",
+      "source_drive_id": "1KqOLJ7-ndbbOGK-y7ZwuuMR1NL7WHoV-",
+      "duration_s": 354.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Nối cảnh ngoài trời với nhóm người đứng quanh xe; 298s trở đi xe di chuyển. Không có phụ đề sáng có tag ở mẫu, không suy danh tính từ khung cắt ngang."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00984.mp4"
+    "part_00987.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -6223,6 +6346,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 984,
-  "last_sequential_clip": 983
+  "files_sample_reviewed_count": 987,
+  "last_sequential_clip": 986
 }
