@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T18:43:24.563Z",
+  "updated_at": "2026-12-16T18:47:05.712Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1262,
@@ -40,8 +40,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1074,
-  "translation_edit_count": 186,
+  "new_tag_rows_count": 1086,
+  "translation_edit_count": 189,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -23190,11 +23190,288 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00406.mp4",
+      "source_sha256": "991e73ce565c991504932e191da540590b3a8c159d28085c286dbe9509e06db0",
+      "source_drive_id": "1KQCP44GVhmeHSL9rhAGSY-qqPQooEpVR",
+      "duration_s": 381.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 809,
+          "key": "0xDEDF0894",
+          "record_id": "story000:390:131",
+          "en": "Mia",
+          "vi": "Mia",
+          "timecode_s": 106
+        },
+        {
+          "patch": 809,
+          "key": "0xA4B7FB45",
+          "record_id": "story000:390:412",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        },
+        {
+          "patch": 809,
+          "key": "0x6B28C637",
+          "record_id": "story000:390:92",
+          "en": "Mia",
+          "vi": "Mia",
+          "timecode_s": 202
+        },
+        {
+          "patch": 809,
+          "key": "0xF292A364",
+          "record_id": "story000:390:53",
+          "en": "Mia",
+          "vi": "Mia",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106–226s Mia nói chuyện mẹ–con, khoe việc bán nhà và muốn tạo cơ hội nghề cho Lucia. 250s Drive to the house là HUD; 298–322s Podcast Guru thuộc audio khác, không gán cho Mia. 370s Caminos Associates là tên Mia nêu, chưa khẳng định đã thành lập."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "809",
+          "key": "0x6B28C637",
+          "rec": "story000/390/92",
+          "en": "I wanna set you up.",
+          "old": "Mẹ muốn thu xếp cho con.",
+          "vi": "Mẹ muốn giúp con có chỗ đứng.",
+          "timecode_s": 202,
+          "why": "Mia khoe vụ bán nhà và rủ Lucia đi xem buổi mở cửa, rồi gợi ý làm cùng mẹ; set you up nói cơ hội ổn định, không phải sắp xếp hẹn hò.",
+          "commits": [
+            "e3938ef8d4d133d814f4330cbf5902b497c2e0af",
+            "1df7e2b1efe6b6dfffcfb6463bebd81d91ce3f7d"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 809,
+          "commit": "ab892d61b05d9d4729635551f45bf57820e234d9",
+          "n": 4
+        }
+      ]
+    },
+    {
+      "filename": "part_00407.mp4",
+      "source_sha256": "d1eae17e58f5ed638953f50143328f307092d24627021da30a62dc94d8c35f44",
+      "source_drive_id": "1zEkRjfNU5IwrrFmtK5duLyU9RRzhWey8",
+      "duration_s": 383.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 809,
+          "key": "0xD2568623",
+          "record_id": "story000:390:97",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 226
+        },
+        {
+          "patch": 809,
+          "key": "0x702084C7",
+          "record_id": "story000:390:72",
+          "en": "Mia",
+          "vi": "Mia",
+          "timecode_s": 274
+        },
+        {
+          "patch": 810,
+          "key": "0x2DF77FD1",
+          "record_id": "story000:390:497",
+          "en": "Mia",
+          "vi": "Mia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "226s Jason nói ‘Hurricane Mia’ như cách ví sự lôi cuốn của Mia qua điện thoại. 274s Mia nói về độ gây ấn tượng với khách. 298s Lucita là cách gọi Lucia; 322s Mia và Lucia có hai lượt riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 809,
+          "commit": "ca9edc3c558838e2d0f0a2f2b5d3cd50314e55a5",
+          "n": 2
+        },
+        {
+          "patch": 810,
+          "commit": "10d34904f118f89999cbbd07ca8a90d8e593e8db",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00408.mp4",
+      "source_sha256": "cc43d17b6c7b1ddec5e1a63e7fb3095d985d2ffcb54df722b051e4bc08f87937",
+      "source_drive_id": "1xX2lUOXxr_io1EgT_gH9N5Fu7-2Mob7U",
+      "duration_s": 315.48,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 809,
+          "key": "0x5DD4BB76",
+          "record_id": "story000:390:413",
+          "en": "Caller",
+          "vi": "Người gọi",
+          "timecode_s": 10
+        },
+        {
+          "patch": 809,
+          "key": "0xB5BE00F4",
+          "record_id": "story000:390:10",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Caller báo con gái đã vắng buổi lao động được giao, không xác nhận danh tính cụ thể người gọi. 130s Lucia rủ mẹ đi ăn; 154–250s là các cue Mia riêng, không gán cho cuộc gọi."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 809,
+          "commit": "04a38bd735225ee93c88e371aba59118fd8d5458",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00409.mp4",
+      "source_sha256": "e0b2aee633d96364b9e5733295b577046133b2c6a0d72607d8e49b766aaff669",
+      "source_drive_id": "1AqaTCuD3pumDLhjrS4RVWefrz8UXMAz9",
+      "duration_s": 66.300667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 809,
+          "key": "0x37CBE13F",
+          "record_id": "story000:390:21",
+          "en": "Mia",
+          "vi": "Mia",
+          "timecode_s": 13
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s Mia muốn đến văn phòng vì khách sắp tới. 29–61s Lucia cảnh báo mẹ về M7 và không trở lại căn nhà; Mia nghi Gary cố ý, chưa xác minh động cơ."
+      ],
+      "pending_records": [
+        "Các câu Lucia về không quay lại có hai key giống nhau; lời Gary cần nghe đủ vế sau để phân biệt."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 809,
+          "commit": "f06d7f7cf2cc4f04f3d784c052fbfb1ac667138d",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00410.mp4",
+      "source_sha256": "a1da644c93fe15665cc7c5cee98e600cfcc97622b247e1044f18b3814e34cc5a",
+      "source_drive_id": "1QnPznifQzkCGTvcjREegF9LeEZDwhTV8",
+      "duration_s": 380.166667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 809,
+          "key": "0x1D93E5A5",
+          "record_id": "story000:390:82",
+          "en": "Mia",
+          "vi": "Mia",
+          "timecode_s": 34
+        },
+        {
+          "patch": 871,
+          "key": "0x7DEDEADF",
+          "record_id": "story000:567:3622",
+          "en": "Lorena",
+          "vi": "Lorena",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "25–34s Mia tìm đồ trang điểm và nói đã có; dòng mờ Not on me không gán Mia. 38–49s Mia/Lucia nói tiền thuê văn phòng và Tommy. 106s Lorena nói bọn trẻ ở với Diego nên chưa nói chuyện với Tomás được; tách khỏi tin nhắn 154s."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "809",
+          "key": "0x1D93E5A5",
+          "rec": "story000/390/82",
+          "en": "\"Wait, I got some.\"",
+          "old": "Khoan, tôi có một ít.",
+          "vi": "Khoan, mẹ có đây.",
+          "timecode_s": 34,
+          "why": "Mia đang hỏi Lucia về đồ trang điểm rồi tìm thấy thứ cần dùng; mẹ–con, không phải tôi hay nhấn số lượng.",
+          "commits": [
+            "8979faf57a577ebf6621ecc8b27334126519b299",
+            "c59da04f785aa846194b482301c276992368d702"
+          ]
+        },
+        {
+          "patch": "871",
+          "key": "0x7DEDEADF",
+          "rec": "story000/567/3622",
+          "en": "\"~sl:0:2.16~If you want to speak to Tomás, I can't right now.~sl:0~The kids are with Diego.\"",
+          "old": "~sl:0:2.16~Muốn nói với Tomás thì giờ tôi không tiện.~sl:0~Lũ nhỏ đang ở với Diego.",
+          "vi": "~sl:0:2.16~Nếu muốn nói chuyện với Tomás thì giờ chưa được đâu.~sl:0~Lũ nhỏ đang ở với Diego.",
+          "timecode_s": 106,
+          "why": "Lorena đang báo Tomás không ở bên để đưa máy; không phải lời từ chối nói chuyện vì bất tiện. Giữ người trông trẻ đi kèm.",
+          "commits": [
+            "4e7616d8adea68e592f18007834bd7c4c5670cd0",
+            "ab05a83313e36fee6a9a3074a8d099a3f8083b98"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 809,
+          "commit": "c1eb7b4f5e53bbee843119e839435fe9ba29d8e7",
+          "n": 1
+        },
+        {
+          "patch": 871,
+          "commit": "de1f465d1e8dab27a63c494c832738d915ef05aa",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00406.mp4"
+    "part_00411.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
