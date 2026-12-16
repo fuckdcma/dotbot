@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:27:19.628Z",
+  "updated_at": "2026-12-16T15:27:55.081Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 294,
+  "new_tag_rows_count": 295,
   "translation_edit_count": 33,
   "files_sample_reviewed": [
     {
@@ -6047,11 +6047,43 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00105.mp4",
+      "source_sha256": "ab0cc438770a68b23211e55727505bb138a882797bdc9ff1e2ec96a68b8af093",
+      "duration_s": 391.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 82,
+          "key": "0xAB01E875",
+          "record_id": "final:89:204",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đoạn đường trước khi gặp Brian; một lời cảnh báo của Locals khớp đúng bản ghi ambient. Nhãn tên xe Ganado và loài cự đà là giao diện."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 82,
+          "commit": "7b39c2627578449f24ca420fc4fc244af122d3b6",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00105.mp4"
+    "part_00106.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
