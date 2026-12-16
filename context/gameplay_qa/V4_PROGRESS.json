@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:25:27.319Z",
+  "updated_at": "2026-12-16T15:25:30.489Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 287,
+  "new_tag_rows_count": 288,
   "translation_edit_count": 31,
   "files_sample_reviewed": [
     {
@@ -5887,11 +5887,43 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00102.mp4",
+      "source_sha256": "b05d9998eb7548630787b38cd71da112f9f734bdd980c98d067147a4ae15b60e",
+      "duration_s": 391.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 250,
+          "key": "0xB652E747",
+          "record_id": "final:314:151",
+          "en": "Worker",
+          "vi": "Nhân viên",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Một Worker ở khu làm việc nhắc Jason có lẽ không được ở đó; giữ sắc thái mỉa 'chín mươi phần trăm'. Pelican Valley/River, Watson Bay, Key Lento là nhãn địa điểm, không gán người nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 250,
+          "commit": "7cd21b2d7d869409d99dfa2692fc5f8feb7dfd4e",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00102.mp4"
+    "part_00103.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
