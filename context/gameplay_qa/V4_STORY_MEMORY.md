@@ -481,3 +481,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00825–00828 các dự đoán của Papa Audacity là quảng bá. Lucia ở 00828/274s dùng ‘cá voi’ để trêu về nhà đầu tư trên du thuyền. 00829/130s Guardia Brothers xin một ngày bằng tiếng Tây Ban Nha.
 - 00831/178s Tourist đề nghị làm chứng, Cop đáp riêng. 346s Hostage nói hoảng, câu Jason có tag sáng khác. 00834/298s Lucia nhấn ‘Mine?’ để phản bác, chưa chốt biến thể.
 - 00836/322s ‘this baby’ chỉ chiếc xe. 370s ‘wrong turn’ là lối rẽ đời người; 00837/154s Manuel báo Yago đến. 00838/106s Yago nói không đành gài Jason, 154s mới mong được tha thứ; cách nhận tin nhắn ở 250–298s thuộc lớp UI.
+
+### V4 00840–00859: quảng bá, Valentina và kho thuê
+- 00840/370s Jason bàn đường giá coin; 00841/298s Lucia nói có lẽ không chuyển đến AudaCity. 00843/34s nhãn Voicemail là lời ghi âm quảng bá; 250s Jason gọi Lucia ‘mami’ thân mật.
+- 00845/10–34s Lucia và Cal qua điện thoại; 00849/250s Jason nêu giả định về Tommy, không phải đã quyết. 298s Valentina tự giới thiệu và 370s Lucia chọc Jason bằng họ tên đầy đủ.
+- 00850/322s tái xác nhận nhãn Stranger ở lời than nước nóng. 00853/34s lời mờ sau Jason không do tag xác định; 82s ba dòng sáng tách cue. 00854/29s Big House Storage là tên chỗ cho thuê từng ô kho, không phải cả nhà kho.
