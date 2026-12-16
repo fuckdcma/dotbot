@@ -558,3 +558,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ### V4 00964–00968: gara và người bán thanh lý
 - 00965/250s là Jason khen chiếc xe; 00966/322s ‘rolling in it’ nói giả định sẽ nhiều tiền hơn, không phải nghĩa lăn bánh dù khung đang có xe.
 - 00967/322–346s người bán thanh lý mời và khen, rồi Jason đáp sẽ lấy đồ. Patch 961 bỏ ‘cưng’ thiếu căn cứ và giữ ý khen. Không áp dụng xưng hô người quen cho các chủ quầy khác.
+
+### V4 00969–00973: căn hộ và quà sinh nhật
+- 00969/154s Jason gợi ý về căn hộ, không phải ra lệnh; câu Lucia ở 322s chưa phân được variant. Tiếp theo là các cảnh sinh hoạt và cửa hàng đồ, không biến chữ điện thoại/menu thành phụ đề.
+- 00973/346s Jason nói với Lucia về chiếc áo sinh nhật đã mất. CONV_515_0154 có các lượt người nói/nghe và nhắc con chung; patch 1097 giữ ngập ngừng và anh–em trong riêng câu này, không gán toàn bộ game.
