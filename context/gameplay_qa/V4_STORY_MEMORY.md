@@ -157,3 +157,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 ## V4 00249–00252: giao xe và giả thuyết về ổ cứng
 - 00249/01:35–01:38: Moses đón xe tại Watkins Auto Parts rồi cảm ơn về việc trước đó. 00250/01:01 là tin nhắn với tên Jason, không phải câu được nói. Không suy người nhận chỉ từ ảnh thông báo.
 - 00251/05:13–05:50: Lucia gọi tên vật là ổ cứng trong túi; Jason nói nhiều người nhắm tới và coi đây có thể là cơ hội của cả hai. Chốt xưng hô anh–em cho lượt này. 00252/01:22: Lucia **đoán** nội dung là tài liệu tống tiền, Jason có lượt đáp riêng. Không biến lời suy đoán thành tình tiết xác nhận.
+
+## V4 00254–00259: Moses, mẹ Lucia và lời đoán về ổ cứng
+- 00255/00:44–01:10: Jason hỏi ai giới thiệu Moses. Lucia nhắc chính Moses đã đổi biển số Tulip cho hai người. Lời Moses về chiếc xe để cạnh tiệm thuộc lượt khác.
+- 00256/01:46 và 02:10: Lucia trêu Jason rằng mẹ cô sẽ đòi một căn phụ nếu họ phất lên, rồi nói mẹ không ghét anh, chỉ muốn bảo vệ cô. Đây không phải bằng chứng đã cưới hay mẹ đã chuyển đến. 00257/04:10 lời Jason rủ Lucia đi lấy xe và lời Moses cùng hiện nhưng thuộc hai nguồn riêng.
+- 00259/02:34 và 03:22: Lucia cho rằng có thứ Aldo Méndez muốn giấu và lo điều có thể xảy ra nếu họ bị tìm ra. Đây là nhận định của Lucia, không phải dữ kiện xác nhận về nội dung ổ cứng.
