@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:12:38.722Z",
+  "updated_at": "2026-12-16T14:14:01.550Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 68,
+  "new_tag_rows_count": 73,
   "translation_edit_count": 7,
   "files_sample_reviewed": [
     {
@@ -1284,11 +1284,81 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00015.mkv",
+      "source_sha256": "6bd509a57bd66d6f060231c20f64ff99c69e80a2c45cc680b169240dd102a4c1",
+      "duration_s": 192.541,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 777,
+          "key": "0x09A581A7",
+          "record_id": "story000:339:46",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 154
+        },
+        {
+          "patch": 777,
+          "key": "0x23C632C1",
+          "record_id": "story000:339:88",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 58
+        },
+        {
+          "patch": 777,
+          "key": "0xA753975A",
+          "record_id": "story000:339:190",
+          "en": "Arnold",
+          "vi": "Arnold",
+          "timecode_s": 178
+        },
+        {
+          "patch": 777,
+          "key": "0x9FC68835",
+          "record_id": "story000:339:226",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 106
+        },
+        {
+          "patch": 778,
+          "key": "0xB70EBA74",
+          "record_id": "story000:339:280",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason, Cal and Brian have distinct game captions during the drive. Cal's 106s hypothetical comment is not a new event or identity clue.",
+        "At 154s Brian and 178s Arnold are distinct turns during the meeting, after driving HUD instruction."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 777,
+          "commit": "99cb53a361767ce936d1f9b1efc2d8cb9c514e96",
+          "n": 4
+        },
+        {
+          "patch": 778,
+          "commit": "be2343309dd45ae325fc12b51fc0fa142afa0d74",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00015.mkv"
+    "part_00016.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
