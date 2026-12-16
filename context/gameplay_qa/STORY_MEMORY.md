@@ -1150,3 +1150,9 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00187 · 03:30–05:18 | 0xE2D1EB1B | Tách đoạn ở nhà Cal và cảnh Jason/Lucia trên cầu. Lucia nói thỏa thuận ban đầu chỉ dành cho mình; xưng em với Jason. |
 | 00187 · 07:35–11:35 | — | Đoạn kết xen cảnh văn phòng, đời sống và thăm gặp sau phần tên ê-kíp; không biến các đoạn dựng xen thành một cuộc thoại. |
 | 00187 · 11:40–12:06 | — | Cảnh sau phần tên ê-kíp tại bàn máy tính, tách khỏi lượt thoại ở khu thăm gặp. |
+
+### Gameplay v3 · 00000 (mở đầu; xác minh cụm 00:31–00:59)
+
+- 00:31.2 và 00:32.7: tag `Cop` trên dòng sáng; hai lời đáp mờ là hai lượt khác, từ Jason rồi Lucia theo cảnh và chú giải của Tung.
+- 00:50.9 và 00:58.7: `Stranger` là nhãn hiện hình cho Lucia và Jason khi chưa quen. Câu về xe của mẹ là lời mỉa. Tách lượt đáp mờ, không lấy bản ghi người nói SQLite làm nhãn thứ hai.
+- Sau 00:59 có thêm đối thoại, đoạn tên ê-kíp xen cảnh, rồi chuyển sang Lucia tại trại giam; chưa khớp các tag còn lại với key. Đây là thứ tự trong clip, không phải timeline chung.
