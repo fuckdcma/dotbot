@@ -1136,3 +1136,17 @@ Nguồn mốc: [cảnh](v2_00080-00081_scene_anchors.tsv), [câu đã hiệu đ�
 | 00185 · 09:26–10:59 | 0x8C3370C6; 0x34B03F4D | Lucia gọi điện kể lại đề nghị trong căn hộ. Đây là cuộc gọi, không phải cảnh gặp lần thứ hai. Radioactive là ẩn dụ chỉ tình thế của cô. |
 | 00185 · 13:28–21:55 | — | Trở lại Jason; lời trực tiếp, tiếng điện thoại và HUD cần tách theo tín hiệu từng câu. |
 | 00185 · 22:10–26:33 | — | Đổi sang Lucia ở khu nhà thấp tầng. Lời ngoài khung chồng hiệu ứng chưa gán; nối tiếp ở 00186. |
+
+### Gameplay v2 · 00186–00187 (rà mẫu, chưa QA từng câu)
+
+| Clip · mốc | Key hoặc đầu mối | Ghi chú |
+| --- | --- | --- |
+| 00186 · 00:00–00:59 | — | Nối khu nhà từ 00185, rồi Jason và Lucia gặp lại nhau; người thứ ba có thoại riêng, không kế thừa người nói theo góc máy. |
+| 00186 · 01:20–02:53 | 0x048469F4 | Lucia giải thích với Jason vì sao các tệp quan trọng. Lời về thỏa thuận vẫn có điều kiện, không xác nhận công tố viên đã đồng ý. |
+| 00186 · 03:06–06:25 | — | Bối cảnh Key Lento Marina. Tách lời Cal, lời chào của người ở bến, thoại Lucia và thông tin HUD. |
+| 00186 · 06:40–22:22 | — | Quay về khu căn hộ; nhiều âm thanh ngoài khung và hiệu ứng chen nhau. Không gán hàng loạt lời thoại ngắn cho nhân vật đang điều khiển. |
+| 00187 · 00:00–01:34 | — | Nối cảnh đêm từ 00186, sau đó cắt sang ban ngày; không dùng chỗ nối để gán người nói cho các câu ngoài hình. |
+| 00187 · 02:07–02:47 | 0xE0F408BA; 0x4FD097EB | Trong xe, Lucia bàn với Jason về liên hệ lại công tố viên và đón Tommy. Statewide là cách gọi tắt người có chức vụ, không phải xe. |
+| 00187 · 03:30–05:18 | 0xE2D1EB1B | Tách đoạn ở nhà Cal và cảnh Jason/Lucia trên cầu. Lucia nói thỏa thuận ban đầu chỉ dành cho mình; xưng em với Jason. |
+| 00187 · 07:35–11:35 | — | Đoạn kết xen cảnh văn phòng, đời sống và thăm gặp sau phần tên ê-kíp; không biến các đoạn dựng xen thành một cuộc thoại. |
+| 00187 · 11:40–12:06 | — | Cảnh sau phần tên ê-kíp tại bàn máy tính, tách khỏi lượt thoại ở khu thăm gặp. |
