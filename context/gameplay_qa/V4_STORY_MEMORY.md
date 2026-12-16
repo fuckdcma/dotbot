@@ -99,3 +99,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - Từ McKittrick Farm qua Frogswater, các tên khu vực và chỉ dẫn đường là HUD. Ở đoạn an ninh, Security Guard và Cop có thể cùng hiện, không gán cả hai cho một diễn viên. Resident nói với Chester có thể khớp Shanese trong dữ liệu nhưng tag cần giữ Resident.
 - Sau cuộc gọi Dunk–Lucia, lời loa DJ là nguồn khác. Đừng coi menu kiểu tóc hay tin bị QR che là bằng chứng tag.
 - 00177: mục tiêu và câu sau xác nhận lũ “little shits” được nhắc là cự đà. Đã sửa nghĩa đối tượng, không bỏ giọng bực của nhân vật. 00178 trở lại xưởng; lời Moses hẹn chờ, còn câu ngắn “Nice” chưa đủ chọn record.
+
+## V4 00179–00184: Dunk, Bill và Peaches
+- Dunk gặp lại Lucia; cả hai nhắc “Bill with the Pill”, là biệt danh chứ không phải tag hiển thị. Bill nói đã về hưu. Peaches là chó của Bill; không gán tên đó cho Lucia.
+- Bill vừa hỏi tên người lái là Lucia, sau đó đáp câu của Dunk về “tận nguồn”. Xưng hô trong câu đáp nhắm Dunk, dù Lucia vẫn lái xe. Bill nói nhóm Kolt & Associates đang căng thẳng, không miêu tả họ giật mình.
+- Hai người nói chuyện trên đường về; Lucia dặn không vòng vèo nữa. Các lần phát lại cảnh gặp Dunk ở 00183–00184 không phải diễn biến mới, không đếm lại tag đã khớp.
