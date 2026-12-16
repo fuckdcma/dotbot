@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:43:34.664Z",
+  "updated_at": "2026-12-16T21:44:45.498Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1630,
-  "translation_edit_count": 282,
+  "new_tag_rows_count": 1632,
+  "translation_edit_count": 283,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -16222,10 +16222,145 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00800.mp4",
+      "source_sha256": "cb0822af2456c7aed294d1f1f4a04dbb4d7e72f4988b1011e7aff5829f75fdab",
+      "source_drive_id": "14F7edyTirQygimdb4f9p9pj0kDmgW7AU",
+      "duration_s": 334.400666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1000,
+          "key": "0x9DFB0647",
+          "record_id": "story000:849:11438",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "298s Jason mua hai vé chơi trọn sân mini-golf, không thuê cả sân. 322s hướng dẫn cầm gậy và Hole Camera thuộc UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1000",
+          "key": "0x9DFB0647",
+          "rec": "story000/849/11438",
+          "en": "Lemme get two. For the whole course.",
+          "old": "Cho tôi hai vé. Cả sân.",
+          "vi": "Cho tôi hai vé chơi hết sân nhé.",
+          "timecode_s": 298,
+          "why": "Jason mua hai vé chơi trọn sân mini-golf, không đặt thuê riêng cả sân.",
+          "commits": [
+            "0e20df4505f17235afab9226fe572af1928110fc",
+            "21c2663b1f086d51db4461962dbb2a7ccbf0096e"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1000,
+          "commit": "3d3bed3fa0b754833a39473494c74ab4480d66f3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00801.mp4",
+      "source_sha256": "be54dfd0f7c2f4ac842d081fd232962b3300ce44df1533d497c22bfc0c779ec3",
+      "source_drive_id": "15vivi6F39TuTq2jsiE_gjQbneoET6xZq",
+      "duration_s": 40.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "21s Jason nói ‘Kay’ cạnh câu Go to the ball của HUD. Không ghép thao tác vào phụ đề."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00802.mp4",
+      "source_sha256": "c536af75460a6df232c3cfc7337467025570bcbee4d4fb39625d0f0031c8df1d",
+      "source_drive_id": "17Y5bIq80uNNB_5q4no0sMzo4DCj75RUO",
+      "duration_s": 324.28,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 987,
+          "key": "0x8D7D4F17",
+          "record_id": "story000:849:5006",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Lucia cảm thán ngắn; 250s Jason khoe một cú chơi. Wait for Lucia và Golf Ball là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 987,
+          "commit": "1b48ba6349b388461fc30829309e2099d7230084",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00803.mp4",
+      "source_sha256": "ef71a74a47a94b55d6d60e9bf9152c953b26c5383bc8c5dcc0cc33278f34103a",
+      "source_drive_id": "1bBn2kV-acxZj2zULL-A1OznmLRToUpJQ",
+      "duration_s": 50.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s Tourists nói ngắn; Go to the tee và Change Stance là hướng dẫn, tee là điểm phát bóng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00804.mp4",
+      "source_sha256": "0e66c63ba3755b17f0442fbd4cd9796093dbc93e0797eba18c92351d4e121e44",
+      "source_drive_id": "125RmDK8nIzPu_cVR51hYen1UuWqUPhxm",
+      "duration_s": 380,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s Take your shot là lượt đánh golf, không dùng nghĩa bắn; 226s Golf Ball là tên vật tương tác."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00800.mp4"
+    "part_00805.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -16503,6 +16638,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 800,
-  "last_sequential_clip": 799
+  "files_sample_reviewed_count": 805,
+  "last_sequential_clip": 804
 }
