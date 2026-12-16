@@ -10,11 +10,11 @@
     "mkv": 27,
     "verified_local_catalog_sha256": "e16508054f4b181b719dfa0c40b475bdc07e9969594dca8c5fee9c9d3d896ef6"
   },
-  "completed_clip_count": 264,
+  "completed_clip_count": 270,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 264,
+  "next_file_index": 270,
   "next_timecode_s": 0,
-  "updated": "2026-12-16T08:14:56.616Z",
+  "updated": "2026-12-16T08:18:24.422Z",
   "previous_phase_checkpoint": "3b38260ad06e4a45da0d31111fc90106e25b3df3",
   "active_file": null,
   "reports": [
@@ -381,7 +381,14 @@
     "context/gameplay_qa/v3_00257-00263_verified_fixes.tsv",
     "translated_tagged/american_bot_ready_patch_701.tsv",
     "translated_tagged/american_bot_ready_patch_700.tsv",
-    "translated_tagged/american_bot_ready_patch_764.tsv"
+    "translated_tagged/american_bot_ready_patch_764.tsv",
+    "context/gameplay_qa/v3_00264-00269_pass01.tsv",
+    "context/gameplay_qa/v3_00264-00269_scene_anchors.tsv",
+    "context/gameplay_qa/v3_00264-00269_tag_evidence.tsv",
+    "context/gameplay_qa/v3_00264-00269_verified_fixes.tsv",
+    "translated_tagged/american_bot_ready_patch_763.tsv",
+    "translated_tagged/american_bot_ready_patch_699.tsv",
+    "translated_tagged/american_bot_ready_patch_762.tsv"
   ],
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
   "tag_output": {
@@ -394,7 +401,7 @@
     "note": "Repo chính dùng TSV 5 cột không header; trình đọc bên ngoài chưa xác minh. Bản xuất 7 cột có header; chỉ chứa tag dòng sáng đọc trực tiếp và chưa điền các tag chưa xác nhận. File bằng chứng tách lượt mờ. Khi bổ sung tag, lấy 5 cột từ bản chính mới nhất và giữ nguyên tag đã xác minh; mọi xung đột nhãn phải để mở, không ghi đè âm thầm."
   },
   "sqlite": {
-    "verified_english_exact": 393,
+    "verified_english_exact": 400,
     "join": "pack/table_index/entry_index/key_hash",
     "read_only": true
   },
@@ -402,12 +409,12 @@
   "last_batch": {
     "scheduled_for": "2026-12-16T07:51:20+00:00",
     "first_file": 222,
-    "last_file": 263,
-    "clip_count": 42,
-    "source_seconds": 14607.764688,
-    "verified_tags": 52,
-    "total_verified_tags": 393,
-    "verified_translation_fixes": 13,
+    "last_file": 269,
+    "clip_count": 48,
+    "source_seconds": 17163.470688,
+    "verified_tags": 59,
+    "total_verified_tags": 400,
+    "verified_translation_fixes": 15,
     "corrections": [
       {
         "file": 223,
@@ -499,11 +506,25 @@
         "patch": 700,
         "key": "0xD1891AB5",
         "commit": "9c5d8730f5fc7c45a674c1a7ed6453f2a46661c0"
+      },
+      {
+        "file": 264,
+        "time_s": 302,
+        "patch": 764,
+        "key": "0x2BCEF130",
+        "commit": "fde2e4e9a9eb994c225129c4a60c8550e3c51862"
+      },
+      {
+        "file": 268,
+        "time_s": 63.3,
+        "patch": 762,
+        "key": "0x4842237C",
+        "commit": "d404d0a721428929d6acebb8f0ba94c56351ce61"
       }
     ],
-    "elapsed_seconds_to_checkpoint_write": 1417,
-    "work_elapsed_seconds_to_checkpoint_write": 1310,
-    "batch_size_decision": "Nhóm 7 vì có ba clip 66–96 giây; giữ chuyển cảnh và mốc chương ở đúng vai trò.",
+    "elapsed_seconds_to_checkpoint_write": 1624,
+    "work_elapsed_seconds_to_checkpoint_write": 1517,
+    "batch_size_decision": "Nhóm 6 với 269 ngắn; đóng lượt khi còn đệm trước 15:21.",
     "status": "tagged_gameplay_sample_pass_not_line_complete"
   },
   "pending": [
@@ -564,10 +585,11 @@
     "Không gán tên nhãn tương tác vào thoại hay xác định danh tính thật từ cameo trong gameplay.",
     "Các câu qua nhiều lớp bối cảnh ở sân bay không dùng để suy chức năng ngoài ngữ cảnh; chỉ ghi lời đã xác minh.",
     "252 thán từ vùng nói tiếng Tây Ban Nha chưa khóa key; giữ chữ/biến thể nguồn.",
-    "260 giữ các biến thể của Andrea chưa khóa; 258 không tự gán phần mờ."
+    "260 giữ các biến thể của Andrea chưa khóa; 258 không tự gán phần mờ.",
+    "264 lời Ah, good hiển thị mờ chưa gán. Các lượt tác vụ trên UI không tính là thoại."
   ],
   "prefetch_next": [
-    264,
-    265
+    270,
+    271
   ]
 }
