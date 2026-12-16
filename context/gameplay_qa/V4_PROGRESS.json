@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:47:43.775Z",
+  "updated_at": "2026-12-16T16:54:38.455Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 644,
-  "translation_edit_count": 78,
+  "new_tag_rows_count": 658,
+  "translation_edit_count": 79,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -12908,12 +12908,279 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00221.mp4",
+      "source_sha256": "871d9551649b956dc50b60b6e15d188226fcfbe44bbdf3a0ee034a0ce408635c",
+      "source_drive_id": "17SAJL0kKpTejw593_Wsjh01bfvXSF10I",
+      "duration_s": 396.2,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đổi giữa các màn hình kiểu giày, phụ kiện, kính và màu áo. Nhãn Applied, Owned, Wear Style và Buy là UI; không có tag thoại được xác nhận trong mẫu."
+      ],
+      "pending_records": [
+        "Không dùng câu ASR lặp khi chỉ thấy menu."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00222.mp4",
+      "source_sha256": "f63e5ad233e3079390e85729303c15e4cea07e60164c172d63c19bb381de4b79",
+      "source_drive_id": "18PVhPbde-0afx-Wtdiut13f1NFT_-TV2",
+      "duration_s": 399.9,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 930,
+          "key": "0x6CFA406C",
+          "record_id": "story000:734:8",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 250
+        },
+        {
+          "patch": 930,
+          "key": "0x3C9CD443",
+          "record_id": "story000:734:74",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        },
+        {
+          "patch": 1095,
+          "key": "0x4457998A",
+          "record_id": "story000:1016:626",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        },
+        {
+          "patch": 930,
+          "key": "0x80F3ADF5",
+          "record_id": "story000:734:109",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 243
+        },
+        {
+          "patch": 930,
+          "key": "0xDF2CD3D6",
+          "record_id": "story000:734:67",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 243
+        },
+        {
+          "patch": 930,
+          "key": "0xACDF34D6",
+          "record_id": "story000:734:85",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 272
+        },
+        {
+          "patch": 1095,
+          "key": "0x5FDB5091",
+          "record_id": "story000:1016:420",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 315
+        },
+        {
+          "patch": 1096,
+          "key": "0x51A5B426",
+          "record_id": "story000:1016:1294",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 319
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:00–03:46 là menu đồ mặc, có lời đệm ngắn không đủ khóa. 04:03–04:13 có nhiều người cùng nhãn Kolt & Associates, tách khỏi lời cảnh báo của Lucia. 04:32 Lucia nói mỉa sau khi bị nhóm buôn thuốc vây. 05:15–05:25 Jason và Lucia đối đáp riêng về người quen và lựa chọn ở đây."
+      ],
+      "pending_records": [
+        "Không gộp hai câu Kolt & Associates chỉ do cùng tag; 'Hmph!' không đủ chọn lời đệm."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "930",
+          "key": "0xACDF34D6",
+          "rec": "story000/734/85",
+          "en": "Yeah. Getting jumped by pill dealers... Real sweet.",
+          "old": "Ừ. Bị tay buôn thuốc viên đánh úp... Ngọt ngào thật.",
+          "vi": "Ừ. Bị cả bọn buôn thuốc đánh úp... Hay ho ghê.",
+          "timecode_s": 272,
+          "why": "Lucia mỉa mai sau khi nhóm kia bất ngờ vây hai người, không khen hay nói vị ngọt.",
+          "commits": [
+            "96b3073068c064d0c9c6ef0ff806b2d161127e11",
+            "3dc3a3e8bc27324029e6e590f328401eebe9a854"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 930,
+          "commit": "80404ebc59ad2a97fc153ed43ec1f92c867bfcb1",
+          "n": 2
+        },
+        {
+          "patch": 1095,
+          "commit": "9a4a632884c04437355d80fc3f9e48678fa3bb52",
+          "n": 1
+        },
+        {
+          "patch": 930,
+          "commit": "1f73780ab95bfcfdeebaf82618505e70d83bb4da",
+          "n": 3
+        },
+        {
+          "patch": 1095,
+          "commit": "9332f75e59b8c91d1834d41a69acbb704ab7c661",
+          "n": 1
+        },
+        {
+          "patch": 1096,
+          "commit": "71cf7b37b1dc2b1cf16449d88045bf12a7207049",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00223.mp4",
+      "source_sha256": "4b4e7d791d652998e6677bb1ee078de2e0577ffac741a69f2fa926b9e5514d3d",
+      "source_drive_id": "1M74v-zbfLtAG-UvYa8dCJrmlcoHG9poJ",
+      "duration_s": 395.834,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 350,
+          "key": "0x1C3027ED",
+          "record_id": "final:443:191",
+          "en": "Cops",
+          "vi": "Cảnh sát",
+          "timecode_s": 322
+        },
+        {
+          "patch": 1005,
+          "key": "0x4037C248",
+          "record_id": "story000:849:14271",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        },
+        {
+          "patch": 1027,
+          "key": "0xDE856B9A",
+          "record_id": "story000:867:5240",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:46 Lucia đáp trên xe, sau đó là màn hình lựa màu tóc. 04:58–05:22 có hai dòng cùng tag Cops và một câu Jason đáp lại riêng. Không ghép lệnh của NPC với lời Jason."
+      ],
+      "pending_records": [
+        "'Multiple suspects on the run!' có hai voice khác nhau cùng câu và variant, giữ chưa chốt."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 350,
+          "commit": "11525b1951c759c45630b11ce967440117d74ded",
+          "n": 1
+        },
+        {
+          "patch": 1005,
+          "commit": "32da4872c2f64ee2fec83512e766608c11a87562",
+          "n": 1
+        },
+        {
+          "patch": 1027,
+          "commit": "d829d416305caefbd37ee3fa3b4945b1ec9e4985",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00224.mp4",
+      "source_sha256": "84d52d3a220853a440301628b55c9f5cefcd44cc1b4223485ae8cf1736bfbd89",
+      "source_drive_id": "13ooz9JUkpzZdVNQ0iv2taw90gClDuJgc",
+      "duration_s": 339.400666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 135,
+          "key": "0xFB70BE3A",
+          "record_id": "final:162:377",
+          "en": "Cops",
+          "vi": "Cảnh sát",
+          "timecode_s": 250
+        },
+        {
+          "patch": 988,
+          "key": "0x12A98629",
+          "record_id": "story000:849:5764",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 226
+        },
+        {
+          "patch": 1032,
+          "key": "0x517A0FAA",
+          "record_id": "story000:867:7715",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:46 Lucia nói xe đã bị nhìn thấy; 03:46 Jason nói đã tới, 04:10 là lời Cops với nhãn số nhiều gốc. Bảng giá trị đồ và chỉ dẫn GPS là UI."
+      ],
+      "pending_records": [
+        "04:58 'C'mon! We gotta lose 'em!' trùng ở table 867 và 887, chưa đủ phân biệt."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 135,
+          "commit": "f46c9349f52d6523f47e450fb8f1b4dd9e313609",
+          "n": 1
+        },
+        {
+          "patch": 988,
+          "commit": "7fbd461e8439669029b2df28f35317f8b1498714",
+          "n": 1
+        },
+        {
+          "patch": 1032,
+          "commit": "5d804e459619965ebfcf0aeb73b181f4a6eefe4e",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00221.mp4",
-    "part_00222.mp4"
+    "part_00225.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
