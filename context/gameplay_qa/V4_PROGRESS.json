@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:54:38.455Z",
+  "updated_at": "2026-12-16T16:57:34.636Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 658,
-  "translation_edit_count": 79,
+  "new_tag_rows_count": 662,
+  "translation_edit_count": 80,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -13176,11 +13176,160 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00225.mp4",
+      "source_sha256": "842cee94cafe7e1c0c1d880d19ee80e476b077a215189ce0a14cf204a0d871d8",
+      "source_drive_id": "1nN0ppbysj-IlIoXyVHbE-l1cqcigQxxb",
+      "duration_s": 58.900667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mẫu cho thấy lái xe đêm và nhiều lần mở bản đồ; địa danh và chỉ dẫn thuộc UI. Không khẳng định nguồn các tiếng ASR lặp."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00226.mp4",
+      "source_sha256": "a6949adda3b582669f20edeb4143cd380ee33dbdd33b92161ebe6709d395bb54",
+      "source_drive_id": "1qxJrRB7-8bRXrcKyTbxVqL9XvIBhN0kV",
+      "duration_s": 393.166667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 284,
+          "key": "0xD8EEBAD7",
+          "record_id": "final:353:400",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 186
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Chủ yếu là các đoạn lái xe đêm và xem bản đồ; ở 03:06 có phụ đề Stranger, xác minh thêm bằng khung tập trung. Sửa cách diễn đạt dọa 'dây nhầm người', không đổi nhãn hoặc tự điền người nghe."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "284",
+          "key": "0xD8EEBAD7",
+          "rec": "final/353/400",
+          "en": "You finna find out I'm the wrong motherfucker to fuck with.",
+          "old": "Mày sắp biết tao là thằng chó không nên chọc vào rồi.",
+          "vi": "Rồi mày sẽ biết dây nhầm vào tao thì khốn thế nào.",
+          "timecode_s": 186,
+          "why": "Stranger đe người nghe vì đã dây nhầm người. Không dịch từ tục theo nghĩa tự gọi mình là 'thằng chó'.",
+          "commits": [
+            "3ab2485d1c4de278ee4c44032081e5e4e059f435",
+            "79b07e17152015cb6ddc31039743ce0381040471"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 284,
+          "commit": "02d3a1c078f78b2c01e3aa035c69374ca95d6d64",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00227.mp4",
+      "source_sha256": "91f177b05967e01f859d5b48608b8026e25570ad99469aa682befa651aadd35d",
+      "source_drive_id": "15rmZ9uKIrCjHvxwTpnYLHgxPR5o_rph8",
+      "duration_s": 397.034,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1116,
+          "key": "0x432395D1",
+          "record_id": "story000:1081:88",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 226
+        },
+        {
+          "patch": 1116,
+          "key": "0x60D6D137",
+          "record_id": "story000:1081:26",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 216
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "03:36 Lucia nói người đang bàn có quan hệ rộng, rồi 03:44–03:46 đọc tiêu đề bài báo. Hai bản ghi tiêu đề rời và lời dẫn tồn tại độc lập. Phần sau là lựa đồ; không lấy UI làm hội thoại."
+      ],
+      "pending_records": [
+        "Tiêu đề tiếng Việt ở bản ghi tiêu đề file 565 và lời Lucia file 1116 khác nhau; xếp kiểm đối chiếu UI ở QA cuối."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1116,
+          "commit": "f29ad3430973503581d6510b869a89643fb403dc",
+          "n": 1
+        },
+        {
+          "patch": 1116,
+          "commit": "5069c03a08ce4923493b07e2a92bca1da04e2e9a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00228.mp4",
+      "source_sha256": "a91467f22765bdf86f6d562251d6ba057360ac5821dd8ac9757a756c52085dcf",
+      "source_drive_id": "1BcOsO0XGS5rE_JNpJ4nEsbHPp6UFENmH",
+      "duration_s": 337.033333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 859,
+          "key": "0x1ABA4021",
+          "record_id": "story000:545:10",
+          "en": "Dunk",
+          "vi": "Dunk",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:46 thông báo thả đồ là chữ UI; 02:34 có phụ đề Dunk khi vừa thoát màn hình bản đồ. Các mẫu còn lại chủ yếu là lái xe/GPS."
+      ],
+      "pending_records": [
+        "Câu phản ứng 02:34 khớp một record, thiếu hình để chốt người nghe."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 859,
+          "commit": "715a67df084d8e08a44a71b0c7e90a8a5660722b",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00225.mp4"
+    "part_00229.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
