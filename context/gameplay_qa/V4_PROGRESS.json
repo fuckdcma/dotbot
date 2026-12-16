@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:03:13.737Z",
+  "updated_at": "2026-12-16T16:04:20.160Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 490,
-  "translation_edit_count": 49,
+  "new_tag_rows_count": 494,
+  "translation_edit_count": 50,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -9439,11 +9439,89 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00159.mp4",
+      "source_sha256": "29bb044883aa350cbd1147a1d79db27ce323733e3549fd2c7b7efc9660fa62d2",
+      "duration_s": 405,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 778,
+          "key": "0x4E7BB2F2",
+          "record_id": "story000:341:61",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 130
+        },
+        {
+          "patch": 778,
+          "key": "0x9C5E98DD",
+          "record_id": "story000:341:16",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 154
+        },
+        {
+          "patch": 779,
+          "key": "0xA5995FE7",
+          "record_id": "story000:341:169",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        },
+        {
+          "patch": 779,
+          "key": "0xFE31974B",
+          "record_id": "story000:341:155",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Moses hứa miễn phí đăng ký xe đúng một lần; câu 'That one's free' nói phí đăng ký, không tặng xe. Sau đó là cuộc gọi của Lucia cho Jason."
+      ],
+      "pending_records": [
+        "Lời gọi báo tin vui có hai bản ghi trùng; chưa chốt biến thể."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "779",
+          "key": "0xFE31974B",
+          "rec": "story000/341/155",
+          "en": "\"A'ight. You all set. That one's free, the next one you pay for.\"",
+          "old": "Rồi. Lo xong cho cô. Chiếc này miễn phí, chiếc sau phải trả tiền.",
+          "vi": "Rồi, xong cho cô. Lần này miễn phí đăng ký, lần sau cô phải trả.",
+          "timecode_s": 178,
+          "why": "Moses ngay trước nói 'get your ride registered for you on the house'; miễn phí đăng ký, không cho không xe.",
+          "commits": [
+            "f0d9aa8c39f83bb69078694ad9dfda22f49cfd8a",
+            "9fe3dec2affcd9442a715902bea444197bcab4bf"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 778,
+          "commit": "607c1230f273c0098facad25d3fb6176e65f68e3",
+          "n": 2
+        },
+        {
+          "patch": 779,
+          "commit": "a84f4728e2306992d840acf44248fda340974cbe",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00159.mp4"
+    "part_00160.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
