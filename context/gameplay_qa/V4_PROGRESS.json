@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:25:57.747Z",
+  "updated_at": "2026-12-16T22:27:07.845Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1702,
-  "translation_edit_count": 290,
+  "new_tag_rows_count": 1704,
+  "translation_edit_count": 291,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -19350,10 +19350,145 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00909.mp4",
+      "source_sha256": "8be35b052f4d53d578287bfa3b447ef1263965460748831791ca4bcff7d2e34b",
+      "source_drive_id": "1mN6Ug5shK7jKOsHUHzhiCDIKgyx2IsfP",
+      "duration_s": 42.933333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1145,
+          "key": "0x26D7AD68",
+          "record_id": "story000:1197:212",
+          "en": "Colby Carter",
+          "vi": "Colby Carter",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29s: Colby Carter chế giễu giữa cuộc đua. Dùng lời chửi tự nhiên giữ độ tục thay dịch chữ 'hóc'; sửa đúng patch 1145."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1145",
+          "key": "0x26D7AD68",
+          "rec": "story000/1197/212",
+          "en": "\"Man, choke on these nuts!\"",
+          "old": "Ông bạn, hóc cặp dái này đi!",
+          "vi": "Này, ngậm dái tao đi!",
+          "timecode_s": 29,
+          "why": "Colby Carter chửi khích đối thủ ngay trong cuộc đua. Dùng câu khiêu khích tục tự nhiên, không hiểu choke như một chỉ dẫn literal.",
+          "commits": [
+            "f438bb825a20df20d3f53793874525f3bfe5046f",
+            "cde2d2296621b3f722cd4695780e5bf2ae3fa144"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1145,
+          "commit": "f7891a95d9bac96b728febd7a33dba3be3fc3ab3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00910.mp4",
+      "source_sha256": "04e4ef03d3f3c9607ac2f924f811289df2f4abddf77aede09f13f097a94b7d4f",
+      "source_drive_id": "1MMdqpkDtZVym8WMpKnHDqMtRSY4Jy-8y",
+      "duration_s": 329.28,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 654,
+          "key": "0x706870C3",
+          "record_id": "story000:27:17",
+          "en": "Silas",
+          "vi": "Silas",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s: Silas chào khi gặp mặt, rồi chuyển sang đường đua. Tỷ lệ tiến độ và bảng điểm không phải thoại; xác nhận tag patch 654."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 654,
+          "commit": "693f1b683be499aff06d9cec6dfd4222e0c26edf",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00911.mp4",
+      "source_sha256": "ff3c0b564f4ff3dbaa032b28367ea138576169605ee4f595614854c52d3a4c55",
+      "source_drive_id": "1bXL5bm7gdjfpqRttMCBP7mhqixw2bpeb",
+      "duration_s": 38.566667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–37s tiếp đường đua, thanh tiến độ tăng từ 34% đến 52%, không ghi nhận tag trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00912.mp4",
+      "source_sha256": "0cac95dea72be0560cb3e138a273996dc2ddc3c8c3b2c78639ecbea83b4f0267",
+      "source_drive_id": "12EK51e5NfMeFhjOplu6xKJoWB-CzJjqE",
+      "duration_s": 324.472667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đua ban đêm, có lần chuyển vòng/lượt và tiến độ về đầu sau khi gần đích. Lời ASR lặp không gán người nói nếu không có cue hiển thị."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00913.mp4",
+      "source_sha256": "777f3c203603707dfc426365ab005190137fb1e5c518a68507926335e33e05ed",
+      "source_drive_id": "1QKU4Bn33WnDm9BOmFpZuIDjZJCcj-Zzc",
+      "duration_s": 42.333333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Clip ngắn tuyến đua ban đêm, vị trí trong tốp thay đổi trên HUD. Không có tag trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00909.mp4"
+    "part_00914.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -19667,6 +19802,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 909,
-  "last_sequential_clip": 908
+  "files_sample_reviewed_count": 914,
+  "last_sequential_clip": 913
 }
