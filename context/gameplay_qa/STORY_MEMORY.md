@@ -1532,3 +1532,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00115 · 06:41 | 0xB3AA9E75 | Lucia phản ứng trong nhà; nội dung phát nền và HUD không phải lời cô. |
 | 00116 · 00:12–00:18 | 0x80A5AF33 | Mia trông đợi vụ bán nhà để lo văn phòng. Đó là điều cô nói, không xác nhận giao dịch. |
 | 00117 · 02:38–04:16 | 0x89D43E1C;0x609E42E8 | Lucia hỏi mẹ về tiền thuê văn phòng rồi có cuộc gọi riêng với dì Lorena. Giữ hai mối quan hệ khác nhau. Nối 00118. |
+
+## Gameplay v3 · 118–122
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00118 · 03:07 | 0x58CFB997 | Jason hỏi Boobie phải ở lại bao lâu; câu sau là mệt vì tiệc tùng. |
+| 00119 · 00:38 | — | Tiếp cảnh Boobie và Jason ở gần kênh; lưu đoạn giới thiệu Yasmani riêng với thoại khu phố. |
+| 00120 · 04:51 | 0x245BF38D | Jason gặp Yasmani trước; đoạn sau Tyrone nói ở một địa điểm khác. |
+| 00121 · 06:26 | 0x63BF3D22 | HUD xác nhận Brian là người nghe qua điện thoại; Cal chỉ được nhắc đến. |
+| 00122 · 06:42 | 0x3C18113D | Lucia bàn thực đơn với Jason; tách thoại nhân viên Effluvia khỏi câu của Lucia. |
