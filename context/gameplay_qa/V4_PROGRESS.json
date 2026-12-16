@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:26:11.501Z",
+  "updated_at": "2026-12-16T16:27:34.007Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 566,
-  "translation_edit_count": 60,
+  "new_tag_rows_count": 571,
+  "translation_edit_count": 61,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -11008,7 +11008,7 @@
       ],
       "existing_tag_reconfirmed": [],
       "observations": [
-        "00:21 tag DJ sur la radio pendant le trajet, bukan lời người trong xe. Câu khớp variant 2 trong table 367; không áp sang lời NPC cùng cụm 'right on time'."
+        "00:21 tag DJ trên radio lúc đang lái, không phải lời người trong xe. Câu khớp variant 2 trong table 367; không áp sang lời NPC cùng cụm 'right on time'."
       ],
       "pending_records": [],
       "translation_edits": 0,
@@ -11083,11 +11083,126 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_00191.mp4",
+      "source_sha256": "acf469e84bca3a6fb7f48c6f246af51c02dedc2040d0a51223f18a21c1434e06",
+      "duration_s": 70.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 835,
+          "key": "0x7B586D9A",
+          "record_id": "story000:443:19",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 53
+        },
+        {
+          "patch": 835,
+          "key": "0x91E8D6F3",
+          "record_id": "story000:443:44",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 52
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:51–00:55 Người lạ quát Pudding; thấy chó cạnh Lucia, Lucia nói riêng 'Someone’s friendly'. Không gán câu quát cho Lucia. 'Mini Football' là tên vật phẩm trong HUD; không phải tên chó."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "835",
+          "key": "0x7B586D9A",
+          "rec": "story000/443/19",
+          "en": "\"Pudding, you bitch! Didn't I tell you stop all that barkin'?\"",
+          "old": "Pudding, đồ chó! Tao chẳng bảo đừng sủa nữa sao?",
+          "vi": "Pudding, con quỷ này! Tao đã bảo mày đừng sủa nữa rồi mà!",
+          "timecode_s": 53,
+          "why": "Khung hình cho thấy Pudding là chó cạnh Lucia; lời bực bội nói với chó, không phải chửi Lucia. Lời Lucia có tag riêng.",
+          "commits": [
+            "bdd69f47d4d155667f336128c5f0819435127f26",
+            "1071c6a55fd964c4cb72a726d36c5f005a4a13a7"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 835,
+          "commit": "4e1843e332d5988493447de0fe6b8c3d8ca7447c",
+          "n": 1
+        },
+        {
+          "patch": 835,
+          "commit": "46342a431982b4e3620ceab8b38338d146a7edc8",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00192.mp4",
+      "source_sha256": "037bc5a435aa4fb6647571d30b43d6b92fc676a35b2f8c9d4bc61795c6bb951d",
+      "duration_s": 199.05,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 792,
+          "key": "0x0D8710F2",
+          "record_id": "story000:359:276",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 111
+        },
+        {
+          "patch": 793,
+          "key": "0x9D2B3A9D",
+          "record_id": "story000:359:444",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 101
+        },
+        {
+          "patch": 793,
+          "key": "0x3FA7D488",
+          "record_id": "story000:359:346",
+          "en": "Moses",
+          "vi": "Moses",
+          "timecode_s": 108
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:41–01:51 tại xưởng: Moses thấy xe, cảm ơn Lucia đã đem chiếc xe tới và chào lần sau. Sau đó người chơi mở ứng dụng/ảnh và màn hình tải; không dùng tiếng streamer làm hội thoại. Các khung bổ sung lúc 01:41–02:00 tránh bỏ đoạn Moses giữa mẫu 24 giây."
+      ],
+      "pending_records": [
+        "02:00 'Oh, okay...' là tag Moses nhưng câu ngắn; không chọn key nếu chưa ghép được với cảnh."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 792,
+          "commit": "480146d6181424e074583a254c0b46906d6a0ad9",
+          "n": 1
+        },
+        {
+          "patch": 793,
+          "commit": "2c0e843262865be0bb2ea8e544059650ac416cbe",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00191.mp4"
+    "part_00193.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
