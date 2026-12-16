@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T22:27:07.845Z",
+  "updated_at": "2026-12-16T22:28:08.864Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1704,
-  "translation_edit_count": 291,
+  "new_tag_rows_count": 1705,
+  "translation_edit_count": 292,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -19485,10 +19485,132 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00914.mp4",
+      "source_sha256": "29114045a71e24528fa81d83b25b38148f9ea35b06f82eb49efcfe65b7cb74c5",
+      "source_drive_id": "1CyNwIMnr08AAvoOGwu9CtjA8AP9YZfLE",
+      "duration_s": 315.272667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1145,
+          "key": "0x8BB18CC3",
+          "record_id": "story000:1197:205",
+          "en": "Silas Price",
+          "vi": "Silas Price",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10 và 178s Silas Price nói Later! khi vượt. Key thuộc nhóm overtaking, bản dịch đổi sang 'Gặp sau nhé!' để đúng ý chào bỏ xa."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1145",
+          "key": "0x8BB18CC3",
+          "rec": "story000/1197/205",
+          "en": "Later!",
+          "old": "Chào nhé!",
+          "vi": "Gặp sau nhé!",
+          "timecode_s": 10,
+          "why": "Silas Price trêu lúc vượt đối thủ, lặp ở 178s; key VR_LC_OVERTAKING_DD_03 khớp. Đây là lời chào bỏ xa, không phải chào lúc gặp.",
+          "commits": [
+            "73339c41c23f6a6411798a06e635e83a3e8d4930",
+            "43c65082d40ff814242ac3cab20fff39b798ff9f"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1145,
+          "commit": "32d63808e7aa736ed3dea30bde30304ecc3a1a1a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00915.mp4",
+      "source_sha256": "71fde460bb2b68ad990d87c629d4c5379501bb012e366bc1b4049480999e3f81",
+      "source_drive_id": "1X-F90j2TjnlD8X48Z71bALrpX1UVlZ-P",
+      "duration_s": 57.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đua đến 97% ở 21s, chuyển sang lần đua mới ở ~45s; HUD tách khỏi subtitle."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00916.mp4",
+      "source_sha256": "4862c4202f39aedfbe231b8e503e64ba80eeb626904be26aa71c9077bb839809",
+      "source_drive_id": "1AzlkMyFUYWQOpc6AUX1uMnwl9hYW1drE",
+      "duration_s": 315.506,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đua đến 96% rồi màn chuyển, sau 202s quay về định vị đường phố. Mẫu chưa thấy tag để gán."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00917.mp4",
+      "source_sha256": "4fab88be19c6e501962bbe4f1000dd2f0f9c1ce5c4f5b8720c89ff17c8893ec9",
+      "source_drive_id": "14FqJ3tJosW_O0hIEEW-RGrKHs2JmYJ9g",
+      "duration_s": 52.2,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s Locals văng lời chửi khi xe đi qua. Cùng English có hai hàng ambient không tiếng Tây Ban Nha; giữ nguyên cả hai, không chọn theo tag động."
+      ],
+      "pending_records": [
+        "13s Locals: patch 141/0xF4AE9A10 hoặc 150/0x977E5236, chưa phân được voice/variant."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00918.mp4",
+      "source_sha256": "9a403c78c034484e24848105a207c800b1c171ddacb43230613e21467b0c13d5",
+      "source_drive_id": "1s7AsJe2LngEplIqKM2mbHDdB94E_pAqO",
+      "duration_s": 368.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Ngoài trời, HUD kiểm đồ ở 154–178s và Wild Boar 226s, không phải lời người nói; không suy tên nhân vật từ chân trong khung."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00914.mp4"
+    "part_00919.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -19802,6 +19924,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 914,
-  "last_sequential_clip": 913
+  "files_sample_reviewed_count": 919,
+  "last_sequential_clip": 918
 }
