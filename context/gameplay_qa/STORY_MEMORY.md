@@ -1816,3 +1816,16 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00231 · 03:38 | 0xB8662657 | Lucia nói với Nate qua điện thoại. Đoạn ở nhà và lời Valentina về Megamundo là cảnh riêng. |
 | 00232 · 00:53 | — | Có chữ trên bảng và HUD xen với thoại; không gán chữ giao diện vào người nói. |
 | 00233 · 00:20 | 0x98C6C749 | Kordell nhắc vụ Sinfrontera khi nói với Nate; giữ đó là lời nhận xét. |
+
+## Gameplay v3 · 234–239
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00234 · 05:34 | 0x2EB8FD3E | Nate đùa gọi chỗ quen là nhà; chưa coi là nhà ở thật. |
+| 00235 · 00:44 | 0x3FBEB51D | Nate nhắc hai tên rượu dễ lẫn; giữ nguyên hai tên khác nhau. |
+| 00236 · 00:21 | 0x054E3F29 | Lucia khẳng định sẽ tham gia bất kể chuyện gì. Outro phía sau không phải thoại game. |
+| 00237 · 02:04 | 0x0CB18EE2 | Andrea kể vừa đủ điều mình biết. Mốc mục tiêu giao diện không phải lời của Andrea. |
+| 00238 · 06:00 | 0x86CE8C80 | Arlo trấn an Kordell, không hiểu I got you là đã bắt được ai. |
+| 00239 · 00:12 | 0x73A5CB71;0x3909B44A | Lucia nhấn phải làm cùng; câu sau hỏi cách trả tiền theo lệ. |
