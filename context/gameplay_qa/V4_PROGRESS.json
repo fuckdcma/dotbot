@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T21:02:10.719Z",
+  "updated_at": "2026-12-16T21:03:28.644Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1528,
-  "translation_edit_count": 271,
+  "new_tag_rows_count": 1537,
+  "translation_edit_count": 273,
   "files_sample_reviewed": [
     {
       "filename": "part_00401.mp4",
@@ -12342,10 +12342,247 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00675.mp4",
+      "source_sha256": "fa7fb0e35521fc2b930c2a6f68089a789dfe593eaa9bed5b9775fad9a441e638",
+      "source_drive_id": "1pDgWmM_lIcplTPzMB44vluQZWeDWqO57",
+      "duration_s": 353.933333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 816,
+          "key": "0x90613127",
+          "record_id": "story000:401:31",
+          "en": "Papa Audacity",
+          "vi": "Papa Audacity",
+          "timecode_s": 322
+        },
+        {
+          "patch": 817,
+          "key": "0xD6383688",
+          "record_id": "story000:401:158",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Lucia hỏi cách tới dấu X; 82s nhân viên đáp ở cảnh khác; 130s Pilot đang nhại lời người khác, không phải lời chỉ dẫn. 322s ‘B-roll’ là cảnh quay chèn."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 816,
+          "commit": "972e6d01828153e5961906547cc23dcfa77fcc84",
+          "n": 1
+        },
+        {
+          "patch": 817,
+          "commit": "e9e012c8df6156b9e8ab82c2b0ba50916bb61a42",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00676.mp4",
+      "source_sha256": "6a1b5c8655db76b57865774e0724353bbe6ae283a89b651ec9a37f35f30248a3",
+      "source_drive_id": "1a8RZfnwJAN_HlnoVaUoiA1Wb9CJOYyu9",
+      "duration_s": 352.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 817,
+          "key": "0xF42EAD3E",
+          "record_id": "story000:401:313",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 226
+        },
+        {
+          "patch": 817,
+          "key": "0xEF840AD6",
+          "record_id": "story000:401:251",
+          "en": "Papa Audacity",
+          "vi": "Papa Audacity",
+          "timecode_s": 298
+        },
+        {
+          "patch": 817,
+          "key": "0x93450BA2",
+          "record_id": "story000:401:276",
+          "en": "Papa Audacity",
+          "vi": "Papa Audacity",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Papa Audacity nói với cư dân tương lai; 226s Lucia mỉa về thù lao, 298s ‘hype machine’ là chuyện tiếp tục thu hút chú ý, 322s lời hứa có điều kiện chứ không phải kết quả."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "817",
+          "key": "0xEF840AD6",
+          "rec": "story000/401/251",
+          "en": "\"Well, you and your partner should keep feeding the hype machine.\"",
+          "old": "Chà, hai người nên tiếp tục đẩy cỗ máy gây sốt.",
+          "vi": "Thì cô với cộng sự cứ tiếp tục thổi cho vụ này nóng lên.",
+          "timecode_s": 298,
+          "why": "Papa Audacity bàn cách tiếp tục thu hút chú ý sau màn quảng bá, không phải nói tới một thiết bị thật.",
+          "commits": [
+            "4804a4b33a8cd6106747ce65470b0e09bc82d2f0",
+            "2c1f7528462b3868b2db3969d8a1f6c7636c4b62"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 817,
+          "commit": "980cc68d6f8cfe0d6d7868feaa2471805b220314",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_00677.mp4",
+      "source_sha256": "0ee9e6c250657d92c6dd2d6bc3274e9e1ae922cc14235f2a68d410130379b516",
+      "source_drive_id": "1qgnJXXpOAgh06losgr5GtKZSPYWo-FRy",
+      "duration_s": 349.567313,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 310,
+          "key": "0x9FA50C52",
+          "record_id": "final:386:282",
+          "en": "Locals",
+          "vi": "Người địa phương",
+          "timecode_s": 202
+        },
+        {
+          "patch": 314,
+          "key": "0xE860033F",
+          "record_id": "final:392:51",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 322
+        },
+        {
+          "patch": 870,
+          "key": "0x6752C2F4",
+          "record_id": "story000:567:3020",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82–130s Randy gọi Lucia và nhắc khu Hathaway; 202s Locals trêu trực tiếp đồng thời tin nhắn Papa Audacity hiện riêng; 322s Staff Member bảo cứ thong thả."
+      ],
+      "pending_records": [
+        "82s và 130s trùng nhiều bản ghi, không gán hàng loạt."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "310",
+          "key": "0x9FA50C52",
+          "rec": "final/386/282",
+          "en": "\"You got some spice to you now, little baby.\"",
+          "old": "Giờ cũng có chút cay đấy, cưng bé bỏng.",
+          "vi": "Giờ cũng ghê gớm ra phết nhỉ, cưng.",
+          "timecode_s": 202,
+          "why": "NPC đang trêu người đối diện, không nói về vị cay hay thức ăn.",
+          "commits": [
+            "8f784b45a861cfac82304f938b10e34c1d8a826b",
+            "2697b1bef396e4c2e016a5884fd304dc8fedb69a"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 310,
+          "commit": "f63f368b5bbdcb7ab1d1ab27848bf5c6485c035f",
+          "n": 1
+        },
+        {
+          "patch": 314,
+          "commit": "9e02fe272e2054cdc5df8ae32e6b489fd109448f",
+          "n": 1
+        },
+        {
+          "patch": 870,
+          "commit": "f82353553030c967a4c2ca42b257b48c3a2b6be5",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00678.mp4",
+      "source_sha256": "1340f70c3f009b077d449bd67ce729b955d2f30249e062e350804af4a000582c",
+      "source_drive_id": "1_BOOV0ET5FKGGagnocljanefYrZ1tvf_",
+      "duration_s": 354.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 218,
+          "key": "0x1B7F5A70",
+          "record_id": "final:273:220",
+          "en": "Locals",
+          "vi": "Người địa phương",
+          "timecode_s": 82
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–130s bảng Owned và phối màu là UI quần áo; 82s Locals mắng người đối diện. 250–274s chữ trên điện thoại không phải phụ đề."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 218,
+          "commit": "db0c4cacf7b2ab33f958e908fd1db8bc3c6a5204",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00679.mp4",
+      "source_sha256": "b3a72c60e6d2751650f526fb2620c32d22ae5693278fea979d10b78e57bb2ba5",
+      "source_drive_id": "1axARlS4W9A6pYFReP7NKjLCa5cw-kvf_",
+      "duration_s": 323.58,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Salton là HUD địa danh; nửa sau chuyển qua cảnh đường và góc máy thấp. Không có tag đọc rõ trong khung lấy mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_00675.mp4"
+    "part_00680.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -12605,6 +12842,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 675,
-  "last_sequential_clip": 674
+  "files_sample_reviewed_count": 680,
+  "last_sequential_clip": 679
 }
