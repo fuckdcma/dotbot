@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:57:46.052Z",
+  "updated_at": "2026-12-16T15:57:50.123Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 460,
+  "new_tag_rows_count": 462,
   "translation_edit_count": 46,
   "files_sample_reviewed": [
     {
@@ -8887,11 +8887,56 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00150.mp4",
+      "source_sha256": "911f62070ab4e55c635368e72db86dc6ba9595a9600c53a2df9e7a7065fb07a3",
+      "duration_s": 314.472667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1062,
+          "key": "0x3D8BC198",
+          "record_id": "story000:885:24",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        },
+        {
+          "patch": 1063,
+          "key": "0xEA643683",
+          "record_id": "story000:885:115",
+          "en": "Addict",
+          "vi": "Người nghiện",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Nhân vật có tag Addict trêu Lucia về đàn bò; SQLite gợi Paramedic nhưng không dùng để thay tag quan sát. Câu ngắn 'Come on' không đủ chọn key."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1062,
+          "commit": "57dc1beeadf63f7d762583fa4bd5d8d9831a22fc",
+          "n": 1
+        },
+        {
+          "patch": 1063,
+          "commit": "e03dc0fdbd4e40b892540056e8ea6102cf7ed835",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00150.mp4"
+    "part_00151.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
