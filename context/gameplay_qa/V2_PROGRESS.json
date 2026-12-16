@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "Gameplay v2",
   "total_files": 187,
-  "completed_sample_pass_count": 185,
+  "completed_sample_pass_count": 187,
   "full_dialogue_qa_count": 0,
-  "next_file_index": 186,
+  "next_file_index": 188,
   "next_timecode_s": 0,
   "legacy": {
     "checkpoint": "context/gameplay_qa/PROGRESS.json",
@@ -22,7 +22,7 @@
       "Clip 00048–00071: ghi nhận đoạn chơi lại 00051–00055; nguồn lời ngoài khung ở trại, và cue trùng/thoại chồng tại bến 00068–00071 chưa gán dứt khoát."
     ]
   },
-  "phase": "first_pass_with_explicit_open_cues",
+  "phase": "v2_sample_pass_complete_not_line_complete",
   "reports": [
     "context/gameplay_qa/v2_00001-00002_pass01.tsv",
     "context/gameplay_qa/v2_00001-00002_scene_anchors.tsv",
@@ -335,7 +335,10 @@
     "context/gameplay_qa/v2_00184-00184_verified_fixes.tsv",
     "context/gameplay_qa/v2_00185-00185_pass01.tsv",
     "context/gameplay_qa/v2_00185-00185_scene_anchors.tsv",
-    "context/gameplay_qa/v2_00185-00185_verified_fixes.tsv"
+    "context/gameplay_qa/v2_00185-00185_verified_fixes.tsv",
+    "context/gameplay_qa/v2_00186-00187_pass01.tsv",
+    "context/gameplay_qa/v2_00186-00187_scene_anchors.tsv",
+    "context/gameplay_qa/v2_00186-00187_verified_fixes.tsv"
   ],
   "unresolved": [
     "00001 00:28: xác nhận câu qua phụ đề; người nói vẫn ngoài hình.",
@@ -524,51 +527,58 @@
     "00182: phụ đề Vinny: và SQLite ghi Jason tại 0x3C2F1AE5 chưa thống nhất; cue podcast và các giọng bộ đàm chưa khoá người nói/biến thể.",
     "00183: tiếng hiệu ứng lấn thoại ở nửa đầu, chưa gán đủ lời radio/ngoài khung; tên người nói trong cuộc gọi và biến thể được xem riêng.",
     "00184: câu bỏ đời phạm tội có key trùng; phân biệt hồi tưởng được kể lại, tiếng cuộc gọi và các vai giữa Abe/Sandy. Chưa gán hết lời chồng cuối clip.",
-    "00185: câu hỏi ân xá có hai nguồn trùng; lời ngoài khung và thoại lẫn hiệu ứng cuối clip chưa gán."
+    "00185: câu hỏi ân xá có hai nguồn trùng; lời ngoài khung và thoại lẫn hiệu ứng cuối clip chưa gán.",
+    "00186–00187: lời ngoài khung lẫn hiệu ứng và các biến thể chưa khớp key tiếp tục để QA từng dòng; không suy từ các cảnh dựng xen."
   ],
-  "updated": "2026-12-16T01:22:47.000Z",
+  "updated": "2026-12-16T01:54:08.000Z",
   "last_batch": {
-    "scheduled_for": "2026-12-16T01:21:20+00:00",
-    "first_file": 185,
-    "last_file": 185,
-    "clip_count": 1,
-    "source_seconds": 1593.148,
-    "elapsed_seconds_to_checkpoint_write": 87,
-    "work_elapsed_seconds_to_checkpoint_write": 123,
-    "batch_size_decision": "00185 và 00186 gần 49 phút nên rà riêng 00185. 00186–00187 đã tải, khớp SHA; cộng 34:29, có thể rà cùng lượt nếu đủ thời gian xác minh.",
+    "scheduled_for": "2026-12-16T01:51:20+00:00",
+    "first_file": 186,
+    "last_file": 187,
+    "clip_count": 2,
+    "source_seconds": 2068.761,
+    "elapsed_seconds_to_checkpoint_write": 168,
+    "work_elapsed_seconds_to_checkpoint_write": 138,
+    "batch_size_decision": "Hai clip cuối tổng 34:29; đủ thời gian đối chiếu.",
     "open_cue_categories": [
-      "key thoại trùng",
-      "thoại lẫn hiệu ứng",
-      "cuộc gọi kể lại cảnh trước"
+      "thoại ngoài khung",
+      "biến thể chưa khớp key"
     ],
     "corrections": [
       {
-        "file": 185,
-        "patch": 709,
-        "key": "0xDA940483",
-        "commit": "c22809ffc538131f1fced5b3cd3e64ab7e98aca0",
-        "report": "context/gameplay_qa/v2_00185-00185_verified_fixes.tsv"
+        "file": 186,
+        "patch": 711,
+        "key": "0x048469F4",
+        "commit": "6d7c9f863df1775fc4d37f85b738e0ece3b53974",
+        "report": "context/gameplay_qa/v2_00186-00187_verified_fixes.tsv"
       },
       {
-        "file": 185,
-        "patch": 712,
-        "key": "0xF5813A5D",
-        "commit": "bf0a3ece40e5a3a6a43fae4de4dc2dd33f9ad80d",
-        "report": "context/gameplay_qa/v2_00185-00185_verified_fixes.tsv"
+        "file": 187,
+        "patch": 701,
+        "key": "0xE0F408BA",
+        "commit": "f9725942afe442c575265d17eb3c26b6e67b8d60",
+        "report": "context/gameplay_qa/v2_00186-00187_verified_fixes.tsv"
       },
       {
-        "file": 185,
-        "patch": 710,
-        "key": "0xE0C5D1F3",
-        "commit": "8047290322055d425a274fdd14ddc23f34ced5d5",
-        "report": "context/gameplay_qa/v2_00185-00185_verified_fixes.tsv"
+        "file": 187,
+        "patch": 701,
+        "key": "0x4FD097EB",
+        "commit": "f9725942afe442c575265d17eb3c26b6e67b8d60",
+        "report": "context/gameplay_qa/v2_00186-00187_verified_fixes.tsv"
+      },
+      {
+        "file": 187,
+        "patch": 706,
+        "key": "0xE2D1EB1B",
+        "commit": "15f3dbcc2190c600f9a9bfdfe68636b7e167e1bb",
+        "report": "context/gameplay_qa/v2_00186-00187_verified_fixes.tsv"
       }
     ],
     "status": "sample_pass_not_line_complete",
     "sqlite_check": {
       "joined_on": "pack/table_index/entry_index/key_hash",
-      "english_exact": 3,
-      "notes": "Ba câu khớp nguồn; định danh công tố viên bằng cảnh tự giới thiệu, SQLite giữ mã thoại DERIVED. Hai câu của Lucia có speaker VERIFIED."
+      "english_exact": 4,
+      "notes": "Bốn dòng khớp văn bản và Lucia là người nói; hai dòng có Jason VERIFIED, hai dòng xác nhận người nghe bằng hình."
     }
   },
   "story_memory": "context/gameplay_qa/STORY_MEMORY.md",
@@ -619,5 +629,7 @@
     ],
     "status": "sample_pass_both_parts_verified_not_line_complete",
     "note": "Nguồn 00182 dài hơn 28 phút; quy mốc hai phần theo thời gian nguồn và chỉ đếm clip 00182 một lần sau khi rà đủ."
-  }
+  },
+  "next_phase": "v3",
+  "milestone_notification": "pending"
 }
