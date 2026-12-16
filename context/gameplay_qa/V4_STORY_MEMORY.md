@@ -621,3 +621,7 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01054/106s ‘Zero down’ là không trả trước, không phải còn 0 chiếc. Cùng cụm SQLite CON_SHOW_T_SUNPA_CMPLT có ‘Got it for zero down’ và nhắc Banshee; đã sửa và đọc lại patch 794.
 - 01055/13s Andrea tự giới thiệu tên khác trong lời thoại, nhưng tag vẫn Andrea. Các câu tiếng Tây Ban Nha do tag Stranger giữ riêng. 01056 Monty/Monterossa xuất hiện theo cue, không gộp dòng đáp mờ với Lucia.
 - 01057 các lượt Andrea/Lucia/Raul/Karim tách riêng. 01060–01061 Tyler, Jason, Steve và Worker có từng lượt; thông tin kỹ thuật trong cảnh và UI không được ghi như hướng dẫn thực tế.
+
+### V4 01062–01066: cuộc gọi Jason và cuộc gọi dì Lorena
+- 01062/13s Lucia trêu Jason vì mới xa mấy tiếng đã ‘thành dân cực đoan’; giữ sắc thái đùa và anh–em ở cảnh này. 01063 Pete gọi, còn Locals là cue đường phố khác.
+- 01065/106–130s Lucia cảm ơn vì chăm Tommy và ước có mặt cùng người nghe. SQLite ghép cả hai câu vào CONV_314_0459, người nghe Lorena; patch 865 sửa sang con–dì, không áp cho các cuộc gọi khác.
