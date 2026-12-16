@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:14:01.550Z",
+  "updated_at": "2026-12-16T14:14:04.727Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 192,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 73,
+  "new_tag_rows_count": 81,
   "translation_edit_count": 7,
   "files_sample_reviewed": [
     {
@@ -1354,11 +1354,120 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00016.mkv",
+      "source_sha256": "227a9612497ef2d9891a64b99029f64ab1738a9a0d2b65394cd99f4178eb3132",
+      "duration_s": 648.548,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 777,
+          "key": "0xE7FF9539",
+          "record_id": "story000:339:150",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 154
+        },
+        {
+          "patch": 777,
+          "key": "0xC56DA5B1",
+          "record_id": "story000:339:165",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 202
+        },
+        {
+          "patch": 777,
+          "key": "0x42687689",
+          "record_id": "story000:339:183",
+          "en": "Arnold",
+          "vi": "Arnold",
+          "timecode_s": 226
+        },
+        {
+          "patch": 778,
+          "key": "0x88C959BA",
+          "record_id": "story000:339:259",
+          "en": "Arnold",
+          "vi": "Arnold",
+          "timecode_s": 34
+        },
+        {
+          "patch": 778,
+          "key": "0x8954DB5D",
+          "record_id": "story000:339:296",
+          "en": "Brian",
+          "vi": "Brian",
+          "timecode_s": 10
+        },
+        {
+          "patch": 778,
+          "key": "0xE1B2AC07",
+          "record_id": "story000:339:318",
+          "en": "Lori",
+          "vi": "Lori",
+          "timecode_s": 394
+        },
+        {
+          "patch": 778,
+          "key": "0x31ABCD54",
+          "record_id": "story000:339:344",
+          "en": "Kenton",
+          "vi": "Kenton",
+          "timecode_s": 466
+        },
+        {
+          "patch": 778,
+          "key": "0xBB882DAB",
+          "record_id": "story000:339:358",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "At 298s the game presents a choice concerning Arnold. Later Jason's mouth-shut line is evidence only for the sequence seen, not a universal outcome.",
+        "At 394s Lori tag applies to bright first line only; dim 'Thanks, Lori.' is a response and remains unassigned from these frames. At 466s Kenton carries a separate turn.",
+        "562s is a separate phone message UI, not subtitle speech."
+      ],
+      "pending_records": [
+        {
+          "timecode_s": 274,
+          "keys": [
+            "0x6370FBBD",
+            "0x19FE1EC8"
+          ],
+          "reason": "Duplicated Arnold line, branch mapping uncertain."
+        },
+        {
+          "timecode_s": 394,
+          "key": "0xE1B2AC07",
+          "reason": "Only Lori bright span assigned; dim voice identity unverified."
+        }
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 777,
+          "commit": "923ea332fc67140b644efd89c760e45af122f8f8",
+          "n": 3
+        },
+        {
+          "patch": 778,
+          "commit": "e3805aa81da0bd41b60c4ed5bafaca98fe090811",
+          "n": 5
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00016.mkv"
+    "part_00017.mkv"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
