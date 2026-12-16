@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:08:12.950Z",
+  "updated_at": "2026-12-16T17:11:23.737Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 759,
@@ -46,8 +46,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 700,
-  "translation_edit_count": 96,
+  "new_tag_rows_count": 711,
+  "translation_edit_count": 100,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -14273,11 +14273,302 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00241.mp4",
+      "source_sha256": "752b576204891f5ab3c233ad3dc99a9e35f621d7ed0f6301353472920c7e889a",
+      "source_drive_id": "1-ZkoYE0r51_0Zd2AhmCqVj-vl29uC3__",
+      "duration_s": 68.650667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1147,
+          "key": "0x43B8A281",
+          "record_id": "story000:1200:69",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 29
+        },
+        {
+          "patch": 1147,
+          "key": "0x72369E43",
+          "record_id": "story000:1200:52",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 45
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:21 Billy chúc trước lượt đua; 00:29 và 00:45 là bình luận viên trên đường đua. Đừng quy lời bình luận cho Billy."
+      ],
+      "pending_records": [
+        "Câu chúc Billy có hai record nguyên văn, chưa chọn nhánh."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1147,
+          "commit": "3b121e29f171b5297b00491079da0bad3e281d4c",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00242.mp4",
+      "source_sha256": "905703c6c7b537cc12b2b69ca86b22b9327a8903ed9442c5d2a641690fa9f303",
+      "source_drive_id": "127ZoZGK5vDAE1Pxx3Sd-s9l3wdX8VNIW",
+      "duration_s": 317.500666,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 845,
+          "key": "0xA3489EBC",
+          "record_id": "story000:490:137",
+          "en": "Sam",
+          "vi": "Sam",
+          "timecode_s": 298
+        },
+        {
+          "patch": 1146,
+          "key": "0x9F950486",
+          "record_id": "story000:1200:13",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1147,
+          "key": "0x3550AFFB",
+          "record_id": "story000:1200:89",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 106
+        }
+      ],
+      "observations": [
+        "01:46 câu bình luận đã gặp ở clip 00240; không đếm thêm tag cho cùng bản ghi. 03:22 người bình luận reo khi thấy bùn. 04:58 Sam phản ứng trực tiếp, không phải lời loa."
+      ],
+      "pending_records": [
+        "00:10 câu chúc Billy vẫn trùng giữa hai bản ghi."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1146",
+          "key": "0x9F950486",
+          "rec": "story000/1200/13",
+          "en": "\"Look at that mud fly, woo! You gotta love it!\"",
+          "old": "Nhìn bùn văng kìa, hú! Yêu quá chứ!",
+          "vi": "Nhìn bùn văng kìa! Hú! Đã chưa!",
+          "timecode_s": 202,
+          "why": "Bình luận viên cổ vũ khi bùn bắn lên, là tiếng reo thích thú, không nói yêu.",
+          "commits": [
+            "e500a848f285c4b694ed1c9a3f0e2ef10545a067",
+            "27d5c054efce336312befd656155d90509f628cc"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 845,
+          "commit": "2659fa30f3e51a77e01b9c72ff6f0c2d1b986568",
+          "n": 1
+        },
+        {
+          "patch": 1146,
+          "commit": "0888444736ab3124dd7771cda00d24c1fbbe35b3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00243.mp4",
+      "source_sha256": "6a12fb44796104088a458564207e55623cf4e4ddbc71e3b2d9a1206d06ca9438",
+      "source_drive_id": "1ARXmVEVt3mMEbGxZhWbe_Yz-wxvS18g2",
+      "duration_s": 79.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1147,
+          "key": "0x440F3A41",
+          "record_id": "story000:1200:53",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 29
+        },
+        {
+          "patch": 1147,
+          "key": "0xB8F6DB7D",
+          "record_id": "story000:1200:80",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 61
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:29 bình luận viên reo khi vượt lên; 01:01 ví pha chạy như thách cả định luật vật lý. Xếp hạng trên hình tách khỏi lời bình luận."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1147",
+          "key": "0xB8F6DB7D",
+          "rec": "story000/1200/80",
+          "en": "Hot damn! One of our riders just gave physics the finger!",
+          "old": "Mẹ kiếp! Tay đua vừa giơ ngón giữa với vật lý!",
+          "vi": "Mẹ kiếp! Có tay đua vừa giơ ngón giữa với cả định luật vật lý!",
+          "timecode_s": 61,
+          "why": "Hình trên đường đua xác nhận đây là lời ví von về pha vượt giới hạn, không phải tay đua chửi một người. Giữ hình ảnh ngón giữa.",
+          "commits": [
+            "c66e012f3af257aa32b23244998bce13f34efb39",
+            "21ca30ae7cecd96f8ec1615db638cf37bfbffbac"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1147,
+          "commit": "3369e306539d510f07e2856aaa9052af3bf3593e",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00244.mp4",
+      "source_sha256": "64da55383a1216e4abbd4f1b68cedb8134c46e0568afd45f0f5dd42b2a17ecd7",
+      "source_drive_id": "1Cu3hagZT0P0_XvfTK_AaF7Jkq9CrBCeF",
+      "duration_s": 348.712667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1146,
+          "key": "0x913E54A2",
+          "record_id": "story000:1200:21",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 58
+        },
+        {
+          "patch": 652,
+          "key": "0x6BE632CE",
+          "record_id": "story000:20:51",
+          "en": "Race Organizer",
+          "vi": "Người tổ chức cuộc đua",
+          "timecode_s": 243
+        },
+        {
+          "patch": 1068,
+          "key": "0x38E076C1",
+          "record_id": "story000:892:169",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 211
+        },
+        {
+          "patch": 1092,
+          "key": "0x604511E6",
+          "record_id": "story000:1012:47",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 238
+        },
+        {
+          "patch": 1092,
+          "key": "0x84D0DAFD",
+          "record_id": "story000:1012:66",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 243
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1147,
+          "key": "0x3550AFFB",
+          "record_id": "story000:1200:89",
+          "en": "Announcer",
+          "vi": "Bình luận viên",
+          "timecode_s": 154
+        }
+      ],
+      "observations": [
+        "00:58 và 02:34 là bình luận viên; cụm đã gặp không đếm lại. Sau cuộc đua, 03:31 Jason nói về đường chạy; 03:58–04:03 Lucia nói riêng với Jason sau lời hẹn của Billy, cùng lúc có lời mời của Race Organizer."
+      ],
+      "pending_records": [
+        "Billy tả đoạn tiếp đất bị hằn sâu và mời làm việc; có biến thể 374/892 cùng nhiều câu, không chọn chỉ vì trùng từ."
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1092",
+          "key": "0x604511E6",
+          "rec": "story000/1012/47",
+          "en": "\"Well, I'm intrigued.\"",
+          "old": "Chà, tôi tò mò rồi đấy.",
+          "vi": "Chà, em bắt đầu tò mò rồi đấy.",
+          "timecode_s": 238,
+          "why": "Billy vừa chào và đi; Lucia quay sang Jason, anh đáp ở 04:00. Dùng xưng hô riêng của hai người.",
+          "commits": [
+            "80701b47ab912beedca75354c3e9a2553383caa2",
+            "f8105d8f66aaa6d67ebc6a9953f35d1672aa9dc3"
+          ]
+        },
+        {
+          "patch": "1092",
+          "key": "0x84D0DAFD",
+          "rec": "story000/1012/66",
+          "en": "\"Yeah, let's join the crew. If he ever actually calls.\"",
+          "old": "Ừ, nhập hội đi. Nếu ông ta thực sự gọi.",
+          "vi": "Ừ, mình nhập hội đi. Nếu anh ấy chịu gọi thật.",
+          "timecode_s": 243,
+          "why": "Lucia đáp Jason sau khi Billy hẹn sẽ liên lạc; giữ điều kiện và giọng nửa đùa. Lời Race Organizer cùng hiện là lượt khác.",
+          "commits": [
+            "80701b47ab912beedca75354c3e9a2553383caa2",
+            "f8105d8f66aaa6d67ebc6a9953f35d1672aa9dc3"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1146,
+          "commit": "d4d6a2f479c95bde9ed9caf9fa32eedceb4574c7",
+          "n": 1
+        },
+        {
+          "patch": 652,
+          "commit": "e5098817fa897998980b084c3407e2b416bfcb85",
+          "n": 1
+        },
+        {
+          "patch": 1068,
+          "commit": "91e06989eb4293aa50eb80fb2be77eeb54d3ffe9",
+          "n": 1
+        },
+        {
+          "patch": 1092,
+          "commit": "dcfb9a00594ddfc098e4633b4ecfccabe40b7b50",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00241.mp4"
+    "part_00245.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
