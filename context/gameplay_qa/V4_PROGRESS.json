@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:34:30.080Z",
+  "updated_at": "2026-12-16T15:34:40.124Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 558,
@@ -19,7 +19,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 345,
+  "new_tag_rows_count": 351,
   "translation_edit_count": 35,
   "files_sample_reviewed": [
     {
@@ -6807,11 +6807,90 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00116.mp4",
+      "source_sha256": "0a6ea2a942b5526bfcd1d4b7c46363ad4acf9eafb8fe44736ceed1880d204601",
+      "duration_s": 354.106,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 702,
+          "key": "0x6DFFD5A1",
+          "record_id": "story000:120:470",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 58
+        },
+        {
+          "patch": 702,
+          "key": "0x5A9D975C",
+          "record_id": "story000:120:501",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 106
+        },
+        {
+          "patch": 702,
+          "key": "0xA6F45A2A",
+          "record_id": "story000:120:568",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 274
+        },
+        {
+          "patch": 703,
+          "key": "0xB8A9AE92",
+          "record_id": "story000:120:990",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 34
+        },
+        {
+          "patch": 703,
+          "key": "0xCFEC61D4",
+          "record_id": "story000:120:729",
+          "en": "Maleek Rivers",
+          "vi": "Maleek Rivers",
+          "timecode_s": 34
+        },
+        {
+          "patch": 703,
+          "key": "0x96866F09",
+          "record_id": "story000:120:1002",
+          "en": "Maleek Rivers",
+          "vi": "Maleek Rivers",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Trên du thuyền, lời Jason và Maleek Rivers hiện độc lập; có nhiều người mang tag Stranger cùng lúc, không gộp danh tính. Lời chào Ciao của Mattia thuộc lượt khác."
+      ],
+      "pending_records": [
+        "'Boat series' chưa đủ lời trước/sau để chọn giữa chương trình và loạt sản phẩm; không tự sửa."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 702,
+          "commit": "7dba7c5f712f02de1da9990878c55c6d5711d669",
+          "n": 3
+        },
+        {
+          "patch": 703,
+          "commit": "2f3f01d638ed17b749930d2236587265be65214b",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00116.mp4"
+    "part_00117.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
