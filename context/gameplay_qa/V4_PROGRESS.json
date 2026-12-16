@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T17:32:45.942Z",
+  "updated_at": "2026-12-16T17:35:36.009Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 920,
@@ -41,8 +41,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 775,
-  "translation_edit_count": 118,
+  "new_tag_rows_count": 786,
+  "translation_edit_count": 122,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -16117,11 +16117,263 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_00270.mp4",
+      "source_sha256": "01f44f54c46339e3c4cbb22fc20e2518b2dd1f5e3f32d883b53b0eaac446de1d",
+      "source_drive_id": "1aBnEvGyES_v9nZTG1v1Bh4JBh5EXWg_6",
+      "duration_s": 337.222667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 104,
+          "key": "0x728F523C",
+          "record_id": "final:121:49",
+          "en": "Tourist",
+          "vi": "Khách du lịch",
+          "timecode_s": 82
+        },
+        {
+          "patch": 835,
+          "key": "0x83E66AA6",
+          "record_id": "story000:445:75",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 202
+        },
+        {
+          "patch": 835,
+          "key": "0x89F9031E",
+          "record_id": "story000:445:84",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 226
+        },
+        {
+          "patch": 938,
+          "key": "0x3D018F61",
+          "record_id": "story000:752:162",
+          "en": "Paleo Bro",
+          "vi": "Anh chàng Paleo",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "01:22 tag Tourist ở đoạn ven đường. 03:22 Stranger và Paleo Bro xuất hiện đồng thời nhưng hai bản ghi khác và hai người khác. 03:46 lại một Stranger có mã giọng khác, không nối chỉ vì cùng nhãn."
+      ],
+      "pending_records": [
+        "02:58 'That's a good point' quá ngắn để chọn record."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "938",
+          "key": "0x3D018F61",
+          "rec": "story000/752/162",
+          "en": "Come on! I'm your natural rival!",
+          "old": "Nào! Tao là đối thủ tự nhiên của mày!",
+          "vi": "Thôi nào! Tao là đối thủ trời sinh của mày!",
+          "timecode_s": 202,
+          "why": "Paleo Bro nói đối đầu như thể trời định. Không dịch calque 'đối thủ tự nhiên'; câu Stranger cùng hiện là lượt khác.",
+          "commits": [
+            "779cdef9fca3be8fc7fb2c5c12aa45620b9496cb",
+            "85586ec22885ae5a912f65332d16d9670c4b2116"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 104,
+          "commit": "59b3c2244b8cc92c72b0e295aea5570c6ca2b00a",
+          "n": 1
+        },
+        {
+          "patch": 835,
+          "commit": "4cb17d64044393de25c0220c7e4d94fd874278c9",
+          "n": 2
+        },
+        {
+          "patch": 938,
+          "commit": "0a4383e4d3cf274e65f18bcf9b457d1c812d0002",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00271.mp4",
+      "source_sha256": "74f5cd1a676b464b19490c3721c94a39caaf5dfc31547d48304d9864ad1e1dd3",
+      "source_drive_id": "1vxYu-EGyeNfzCoUPYHVZlrr3YPyJW4qV",
+      "duration_s": 52.917333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Khung cho thấy đi qua khu nhà và màn hình tối; ASR lặp chữ chào, không có tag game khớp. Không dùng làm chứng cứ xưng hô."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_00272.mp4",
+      "source_sha256": "380e6fa4f958696fd014af87b82fc7b8b2877965c20314cc89a80a3ac384b01f",
+      "source_drive_id": "1pY9DyPv2D3OWDnju1lLewve-YjMmpgRV",
+      "duration_s": 385.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 769,
+          "key": "0xFCF8EBD1",
+          "record_id": "story000:313:196",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        },
+        {
+          "patch": 769,
+          "key": "0x191D1E8D",
+          "record_id": "story000:313:248",
+          "en": "Bret",
+          "vi": "Bret",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "02:58 tên Vicki hiện trong tin nhắn, không phải tag thoại. 05:22 Jason nói đang ở tạm; 05:46 hiện tag Bret tại bàn, nhắc lượng thịt hươu mình ăn được, không phải số lượng cụ thể đã nêu."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "769",
+          "key": "0x191D1E8D",
+          "rec": "story000/313/248",
+          "en": "\"I figured, I can only eat so much venison,\"",
+          "old": "Tao nghĩ một mình ăn được có chừng đó thịt hươu,",
+          "vi": "Tôi cũng đoán vậy. Một mình ăn được bao nhiêu thịt hươu đâu,",
+          "timecode_s": 346,
+          "why": "Ở bàn, Bret nói giới hạn mình ăn được, không chỉ một lượng đã nhắc. Giữ cậu–tôi trong cảnh và mệnh đề còn nối.",
+          "commits": [
+            "3d88559a86b9971c0a66baf0cc08e8979cc89340",
+            "65c48b39b429cac96c2f3a00bed5ce41f13d66cb"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 769,
+          "commit": "c1ce6e7b2818e4e4c419ffee4b12fe9af078ef76",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00273.mp4",
+      "source_sha256": "5550170033b24777c20d04bc9131557577d4e43c2a954f337aa2a2f25b00ece8",
+      "source_drive_id": "1Yp6oDbnD-_zvn4CKhT1tlfRPBhML3rm2",
+      "duration_s": 334.406,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 769,
+          "key": "0xC57BBE1E",
+          "record_id": "story000:313:242",
+          "en": "Bret Vogel",
+          "vi": "Bret Vogel",
+          "timecode_s": 10
+        },
+        {
+          "patch": 769,
+          "key": "0x7C80AC29",
+          "record_id": "story000:313:212",
+          "en": "Bret Vogel",
+          "vi": "Bret Vogel",
+          "timecode_s": 34
+        },
+        {
+          "patch": 769,
+          "key": "0xEC0682FE",
+          "record_id": "story000:313:52",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 226
+        },
+        {
+          "patch": 769,
+          "key": "0xF19BE4FE",
+          "record_id": "story000:313:92",
+          "en": "Bret Vogel",
+          "vi": "Bret Vogel",
+          "timecode_s": 250
+        },
+        {
+          "patch": 769,
+          "key": "0x566C6442",
+          "record_id": "story000:313:76",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:10 tên Killtelligence nằm trên xe và được Bret nói như thương hiệu đang quảng bá; 00:34 là lời tiếp thị do Bret nói, không xác nhận tác dụng ngoài game. 03:46 Jason chọc về ảnh Snapmatic. 04:10–04:58 cả hai nói về đời sống và cách nhớ chuyện cũ; không ghép HUD vào thoại. Nhãn ở các câu này là Bret Vogel."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "769",
+          "key": "0xC57BBE1E",
+          "rec": "story000/313/242",
+          "en": "\"Yeah, you like it? Getting the Killtelligence name out there.\"",
+          "old": "Ừ, thích không? Cho người ta biết tên Killtelligence.",
+          "vi": "Ừ, thích không? Quảng bá cái tên Killtelligence ấy mà.",
+          "timecode_s": 10,
+          "why": "Tên Killtelligence nằm ngay trên xe Bret, câu nói về quảng bá thương hiệu chứ không phải giới thiệu tên người.",
+          "commits": [
+            "a10fcfb63c88c58ec42ce64fc8bb359c23e576a0",
+            "cd16765c3744c60a02b5831cda46be1562d31f2b"
+          ]
+        },
+        {
+          "patch": "769",
+          "key": "0xEC0682FE",
+          "rec": "story000/313/52",
+          "en": "~sl:0:2.07~You wanna post on Snapmatic before we head back?~sl:0.66~Bet you got some cute new poses you wanna try.",
+          "old": "~sl:0:2.07~Muốn đăng Snapmatic trước khi về không?~sl:0.66~Cá là mày có mấy kiểu tạo dáng dễ thương mới muốn thử.",
+          "vi": "~sl:0:2.07~Muốn đăng lên Snapmatic trước khi về không?~sl:0.66~Chắc cậu có vài kiểu tạo dáng dễ thương mới muốn thử chứ gì.",
+          "timecode_s": 226,
+          "why": "Jason giễu Bret về ảnh đăng mạng. Giữ khẩu khí trêu và đại từ cậu trong đoạn nói chuyện, không nâng giọng xung đột.",
+          "commits": [
+            "a10fcfb63c88c58ec42ce64fc8bb359c23e576a0",
+            "cd16765c3744c60a02b5831cda46be1562d31f2b"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 769,
+          "commit": "8698a523702ecb63961e5d8200055b807e1776fe",
+          "n": 5
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00270.mp4"
+    "part_00274.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
