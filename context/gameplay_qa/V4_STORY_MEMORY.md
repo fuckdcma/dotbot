@@ -109,3 +109,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00185 02:07–02:58: Dunk hỏi về nơi họ sắp vào và sau đó hỏi vì sao Bill cư xử kỳ lạ; Bill lần lượt đáp, rồi nhắc đến Peaches. Không đổi người nghe sang Lucia chỉ vì cô đang lái. Kolt & Associates là nhãn hiển thị, không tự đồng nhất các giọng mang nhãn nhóm.
 - 00186: Bill van xin vì lo cho Peaches. Dunk nói với Lucia về lời hứa và sau đó bảo cô kiếm xe cho cả hai (06:10), không phải chỉ cho Dunk. Không gán câu có hai biến thể trùng chữ khi chưa chọn được nhánh.
 - 00187: Dunk nói nhóm kia ẩn trong khu bowling cũ; Lucia nói anh đã giúp đủ. 00188 00:04–00:34: Dunk gọi hỏi thăm bạn trai Lucia rồi hẹn nhắn các địa điểm. Người đáp ngắn là Lucia; không nhầm lời trong điện thoại với tin nhắn HUD hay streamer.
+
+## V4 00189–00198: Pudding, Moses và cuộc nói chuyện Lucia–Jason
+- 00189/00:21 tag DJ là lời radio. 00190 ban đầu có Local và Lucia qua điện thoại cùng hiển thị; sau đó có hai câu Cop, không mặc định cùng một người.
+- 00191/00:51–00:55: Pudding là con chó trước mặt Lucia. Người lạ quát chó, còn Lucia đáp về nó ở dòng có tag riêng. 00192/01:41–01:51: Moses nhận xe từ Lucia tại xưởng; sau đó là thao tác điện thoại và menu, không phải lời trong đoạn giao xe.
+- 00195 cuối đoạn lần lượt thấy Local và Worker; không xem họ là cùng người. 00196/01:22 Lucia dỗ Jason nằm lại, 02:58 câu của Lucia có lời đáp mờ riêng. 04:10 câu nhắc Dunk trong cuộc trao đổi Jason–Lucia dùng anh–em. 00197–00198 chuyển qua nhiều tình huống ngắn; giữ nhãn Hostage, Staff Member, Cop và HUD tách biệt, không rút một timeline cho toàn game.
