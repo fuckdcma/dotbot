@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:16:09.003Z",
+  "updated_at": "2026-12-16T16:16:16.248Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 537,
+  "new_tag_rows_count": 538,
   "translation_edit_count": 55,
   "files_sample_reviewed": [
     {
@@ -10473,11 +10473,43 @@
           "n": 4
         }
       ]
+    },
+    {
+      "filename": "part_00182.mp4",
+      "source_sha256": "029b5c6d3189f431820a0ef6d0b4b3f8bc6aeddf2e2ced1ff47a756d2c8197bc",
+      "duration_s": 404.166667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1069,
+          "key": "0x19B0F23F",
+          "record_id": "story000:893:249",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia dặn chỉ đưa Dunk về nhà, không vòng thêm. Câu Dunk cảnh báo 'peepers' xuất hiện ở hai bản ghi đồng văn, còn vế mờ sau Lucia không gán cho cô."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1069,
+          "commit": "bcd55ae471cfe214a3c6a7f8f174052502e9d592",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00182.mp4"
+    "part_00183.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
