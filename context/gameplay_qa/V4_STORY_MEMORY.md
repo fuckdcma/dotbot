@@ -143,3 +143,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00227/03:36–03:46: Lucia bàn quan hệ của người trong tin rồi đọc nguyên một tiêu đề. Trong SQLite, tiêu đề độc lập (565/0xC8DEC93F) khác với lời dẫn đọc tiêu đề (1116/0x432395D1). Để đối chiếu bản dịch tiêu đề ở lượt QA UI.
 - 00230/05:57–06:37: Jason gọi “Lu”, hỏi Lucia đang ở đâu, rồi nói phải mất một lúc mới tới. Cô nói đang ở khách sạn cũ sát bờ nước, ví von hạng năm sao và giục anh; câu trả lời xác nhận cách xưng hô của riêng cảnh này.
 - 00231–00234: mục tiêu hiển thị chiếc Futo đời ’85, bản đồ có đảo Draper và các vệt đường sắt. Source `final/898/10000` (0xDEC231C9) nói rõ Leonida Customs giữ Futo. Moses nhận xe và nói về họ tại 00234/05:22: “Customs” ở đây là hải quan, không phải tên một xưởng độ.
+
+## V4 00237–00240: cuộc đua bùn và lời đùa nối nhau
+- 00237/01:08–01:24: Jason đề nghị tập cho nhanh hơn; Lucia trêu riêng anh, ngập ngừng đề nghị “tập vài bài” ở nhà. Jason nối lại chữ “tập”; giữ giọng anh–em và nghĩa bóng không nói trắng ra. 02:10 người gọi tại khu đua bùn là Jason, không phải biến thể Lucia. Wyman gọi Sparky Malarky trong cảnh tại sân đua, không áp làm tên thường gọi ngoài cảnh.
+- 00238/00:31–00:36: Sam nói trước; Billy nhắc Ian và xà phòng, dòng mờ là “Oh!”, sau đó mới có câu riêng của Ian về trại cai nghiện. 00:58–01:01 Billy nói đừng “eat shit”; Ricardo đùa lại về vị. Giữ hình ảnh ăn để câu nói sau còn gây cười và không gán dòng mờ cho Ricardo.
+- 00239–00240: nhãn **Announcer → Bình luận viên** ở các câu đã xác nhận. Lời loa là bình luận theo từng lượt đua chứ không phải streamer. Số vòng và vị trí là HUD; màn hình đen có thể ngắt rồi bắt đầu một lượt khác. “Damn” trong câu tự hào nhấn cường độ, không có nghĩa chê đất nước.
