@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T23:15:50.995Z",
+  "updated_at": "2026-12-16T23:17:22.611Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 1944,
-  "translation_edit_count": 309,
+  "new_tag_rows_count": 1951,
+  "translation_edit_count": 311,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -9155,10 +9155,229 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01062.mp4",
+      "source_sha256": "05092107f4570327577690c36d6ab69ad9de5e9eebd9e01005d804ca35c17a92",
+      "source_drive_id": "1JMNbzN4LKdSPjkrCjOE-GjVfwBrh4KmX",
+      "duration_s": 54.566667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 802,
+          "key": "0xEF3C61DC",
+          "record_id": "story000:378:43",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 13
+        },
+        {
+          "patch": 803,
+          "key": "0xD0A124A6",
+          "record_id": "story000:378:123",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia trêu Jason trong cuộc gọi 13s, ‘radicalized’ là lời đùa, dùng anh–em trong riêng mạch này. 29s Lucia hẹn gặp."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "802",
+          "key": "0xEF3C61DC",
+          "rec": "story000/378/43",
+          "en": "\"~sl:0:4.13~Damn, I don't see you for a few hours and you're already radicalized?~sl:1.02~Man, I thought you were stronger than that.\"",
+          "old": "~sl:0:4.13~Mẹ, mới không gặp mấy tiếng mà cậu đã cực đoan hóa rồi à?~sl:1.02~Tôi tưởng cậu vững vàng hơn thế.",
+          "vi": "~sl:0:4.13~Chết thật, mới không gặp anh có mấy tiếng mà anh đã thành dân cực đoan rồi à?~sl:1.02~Em tưởng anh vững vàng hơn thế.",
+          "timecode_s": 13,
+          "why": "Lucia trêu Jason qua điện thoại, không đưa nhận định chính trị thật. Dùng anh–em trong cảnh và cách nói tự nhiên hơn ‘cực đoan hóa’.",
+          "commits": [
+            "896287484283346678f720d4f022bd84768c0cce",
+            "fceb73f9b63879a863b60004acb3ed7ab15c34ff"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 802,
+          "commit": "a3c4083223794edaf047adb088936f24a6463d62",
+          "n": 1
+        },
+        {
+          "patch": 803,
+          "commit": "bc4f6310018f072c86b372ff32215236a0700939",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01063.mp4",
+      "source_sha256": "4a93e3abfa1d2c2b16cd468405408bbaf986d3813dabb67f91690f685dbb9882",
+      "source_drive_id": "1aRmsLshXPXRAfE6y0J_U84bcYdoenSZd",
+      "duration_s": 340.172667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 870,
+          "key": "0x32DBC805",
+          "record_id": "story000:567:3103",
+          "en": "Pete",
+          "vi": "Pete",
+          "timecode_s": 154
+        },
+        {
+          "patch": 91,
+          "key": "0xF5054CB2",
+          "record_id": "final:101:294",
+          "en": "Locals",
+          "vi": "Người địa phương",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Pete trên cuộc gọi; 226s Locals nói riêng ngoài đường. Tin nhắn Jason ở đầu là chữ hiển thị."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 870,
+          "commit": "98b5d4c8425518d6d097e80278d36e3325c86a5f",
+          "n": 1
+        },
+        {
+          "patch": 91,
+          "commit": "5a68594a4067d58121d4ebdfd1eaa1c090fb41d3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01064.mp4",
+      "source_sha256": "a4306d1c8b60b0237bcd3b1a30712e4f3d5322f9d97eec4239ccbfd89e7a02a4",
+      "source_drive_id": "1n_whLjuDN8jAjeuUIlpVdUm87BAHHB85",
+      "duration_s": 63,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 760,
+          "key": "0xF5C40EB2",
+          "record_id": "story000:293:14",
+          "en": "Guardia Brothers",
+          "vi": "Anh em Guardia",
+          "timecode_s": 21
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Guardia Brothers và La Polilla Negra là hai nhãn nhóm; giữ chỉ dẫn Tây Ban Nha ở đúng câu. Không đồng nhất thành một người."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 760,
+          "commit": "275f127b0ef9adabc62bcc70f152d0aa13270f75",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01065.mp4",
+      "source_sha256": "3b63f8d39d72f55b475b0dec59339f2d9e9ec2192383a2b72e4eedff5fdec658",
+      "source_drive_id": "13B8jB5IJyxXk0tS-9ujLujdUG9QhfgUW",
+      "duration_s": 402,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 865,
+          "key": "0x173E2895",
+          "record_id": "story000:567:663",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        },
+        {
+          "patch": 872,
+          "key": "0x3D86F522",
+          "record_id": "story000:567:3779",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106–130s Lucia cảm ơn vì chăm Tommy. Cả hai cue có người nghe Lorena theo SQLite cùng cuộc hội thoại, sửa tôi–cậu thành con–dì."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "865",
+          "key": "0x173E2895",
+          "rec": "story000/567/663",
+          "en": "~sl:1.09~I wish I could be there with you.",
+          "old": "~sl:1.09~Ước gì tôi có thể ở đó với cậu.",
+          "vi": "~sl:1.09~Ước gì con được ở đó với dì.",
+          "timecode_s": 130,
+          "why": "Hai cue 106/130s và SQLite CONV_314_0459 đều là Lucia gọi dì Lorena để nói chuyện chăm Tommy. Dùng con–dì, giữ marker.",
+          "commits": [
+            "bbb321ae3d92b877cfd8e4c6dc6146f920148f72",
+            "81b0258d090dab513c14f095767575e770f01a95"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 865,
+          "commit": "f1547f84106f62007eb17d1399787a9077d73984",
+          "n": 1
+        },
+        {
+          "patch": 872,
+          "commit": "3b963c58fc9d42807ef2320fbc0cc11196724d47",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01066.mp4",
+      "source_sha256": "081bff148d0687880812a9e8aef840c817b22c431fc903bcfcff27fe3dd431f7",
+      "source_drive_id": "1YW03Usok6_NignIUHCHpL6iVFH2oQe-G",
+      "duration_s": 338.28,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Di chuyển và bản đồ Stillwater Path; thẻ xe và điều hướng là HUD, không có tag thoại trong các mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01062.mp4"
+    "part_01067.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -9498,6 +9717,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1062,
-  "last_sequential_clip": 1061
+  "files_sample_reviewed_count": 1067,
+  "last_sequential_clip": 1066
 }
