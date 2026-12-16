@@ -462,3 +462,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00765/274s Lure Fish là UI; 00767/10s và 226s Kenton’s Sea Enchantress là tên thuyền, không phải thoại Kenton. 00772/10s Cardio Workout +5% là thông báo. 00774/82s Capri Sound là nhãn địa điểm.
 - 00778/130–154s Marv theo hồ sơ, Stranger trên màn hình; lời than là nước nóng lúc có lúc không. 00780–00781 Northern Albino Raccoon là nhãn động vật.
 - 00782–00783 Max Manhours Bro nhại ngôn ngữ cày cuốc/khởi nghiệp. Giữ điều châm biếm, không đọc các lời khoe thành dữ kiện. 00784/10s Cal trấn an về vai trò làm bố nhưng có hai mục nguồn trùng. 178s Jason nói sẽ cho cậu bé kẹo, chưa làm.
+
+### V4 00785–00799: Evelyn/Halifax, Yasmani và AudaCity
+- 00786/21s dòng sáng Evelyn hỏi về tượng Venus; câu đáp mờ cùng record không tự gán cho Evelyn. 00787/58s ‘snake’ là lời khinh miệt về một người, ‘loaded’ là giàu. 00788/21s Jason và Lucia có hai tag sáng riêng; 00789/130s Halifax mắng cả hai.
+- 00790/130s lời Staff Member ‘Plastic fantastic’ nằm ở quầy, không phải nút HUD; 346s Locals là cảnh khác. 00793/130s Yasmani gọi Lucia là mima và trêu về cách ăn mặc, không có nghĩa mẹ con.
+- 00795/130s AudaCity Engineer nói về hai sự kiện khác nhau; 00796/10s anh nói dân địa phương không quan tâm biển hiệu. Các bản thoại trùng về hai cảnh này còn mở, không gán chung.
