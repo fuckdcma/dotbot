@@ -216,3 +216,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00343/04:10 Dre'Quan nói bản thu cần chạm đến người nghe. 00344/00:10–00:58 Jason cảm ơn vì chỗ ở, Boobie kể việc club chi cho phòng thu; đây là lời Boobie. 03:46 Jason rủ Dre'Quan ghé chơi; dùng xưng hô quen theo đoạn, không áp cho Tyrone.
 - 00346/01:22 tiền thiếu/tiền giả là câu hỏi giả định; ví von giấy vệ sinh màu xanh không khẳng định đó là thứ đang có. 05:46 Jason gọi Cal; không gán lời bực ở dòng mờ cho Jason. 06:10 Lucia lo lộ vỏ bọc.
 - 00347/01:22 Jason nói lẩn ngay trước mắt, không cần “đám đông”; anh đang trấn an Lucia, không chứng minh họ an toàn. 04:34 Lucia gọi Jay và nói không tới tiệm đồ cổ một mình. 05:22 cô dự tính giá tượng đồng, giữ đúng đơn vị tiền và “có khi” trong câu kết.
+
+## V4 00348–00351: Capri, Halifax và chiếc đồng hồ
+- 00348/02:34–02:58: Lucia đoán tượng lấy từ mộ và bị nguyền; Jason đùa bán nó để ít ra còn có tiền. Không biến điều họ đoán thành nguồn gốc chính thức.
+- 00348/04:10 và 05:22: Halifax/Lucia nói dòng sáng; đáp mờ lần lượt là lời khác. 00349/00:21 Lucia gọi Benedict Halifax, 00:53 Halifax nêu Crowex Chronograph 1972. 00350/00:10 ông chưa xác nhận tượng thật, nói có thể làm giả rất khéo. SQLite tóm cảnh ở final:898:19020 phân biệt chủ tiệm Evelyn với Halifax.
+- 00351/02:58 Lucia nhắc máy đọc thẻ, một nhận xét về cửa hàng. 06:10 Jason trêu kiểu hội viên country club giàu có; không phải rủ về đồng quê.
