@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:58:50.238Z",
+  "updated_at": "2026-12-16T15:00:34.771Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 363,
@@ -18,7 +18,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 200,
+  "new_tag_rows_count": 204,
   "translation_edit_count": 22,
   "files_sample_reviewed": [
     {
@@ -4184,11 +4184,73 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00069.mp4",
+      "source_sha256": "036fa19f32518a9ab478d3e8db7676b13d8af1b3d9c9d9222329367e121f8af4",
+      "duration_s": 395.200667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 934,
+          "key": "0xEAC707AF",
+          "record_id": "story000:742:172",
+          "en": "Mugger",
+          "vi": "Kẻ cướp",
+          "timecode_s": 58
+        },
+        {
+          "patch": 964,
+          "key": "0x6539C32B",
+          "record_id": "story000:839:50",
+          "en": "Manager",
+          "vi": "Quản lý",
+          "timecode_s": 178
+        },
+        {
+          "patch": 964,
+          "key": "0x9FE11956",
+          "record_id": "story000:839:20",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        },
+        {
+          "patch": 964,
+          "key": "0xBE266828",
+          "record_id": "story000:839:1",
+          "en": "Manager",
+          "vi": "Quản lý",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "At 58s Mugger is explicitly displayed, not a role inferred from generic text. At the Fleeca branch Manager's labels apply to the bank employee; Jason speaks independently.",
+        "The 394s BuckMe welcome identifies payment app, standard checking and Family Savings. Treat the notification as UI, not the manager's dialogue."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 934,
+          "commit": "ae4e867417c4c91838778e55a89e31992c9a482f",
+          "n": 1
+        },
+        {
+          "patch": 964,
+          "commit": "aec162eafaa4855d515a1007fa438ab4936fc021",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00069.mp4"
+    "part_00070.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
