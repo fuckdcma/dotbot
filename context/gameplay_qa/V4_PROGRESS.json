@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:07:28.613Z",
+  "updated_at": "2026-12-16T16:08:26.303Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 627,
@@ -17,7 +17,7 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 508,
+  "new_tag_rows_count": 510,
   "translation_edit_count": 51,
   "files_sample_reviewed": [
     {
@@ -9830,11 +9830,53 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_00167.mp4",
+      "source_sha256": "9e37b36c289456062a9f94dd391a4d12a75cb27ec79b2268ed9ca2dd718b09d2",
+      "duration_s": 408.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 820,
+          "key": "0x62650D3A",
+          "record_id": "story000:408:222",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 346
+        },
+        {
+          "patch": 820,
+          "key": "0xDED63C6E",
+          "record_id": "story000:408:207",
+          "en": "Kyle",
+          "vi": "Kyle",
+          "timecode_s": 394
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Người lạ tự giới thiệu Kyle McKittrick rồi tag đổi thành Kyle. Công việc gắn với máy bay nông nghiệp. 'Baby' ở câu cất cánh chỉ máy bay, không phải gọi người."
+      ],
+      "pending_records": [
+        "Dòng tự giới thiệu có hai record chỉ khác mã thời gian; chưa chọn key."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 820,
+          "commit": "2d02a29a087ef1a2380c48b84ae0f1826ec7b99a",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00167.mp4"
+    "part_00168.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
