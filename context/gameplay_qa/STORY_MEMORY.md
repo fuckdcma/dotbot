@@ -1303,3 +1303,18 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00035 · 05:37–06:40 | 0xA35A7807 | Andy gặp Jason trực tiếp và nói về công việc khác. Lời giới thiệu sản phẩm là lời Andy, không xác nhận công dụng. |
 | 00036 · 00:10 | 0xFEE2E9BB | Shirley gọi Arugula trong khi điện thoại đang hiện SMS Andy; hai nguồn tách riêng. |
 | 00036 · 07:30 | 0x43FEBC21 | Jason hỏi về việc Lucia dự kiến được thả; dùng key câu hỏi, không lấy biến thể khẳng định. Tiếp 00037. |
+
+## Gameplay v3 · 37–41
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00037 · 00:10–02:05 | 0x3E2A75C3 | Cal nói với Jason; sau đó hình chuyển sang cuộc gọi từ trại giam. Không suy thứ tự thời gian chỉ từ quần áo. |
+| 00037 · 02:09–06:22 | 0x7994EF26;0x32726247;0x704BA96C | Jason gặp lại Lucia, rồi hai người nói trên xe và tới quán. Những gì Lucia kể lại từ Kat không phải dữ kiện đã kiểm chứng. |
+| 00038 · 02:04–02:45 | 0xEE6F36EE;0xBF775157 | Jason và Lucia nhắc chuyện cũ rồi nhắc Kat. Giữ xưng anh–em trong các lượt nói này, không áp sang cảnh khác. |
+| 00038 · 04:52–05:40 | 0xC35FCE18;0x71F527DF | Brian tự giới thiệu với Lucia; Lori hỏi về nghề của mẹ cô. Hai người nói khác nhau. |
+| 00039 · 01:55–02:50 | 0x09408871;0x8FD10104 | Mattia và Kat ở quán. Giữ amore trong lời Kat; nhạc nền không phải lượt thoại Mattia. |
+| 00040 · 00:08–01:55 | 0xF7AE003E;0xE251BC64 | Andy và Mattia nói với Jason ở hai đoạn riêng. Không gộp các lời nền và đoạn chơi bi-a vào cùng cuộc trò chuyện. |
+| 00041 · 00:08–04:40 | 0xD5E9B90E;0x29683557;0x3ECCE014 | Từ quán chuyển về nhà. Mattia nói ở lối ra; Lucia đáp Jason ở cầu thang rồi trong nhà. |
+| 00041 · 04:40–07:42 | — | Jason chuẩn bị rời nhà. Giao diện không phải lời thoại; nối 00042. |
