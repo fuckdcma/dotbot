@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-16T20:48:16.768Z",
+  "updated_at": "2026-12-16T20:48:38.898Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -650,7 +650,8 @@
     {"filename":"part_00629.mp4","source_sha256":"39350c8e966e59b31f3a82981a3ea814708ccba92cd880ee4878427ea9420509","source_drive_id":"1-HsgnZL5wdJycVtuoJdSuzOX3t27XeDY","duration_s":356.666667,"scope":"sample_pass_not_line_complete","frame_evidence":"timeline frames and targeted subtitle crops","audio_evidence":"local ASR for navigation, not direct listening or voice confirmation","new_exported_tags":[{"patch":728,"key":"0x6C9C29CB","record_id":"story000:175:145","en":"Stranger","vi":"Người lạ","timecode_s":298},{"patch":871,"key":"0xC4C3DEA4","record_id":"story000:567:3447","en":"Jason","vi":"Jason","timecode_s":274}],"existing_tag_reconfirmed":[],"observations":["270–283s Jason và Lucia nói qua điện thoại về phòng gym Dynamix; lời Stranger ngoài đường xen vào và là lượt riêng. 298s nhãn Stranger dù SQLite gắn giọng Marv."],"pending_records":[],"translation_edits":1,"translation_changes":[{"patch":"871","key":"0xC4C3DEA4","rec":"story000/567/3447","en":"\"I'm at this Bayside gym, Dynamix, and uh, y'know, thinking about you. Wanna get a pump in?\"","old":"Tôi ở phòng gym Dynamix tại Bayside và, ờ, biết đấy, đang nghĩ tới cậu. Muốn qua tập cho căng cơ không?","vi":"Anh đang ở Dynamix, phòng gym bên Bayside. Rồi, ờ... anh đang nghĩ tới em. Qua tập vài hiệp với anh không?","timecode_s":274,"why":"270–283s có câu Lucia đáp và icon cuộc gọi Jason; lời Stranger xen giữa là cảnh ngoài đường, không phải người nghe qua điện thoại.","commits":["70028f9e6a3c9147f6a7d0067bd4f2141e78706e","bdc108ed9dcff7aa73fbad9d321bbd46821bec8d"]}],"tag_commits":[{"patch":728,"commit":"3b41575d10f9282167369e40c326110a2e51c4c9","n":1},{"patch":871,"commit":"1c8adb7ea816e4d7da43d25148550b3517343d60","n":1}]}
   ],
   "next_candidates": [
-    "part_00630.mp4"
+    "part_00630.mp4",
+    "part_00631.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -659,21 +660,21 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-16T19:51:20Z",
-    "started_at": "2026-12-16T19:56:22.705Z",
-    "recorded_at": "2026-12-16T20:17:28.015Z",
-    "run_wall_seconds": 1265,
-    "seconds_from_schedule": 1568,
-    "source_seconds": 13226.142,
-    "clips_sampled": 45,
-    "new_exported_tag_rows": 65,
-    "translation_edits": 18,
+    "scheduled_for": "2026-12-16T20:21:20Z",
+    "started_at": "2026-12-16T20:22:49.987Z",
+    "recorded_at": "2026-12-16T20:48:38.898Z",
+    "run_wall_seconds": 1549,
+    "seconds_from_schedule": 1639,
+    "source_seconds": 13666.241,
+    "clips_sampled": 48,
+    "new_exported_tag_rows": 123,
+    "translation_edits": 20,
     "prefetched": [
-      "part_00583.mp4",
-      "part_00584.mp4"
+      "part_00630.mp4",
+      "part_00631.mp4"
     ],
-    "next_scheduled_for": "2026-12-16T20:21:20Z",
-    "end_reason": "Hoàn tất các nhóm đến 00582; giữ hai clip đã xác minh cho lượt sau. Lượt thực tế bắt đầu khoảng 5 phút sau mốc lịch, dừng trước ngưỡng tránh chồng lượt. 00001 vẫn không có trên Drive.",
+    "next_scheduled_for": "2026-12-16T20:51:20Z",
+    "end_reason": "Xác minh đủ 1.653 video sau khi anh bổ sung 00001. Đã rà mẫu đầy đủ danh sách từ 00000 qua 00629, từng số đúng một lần; 00630–00631 đã kiểm SHA, để tiếp tục ở lượt sau.",
     "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
   },
   "run_history": [
@@ -873,6 +874,24 @@
       ],
       "next_scheduled_for": "2026-12-16T19:51:20Z",
       "end_reason": "Đã rà và xác minh qua 00537. Giữ hai clip tiếp theo đã kiểm SHA; không mở nhóm mới sát lượt kế tiếp. Drive đã chốt 1.652 file, chưa thấy số 00001.",
+      "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
+    },
+    {
+      "scheduled_for": "2026-12-16T19:51:20Z",
+      "started_at": "2026-12-16T19:56:22.705Z",
+      "recorded_at": "2026-12-16T20:17:28.015Z",
+      "run_wall_seconds": 1265,
+      "seconds_from_schedule": 1568,
+      "source_seconds": 13226.142,
+      "clips_sampled": 45,
+      "new_exported_tag_rows": 65,
+      "translation_edits": 18,
+      "prefetched": [
+        "part_00583.mp4",
+        "part_00584.mp4"
+      ],
+      "next_scheduled_for": "2026-12-16T20:21:20Z",
+      "end_reason": "Hoàn tất các nhóm đến 00582; giữ hai clip đã xác minh cho lượt sau. Lượt thực tế bắt đầu khoảng 5 phút sau mốc lịch, dừng trước ngưỡng tránh chồng lượt. 00001 vẫn không có trên Drive.",
       "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
     }
   ],
