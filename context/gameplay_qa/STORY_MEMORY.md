@@ -1624,3 +1624,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00151 · 00:11 | 0x0E0B1472 | Lucia gọi Jason; dùng HUD nhận ra người nghe, giữ thành ngữ. |
 | 00152 · 04:44 | — | Randy gọi Lucia, nói quà chào mừng; nhiều key có cùng cả ba vế, chưa chốt biến thể. |
 | 00153 · 03:56 | 0xCF999F0A | Trong gara, Randy nói với Lucia về xe; hai vế chung một nhãn Randy. |
+
+## Gameplay v3 · 154–158
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00154 · 05:22 | 0xCA707683 | Lucia nói với Jason, câu chào trong lời trích giả định. Cảnh Raul ở hành lang trước đó là đoạn khác. |
+| 00155 · 01:40 | 0xDCB1B704;0x219EAF50 | Jason hỏi Lucia về Nicole, về sau chính Nicole lên tiếng tại bàn. |
+| 00156 · 04:40 | 0xDC2E239E | Brian nói với hai người, thành ngữ làm ơn mắc oán. |
+| 00157 · 00:56 | 0x00693994 | Pete chào Brian như bạn cũ; Brian đùa về huyết áp, Pete đáp thân tình. |
+| 00158 · 05:26 | 0xEFB06D4B | Dòng Pete sáng và tiếng đáp mờ hiển thị chung. Không gán Pete cho người đáp. |
