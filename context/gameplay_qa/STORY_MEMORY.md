@@ -1556,3 +1556,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00125 · 02:38 | 0xFACDFADD | Lucia nhận xét chiếc xe lái êm ngay trong cảnh lái, không phải mô tả tốc độ. |
 | 00126 · 06:41 | — | Cuộc gọi nhóm Yasmani và Jason; giữ dấu chuyển ngôn ngữ, chưa chốt biến thể SQLite trùng chữ. |
 | 00127 · 05:53 | 0xD90897DD | Randy tự giới thiệu với Lucia; câu đáp mờ là lượt nói riêng. |
+
+## Gameplay v3 · 128–132
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00128 · 01:10 | 0xC72EB2B8 | Yasmani gặp Lucia trực tiếp; sau đó mới đến cuộc gọi Andy, không nối thành một cuộc nói chuyện. |
+| 00129 · 02:30 | 0xDDBB6A9B;0xEA73840F | Lucia hỏi Jason có còn dùng máy tập không; Jason mời dùng. |
+| 00130 · 03:27 | 0x9BDE2874 | Jason mở lời cảm ơn vì đối phương đã nhận lời gặp; không khẳng định họ tới địa điểm riêng. |
+| 00131 · 00:12 | 0xF1AA2781 | Raul hỏi Lucia, gọi thẳng tên. Một câu Lucia nói ở đoạn sau có nhiều biến thể trùng chữ. |
+| 00132 · 05:48 | 0xC6DC4C7D;0xE0836953 | Bae-Luxe hỏi Dre'Quan và nhân viên quầy hỏi Lucia; hai phụ đề hữu danh cùng khung, tách hai lượt. |
