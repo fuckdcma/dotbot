@@ -309,3 +309,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 00502/106s xác nhận “Elimination Race” là đua loại dần sau từng vòng. Lời bình ở 00503 chỉ nói lượt đua kế tiếp; “Prepare your insults” là lời trêu của Luis.
 - 00505/154s Lucia thuật lại nhận xét của mẹ. 00506 và 00508 tách tag nhóm Kingfishers, lời Jason và các nhãn vật phẩm; không suy mọi câu cảnh đó cùng người nói.
 - 00512/178s Yasmani dùng mami; giữ cách gọi của nguyên thoại, không biến thành quan hệ mẹ/con. Chú thích chuyển ngôn ngữ được Việt hóa nhưng giữ nguyên mã ~t~.
+
+### 00515–00524: Jason nói về xe, lời rủ tập, hai lượt của người xem AudaCity
+- 00515/154s Jason nói về xe cơ bắp Mỹ và chiếc Rebel, không nói về thể hình. 00518/10s Lucia rủ Jason vào bài tập trong ACGYM; record 650/0xE18FB6A6 khớp cảnh, bản chung 0x93BD76BE trùng âm nhưng chưa đủ để lan tag.
+- 00522/82s Spin On This là tên tiệm giặt Jason nhắc trong điện thoại.
+- 00524/154–322s quảng cáo AudaCity, người đứng xem, Jason, Papa Audacity và Local là các lượt khác nhau. 178s Bystander chỉ nói phần sáng “I'm in, take my money”; chưa định danh câu chê mờ phía dưới.
