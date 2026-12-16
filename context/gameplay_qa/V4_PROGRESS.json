@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T16:32:18.805Z",
+  "updated_at": "2026-12-16T16:35:20.548Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 739,
@@ -17,8 +17,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 588,
-  "translation_edit_count": 62,
+  "new_tag_rows_count": 609,
+  "translation_edit_count": 66,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -11535,11 +11535,408 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00199.mp4",
+      "source_sha256": "814439db5f2061fc6335f3d046633b20c0d3cfc3758e2264c7c54d2b3e523781",
+      "source_drive_id": "172bwYj_QLwuwOe4vfp43Oxl6xRN0sOkp",
+      "duration_s": 395.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 886,
+          "key": "0x01460495",
+          "record_id": "story000:604:112",
+          "en": "Wyman",
+          "vi": "Wyman",
+          "timecode_s": 274
+        },
+        {
+          "patch": 886,
+          "key": "0xFAD0BC9E",
+          "record_id": "story000:604:110",
+          "en": "Wyman",
+          "vi": "Wyman",
+          "timecode_s": 322
+        },
+        {
+          "patch": 886,
+          "key": "0x9775F30E",
+          "record_id": "story000:604:72",
+          "en": "Wyman",
+          "vi": "Wyman",
+          "timecode_s": 346
+        },
+        {
+          "patch": 886,
+          "key": "0x5318FA46",
+          "record_id": "story000:604:51",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 370
+        },
+        {
+          "patch": 1067,
+          "key": "0x093F2FF3",
+          "record_id": "story000:891:241",
+          "en": "Vicki",
+          "vi": "Vicki",
+          "timecode_s": 226
+        },
+        {
+          "patch": 1068,
+          "key": "0xBB32B3F3",
+          "record_id": "story000:891:327",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 34
+        },
+        {
+          "patch": 886,
+          "key": "0x25571EC3",
+          "record_id": "story000:604:149",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 372
+        },
+        {
+          "patch": 1067,
+          "key": "0xF29C02AD",
+          "record_id": "story000:891:40",
+          "en": "Vicki",
+          "vi": "Vicki",
+          "timecode_s": 220
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:34 Jason nói giả định về nhóm khác, không kể họ đã xuất hiện. 03:40–03:46 Vicki nhắc Delights và đề xuất cần người hỗ trợ từ bên trong. 05:22 Wyman tự giới thiệu với Jason; 06:10 Jason nhận xét cách Lucia nói 'coffee', sau đó Lucia đùa về Bohan."
+      ],
+      "pending_records": [
+        "04:34 hai tag Wyman và Jason xuất hiện cạnh nhau, không gộp thành một lượt nói."
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1067",
+          "key": "0xF29C02AD",
+          "rec": "story000/891/40",
+          "en": "I would go hit up Delights.",
+          "old": "Tôi sẽ ghé Delights.",
+          "vi": "Nếu là tôi thì tôi sẽ nhắm vào Delights.",
+          "timecode_s": 220,
+          "why": "Vicki đang đề xuất mục tiêu, sau đó nói cần người giúp từ bên trong; không đơn thuần ghé thăm.",
+          "commits": [
+            "bf60d97dab198c3e53e808544066c171cbcdff53",
+            "37f0b2481102682be458085a88709ffe63d2bc4f"
+          ]
+        },
+        {
+          "patch": "1067",
+          "key": "0x093F2FF3",
+          "rec": "story000/891/241",
+          "en": "\"But I would want somebody working from the inside,\"",
+          "old": "Nhưng tôi sẽ muốn có người làm từ bên trong,",
+          "vi": "Nhưng tôi sẽ cần người bên trong giúp,",
+          "timecode_s": 226,
+          "why": "Vicki nói tới người hỗ trợ từ bên trong Delights, không phải chỉ nhân viên làm việc ở đó.",
+          "commits": [
+            "bf60d97dab198c3e53e808544066c171cbcdff53",
+            "37f0b2481102682be458085a88709ffe63d2bc4f"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 886,
+          "commit": "1e6df9ac467cbbd4da809ff2445065c5a1521f5d",
+          "n": 4
+        },
+        {
+          "patch": 1067,
+          "commit": "59bd34be0ffd6b2e69ea127fdb725f924835ddd0",
+          "n": 1
+        },
+        {
+          "patch": 1068,
+          "commit": "77e6288072d1497bc3ffc4791a63507fc6161f1b",
+          "n": 1
+        },
+        {
+          "patch": 886,
+          "commit": "1464ffcf6eed91225e3f58a2327c14f1b89a7f78",
+          "n": 1
+        },
+        {
+          "patch": 1067,
+          "commit": "dab4dfd179356e67b275b0b08d5e105a81e576bd",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00200.mp4",
+      "source_sha256": "39e35810ae6e30d50a2cb235b3df590ba3ca34aeb7cde3bc52dcb9c4f9099f89",
+      "source_drive_id": "1r0vT_q5LWfcwMQZSoKk8TrxZvgCdkBjh",
+      "duration_s": 398,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 870,
+          "key": "0x4963C56B",
+          "record_id": "story000:567:3048",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 394
+        },
+        {
+          "patch": 886,
+          "key": "0x06F52616",
+          "record_id": "story000:604:133",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        },
+        {
+          "patch": 886,
+          "key": "0xB1AB7B80",
+          "record_id": "story000:604:79",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        },
+        {
+          "patch": 886,
+          "key": "0xC9EBEA0C",
+          "record_id": "story000:604:45",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        },
+        {
+          "patch": 866,
+          "key": "0xF2BD2FDA",
+          "record_id": "story000:567:759",
+          "en": "Dre'Quan",
+          "vi": "Dre'Quan",
+          "timecode_s": 346
+        },
+        {
+          "patch": 886,
+          "key": "0x520FBC4A",
+          "record_id": "story000:604:95",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 104
+        },
+        {
+          "patch": 886,
+          "key": "0xF52F828B",
+          "record_id": "story000:604:55",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 110
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 865,
+          "key": "0x57512855",
+          "record_id": "story000:567:657",
+          "en": "Dre'Quan",
+          "vi": "Dre'Quan",
+          "timecode_s": 370
+        }
+      ],
+      "observations": [
+        "01:39–01:50 Lucia nhắc tiệm cầm đồ, nhóm buôn thuốc dùng khu bowling và Jason nêu phương án khác. Hai nhãn mục tiêu ở màn hình lựa chọn là UI. 06:10 Dre’Quan nói mình quản lý nghệ sĩ. 06:30–06:34 Jason nói về người quen từ thời cấp ba sau lời chào kết thúc cuộc gọi."
+      ],
+      "pending_records": [
+        "01:44 lời đáp mờ 'Yep' không thuộc tag sáng Lucia."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "886",
+          "key": "0x06F52616",
+          "rec": "story000/604/133",
+          "en": "\"Well, they have a bowling alley right here they use.\"",
+          "old": "Ừ, họ chơi bowling ở ngay đây này.",
+          "vi": "Ừ, chúng dùng một khu bowling ngay đây này.",
+          "timecode_s": 106,
+          "why": "Phụ đề ngay trước đó nhắc bọn buôn thuốc; đây là nơi chúng sử dụng, không nói chúng tới chơi bowling.",
+          "commits": [
+            "bd28483b01b640e4429481a0d3b7939400e9d7ac",
+            "758c3e859d99f9bd138ffe76be910f7b95aaef0d"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 870,
+          "commit": "8db4869b3404ca36468a660b1a329b7ccd20ea7a",
+          "n": 1
+        },
+        {
+          "patch": 886,
+          "commit": "d03cfa7d7c564175aee652f5eee656b7ba491e69",
+          "n": 3
+        },
+        {
+          "patch": 866,
+          "commit": "7244399b41d2c207577204c3c23bf93cdc84cf44",
+          "n": 1
+        },
+        {
+          "patch": 886,
+          "commit": "4ee9d08220822ce2e61b3b6562890fe30bb1d540",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_00201.mp4",
+      "source_sha256": "f3a5e06b278af723cf58a0e7f0f0918bd10d4879cd8278dbe7560ab10319d1ea",
+      "source_drive_id": "1WBSTswdD5welg0mD6FQOazJgzZkh1ma1",
+      "duration_s": 396.434,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1035,
+          "key": "0x65CE76B6",
+          "record_id": "story000:867:9246",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:10 Lucia nói trong khi màn hình điện thoại còn mở; không lấy tin HUD làm lời. 05:22 hiện nhãn Lucia; phần còn lại gồm tương tác, UI và chuyển góc máy."
+      ],
+      "pending_records": [
+        "00:10 có bốn biến thể nguyên văn; chưa chốt record khi chưa phân biệt nhánh."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1035,
+          "commit": "c4598925682180f65fee78b9c3bf51d44323e2dd",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_00202.mp4",
+      "source_sha256": "892d1383851fc9572127e37c5d97e77fd4b13a2aa857816a19b45ca85620f8aa",
+      "source_drive_id": "1FTPy2hwSXIMwHvKXIegsqnVQr19U28o6",
+      "duration_s": 399.200667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 240,
+          "key": "0xB505782E",
+          "record_id": "final:303:352",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 34
+        },
+        {
+          "patch": 284,
+          "key": "0x990B7724",
+          "record_id": "final:353:347",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 10
+        },
+        {
+          "patch": 1026,
+          "key": "0x3BC15535",
+          "record_id": "story000:867:4922",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        },
+        {
+          "patch": 1033,
+          "key": "0x8052366C",
+          "record_id": "story000:867:8314",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1035,
+          "key": "0x6D5A8495",
+          "record_id": "story000:867:9464",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "00:10 và 00:34 giữ cùng nhãn nhóm Kolt & Associates nhưng hai mã giọng khác nhau. 00:58 Lucia gọi 'Jay' để báo tình hình. 04:10 Lucia nói tình hình căng lên, không nói 'vui'. Bản đồ và giấy trên hình là thông tin khác với lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1033",
+          "key": "0x8052366C",
+          "rec": "story000/867/8314",
+          "en": "\"Okay, shit's poppin' off now.\"",
+          "old": "Rồi, giờ vui thật rồi đây.",
+          "vi": "Rồi, căng thật rồi đây.",
+          "timecode_s": 250,
+          "why": "Ngữ cảnh đang leo thang, Lucia nhận xét tình hình trở nên căng; 'poppin’ off' không phải đang vui.",
+          "commits": [
+            "debe12ed7e7faaef560cdb867f60e77d16f17e6a",
+            "995670db65d82d8c49da69ee2c94ee7c3639eeb7"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 240,
+          "commit": "ad105f0c8087a3f981f83aa6ab6e6a9008518c58",
+          "n": 1
+        },
+        {
+          "patch": 284,
+          "commit": "fcbfd4069fd849f8f32086e7d6ed501afac7acf6",
+          "n": 1
+        },
+        {
+          "patch": 1026,
+          "commit": "f41c7903d7c387921c1b38fc622f7ab5db34b20b",
+          "n": 1
+        },
+        {
+          "patch": 1033,
+          "commit": "538e8acd7d3ccdbb3460b357f4516cb4fdf61e58",
+          "n": 1
+        },
+        {
+          "patch": 1035,
+          "commit": "51c1b9c53833dca713052598dc5452509107789c",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00199.mp4"
+    "part_00203.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
