@@ -1906,3 +1906,15 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00272 · 01:11 | — | Liz đáp một câu rất ngắn, chưa đủ để khóa key. Đoạn sau Vinny nói riêng. |
 | 00273 · 05:58 | — | Liz thốt lên ngắn; không suy lời/ý của người khác từ camera. |
 | 00274 · 06:51 | 0x7B6DB6F9;0x4FD12216 | Đã chuyển sang văn phòng, Giorgio mời hai người vào; sau đó Camila nói trực tiếp với Giorgio. |
+
+## Gameplay v3 · 275–279
+
+Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng câu. Thời gian riêng từng clip.
+
+| Clip · mốc | Key | Ngữ cảnh |
+|---|---|---|
+| 00275 · 07:48 | 0x9B3678B1 | Jason nói sau khi ký họ sẽ bám riết, không phải mô tả vị trí. |
+| 00276 · 04:58 | 0x20E6F34E | Lucia chào Sandy; câu đáp mờ khác lượt, không gán tag sáng. |
+| 00277 · 05:01 | 0xC8BF3210 | Giorgio nói với người chơi ở bàn bi-a, là cách nói trong cảnh. |
+| 00278 · 02:04–02:10 | 0xDA940483 | Cùng hàng nhưng nhãn chuyển Stranger → Statewide Prosecutor sau khi tự giới thiệu. Ghi riêng theo mốc; không gán nhãn cả hàng. |
+| 00279 · 02:08 | 0x01D318BC | Abe nói vế sáng, lời đáp về Jason là vế mờ. Bị giam không đồng nghĩa đã chịu án tù. |
