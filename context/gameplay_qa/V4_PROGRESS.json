@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T14:40:05.432Z",
+  "updated_at": "2026-12-16T14:41:20.761Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 241,
@@ -47,8 +47,8 @@
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 179,
-  "translation_edit_count": 17,
+  "new_tag_rows_count": 183,
+  "translation_edit_count": 18,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -3365,11 +3365,115 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_00043.mp4",
+      "source_sha256": "c792e3b576ab7bf44094938d215210bc2fd93985ccc122fb46b47c9be870899c",
+      "duration_s": 390.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "whole-file local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 968,
+          "key": "0x144B0957",
+          "record_id": "story000:842:211",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 178
+        },
+        {
+          "patch": 969,
+          "key": "0xDA1916AE",
+          "record_id": "story000:842:547",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 370
+        },
+        {
+          "patch": 970,
+          "key": "0x22F6AC14",
+          "record_id": "story000:842:1045",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        },
+        {
+          "patch": 971,
+          "key": "0x5B8D4C28",
+          "record_id": "story000:842:1781",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 970,
+          "key": "0x29683557",
+          "record_id": "story000:842:1251",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        },
+        {
+          "patch": 971,
+          "key": "0xD5E9B90E",
+          "record_id": "story000:842:1347",
+          "en": "Mattia",
+          "vi": "Mattia",
+          "timecode_s": 82
+        }
+      ],
+      "observations": [
+        "Mattia refers to a pregnant character in the bar sequence. Later both Jason and Lucia have independent captions at 154s. The D-Man objective is HUD while the subtitle says Aviator; do not replace the displayed label with the objective name.",
+        "Lucia and Jason arrive at the house in the latter part. Jason's instruction about the light switch is a shared house rule, not exclusive bọn tôi."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": 970,
+          "key": "0x22F6AC14",
+          "rec": "story000/842/1045",
+          "en": "We don't touch that light switch.",
+          "old": "Bọn tôi không đụng công tắc đó.",
+          "vi": "Công tắc đèn đó thì không đụng vào nhé.",
+          "timecode_s": 274,
+          "why": "Jason đang dẫn Lucia vào nhà và nói về công tắc cụ thể. Đây là lời dặn chung, không phải cách loại Lucia ra bằng bọn tôi.",
+          "commits": [
+            "3509c746b0485e95618947a6ce18865b9d0782d5",
+            "d7f9a909893edeb335404963dd51449f8b5e9c5f"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 968,
+          "commit": "c69ff40dd86cd1077f4e0440207ed75372a59e94",
+          "n": 1
+        },
+        {
+          "patch": 969,
+          "commit": "b419007efb2711fe64a1d29ad934d8ee9af805ff",
+          "n": 1
+        },
+        {
+          "patch": 970,
+          "commit": "77baec84553b6e9513c993580b4d59890947a8e9",
+          "n": 1
+        },
+        {
+          "patch": 971,
+          "commit": "3b6c995220d8197efa08dcc398929cf6f67d1d80",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00043.mp4"
+    "part_00044.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
