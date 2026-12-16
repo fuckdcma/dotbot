@@ -2,24 +2,25 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": false,
-  "updated_at": "2026-12-16T15:16:17.479Z",
+  "updated_at": "2026-12-16T15:16:32Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
-    "visible_video_count": 363,
+    "visible_video_count": 558,
     "observed_range": [
       0,
-      364
+      560
     ],
     "missing_within_observed_range": [
       1,
-      331
+      544,
+      554
     ],
     "duplicates": [],
     "note": "Upload completion not yet confirmed; this is not a final denominator."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 283,
-  "translation_edit_count": 30,
+  "new_tag_rows_count": 286,
+  "translation_edit_count": 31,
   "files_sample_reviewed": [
     {
       "filename": "part_00000.mkv",
@@ -4788,15 +4789,55 @@
           "en": "Cop",
           "vi": "Cảnh sát",
           "timecode_s": 29
+        },
+        {
+          "patch": 913,
+          "key": "0xD6A7B0FC",
+          "record_id": "story000:677:13",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 25
+        },
+        {
+          "patch": 913,
+          "key": "0xBAF4F997",
+          "record_id": "story000:677:37",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 17
+        },
+        {
+          "patch": 913,
+          "key": "0x8AE7DBEE",
+          "record_id": "story000:677:86",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 7
         }
       ],
       "existing_tag_reconfirmed": [],
       "observations": [
-        "Cuộc trao đổi bên bãi đỗ: Người lạ than tê mặt và hỏi sẽ đi đâu; Cảnh sát nói câu đùa về sô-cô-la/Meteorite. Không gán câu của người này sang người kia hay coi câu đùa là dữ kiện."
+        "Cuộc trao đổi bên bãi đỗ: Người lạ than tê mặt và hỏi sẽ đi đâu; Cảnh sát nói câu đùa về sô-cô-la/Meteorite. Không gán câu của người này sang người kia hay coi câu đùa là dữ kiện.",
+        "Ảnh bổ sung cho thấy cùng tag Cop nhưng hai mã giọng luân phiên; không gộp hai cảnh sát thành một người. 'Prints' là dấu vân tay."
       ],
       "pending_records": [],
-      "translation_edits": 0,
-      "translation_changes": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "913",
+          "key": "0xD6A7B0FC",
+          "rec": "story000/677/13",
+          "en": "\"Yeah, they're gonna have fun taking this guy's prints...\"",
+          "old": "Ừ, họ tha hồ vui khi lấy dấu tay anh chàng này...",
+          "vi": "Ừ, đến lúc lấy dấu vân tay của gã này thì tha hồ mà vui...",
+          "timecode_s": 25,
+          "why": "Cảnh sát trêu đồng nghiệp về thủ tục lấy dấu vân tay, nói mỉa chứ không hứa hẹn sẽ vui.",
+          "commits": [
+            "851b4c2debf79798886fafb9130df3ee41851271",
+            "3bc94ff9a31af89f9fcd75d002156242d7993227"
+          ]
+        }
+      ],
       "tag_commits": [
         {
           "patch": 912,
@@ -4806,6 +4847,11 @@
         {
           "patch": 913,
           "commit": "bd2a24539c3f8aa14f83ed141251e30f439667c0",
+          "n": 3
+        },
+        {
+          "patch": 913,
+          "commit": "715188d94235afbd15418843d3cc6fca2ed6d2b6",
           "n": 3
         }
       ]
@@ -5741,7 +5787,8 @@
   ],
   "next_candidates": [
     "part_00001 if it appears",
-    "part_00097.mp4"
+    "part_00097.mp4",
+    "part_00098.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -5750,21 +5797,21 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-16T14:21:20Z",
-    "started_at": "2026-12-16T14:22:58.892010+00:00",
-    "recorded_at": "2026-12-16T14:47:40Z",
-    "run_wall_seconds": 1481,
-    "seconds_from_schedule": 1580,
-    "source_seconds": 14235.954,
-    "clips_sampled": 36,
-    "new_exported_tag_rows": 99,
-    "translation_edits": 10,
+    "scheduled_for": "2026-12-16T14:51:20Z",
+    "started_at": "2026-12-16T14:50:40.175858+00:00",
+    "recorded_at": "2026-12-16T15:16:32Z",
+    "run_wall_seconds": 1552,
+    "seconds_from_schedule": 1512,
+    "source_seconds": 12444.681,
+    "clips_sampled": 42,
+    "new_exported_tag_rows": 97,
+    "translation_edits": 11,
     "prefetched": [
-      "part_00055.mp4",
-      "part_00056.mp4"
+      "part_00097.mp4",
+      "part_00098.mp4"
     ],
-    "next_scheduled_for": "2026-12-16T14:51:20Z",
-    "end_reason": "Next two clips are verified and staged. Stopped to complete repo readback and preserve the two-minute non-overlap buffer.",
+    "next_scheduled_for": "2026-12-16T15:21:20Z",
+    "end_reason": "Verified staging and repo readback before the next run with at least a two-minute buffer.",
     "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
   },
   "run_history": [
