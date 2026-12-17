@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:46:40.849Z",
+  "updated_at": "2026-12-17T02:48:10.261Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2654,
+  "new_tag_rows_count": 2656,
   "translation_edit_count": 371,
   "files_sample_reviewed": [
     {
@@ -14490,10 +14490,87 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01597.mp4",
+      "source_sha256": "3fd8e73b82349dc96b44beaf3b6a8688aededcdd4fee37c868a0f2bc77d92b9d",
+      "source_drive_id": "1vu3rL3o1PUqVs7qS4kIXyRZDW0Y8nXrM",
+      "duration_s": 331.372688,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đoạn hang tối chuyển sang bản đồ và di chuyển; không có phụ đề rõ trong mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01598.mp4",
+      "source_sha256": "74e8f0d8064e733d9d03c3edb3e2f2659dad8676db937476cd35ae39a9cb54ee",
+      "source_drive_id": "12fHQ87tMmZAU0JJawalxdHwklBt0CrZ6",
+      "duration_s": 58.5,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Local ở 45s hỏi đang nói với ai, hai mã cùng câu nên giữ chờ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01599.mp4",
+      "source_sha256": "402d0d294390f50b3d4e2d4671925c3658c0d8855fa0de058921ffff31b5681c",
+      "source_drive_id": "1hmb4yote1o6eXWUEzZlJVnAnTD31S9Io",
+      "duration_s": 386.633333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 958,
+          "key": "0x6A58BD82",
+          "record_id": "story000:810:273",
+          "en": "Bud",
+          "vi": "Bud",
+          "timecode_s": 298
+        },
+        {
+          "patch": 958,
+          "key": "0xA0011B8A",
+          "record_id": "story000:810:240",
+          "en": "Bud",
+          "vi": "Bud",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Stranger ở các lượt trước; 298s tag Bud và không có đoạn mời kéo ghế, khớp biến thể riêng. Chuyện người ngoài hành tinh là lời Bud kể."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 958,
+          "commit": "318501cc3fcdf00a6c048ab9d1ea43bc6d7f9273",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01597.mp4"
+    "part_01600.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -14967,6 +15044,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1597,
-  "last_sequential_clip": 1596
+  "files_sample_reviewed_count": 1600,
+  "last_sequential_clip": 1599
 }
