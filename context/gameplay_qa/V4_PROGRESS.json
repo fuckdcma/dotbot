@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:55:11.656Z",
+  "updated_at": "2026-12-17T02:56:31.014Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2667,
-  "translation_edit_count": 372,
+  "new_tag_rows_count": 2672,
+  "translation_edit_count": 373,
   "files_sample_reviewed": [
     {
       "filename": "part_01200.mp4",
@@ -15027,10 +15027,181 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01615.mp4",
+      "source_sha256": "f8c9ccad0bcc6bd729eb8d09662ba5d5ecf8db3db2f107689d29e26e8a649dec",
+      "source_drive_id": "1vTa2JJySLVGGi5oYqeLYDWkkQ_ve9zi-",
+      "duration_s": 386,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 348,
+          "key": "0xDFADB0E1",
+          "record_id": "final:441:19",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Local bảo bỏ qua tín hiệu và đừng làm công cụ; REA dùng cùng mã giọng với Vagrant ở 01612 nhưng nhãn ở đây là Local. Cuối clip chuyển xe đường bộ sang thuyền."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 348,
+          "commit": "d983ac80bcd9245e808152324fe7d4ac5d427ab4",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01616.mp4",
+      "source_sha256": "c5a7aaafd50da54d1f0767ea57af31ce00f65c39f549f907adef5335929b6df0",
+      "source_drive_id": "13iJ7ic7MtxKF9uJuuVkqcXCAR5HvfEJI",
+      "duration_s": 383.533979,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 934,
+          "key": "0x383FE844",
+          "record_id": "story000:744:6",
+          "en": "Man",
+          "vi": "Người đàn ông",
+          "timecode_s": 58
+        },
+        {
+          "patch": 935,
+          "key": "0xDDBE09C8",
+          "record_id": "story000:744:42",
+          "en": "Man",
+          "vi": "Người đàn ông",
+          "timecode_s": 82
+        },
+        {
+          "patch": 935,
+          "key": "0x3174B1A0",
+          "record_id": "story000:744:41",
+          "en": "Man",
+          "vi": "Người đàn ông",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58–130s màn đỏ hiện Man trên các nhịp thoại; 82s bàn phím, phòng tập, đồ uống là liệt kê, 130s ‘salute’ nói trang trọng trước khán giả, không phải chào gặp mặt. 370s Panos Plaza là bản đồ."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "935",
+          "key": "0x3174B1A0",
+          "rec": "story000/744/41",
+          "en": "\"~sl:0:1.62~Our audience is watching...~sl:0.45:5.66~If you survive, then we who are about to die... salute you.\"",
+          "old": "~sl:0:1.62~Khán giả của chúng ta đang theo dõi...~sl:0.45:5.66~Nếu ngươi sống sót, chúng ta, những kẻ sắp chết... xin chào ngươi.",
+          "vi": "~sl:0:1.62~Khán giả của chúng ta đang theo dõi...~sl:0.45:5.66~Nếu ngươi sống sót, bọn ta, những kẻ sắp chết... xin nghiêng mình chào ngươi.",
+          "timecode_s": 130,
+          "why": "Lời xưng hô kiểu diễn văn trước khán giả; salute là chào trang trọng, không phải lời chào gặp mặt, và we loại người được nói tới.",
+          "commits": [
+            "691de973d939448b3ac1c1201fef1e53b2b1c424",
+            "29a0d4024e5bed81d0dc47a8f6891f0eac7c0cc5"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 934,
+          "commit": "ef3b528cca5ba343f7c11cff667c6ea9e3094987",
+          "n": 1
+        },
+        {
+          "patch": 935,
+          "commit": "612c37073975128ff91a3a5d4553cd912fd82185",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01617.mp4",
+      "source_sha256": "596b11db3e5f167344ebc462aff0fc329ba849d577edd540a3493fe88e1bb2c7",
+      "source_drive_id": "15uvPfDAKJZWHamJ2RkZuTGgd0CBsMPSZ",
+      "duration_s": 390.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 792,
+          "key": "0xC96C1201",
+          "record_id": "story000:359:303",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "274s Jason đề nghị đối phương lấy đồ, không chốt người nhận từ khung cắt. 10/106s RydeMe và 370s Scooter Bros là thông báo, Cavalry St là bản đồ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 792,
+          "commit": "aae664f629bdf7842978814af1881d10415e7ce1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01618.mp4",
+      "source_sha256": "6e04a2355c4110fe6498023a107de37462b9a552238d6867f6f9a04b9c853ead",
+      "source_drive_id": "1IH-fQpxBXE2UOHpC9Rj6_oVKrQTfxcFn",
+      "duration_s": 342.406021,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s HUD Lucia 00:03 cho biết cuộc gọi, không chứng minh phát ngôn nào của Lucia. Sau đó đi qua rừng và tới Abandoned Site, 298s xuống thang."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01619.mp4",
+      "source_sha256": "db8742f4c5cda4f86eb143160035c5806b017f397a770288a61e51bc1adeb1b2",
+      "source_drive_id": "1260CFSpB-05hXHDcPhxRTH_DeLFMrKc8",
+      "duration_s": 44.1,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Khung mẫu nhân vật trong nội thất tối, 37s ánh xanh; không có phụ đề đủ đọc để gán tag hay người nghe."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01615.mp4"
+    "part_01620.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15522,6 +15693,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1615,
-  "last_sequential_clip": 1614
+  "files_sample_reviewed_count": 1620,
+  "last_sequential_clip": 1619
 }
