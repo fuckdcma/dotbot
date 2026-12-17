@@ -803,3 +803,11 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01574/226s hiện tên Buffalo Skull Chain; 01575/53s Jason nhắn ‘Got the buffalo chain’, 01576/250s Yasmani gọi là Tatanka chain. Giữ khác biệt giữa nhãn UI và lời nhân vật.
 - 01581 và 01584 Kelly County Tip Line có câu ghi âm/lời đáp, nhiều bản ghi trùng. 01589/10s giọng cùng mã với Tipline hiện Alvan; 01590/130s tái xác nhận, không áp tag ngược cho toàn bộ đường dây.
 - 01591/274–322s Lucia nói với Jason, đối chiếu xưng anh/em và sửa 823/0x13986164. 01592/34s Alvan gọi Jason, không lấy biến thể gọi Lucia. 01596/130s nhãn Stranger khác trường speaker Jaylah trong SQLite.
+
+## V4 01600–01634 · cue đã xác minh
+- 01600/10–58s Bud nêu giả thuyết và đoán tối nay họ không tới; 250–322s khi thiền thấy Donnie/Lucia là hai nhãn riêng. Hai bản ghi “little serious face” chưa phân biệt; không xác nhận quan hệ từ một câu.
+- 01601/130–202s, 01603/346s và 01624/202s: SQLite khớp Marv nhưng tag hiển thị Stranger. Ví von “shoebox” là chỗ ở chật chội; “no hot water half the time” là nước nóng lúc có lúc không (live 728/0x7E65CD5E đã đúng). Tờ rao khách sạn 01612/274–346s (575/0xB42FD7AA) là văn bản đọc, không phải thoại; giữ chữ gạch và chuỗi mã gốc.
+- 01606/322s Lucia ở trên lầu (930/0x31BE5F8C), không dùng biến thể của Jason; 01607/58s nhãn Corpse, câu không có “to me” là 929/0x2B54D8EC. 01612/58s Vagrant (348/0xC46F82F8) ngập ngừng xin một đô, khác tag Local 01615/58s dù REA dùng chung mã giọng.
+- 01616/58–130s Man nói kiểu diễn văn, tách từng đoạn ~sl~; 935/0x3174B1A0 “salute” là chào trang trọng. 01620/106–130s Scientist ghi giả thuyết về mùi và nhiễu điện, không xác nhận nguyên nhân. 01621/34s Jason nhắc Lucia về tòa nhà trong giấc mơ qua điện thoại (834/0xB1EFF491).
+- 01628/226–250s anh–em trong chuyện mẹ Lucia và lúc mang thai; “might'a told her” là lời Lucia kể về điều đã nói, không xác nhận Jason không muốn có con. 01631/418s đồng thời hiện hai dòng sáng Staff Member/Jason; đây không phải một tag áp lên dòng mờ.
+- 01632/394–418s cùng mã giọng REA nhưng chuyển Local → Dr. Merle. 01633–01634: theo dõi thiết bị, nghi vấn ở cơ sở xử lý và vị trí phía dưới; lời Merle về giới cầm quyền, phe Node, hai tuần làm tiến sĩ là lời nhân vật, không xác nhận. Câu trùng nhiều biến thể giữ pending.
