@@ -740,3 +740,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01265–01266 Kolt & Associates là tag nhóm, không phải định danh giọng. 01268/202s Lucia xin lỗi Andy qua điện thoại (867/0xB27B6116), giữ cách gọi bạn bè đã kiểm ở 01190–01191.
 - 01271/154–178s Lorena trấn an Lucia về Tommy; bé vẫn ổn, hay ngã rồi tự đứng dậy, hai đứa sinh đôi thấy ngộ (870/0x704EC20A). 01272/154s Stranger tự xưng lễ tân, 178s Homeowner là người khác.
 - 01276/226–322s Nate hướng dẫn tập, quads/glutes là cơ đùi trước/cơ mông. 01277/82s Nate nói đang hướng dẫn Lucia thì Kordell đáp riêng. 01278/130s câu chào của Nate có phần mờ không xác định người đáp. 01279/178s Jason than đang ôm nhiều việc; không nhập với cuộc gọi Tyrone sau đó.
+
+### V4 01293–01312: Andre, Kirk và Rocky Chavez
+- 01295/82–130s Bret Vogel ở quầy; 322s Andre chơi chữ tên Ye và tiệc tùng. 01296/13s hai biến thể câu đồ bơi chưa chốt; 21s Andre mời đến tiệc.
+- 01302/82s Cobia là tên cá (cá bớp, 523/0x00FA3742); 274s lời Tourists chỉ suy đoán có người bám đuôi. 01304–01305 Kirk suy đoán trong cảnh Mr. Mangrove, 01305/346s Cal chuyển sang lời đùa ‘fish-fluencer’ qua điện thoại. 01306/154s Adult American Alligator là nhãn loài.
+- 01309/178–202s Joey nói về một bất ngờ; 274s tin nhắn Jason nhắc chiếc Phoenix. 01312/346s Jason và Tyrone có hai tag độc lập; 370s Tyrone nhắc Rocky trông như trên quảng cáo.
