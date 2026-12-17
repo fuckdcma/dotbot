@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T03:04:10.850Z",
+  "updated_at": "2026-12-17T03:05:37.148Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2697,
+  "new_tag_rows_count": 2699,
   "translation_edit_count": 376,
   "files_sample_reviewed": [
     {
@@ -16086,10 +16086,139 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01645.mp4",
+      "source_sha256": "e51a48cdb9889e0996bab94e85ced3ab321c8d525ba82f927c418eb594a4627d",
+      "source_drive_id": "1I9hK2iS19zT4X4AYsLGm7XFNsDJsLqD5",
+      "duration_s": 450,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cảnh đường đêm rồi vào tháp; 322s giấy ‘AREA 69 / PARKING PERMIT ALL ACCESS’ là vật thể đọc được, chưa tìm thấy string y hệt trong SQLite và không suy ngược lore. 418s Firewatch Tower, 442s mở sổ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01646.mp4",
+      "source_sha256": "1e377562e7d78649f650a8b5710f7e32d853857a79ca1eaaec8f78722ca0b9cf",
+      "source_drive_id": "16VbKARyZnVJYYywQmI7Jn5XDGvh26TRj",
+      "duration_s": 456,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10–106s nhật ký tháp có thời tiết, giờ, tên viết tắt và lời ghi về Moreau (542/0x683C4B32); không phải thoại radio phát trong cảnh, không biến suy đoán của người ghi thành sự kiện. Bản đồ North Kelly County và Gas Can là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01647.mp4",
+      "source_sha256": "b2975536e4716e3b56248c632c7365d6166ecff95245344b7b32af654523a130",
+      "source_drive_id": "1YtQ2UXNakJis2pzHU0BMZhBW4IFm5wb6",
+      "duration_s": 450,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1018,
+          "key": "0x14A02E84",
+          "record_id": "story000:867:671",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Lucia chào gặp lại (1018/0x14A02E84), variant ambient cùng text không dùng. 58s tin nhắn Lucia tách thoại, 202–274s nhìn điện thoại, phần sau di chuyển ngoài trời."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1018,
+          "commit": "79d840edcc22393552640465c554e9ed75cd0087",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01648.mp4",
+      "source_sha256": "0dc2c5dadb848a4b1946208c7dfee40f6bae5041809cbb8a94b2d4ea5e3c2e3f",
+      "source_drive_id": "1zHiLHsm9P9-xneQhcP3hPFrfJ2yUDiCv",
+      "duration_s": 384.006667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1021,
+          "key": "0xABCCA74C",
+          "record_id": "story000:867:2400",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1092,
+          "key": "0xCB1C0387",
+          "record_id": "story000:1011:111",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 58
+        }
+      ],
+      "observations": [
+        "58s Jason gọi Lu, 298s Lucia đáp ‘Yup, got it’ ở một cue khác; mã nhóm SQLite không giống nhau nên không dựng thành câu trả lời liền mạch."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1021,
+          "commit": "3327129f5bfde20e66db9f63bead389b10896e34",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01649.mp4",
+      "source_sha256": "5b6d35ebe5b9ae4103d84068b467ca23a5d36f412ef4c4d774d73f1ba1052d4d",
+      "source_drive_id": "1LtZev2H8isIM7hQq-N0SknvqjVmJnpCy",
+      "duration_s": 72,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s địa danh Lovers Lookout (542/0x7F2456A3); 21–61s menu chỉnh Pose/Expression khi chụp ảnh, không phải lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01645.mp4"
+    "part_01650.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -16581,6 +16710,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1645,
-  "last_sequential_clip": 1644
+  "files_sample_reviewed_count": 1650,
+  "last_sequential_clip": 1649
 }
