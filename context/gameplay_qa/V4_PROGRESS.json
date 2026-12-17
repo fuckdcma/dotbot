@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:48:25.844Z",
+  "updated_at": "2026-12-17T02:52:20.484Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2656,
+  "new_tag_rows_count": 2661,
   "translation_edit_count": 371,
   "files_sample_reviewed": [
     {
@@ -14567,11 +14567,181 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_01600.mp4",
+      "source_sha256": "ee6f6e2a12533653f147f3bf9323650ef66856106eacd6a1bea18cd44ae4cf3e",
+      "source_drive_id": "1KPA_tssA7QT83vw1TogHrNs1G0hDIe1f",
+      "duration_s": 387.716667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 770,
+          "key": "0x44CC5929",
+          "record_id": "story000:318:30",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 250
+        },
+        {
+          "patch": 770,
+          "key": "0x0385569C",
+          "record_id": "story000:318:18",
+          "en": "Donnie",
+          "vi": "Donnie",
+          "timecode_s": 274
+        },
+        {
+          "patch": 957,
+          "key": "0x830E48A9",
+          "record_id": "story000:810:172",
+          "en": "Bud",
+          "vi": "Bud",
+          "timecode_s": 10
+        },
+        {
+          "patch": 957,
+          "key": "0x6EBFE341",
+          "record_id": "story000:810:61",
+          "en": "Bud",
+          "vi": "Bud",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10/58s Bud nói giả thuyết về dạng vật chất rồi đoán tối nay họ không đến; 202s Lucia đang được gọi là HUD. 250/274s Donnie và 322s Lucia là hai tag riêng trong chuỗi hình thiền, không suy từ lời đó thành tình trạng hiện tại."
+      ],
+      "pending_records": [
+        "322s trùng hai bản ghi Lucia 0xD32C6113/0x77BBC78F, chưa chốt biến thể."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 770,
+          "commit": "9c6b88d2c105fd222869f8edd94821aae8cc9001",
+          "n": 2
+        },
+        {
+          "patch": 957,
+          "commit": "b781dc5be78fe6239c1a5560efebe0ac96e04f47",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01601.mp4",
+      "source_sha256": "3e8dc445af63ccf458a96a960061b2536048786b1000f8b837e9c8676534005f",
+      "source_drive_id": "13TCnIBihd7TKMjj3hQVnCmL6pKzhOQnt",
+      "duration_s": 388.183333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 728,
+          "key": "0xB2F72D0D",
+          "record_id": "story000:175:197",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 728,
+          "key": "0x3B8D47BA",
+          "record_id": "story000:175:108",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 202
+        }
+      ],
+      "observations": [
+        "130/202s nhãn Stranger, SQLite khớp Marv; nghe/nhìn theo cảnh căn hộ và chuyện cao ốc, không thay Stranger bằng Marv trong cột hiển thị. 274s VC Heights Apts là địa danh UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 728,
+          "commit": "53393c9b5df7157e1aa53100af855390a351ab77",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01602.mp4",
+      "source_sha256": "6af6653603663f570520738f7380a32106ebb9ba61d344b7df6ac856836f2cc1",
+      "source_drive_id": "1j2TCfipzhaJdAuld1QhtzWyyXTQKDJ0z",
+      "duration_s": 384.1,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đi bộ trong tối, đoạn 178s chuyển khung quan sát từ xa, 202–226s bản đồ/điện thoại, sau đó ô tô và tên tương tác Locals ở HUD; không có nhãn thoại chắc từ khung mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01603.mp4",
+      "source_sha256": "5ac3253d0e06c1174aaa1bd4b153d94e0169e8050c201c1af3064a51567c250f",
+      "source_drive_id": "1qfufw8je8osgqu0xB73z0Scs3ZD6k35t",
+      "duration_s": 388,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 728,
+          "key": "0x7E65CD5E",
+          "record_id": "story000:175:196",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 346
+        }
+      ],
+      "observations": [
+        "58s Kolt & Associates là đích tương tác; 202–298s bản đồ; 346s Stranger than thiếu nước nóng, chuột và rác; dòng live 728/0x7E65CD5E đã diễn đạt nước nóng lúc có lúc không, giữ nguyên."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01604.mp4",
+      "source_sha256": "69820ba13a38aa1eddd43249028aae964360b1b96c0c4d4e739519e506cf8309",
+      "source_drive_id": "1XbJoKzYt0ecDcIIMai3cCdQ_cXTpEtDC",
+      "duration_s": 328.006021,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Jason đáp “Yeah, that's me” và HUD RydeMe báo tài xế đã đến; mẫu còn lại phần lớn đi bộ ngoài đường, không lấy dòng thông báo làm thoại."
+      ],
+      "pending_records": [
+        "10s có hai bản ghi Jason trùng nguyên văn 0x6DCC9F2F/0x08B41464; chưa xuất thêm tag khi chưa phân biệt."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01600.mp4",
-    "part_01601.mp4"
+    "part_01605.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15063,6 +15233,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1600,
-  "last_sequential_clip": 1599
+  "files_sample_reviewed_count": 1605,
+  "last_sequential_clip": 1604
 }
