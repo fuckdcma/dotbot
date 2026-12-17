@@ -3908,7 +3908,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T17:48:35.092Z",
+  "updated_at": "2026-12-17T17:48:40.532Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -3918,28 +3918,28 @@
   "last_run": {
     "scheduled_utc": "2026-12-17T17:21:20Z",
     "actual_start_utc": "2026-12-17T17:22:29.230098+00:00",
-    "latest_verified_qa_utc": "2026-12-17T17:47:19.730Z",
-    "updated_utc": "2026-12-17T17:47:22.277Z",
-    "schedule_to_qa_seconds": 1559,
-    "actual_to_qa_seconds": 1490,
+    "latest_verified_qa_utc": "2026-12-17T17:48:35.092Z",
+    "updated_utc": "2026-12-17T17:48:40.532Z",
+    "schedule_to_qa_seconds": 1635,
+    "actual_to_qa_seconds": 1565,
     "start_cursor": {
       "patch": "043",
       "next_source_row": 91
     },
     "end_cursor": {
       "patch": "056",
-      "next_source_row": 1
+      "next_source_row": 141
     },
     "delta": {
       "patches_finished": 13,
-      "source_rows_structural_checked": 6000,
-      "source_rows_semantic_reviewed": 6410,
+      "source_rows_structural_checked": 6500,
+      "source_rows_semantic_reviewed": 6550,
       "rows_with_exact_gameplay_cue": 7,
-      "rows_corrected_and_verified": 646,
-      "rows_in_pending_evidence_queue": 1654
+      "rows_corrected_and_verified": 664,
+      "rows_in_pending_evidence_queue": 1670
     },
-    "notes": "Đã rà đến hết 055. Giữ nguyên EN, key, mã hiệu và kiểm lại bản chốt; các câu thiếu căn cứ không được coi là đã xác minh ngữ cảnh.",
-    "cutoff_reason": "Mốc lưu giữa lượt; tiếp tục 056"
+    "notes": "Rà tuần tự phần còn lại 043, trọn 044–055 và 140 dòng đầu 056. Ghi và đọc lại từng nhóm theo mã dòng và nguyên văn Anh; đối chiếu 7 mốc V4 lưu sẵn. Không tính các dòng chỉ qua kiểm tra cấu trúc là đã QA nội dung.",
+    "cutoff_reason": "Không mở nhóm mới sát lượt kế tiếp; dành thời gian đọc lại và lưu mốc nối để tránh hai lượt chồng nhau."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
