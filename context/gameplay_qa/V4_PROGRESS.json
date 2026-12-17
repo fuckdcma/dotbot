@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:36:00.679Z",
+  "updated_at": "2026-12-17T00:37:19.848Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2218,
-  "translation_edit_count": 343,
+  "new_tag_rows_count": 2222,
+  "translation_edit_count": 344,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -16841,10 +16841,175 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01255.mp4",
+      "source_sha256": "ef74da13396dbf05975c6ec58f306e3e8e7754869c5b11908018bbad9daa4d92",
+      "source_drive_id": "1Xbw6qGKDpT7AgbPFZmwGLpjlii2YTiLV",
+      "duration_s": 308.84,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1143,
+          "key": "0xA12E86EC",
+          "record_id": "story000:1190:116",
+          "en": "Wade Howard",
+          "vi": "Wade Howard",
+          "timecode_s": 106
+        },
+        {
+          "patch": 1146,
+          "key": "0xE65405CB",
+          "record_id": "story000:1198:154",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Lucia coi va chạm là rủi ro nghề; 106s Wade nói ‘up here’ theo vị trí phía trước trên đường đua. 178s Jason nói câu ngắn, không gán khóa chung."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1143",
+          "key": "0xA12E86EC",
+          "rec": "story000/1190/116",
+          "en": "The view's nice from up here!",
+          "old": "Trên này nhìn đẹp đấy!",
+          "vi": "Ở đằng trước này ngắm cảnh đẹp lắm!",
+          "timecode_s": 106,
+          "why": "Wade trêu đối thủ trên đường đua; ‘up here’ chỉ phía trước, không nói vị trí cao.",
+          "commits": [
+            "f69d082a60552cc22676c5d7426e5eb511e5996f",
+            "207415b8f3a283155ad8b30f29e360b5e592e492"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1143,
+          "commit": "9ff9b13f0af3f9203bf900d4f5ca0b163848b4be",
+          "n": 1
+        },
+        {
+          "patch": 1146,
+          "commit": "a23d96dbdc086f4e551294892521f02f301dfe00",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01256.mp4",
+      "source_sha256": "9069ef2c45de72cee51d543a11e2e8e6a542edc73b70777fd4204aa0e15cc868",
+      "source_drive_id": "1jmLGO_DEL460Pppqvcx8xP2ppjFQtUyi",
+      "duration_s": 36.500646,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Các mẫu 5–29s cùng hiện vòng 2/2, vị trí thay đổi. Không suy vị trí cuối."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01257.mp4",
+      "source_sha256": "d35337a127f8ec811eb5ecc0384cd92921d9d21e3f03844284844a4e0373d6f3",
+      "source_drive_id": "1roeDBEZHVozmK3xeWP0sntdTX94M6uxv",
+      "duration_s": 307.500646,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1143,
+          "key": "0xE3248EA4",
+          "record_id": "story000:1190:244",
+          "en": "Beau Carson",
+          "vi": "Beau Carson",
+          "timecode_s": 202
+        },
+        {
+          "patch": 1143,
+          "key": "0x6A75762D",
+          "record_id": "story000:1190:100",
+          "en": "Wade Howard",
+          "vi": "Wade Howard",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "202s Beau Carson trêu đối thủ làm mình dễ thắng; 298s Wade Howard tự xưng big Wade. Đây là khẩu ngữ tranh đua, không phải kết quả."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1143,
+          "commit": "7fbfd0b2da06dbf3159928089472e9047a691dc0",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01258.mp4",
+      "source_sha256": "b1e5497f588bf1afd72f390c3e89dc144aaf99fa47995cdec4d0f6b7c57905fd",
+      "source_drive_id": "1Uhiro4o2Al8B3PABo3MzRdz-ABRY0w41",
+      "duration_s": 35.666667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s Floyd Martin reo khi HUD còn vòng 2/2. Không gán khóa chỉ từ một tiếng reo chung."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01259.mp4",
+      "source_sha256": "acbfccd4e0267da4c68e367319cde71abac4f91aa0d40d5fede66e972ab1f3ee",
+      "source_drive_id": "1AU3xfQQ42CaKwRcjReEUuHwLi7WvQQKO",
+      "duration_s": 308.172688,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1146,
+          "key": "0xE65405CB",
+          "record_id": "story000:1198:154",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        }
+      ],
+      "observations": [
+        "154s Lucia nhắc lại ‘occupational hazard’ trong một lượt đua khác. Không gán sang các biến thể nói bởi Jason hoặc nhân viên."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01255.mp4"
+    "part_01260.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -17238,6 +17403,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1255,
-  "last_sequential_clip": 1254
+  "files_sample_reviewed_count": 1260,
+  "last_sequential_clip": 1259
 }
