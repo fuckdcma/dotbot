@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:52:20.484Z",
+  "updated_at": "2026-12-17T02:53:39.049Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2661,
+  "new_tag_rows_count": 2664,
   "translation_edit_count": 371,
   "files_sample_reviewed": [
     {
@@ -14738,10 +14738,147 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01605.mp4",
+      "source_sha256": "186c79f2940e916b7733ef145957fa4bb6dd8e0c098a84a68c721ad4084a39b5",
+      "source_drive_id": "1lx3iQowSdwa69RQ1Wm2n4NbF-oPrRvk1",
+      "duration_s": 61.433979,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mẫu 5–53s theo từ bản đồ sang đi bộ cạnh xe và dãy lan can vàng, không thấy lời thoại có nhãn."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01606.mp4",
+      "source_sha256": "b7cedb4bb13c14c53f46965cfe2e9f5861c550b0dd7b4062edcde3ecfbee2beb",
+      "source_drive_id": "1-_hMyx8Bhsgceu8p8kBZuJrtCY_HywHb",
+      "duration_s": 384.833333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 930,
+          "key": "0x31BE5F8C",
+          "record_id": "story000:729:334",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s màn hình đọc chữ trên vật thể là tương tác, 322s Lucia gọi từ tầng trên (930/0x31BE5F8C, không dùng bản Jason), 370s Cal gọi riêng, trong khung cảnh ánh đèn bất thường."
+      ],
+      "pending_records": [
+        "370s 'Come here!' rất ngắn; chưa gán record chỉ theo người nói."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 930,
+          "commit": "e7be9bb85ed541faff9cb020d50f3784f70fd1d0",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01607.mp4",
+      "source_sha256": "0511df62972251c9aa5b8a98aedbb7a7af446376f7b9c657fbafa85df1043863",
+      "source_drive_id": "175oAybLr9jZHnFsfiR452CeJvaIbdNsz",
+      "duration_s": 385.933333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 929,
+          "key": "0x2B54D8EC",
+          "record_id": "story000:729:173",
+          "en": "Corpse",
+          "vi": "Xác chết",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s hiện Corpse “Look at me! Look what you've done!” trong cảnh ánh nến, đúng biến thể không có “to me”; không nhập sang ambient ở patch 080. 370s báo giao xe Scooter Bros là HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 929,
+          "commit": "174881986c0fc8ca7cfd4ddc24ad502695c7dda2",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01608.mp4",
+      "source_sha256": "c4f75147ba5a3e1dd960297dc0280c2eb1fb173bd0fba637504bcb282dae6f79",
+      "source_drive_id": "1nZaVcjYBngFjoaPZdJ07cMIVpVu1olSu",
+      "duration_s": 324.272688,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 924,
+          "key": "0x16AE968F",
+          "record_id": "story000:712:512",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "226s Jason đồng ý/nhận lời khi đang trên xe trắng; 298s Waxman Island là địa danh HUD. Không suy người nghe từ câu ngắn."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 924,
+          "commit": "200e4988f1df691a3f445173bbec3ec24c5d7eae",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01609.mp4",
+      "source_sha256": "d973fc8a4040fee72575f2dc58d57dbc32b7215ca57af87aaa0c30ae82d5ca90",
+      "source_drive_id": "1Y0rBCmu_drPBH-ng940YBjSMD_rmJFZr",
+      "duration_s": 63.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Admiral Cswy và Starfish Island ở bản đồ khi điều hướng xe xanh, các khung mẫu không hiện tag thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01605.mp4"
+    "part_01610.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15233,6 +15370,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1605,
-  "last_sequential_clip": 1604
+  "files_sample_reviewed_count": 1610,
+  "last_sequential_clip": 1609
 }
