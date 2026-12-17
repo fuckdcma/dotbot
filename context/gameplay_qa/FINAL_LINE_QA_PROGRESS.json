@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "056",
-    "next_source_row": 406
+    "patch": "057",
+    "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 55,
+    "patches_finished": 56,
     "source_rows_structural_checked": 27999,
-    "source_rows_semantic_reviewed": 27904,
+    "source_rows_semantic_reviewed": 27999,
     "rows_with_exact_gameplay_cue": 33,
-    "rows_corrected_and_verified": 3668,
-    "rows_in_pending_evidence_queue": 5717
+    "rows_corrected_and_verified": 3683,
+    "rows_in_pending_evidence_queue": 5724
   },
   "ledgers": [
     {
@@ -3917,6 +3917,17 @@
       ],
       "structural_rows": 500,
       "semantic_rows": 95
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_056_406_500.json",
+      "commit": "29640f0c3671c81fdb6693778df3951dbd198e81",
+      "patch": "056",
+      "range": [
+        406,
+        500
+      ],
+      "structural_rows": 500,
+      "semantic_rows": 95
     }
   ],
   "next_steps": [
@@ -3941,7 +3952,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T17:51:41.915Z",
+  "updated_at": "2026-12-17T17:52:05.823Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
