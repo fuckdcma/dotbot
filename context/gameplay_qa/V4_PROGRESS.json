@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:27:06.963Z",
+  "updated_at": "2026-12-17T00:28:28.899Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2183,
-  "translation_edit_count": 337,
+  "new_tag_rows_count": 2189,
+  "translation_edit_count": 338,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -15723,10 +15723,182 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01225.mp4",
+      "source_sha256": "32b6dbdd600c3458d9242fab24deee9b515e1b8ee512d5256771741076ecf109",
+      "source_drive_id": "1dM0mpfDjoouiGURGlHmjqm_JS5w5fekV",
+      "duration_s": 373.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Dawson Dam, 106s North Leonard County là bản đồ. 370s chuyển sang phông rèm dẫn qua clip sau."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01226.mp4",
+      "source_sha256": "186a344f7b96f422c55f516b333efb7381dd28708325217eb1210b0b5d3bc6b8",
+      "source_drive_id": "1BmTvVtCwls6nxljXgPrYaXk4FWWZjzjx",
+      "duration_s": 375.716667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 934,
+          "key": "0x255418F3",
+          "record_id": "story000:744:16",
+          "en": "Man",
+          "vi": "Người đàn ông",
+          "timecode_s": 58
+        },
+        {
+          "patch": 935,
+          "key": "0xCACC8D5F",
+          "record_id": "story000:744:96",
+          "en": "Man",
+          "vi": "Người đàn ông",
+          "timecode_s": 10
+        },
+        {
+          "patch": 935,
+          "key": "0xEF83AD53",
+          "record_id": "story000:744:95",
+          "en": "Man",
+          "vi": "Người đàn ông",
+          "timecode_s": 34
+        },
+        {
+          "patch": 935,
+          "key": "0x02CF8BF7",
+          "record_id": "story000:744:72",
+          "en": "Hunter",
+          "vi": "Thợ săn",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10–82s tag Man trong phần độc thoại trước rèm; vòng cổ làm vật ràng buộc, không phải hợp đồng bảo hiểm. 130s Hunter hiện tag riêng dù SQLite dùng cùng voice ID."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "935",
+          "key": "0xCACC8D5F",
+          "rec": "story000/744/96",
+          "en": "\"~sl:0:4.24~Now, see that pretty little necklace you're wearing is my insurance policy.~sl:0.09~It is designed to make sure you do not deviate.\"",
+          "old": "~sl:0:4.24~Nào, thấy cái vòng cổ xinh xinh đang đeo không? Đó là bảo hiểm của ta.~sl:0.09~Nó được thiết kế để bảo đảm ngươi không đi chệch hướng.",
+          "vi": "~sl:0:4.24~Nào, thấy cái vòng cổ xinh xinh ngươi đang đeo không? Đó là thứ để ta phòng bất trắc.~sl:0.09~Nó bảo đảm ngươi sẽ không làm trái ý ta.",
+          "timecode_s": 10,
+          "why": "Lời đe dọa dùng vòng cổ làm vật ràng buộc, ‘insurance policy’ không phải hợp đồng bảo hiểm.",
+          "commits": [
+            "6f577a22dbee04eb0c87e43a69b729eaf42f3b84",
+            "6a9a8630522e5ecc610577b002c4aefcd96a9571"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 934,
+          "commit": "235e92c1b4a18ed2f23015c868ab1d48aeca8df6",
+          "n": 1
+        },
+        {
+          "patch": 935,
+          "commit": "e1d95cc6d1338502d59c1a93388a59f771a56776",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_01227.mp4",
+      "source_sha256": "dcc69ad59dbc2b31a239edf10447e00505e9c6996503e257dc95006fa6e131fa",
+      "source_drive_id": "1Xu_zQZah5vp13B3OP0vnVUMOgeoDW_U6",
+      "duration_s": 374.05,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 935,
+          "key": "0x43EC377C",
+          "record_id": "story000:744:119",
+          "en": "Robot Voice",
+          "vi": "Giọng robot",
+          "timecode_s": 130
+        },
+        {
+          "patch": 935,
+          "key": "0xF26FBD08",
+          "record_id": "story000:744:90",
+          "en": "Hunter",
+          "vi": "Thợ săn",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Hunter nhận xét ngắn, 130s Robot Voice hướng dẫn tới nhà để thuyền. 154s HUD nêu mục tiêu chứ không phải một phần lời nói. 274s địa danh Moreau River và tin nhắn Jason là hai giao diện riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 935,
+          "commit": "f83dbbdc06ad0b42b0320e318039898f323bc23c",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01228.mp4",
+      "source_sha256": "6e0f9d1e605a23869b2015332d4fa714dc045a3f6f6b63563badbbffc07a0be8",
+      "source_drive_id": "1ggpHv1HrPn-HfLxAMVV-N6jQqZmW2vJB",
+      "duration_s": 376.65,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10–82s tiếp đoạn trên thuyền; 178s bản đồ; 298–370s chuyển tới nội thất. Nhãn HUD không đủ gán hội thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01229.mp4",
+      "source_sha256": "dbcc94435ecb4bd32af5197ff3224b1354ff7f91ea993b020f4529f35044e126",
+      "source_drive_id": "1_qwERXHby6MyKdltuNwotEOAQoqdm0e6",
+      "duration_s": 79.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5–13s menu trang phục, 37s Phone/Sleep là hai thao tác. Không lấy làm lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01225.mp4"
+    "part_01230.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -16120,6 +16292,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1225,
-  "last_sequential_clip": 1224
+  "files_sample_reviewed_count": 1230,
+  "last_sequential_clip": 1229
 }
