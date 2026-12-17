@@ -684,3 +684,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01147/130s RydeMe là dịch vụ gọi xe; “I’m the RydeMe” là tài xế giới thiệu mình, không phải đổi tên nhân vật. 01151/106–130s Yasmani chào, Lucia hỏi việc; 322s là tin nhắn Jason.
 - 01153/202s Brian hỏi Jason đã ổn định ở Vice City chưa (870/0xB310AD2A). 250–274s Kirk nói qua lời ghi âm trong game, không nhập với Yasmani ở 298–322s.
 - 01154/82–226s Swamp Witch nói về “thanh lọc” trong cảnh hài. 01155/106–178s M7 và Manager riêng; tag M7 gắn với nhiều voice ID nguồn. 01156/250s Final Chapter, 274s M7 có dấu chuyển sang tiếng Tây Ban Nha.
+
+### V4 01160–01164: Todd và Paul, chuyển cảnh ngoài stream
+- 01160/226s người bị thương hiện tag Hunter, đến 250s hai tag Hunter/Paul cùng xuất hiện, không gộp hai lời.
+- 01161/37–53s Paul lo chi phí và lắp bắp giải thích về phản xạ; 45s HUD xác nhận ngữ cảnh bệnh viện. 01162/34–154s cùng voice ID với Hunter nhưng tag hiện là Todd tại cảnh này. Lời Todd buộc tội Paul là lời nói của nhân vật, không phải sự thật khách quan; 928/0x26CB8111 sửa việc Todd tự bôi lên người, không thêm ý bị ép.
+- 01164/5s Lucia nói muốn gặp tận mặt những người đã được kể; mốc 13s trở đi là màn hình ngoài game của stream, không dùng để gán thoại.
