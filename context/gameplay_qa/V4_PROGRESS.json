@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:53:39.049Z",
+  "updated_at": "2026-12-17T02:55:11.656Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2664,
-  "translation_edit_count": 371,
+  "new_tag_rows_count": 2667,
+  "translation_edit_count": 372,
   "files_sample_reviewed": [
     {
       "filename": "part_01200.mp4",
@@ -14875,10 +14875,162 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01610.mp4",
+      "source_sha256": "27764036c5ec395e3d8849274f580959adbc2175a3cf7f3fe958a49890fe1d80",
+      "source_drive_id": "1ehRnftavJU-WEGwKGDkj4wdglAT1Xep3",
+      "duration_s": 344.006021,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 197,
+          "key": "0x0685C703",
+          "record_id": "final:242:171",
+          "en": "Tourist",
+          "vi": "Du khách",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Register là thao tác đăng ký/đổi biển, 82s kết thúc cuộc gọi Lucia chỉ ở HUD. 250s Tour­ist nhận xét có thể làm chuyện khác; không gán Lucia dù điện thoại hiện trước đó."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 197,
+          "commit": "6bfc43b3a8b053e802ad775d0c5617a1d535a0b0",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01611.mp4",
+      "source_sha256": "18306417e8c7b5608e8e95934a39a9cf5f049070f71b08b0ec65fe47c954adb1",
+      "source_drive_id": "1v5jQK3LfXXFdf8S99F_R3JQORQKll6DY",
+      "duration_s": 40.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s bản đồ NW 6th St, sau đó lên và lái xe màu xanh; không hiện tag thoại ở khung lấy mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01612.mp4",
+      "source_sha256": "81e6484151ab91f90fbc4cd03a01e3e15faee4b884e6d634dd5e55be8f6ecfce",
+      "source_drive_id": "16uGZzNXxBYubhpNKpo3p1sEf0FK1Zhl3",
+      "duration_s": 387.633333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 348,
+          "key": "0xC46F82F8",
+          "record_id": "final:441:62",
+          "en": "Vagrant",
+          "vi": "Người vô gia cư",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s người đi đường mang tag Vagrant gọi xin một đô; 226s tương tác Pipe. 274–346s cuộn tờ rao bán khách sạn (575/0xB42FD7AA), phần tiếng động và cấm lên mái nhà là chữ trong tài liệu, không phải lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "348",
+          "key": "0xC46F82F8",
+          "rec": "final/441/62",
+          "en": "\"Sir, sir, yeah, dude, could I get a dollar?\"",
+          "old": "Thưa ông, thưa ông, vâng, ông bạn, cho tôi xin một đô được không?",
+          "vi": "Anh ơi, anh ơi... ờ, anh bạn, cho tôi xin một đô được không?",
+          "timecode_s": 58,
+          "why": "Vagrant gọi với theo để xin tiền, 'yeah' là tiếng đệm chứ không phải vâng đáp lại.",
+          "commits": [
+            "3007d34c23964930b1496093c22c61e523ff33bb",
+            "9f90176850e413c993bdebfa4d886ffb1395a753"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 348,
+          "commit": "e1fcdbd3ead75856fb618969162823163392d52c",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01613.mp4",
+      "source_sha256": "76ce63c11c4e3bfeb5ac712d3417f1278e9675efc6d1310dfc04937239971ea7",
+      "source_drive_id": "1m4d3fWTnXuJys7lvnrO4l6XqUi4UYQGH",
+      "duration_s": 391.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s báo sắp hết khung giờ tập; 274s RydeMe Trip complete khi xuống xe rồi đi bộ trong tối. Cả hai đều là HUD; không thấy tag thoại chắc."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01614.mp4",
+      "source_sha256": "63c6607f27dd691e03f9ae789c579c9858785a57a61f734799d203346ab01367",
+      "source_drive_id": "1GQczrWQCFwRL3qg_FgCT4Jb7KhTRoo7q",
+      "duration_s": 385.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 900,
+          "key": "0x499AFF79",
+          "record_id": "story000:640:253",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s bản đồ Port Gellhorn; 130s Local hỏi ai, 178s Drive into position là yêu cầu thao tác chứ không phải lời tiếp."
+      ],
+      "pending_records": [
+        "130s chưa đủ căn cứ “right there” là chỉ vị trí hay gọi dừng người đi ngang, không sửa câu đó."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 900,
+          "commit": "69b313d404aef8fb7ab849df36aa85c546d56871",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01610.mp4"
+    "part_01615.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15370,6 +15522,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1610,
-  "last_sequential_clip": 1609
+  "files_sample_reviewed_count": 1615,
+  "last_sequential_clip": 1614
 }
