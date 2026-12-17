@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:36:50.932Z",
+  "updated_at": "2026-12-17T02:38:30.995Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2633,
-  "translation_edit_count": 368,
+  "new_tag_rows_count": 2637,
+  "translation_edit_count": 369,
   "files_sample_reviewed": [
     {
       "filename": "part_01200.mp4",
@@ -13594,10 +13594,173 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01567.mp4",
+      "source_sha256": "f6277ecc4c7384624b29f559d3321e3d7723ebea635de22422fd427f8e011d05",
+      "source_drive_id": "1yFbPBjnoLOz9c0SJZayASa-1dhN11ddN",
+      "duration_s": 426,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 706,
+          "key": "0xADDC7108",
+          "record_id": "story000:124:329",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia gọi Jay và trách suýt mất tập tin; chill with that là bảo từ từ. Guard hiện Unknown Language, không suy tiếng cụ thể. Jasir là lượt riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "706",
+          "key": "0xADDC7108",
+          "rec": "story000/124/329",
+          "en": "\"Jay, chill with that! You almost blew up the office with the files in it.\"",
+          "old": "Jay, bình tĩnh với cái đó! Suýt nữa thổi bay luôn văn phòng có mấy tập tin rồi.",
+          "vi": "Jay, từ từ thôi! Suýt nữa anh làm nổ tung cả văn phòng có mấy tập tin rồi.",
+          "timecode_s": 34,
+          "why": "Lucia trực tiếp gọi Jay và trách suýt làm mất tập tin. Không dịch chill with that từng chữ.",
+          "commits": [
+            "bdcded6a9c50e6b834c0674297dad7ff0cf0511e",
+            "8d5a68712895002ceb90c344abe84492bd019f2f"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 706,
+          "commit": "6c3def21a3219594ede28f4acba0dad54d507ced",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01568.mp4",
+      "source_sha256": "57f15367895cb5cb33b8433867615721af1b9e0b72ca6f199429c7d58082a248",
+      "source_drive_id": "1tXAQD0QVKMncXXGbo5TTM9iJ9JehelZ0",
+      "duration_s": 420,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 706,
+          "key": "0x15AA25E8",
+          "record_id": "story000:124:96",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia nghe người tới và lo họ tìm thấy mình; Guard có chú thích không rõ ngôn ngữ ở 106s. Không dùng phụ đề ngắn để xác định giọng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 706,
+          "commit": "74431688089d00db2643e5dbc000755b7f0f84f4",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01569.mp4",
+      "source_sha256": "efa4ec0bf662bc0a07201bb350adf76797863abba1b29f71628e39513b407e67",
+      "source_drive_id": "1RAs_IFJ2dUf1x4tMWHBLzp7K_oaU7NOt",
+      "duration_s": 426,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason muốn tự đặt điều kiện khi nói chuyện; lời ít nhất một người thoát được là khả năng trong cảnh. Lucia hỏi về ổ cứng, không xác nhận nó ở đâu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01570.mp4",
+      "source_sha256": "da6a3f728f1488c009fb2f696d309af3cf76159be4f57dd333747e5efdb85769",
+      "source_drive_id": "1YwXSjNpRrZXTlNGStaMXZPbQ94NuugUv",
+      "duration_s": 420,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 706,
+          "key": "0x0D200DD0",
+          "record_id": "story000:124:255",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        },
+        {
+          "patch": 707,
+          "key": "0xB4A97E2B",
+          "record_id": "story000:124:527",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cảnh cắt qua nhiều mốc; Lucia nhờ Abe sắp xếp cuộc gặp rồi nói không định ở lâu. Không suy một địa điểm chung cho hai câu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 706,
+          "commit": "15140b469d6e2ec390d5635373e30492634d70a1",
+          "n": 1
+        },
+        {
+          "patch": 707,
+          "commit": "6695b0d27de4ff6de91d0ff6612b1c3db2e16fec",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01571.mp4",
+      "source_sha256": "3b781bf04d0cff91e505dc651b45975368f48b572a64db7da123ddcc2fd21ad6",
+      "source_drive_id": "1o_VotOli2ECjWJhTFIN_o58n_FeegRJ6",
+      "duration_s": 361.016667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Phần lớn là credits, không tính là thoại. Sau credits Jason nói Everything changes, có nhiều bản ghi giống nhau nên chưa chọn mã."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01567.mp4"
+    "part_01572.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -14071,6 +14234,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1567,
-  "last_sequential_clip": 1566
+  "files_sample_reviewed_count": 1572,
+  "last_sequential_clip": 1571
 }
