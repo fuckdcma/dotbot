@@ -689,3 +689,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01160/226s người bị thương hiện tag Hunter, đến 250s hai tag Hunter/Paul cùng xuất hiện, không gộp hai lời.
 - 01161/37–53s Paul lo chi phí và lắp bắp giải thích về phản xạ; 45s HUD xác nhận ngữ cảnh bệnh viện. 01162/34–154s cùng voice ID với Hunter nhưng tag hiện là Todd tại cảnh này. Lời Todd buộc tội Paul là lời nói của nhân vật, không phải sự thật khách quan; 928/0x26CB8111 sửa việc Todd tự bôi lên người, không thêm ý bị ép.
 - 01164/5s Lucia nói muốn gặp tận mặt những người đã được kể; mốc 13s trở đi là màn hình ngoài game của stream, không dùng để gán thoại.
+
+### V4 01167–01176: nhãn đổi theo vai và đoạn quay của Andy
+- 01168/21s bản ghi 281/0xB5D0DABB hiện Staff Member ở cảnh này nhưng đã có Hostage ở cảnh khác. Giữ cả bằng chứng, không đổi nhãn toàn cục. Sửa câu van xin cho tự nhiên. 01169/130s Lucia nói tình hình căng; câu hiện trên GitHub đã đúng, không tính thêm lượt sửa.
+- 01173/130–178s Andy yêu cầu cầm điện thoại để quay và nói về vị mát khi thở ra, sau đó chọn nhạc kết; 370s là NPC mỉa ‘khó ở’, không phải Andy (102/0xF7598B92).
+- 01174/178s Lucia gọi Jason thân mật. 01175/21s là hai tag Cops/Jason đồng thời; 37s phần cuối lời Hostage không thuộc tag Cops. 01176/106s Jason ‘I dig it’ = thích/ưng.
