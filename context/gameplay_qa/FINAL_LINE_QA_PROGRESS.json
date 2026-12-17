@@ -278,7 +278,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T04:01:43.784Z",
+  "updated_at": "2026-12-17T04:03:22.472Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -290,7 +290,7 @@
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
   "translation_rules": {
     "path": "context/TRANSLATION_RULES.md",
-    "commit": "3f6b1b0095d1e0298f8a7443e7a1592abe66f51e"
+    "commit": "85c5cfe2566e4ed43e080972b94483941f5d0867"
   },
   "prior_pass": {
     "path": "context/gameplay_qa/final_line_qa/RESTART_20261217_PRIOR_PASS.json",
@@ -307,6 +307,13 @@
       "ledger_commit": "1cc93975ed7b6d9be988cd901817786ebf66a7da",
       "change_count_adjustment": -2,
       "scope": "Only one translation actually differed in the final patch 001 batch; the other logged change was identical. Verified restored entire patch matches prior verified blob."
+    }
+  ],
+  "terminology_reviews": [
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/pass_terminology_dispatch.json",
+      "commit": "3acf89c00e7f2165526f15d055cc9dea5f35a1c5",
+      "rows_reworded": 100
     }
   ]
 }
