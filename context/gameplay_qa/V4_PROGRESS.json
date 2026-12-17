@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T03:00:59.320Z",
+  "updated_at": "2026-12-17T03:02:36.843Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2690,
-  "translation_edit_count": 374,
+  "new_tag_rows_count": 2696,
+  "translation_edit_count": 375,
   "files_sample_reviewed": [
     {
       "filename": "part_01200.mp4",
@@ -15753,10 +15753,223 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_01635.mp4",
+      "source_sha256": "488ef3ab1b93e76bdd155c54b8d27257af17879c22393a1684fa8e8add2b5563",
+      "source_drive_id": "1BUFT9N8bo83cpL4DcdaYzYIUkTMKAKIs",
+      "duration_s": 456,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 729,
+          "key": "0x541A78D4",
+          "record_id": "story000:175:382",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 250
+        },
+        {
+          "patch": 832,
+          "key": "0xC0E76D4D",
+          "record_id": "story000:436:259",
+          "en": "Dr. Merle",
+          "vi": "Tiến sĩ Merle",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 729,
+          "key": "0x46B7DE03",
+          "record_id": "story000:175:467",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 346
+        }
+      ],
+      "observations": [
+        "10s Dr. Merle nói lắp trong cảnh lưới sàn; 250/346s Stranger bàn chuyện xây dựng ở chỗ mình và việc người kia làm cho vui, là mạch khác với Merle."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 729,
+          "commit": "943e69a6c71988f760bb478a39c4779327e60ac6",
+          "n": 1
+        },
+        {
+          "patch": 832,
+          "commit": "8dff780c745e7c279c45e747ff450cdfcba855a6",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01636.mp4",
+      "source_sha256": "097d3a28f9cbec143154e79221ccd58a2b4a78868c9e4cc98241e13734644e8d",
+      "source_drive_id": "1oYCGs70d_UIXpkTTh_x5A3zbPiK2C5Dd",
+      "duration_s": 450,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 871,
+          "key": "0xA7C4ED1D",
+          "record_id": "story000:567:3661",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 178
+        }
+      ],
+      "observations": [
+        "178s Randy gọi nói aim high về việc làm cho ông ta, không phải nhắm bắn; nhãn hiển thị chỉ Randy, không mở rộng thành Randy Kozlov từ SQLite."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01637.mp4",
+      "source_sha256": "d6a6c56824044831221b83d70b1cc566bd1422819d5224c1a45568c5561c51b7",
+      "source_drive_id": "1FUZ5lSxjtmdBbWQedCqKD9SPbofRHjIH",
+      "duration_s": 456,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 869,
+          "key": "0xBC2D992A",
+          "record_id": "story000:567:2367",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 442
+        }
+      ],
+      "observations": [
+        "34–58s qua Partridge Bay/Frampton Islands rồi lên bờ. 394s Andy suýt chửi rồi nói trại; 418s Lucia nói đang bận; 442s Lucia thuật lại muốn cô qua chỗ mới giúp giao hàng, không gộp thành lời Andy."
+      ],
+      "pending_records": [
+        "394/418s có nhiều biến thể trùng nguyên văn; không chọn key hoặc áp đại từ lên mọi biến thể."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01638.mp4",
+      "source_sha256": "7a82faa3a5f824ad1b6e80337b4e7f77eb61ceae3096fa3c916d5438c471a2e5",
+      "source_drive_id": "1OyQp2Zhgk3AwU0oYe_ZkeVnnHYaojKgB",
+      "duration_s": 384.006667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1034,
+          "key": "0x477E6842",
+          "record_id": "story000:867:9018",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        },
+        {
+          "patch": 1096,
+          "key": "0x377C2B90",
+          "record_id": "story000:1016:1086",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1096,
+          "key": "0x04CFB09B",
+          "record_id": "story000:1016:1200",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Andy nhắn địa chỉ mới, khác thoại trên thuyền ở 202–274s. 250s Jason đồng ý, 274s Lucia đùa dơi là chuột nhìn quỷ quái; hai địa danh trên bản đồ không phải speaker."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1096",
+          "key": "0x04CFB09B",
+          "rec": "story000/1016/1200",
+          "en": "\"~sl:0:1.93~What the fuck is funny about bats?~sl:0.15:3.57~Why can the most evil-looking rat in the world fly, hm?~sl:0.13~Why do we let this shit happen?\"",
+          "old": "~sl:0:1.93~Dơi thì có cái đéo gì buồn cười?~sl:0.15:3.57~Sao con chuột trông tà ác nhất thế giới lại biết bay, hả?~sl:0.13~Sao mình để chuyện quái quỷ này xảy ra?",
+          "vi": "~sl:0:1.93~Dơi thì có cái đéo gì buồn cười?~sl:0.15:3.57~Sao con chuột trông quỷ quái nhất đời lại biết bay, hả?~sl:0.13~Sao mình để chuyện quái quỷ này xảy ra?",
+          "timecode_s": 274,
+          "why": "Lucia nói đùa về vẻ ngoài của dơi; evil-looking miêu tả trông đáng sợ, không khẳng định con vật tà ác.",
+          "commits": [
+            "dc3cba0b3d03357b265a5a9d1b421258051b456b",
+            "a1a52a97a935ca60e18b3a1e98dd3706620cc242"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1034,
+          "commit": "3bc8209076a9c259b05895665551a9a45478ec64",
+          "n": 1
+        },
+        {
+          "patch": 1096,
+          "commit": "aac94ccd26f856642178ad8cb5c0d4f2981be215",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01639.mp4",
+      "source_sha256": "7314659cd0b7ade51423115a02fe6b76f0cd3e9fe8066d7d932641ed39137aff",
+      "source_drive_id": "14799Yeg6yh0XuM0pa_Hw1K9dQ1gdeYZG",
+      "duration_s": 72,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1034,
+          "key": "0xFCDE5303",
+          "record_id": "story000:867:8720",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 5
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s Lucia gợi ý xem ở đây, 13–37s RydeMe và xe trắng, 45–53s đặt mốc bản đồ; gắn đúng variant 3, không suy đủ lượt nói từ điện thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1034,
+          "commit": "17be0c8c008ef673a68594661ef8aeb8c802c870",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01635.mp4"
+    "part_01640.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -16248,6 +16461,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1635,
-  "last_sequential_clip": 1634
+  "files_sample_reviewed_count": 1640,
+  "last_sequential_clip": 1639
 }
