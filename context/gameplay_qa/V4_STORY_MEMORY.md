@@ -782,3 +782,10 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01453/226s Jason và Karim hiện hai tag sáng. 01456/34s Bartender gọi hai dừa tới ghế nằm số sáu; lời chưa chốt thỏa thuận là suy luận của Jason.
 - 01458/10s Pete nói người kia không thể làm phần đã hứa (783/0xA5931F1E); câu về IAA không phải xác nhận sự kiện. 01463 Abe chưa chọn đối tác.
 - 01460/82s và 01467/370s có ba tag sáng riêng cùng màn hình. 01468/21s unclench your ass là bảo bớt căng, chưa xác định biến thể do hai mã trùng.
+
+### V4 01469–01508: Tagnames ở tiệm, Andy và Giorgio
+- 01471 Bailey dùng honey trong cuộc gọi, không suy thân mật; 01472 xe mới làm cạn tiền chung. 01477–01479 Andy xin lỗi Lucia và nhắc Manifesticks như tên sản phẩm. Không đổi xưng hô đồng loạt chỉ từ vài đoạn.
+- 01484/34s Locals và Tourists là hai lượt sáng khác nhau; 01485/21s hai lượt cùng Local không chứng minh cùng người. 01487/53s Jason hỏi Yasmani tin tức, sửa ear to the ground (785/0xCDF5583D).
+- 01488/154s Jason gọi Valentina; phân biệt biến thể Lucia. 01491/178s chuyện Raul muốn chốt vụ ổ cứng chỉ là khả năng. 01498/394s Méndez dùng mã radio, còn hai mã nguồn trùng.
+- 01500 Jason chỉ cân nhắc đi Cuba; 01501 Jason muốn có thêm thời gian đón Tommy. Giorgio nói tiếng Ý ở 01501/322s cùng lượt sáng khác của Lucia. 01502/370s Alexi và Burim “như anh em”, không xác nhận huyết thống.
+- 01503 Giorgio gọi Kevin bằng biệt danh và nói quan hệ làm ăn với ORCA. 01504/34s show ponies/first rodeo là lối chê, không nói đến ngựa. 01507/226s quan hệ giữa ORCA, Giorgio và nhóm Balkan là lời Lucia tóm tắt, không tự suy vượt lời thoại.
