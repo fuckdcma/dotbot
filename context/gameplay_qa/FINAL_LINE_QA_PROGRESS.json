@@ -29,7 +29,7 @@
     "patches_finished": 46,
     "source_rows_structural_checked": 22999,
     "source_rows_semantic_reviewed": 22999,
-    "rows_with_exact_gameplay_cue": 27,
+    "rows_with_exact_gameplay_cue": 28,
     "rows_corrected_and_verified": 3146,
     "rows_in_pending_evidence_queue": 4697
   },
@@ -3391,7 +3391,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T17:30:44.482Z",
+  "updated_at": "2026-12-17T17:30:52.469Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -3401,28 +3401,28 @@
   "last_run": {
     "scheduled_utc": "2026-12-17T17:21:20Z",
     "actual_start_utc": "2026-12-17T17:22:29.230098+00:00",
-    "latest_verified_qa_utc": "2026-12-17T17:27:00.426Z",
-    "updated_utc": "2026-12-17T17:27:02.997Z",
-    "schedule_to_qa_seconds": 340,
-    "actual_to_qa_seconds": 271,
+    "latest_verified_qa_utc": "2026-12-17T17:30:44.482Z",
+    "updated_utc": "2026-12-17T17:30:52.469Z",
+    "schedule_to_qa_seconds": 564,
+    "actual_to_qa_seconds": 495,
     "start_cursor": {
       "patch": "043",
       "next_source_row": 91
     },
     "end_cursor": {
-      "patch": "045",
+      "patch": "047",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 2,
-      "source_rows_structural_checked": 500,
-      "source_rows_semantic_reviewed": 910,
-      "rows_with_exact_gameplay_cue": 1,
-      "rows_corrected_and_verified": 89,
-      "rows_in_pending_evidence_queue": 315
+      "patches_finished": 4,
+      "source_rows_structural_checked": 1500,
+      "source_rows_semantic_reviewed": 1910,
+      "rows_with_exact_gameplay_cue": 2,
+      "rows_corrected_and_verified": 189,
+      "rows_in_pending_evidence_queue": 682
     },
-    "notes": "Đã nối từ patch 043 dòng 91, chốt 043–044; rà hướng nghĩa và giọng thoại, giữ nguyên EN/key và marker. Câu thiếu cảnh hoặc người nghe giữ ở hàng chờ.",
-    "cutoff_reason": "Mốc lưu giữa lượt; tiếp tục 045"
+    "notes": "Đã rà nối tiếp 043–046, chuẩn hóa cách gọi Tổng đài trên bộ đàm, giữ nguyên mã 439 và tên đơn vị. Hai mốc V4 khớp chính xác đã lưu. Câu chưa rõ người nói, bối cảnh hoặc số lượng đối tượng để chờ bằng chứng.",
+    "cutoff_reason": "Giữa lượt; tiếp tục 047"
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
@@ -3544,6 +3544,12 @@
       "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_043_archived_cue_closeout.json",
       "commit": "35c74f59b20f5e26277dcc7df3392f97ccaae1e6",
       "patch": "043",
+      "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_044_archived_cue_closeout.json",
+      "commit": "d9349c2e07fdf754cba8f63c1735ef1144221606",
+      "patch": "044",
       "verified_rows": 1
     }
   ]
