@@ -206,21 +206,14 @@
       "row": 442,
       "record_id": "final:0:441",
       "key_hash": "0x02F31DA9",
-      "status": "corrected",
-      "reason": "Giọng báo cáo tự nhiên, không tự kết luận đã tử vong hay chỉ bị thương.",
+      "status": "retain",
+      "reason": "Giữ đúng lời đáp phủ định qua bộ đàm; 391 là số hiệu. Đã khôi phục nội dung sau khi phát hiện ghi nhầm.",
       "metadata_issues": [],
       "gameplay_confirmation": null,
-      "verified_fixes": [
-        {
-          "row": 442,
-          "key": "0x02F31DA9",
-          "record_id": "final:0:441",
-          "previous_vi": "391, không.",
-          "vi": "Điều phối, có một trường hợp thương vong tại hiện trường...",
-          "why": "Giọng báo cáo tự nhiên, không tự kết luận đã tử vong hay chỉ bị thương.",
-          "commit": "c267cdd7e3243257e1d49a6c0e922b7013584778"
-        }
-      ]
+      "erratum": {
+        "restored_commit": "88a274aaf23516625951c46569f55fb10114cc51",
+        "prior_ledger": "15bbe0ad3e1e1acd5ec6aa01109ab04426b88720"
+      }
     },
     {
       "row": 443,
@@ -496,21 +489,10 @@
       "row": 473,
       "record_id": "final:0:472",
       "key_hash": "0xFF681FF1",
-      "status": "corrected",
-      "reason": "Thêm ‘đang’ để giữ trạng thái hiện tại trong lời báo.",
+      "status": "retain",
+      "reason": "Giữ nguyên lời báo 391 về đang ở trên máy bay; lần ghi trước không làm thay đổi dòng này.",
       "metadata_issues": [],
-      "gameplay_confirmation": null,
-      "verified_fixes": [
-        {
-          "row": 473,
-          "key": "0xFF681FF1",
-          "record_id": "final:0:472",
-          "previous_vi": "391, đối tượng hiện đang ở trên máy bay.",
-          "vi": "391, đối tượng hiện đang ở trên máy bay.",
-          "why": "Thêm ‘đang’ để giữ trạng thái hiện tại trong lời báo.",
-          "commit": "c267cdd7e3243257e1d49a6c0e922b7013584778"
-        }
-      ]
+      "gameplay_confirmation": null
     },
     {
       "row": 474,
