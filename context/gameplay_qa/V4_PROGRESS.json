@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:33:20.381Z",
+  "updated_at": "2026-12-17T00:34:40.577Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2209,
-  "translation_edit_count": 340,
+  "new_tag_rows_count": 2215,
+  "translation_edit_count": 342,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -16479,10 +16479,215 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01245.mp4",
+      "source_sha256": "91aa215f800976b43fe5a4ae0ae65257024ce50211c5e246fdd0e99d8fe6e022",
+      "source_drive_id": "1tYEw7S-xeHGlbRNpsqPNguWr_SGqBUn9",
+      "duration_s": 32,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1145,
+          "key": "0xB148444A",
+          "record_id": "story000:1198:110",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 5
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s Lucia trêu về tay lái giữa vòng 2/3, không mặc định đây là lời khen nghiêm túc ngoài cuộc đua."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1145,
+          "commit": "423a62771faf5affe751d824fb603048836d0c2a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01246.mp4",
+      "source_sha256": "a210f50fc5da198b33b580a75c31b7364cd71e26afe29333f8109be5689c467a",
+      "source_drive_id": "16W-LbZznBlxk5ga5k7rbNB7tgt67OB9Z",
+      "duration_s": 309.472688,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1143,
+          "key": "0x5301689F",
+          "record_id": "story000:1190:138",
+          "en": "Wade Howard",
+          "vi": "Wade Howard",
+          "timecode_s": 106
+        },
+        {
+          "patch": 1143,
+          "key": "0x0CFC7225",
+          "record_id": "story000:1190:38",
+          "en": "Chester Fuller",
+          "vi": "Chester Fuller",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Chester nói về cú vừa gặp; 106s Wade chọc đối thủ; từ 154s HUD chuyển sang cuộc 2 vòng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1143,
+          "commit": "acf696eea605effdb50f79015f6424dcd6dce16f",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01247.mp4",
+      "source_sha256": "0a38c5a30fae8b94b7acdc7c997132d5ace71f8b04fb48c451e4594fa85df16c",
+      "source_drive_id": "1X_f0UG4WIaFht_0TMSaLLG5aN73OUeA7",
+      "duration_s": 34.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1146,
+          "key": "0xD409CC6C",
+          "record_id": "story000:1198:343",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s và 29s Jason phản ứng xe chung đường; ‘open your eyes’ là bảo nhìn đường."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1146",
+          "key": "0xD409CC6C",
+          "rec": "story000/1198/343",
+          "en": "\"Open your eyes, buddy!\"",
+          "old": "Mở mắt ra, ông bạn!",
+          "vi": "Nhìn đường đi, ông bạn!",
+          "timecode_s": 29,
+          "why": "Jason càu nhàu với người lái xe khác giữa cuộc đua, không ra lệnh mở mắt theo nghĩa đen.",
+          "commits": [
+            "80629e915deb7e211579e664c8c8b8ea2d3876db",
+            "f44f35260b9d550c0b5fdf8c4ce9c44cc05a5934"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1146,
+          "commit": "2c95ab285b0a8ce08628c380a808ea0b8ff19e16",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01248.mp4",
+      "source_sha256": "e2a876eddf379e678342982e2715d2b16a74f14085af92213bf8519f99e58d6a",
+      "source_drive_id": "163FqJPEOG2INAFaQ4CGWTO4L_9AOXMmv",
+      "duration_s": 309.006021,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1146,
+          "key": "0x40480D10",
+          "record_id": "story000:1198:367",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Chester, 154s Lucia đòi cho biết tay, 202s Jason cảm thán. Câu Lucia là thách trong cuộc đua, không hẳn nói đá."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1146",
+          "key": "0x40480D10",
+          "rec": "story000/1198/367",
+          "en": "\"Okay, I'm gonna beat your ass for that!\"",
+          "old": "Rồi, vụ đó tôi sẽ đá đít cậu!",
+          "vi": "Rồi, đợi đấy, tôi cho cậu biết tay!",
+          "timecode_s": 154,
+          "why": "Câu thách trong đường đua, không chỉ hành động đá vào người.",
+          "commits": [
+            "c8ef8debde5376c7eaf4a8492d319b69141bb68c",
+            "95e06eb764b10f18dec85ec3020159809d816677"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1146,
+          "commit": "55b1ae9bffdc7903d58d92fec6283ea92d9dc20d",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01249.mp4",
+      "source_sha256": "b961f41fb74d86a7c6f876e0e7f3935ce2e06217639860b4bc0766761206398c",
+      "source_drive_id": "10CAn0_uGgV3vSQzACZeGNsgEqN6Wu_Rg",
+      "duration_s": 37,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 311,
+          "key": "0x0951F789",
+          "record_id": "final:387:335",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 5
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s tag Local và Locals lên riêng, hai khóa khác nhau. Không nhập chỉ vì cùng dịch Dân địa phương."
+      ],
+      "pending_records": [
+        "5s: 0xD7B8B8FC (final:357:217) hiện nhãn Local; bản đang xuất giữ Worker. Lưu cả hai bằng chứng theo cảnh, không ghi đè."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 311,
+          "commit": "925e43c2ecfcd7d4eb1ca7d590fe21754f45d645",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01245.mp4"
+    "part_01250.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -16876,6 +17081,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1245,
-  "last_sequential_clip": 1244
+  "files_sample_reviewed_count": 1250,
+  "last_sequential_clip": 1249
 }
