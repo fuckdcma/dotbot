@@ -768,3 +768,10 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01378–01381: Không đồng nhất các biến thể của Pete qua giờ hẹn. Tag Mister Mangrove riêng với Kirk; lời về Sherrick là điều nhân vật nói hay đoán, không phải xác nhận độc lập.
 - 01382/250–274s: Karim kể gửi đồ qua bưu điện tới nhà KG, Jason hỏi xác nhận người nhận; sửa cách hiểu “gửi thư” (871/0x6479E5D6). 
 - 01385–01390: Petra nói Papi với César; chuyện mất trí nhớ và anh em sinh đôi là vai diễn do Andrés kể. Rafa gọi Andrés là bố ở 01388/226s; Andrés và Lucia cùng hiện tag sáng tại 01389/13s. Nhiều biến thể lời của Rafa về Diego chưa phân biệt được; không suy từ chữ trùng.
+
+### V4 01391–01430: Vai diễn, cuộc gọi và nhãn động
+- 01391/82s Valentina nói Petra sẽ tiếp quản phần của César tại Megamundo; 01392/274s Santino dùng they cho tài xế, không xác định giới tính. 01401/274s keep us on the hook là còn mắc vào vụ đó (1117/0x51F1166A).
+- 01404/298s có hai nhãn sáng Receptionist/Jason; 01406/58s lay down for là chịu trận (673/0xA6A152A3). 01409/370s Jason hỏi ổ cứng; Yeah, I did là lời đáp mờ, không gán Jason. 01411/61s Omar và Karim đều có tag sáng riêng.
+- 01414–01415: Pete kể Rusty từng bay rải thuốc; 01415/154s depth perception là khả năng nhìn xa gần (783/0x38327B76). 
+- 01416–01422: Billy nói dự tính doanh thu từ vé; Final Chapter là tên nhóm. 01419/13s sửa câu hoảng hốt của Billy (799/0xA9F79860); 01422/298s Stranger và Staff Member là hai tag khác nhau.
+- 01428/322s lời Lucia về quen biết rộng tách khỏi hai bản ghi Kordell; 01430/34s mamita không xác nhận quan hệ gia đình. Những bản ghi trùng câu chưa chắc biến thể vẫn để trong hàng chờ.
