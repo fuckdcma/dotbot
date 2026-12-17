@@ -710,3 +710,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01192/154s The Inked Mermaid là tiệm xăm trên bản đồ. 01194/274s Santino xác nhận tài xế sắp tới; 322s người địa phương gọi ông Walker, chỉ áp dụng cho lượt chào.
 - 01196/154s Security Guard buông xuôi vì chuyện không đáng bỏ mạng (361/0xC5DDCF33); Staff Member van xin ở tag riêng ngay bên dưới. 01199/10s Cop và Lucia cũng có hai tag đồng thời.
 - 01201/34–178s Dre’Quan nói về dàn cảnh và chuyển động khi quay; câu mờ sau ~n~~m~ ở 178s chưa gán người nói. Roxy 202s và Lucia 322s là các lượt riêng.
+
+### V4 01202–01206: Bae-Luxe, Roxy và chi phí luật sư
+- 01202/178s Roxy nói bên kia đông hơn; 250s Bae-Luxe nhấn hai bên đều trưởng thành trong lúc dàn hòa (746/0xC3FEE5BC). 274s Cash City Gang và Bae-Luxe có hai tag hiện riêng. 01203/21s ‘dawg’ là bạn/đồng bọn, không phải chó.
+- 01204/106s thấy KD nhưng hai biến thể giống chữ; 154s Dre’Quan gọi cả nhóm; 178s Bae-Luxe nói vừa cứu người, còn trùng biến thể.
+- 01205/202s nhân viên nói sắp cưới người giàu, không xác nhận giới người sắp cưới (459/0x16E6B561). 01206/106s Lucia lo gánh nặng phí luật sư, bản live đã đúng; 202–250s lời Cop ở cảnh khác.
