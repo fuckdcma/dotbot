@@ -789,3 +789,10 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01488/154s Jason gọi Valentina; phân biệt biến thể Lucia. 01491/178s chuyện Raul muốn chốt vụ ổ cứng chỉ là khả năng. 01498/394s Méndez dùng mã radio, còn hai mã nguồn trùng.
 - 01500 Jason chỉ cân nhắc đi Cuba; 01501 Jason muốn có thêm thời gian đón Tommy. Giorgio nói tiếng Ý ở 01501/322s cùng lượt sáng khác của Lucia. 01502/370s Alexi và Burim “như anh em”, không xác nhận huyết thống.
 - 01503 Giorgio gọi Kevin bằng biệt danh và nói quan hệ làm ăn với ORCA. 01504/34s show ponies/first rodeo là lối chê, không nói đến ngựa. 01507/226s quan hệ giữa ORCA, Giorgio và nhóm Balkan là lời Lucia tóm tắt, không tự suy vượt lời thoại.
+
+### V4 01522–01556: BuckMe, nhãn động và lời trong cuộc gọi
+- 01522/250s Jason đọc điều khoản chữ nhỏ của tài khoản BuckMe hai người (1095/0x19AADC58); Lucia khen đã tìm hiểu kỹ. Tin Mattia là tin nhắn.
+- 01526/10s Jason gọi Méndez là đại úy VCPD rồi suy đoán về vụ đấu giá. 01531/346s Cal suy diễn hư cấu về chỉnh sửa gen (871/0x2204E54C), không ghi như sự thật của cảnh.
+- 01535/58s she là chiếc xe vừa chỉnh. 01538/82s và /178s, 01540/10s, 01541/21s có nhiều lượt sáng: không ghép theo tag hoặc người đang được điều khiển.
+- 01544 Lucia nói Lorena sẽ báo và đùa về thiệp Giáng sinh. 01546 trunks là quần bơi, hai lượt Staff Member có cùng nhãn nhưng không mặc định là một câu. 01550/154s nghe thấy người đang nói, không phải ảo giác.
+- 01554/322s Lucia gọi Jason papi trong cuộc gọi thân mật. 01554/418s giữ ba biến thể trùng của Yasmani chưa chọn mã. Không áp cách gọi này cho nhân vật khác.
