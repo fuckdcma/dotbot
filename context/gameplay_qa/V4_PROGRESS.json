@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:06:18.373Z",
+  "updated_at": "2026-12-17T00:07:55.440Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2127,
-  "translation_edit_count": 325,
+  "new_tag_rows_count": 2133,
+  "translation_edit_count": 328,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -13981,10 +13981,223 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01182.mp4",
+      "source_sha256": "7ccb93e237d6885088fe4d374f282b6a9ea457ed109dc1f83e1869da746b2ee9",
+      "source_drive_id": "1khCPn3GXR2BJtY2uheqKv7ThA2h9wyAt",
+      "duration_s": 370.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 838,
+          "key": "0x0807FB45",
+          "record_id": "story000:464:493",
+          "en": "Local",
+          "vi": "Dân địa phương",
+          "timecode_s": 58
+        },
+        {
+          "patch": 871,
+          "key": "0x9D9CDD14",
+          "record_id": "story000:567:3425",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Local xem việc ẩu đả như chuyện thường ngày, nói không chắc. 226s Jason gọi điện và nói ai cũng có lợi; 322s menu trang phục là cảnh riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "838",
+          "key": "0x0807FB45",
+          "rec": "story000/464/493",
+          "en": "\"I dunno... There was a bunch of crackheads fighting behind the gas station? But shit, it was a Tuesday... I dunno.\"",
+          "old": "Không biết nữa... Có lũ nghiện đánh nhau sau trạm xăng? Mà mẹ kiếp, mới thứ Ba thôi... Không biết.",
+          "vi": "Tôi không rõ... Hình như có đám nghiện đánh nhau sau trạm xăng? Mà mẹ kiếp, cũng chỉ là một ngày thứ Ba thôi... Tôi chịu.",
+          "timecode_s": 58,
+          "why": "Người địa phương kể không chắc và coi đó như chuyện thường, không nói ‘mới thứ Ba’ theo nghĩa còn sớm.",
+          "commits": [
+            "db186ed62c498df2fd0781689f0771bb0f172652",
+            "d3a7d964a5053cb2c0324912946a27510f4ef64e"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 838,
+          "commit": "cfce5db08ceffb44a04312d500effed99bb061b9",
+          "n": 1
+        },
+        {
+          "patch": 871,
+          "commit": "585c6856a0b0ed3f8d2c0fdd65ad4564cbea3d5e",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01183.mp4",
+      "source_sha256": "6532ea0a4adf50e5e35dfebef3c7c39dc74d21921edbc83b14a4acd3fbfd070d",
+      "source_drive_id": "1mWi0fAUAEv8LrgErz5NNc1jwE5-aliTo",
+      "duration_s": 376.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 407,
+          "key": "0x1FB8E97B",
+          "record_id": "final:513:138",
+          "en": "Local",
+          "vi": "Dân địa phương",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s người địa phương làm tài xế RydeMe. 226s Lucia cảm thán ngắn, 274–370s menu quần áo, không chốt khóa cảm thán."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 407,
+          "commit": "2ad851ad42e9f9065ba324fe96ee49ece97c4b5a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01184.mp4",
+      "source_sha256": "6f4f21a1a414a7ef4d32920c422e96783030a1daee5b8a0dcc2daea7659d1a16",
+      "source_drive_id": "1UFkhXOXhnvC8EQ7t_B2XTARAizvM0IN8",
+      "duration_s": 374.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s có số bộ đồ trong cốp, 178–250s là thao tác chọn lớp trang phục; giao diện, không phải hội thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01185.mp4",
+      "source_sha256": "8e81439f1c2f671f70d4ff063fef34bd8edbb3943dc9d623077e9a6822238f55",
+      "source_drive_id": "1Iks9XxoYPygO9Wl7Nc0pZTkgh-BTWEL7",
+      "duration_s": 373.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 734,
+          "key": "0x121A16D8",
+          "record_id": "story000:218:103",
+          "en": "Guest",
+          "vi": "Khách",
+          "timecode_s": 226
+        },
+        {
+          "patch": 734,
+          "key": "0x6B18C466",
+          "record_id": "story000:218:69",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        },
+        {
+          "patch": 738,
+          "key": "0x6EC46FD7",
+          "record_id": "story000:239:57",
+          "en": "Staff",
+          "vi": "Nhân viên",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "202s Lucia ngắt lời; 226s Staff nói thư giãn và Guest nói lời riêng đồng thời, không gán nhầm. 322s chuyển qua bài tập có điểm HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "734",
+          "key": "0x6B18C466",
+          "rec": "story000/218/69",
+          "en": "Dude. Shut up...",
+          "old": "Ông bạn. Câm đi...",
+          "vi": "Thôi. Im đi...",
+          "timecode_s": 202,
+          "why": "‘Dude’ là tiếng càu nhàu trước khi ngắt lời; không áp đặt người nghe nam.",
+          "commits": [
+            "562cdb37db1c300e0538b2d67dfddc3180925aa8",
+            "87cc27a3242ce0244c4dc88b424af56697aefcd4"
+          ]
+        },
+        {
+          "patch": "738",
+          "key": "0x6EC46FD7",
+          "rec": "story000/239/57",
+          "en": "\"We are sitting with the stillness, filling our bodies with gentle golden quiet...\"",
+          "old": "Mình ngồi cùng sự tĩnh lặng, để cơ thể ngập trong tĩnh lặng dịu dàng ánh vàng...",
+          "vi": "Mình ngồi yên, để sự tĩnh lặng dịu êm như ánh vàng lan khắp cơ thể...",
+          "timecode_s": 226,
+          "why": "Lời hướng dẫn thư giãn chậm rãi, giữ hình ảnh ánh vàng và bỏ cụm dịch cứng.",
+          "commits": [
+            "4d42cb078a5f61f9b96bd2e714b89f544f526130",
+            "62940a15f063f31209511b37a7b0e717c21abaa7"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 734,
+          "commit": "2d7e6ad947eec20e65a392bea2f86a1319aa740f",
+          "n": 2
+        },
+        {
+          "patch": 738,
+          "commit": "d8d34b16997e65be62ebce277df483f76f763a14",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01186.mp4",
+      "source_sha256": "5304f4c3eea6a789d7d0e2d125312530143187cb178dea6f0d5c776e031d69c0",
+      "source_drive_id": "1tWagIM7kCzixK0MoUz3iXAuv8XeHaVfa",
+      "duration_s": 375.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Cardio Workout và 178–346s Reps là giao diện thể dục. ‘Reps’ đếm lần lặp, không phải số hiệp hay nhãn người nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01182.mp4"
+    "part_01187.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -14360,6 +14573,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1182,
-  "last_sequential_clip": 1181
+  "files_sample_reviewed_count": 1187,
+  "last_sequential_clip": 1186
 }
