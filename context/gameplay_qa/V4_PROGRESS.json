@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:17:59.901Z",
+  "updated_at": "2026-12-17T02:24:07.122Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2591,
-  "translation_edit_count": 366,
+  "new_tag_rows_count": 2596,
+  "translation_edit_count": 367,
   "files_sample_reviewed": [
     {
       "filename": "part_01200.mp4",
@@ -12126,11 +12126,186 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01522.mp4",
+      "source_sha256": "8050e9bf52b50e8116c49407d4c4c38cf21df71b5d6820df8bb40403a3e3e0fd",
+      "source_drive_id": "19QUmD0Lh0Hm8dtX4uqsi53WS3yLxg9-C",
+      "duration_s": 378,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1095,
+          "key": "0x19AADC58",
+          "record_id": "story000:1016:683",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 250
+        },
+        {
+          "patch": 1097,
+          "key": "0xBF2C385B",
+          "record_id": "story000:1016:1384",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cal suy đoán trong cuộc gọi; tin Mattia là UI. Jason đọc điều khoản BuckMe của hai người, Lucia khen anh tìm hiểu kỹ, không phải làm bài tập."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1095",
+          "key": "0x19AADC58",
+          "rec": "story000/1016/683",
+          "en": "\"Hey, so, I've been reading the small print on our BuckMe accounts.\"",
+          "old": "Này, tôi đang đọc phần chữ nhỏ trong tài khoản BuckMe của mình.",
+          "vi": "Này, anh đang đọc kỹ mấy điều khoản in chữ nhỏ của tài khoản BuckMe hai đứa mình.",
+          "timecode_s": 250,
+          "why": "Lucia khen đã tìm hiểu kỹ trong cùng đoạn; small print là điều khoản và our là của cả hai.",
+          "commits": [
+            "2823d6f4dbd1af10f1bf129fbfb16b0ee026d9e9",
+            "2294ed450e5564806ff00126b008c9ab671dbb7f"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1095,
+          "commit": "99e14c497198608ea35449a57cb731d805d3afeb",
+          "n": 1
+        },
+        {
+          "patch": 1097,
+          "commit": "6c4c459b326153e40061b1a0ac037f528e391f9e",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01523.mp4",
+      "source_sha256": "a5419ed8903808ba8901f88ef5cda001ded81e3fa89084a1809db8dc001e8016",
+      "source_drive_id": "1qD8BchWotdA18o1byePamdwX2jlkOqin",
+      "duration_s": 48,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đoạn ngắn lái xe, chỉ đường GPS, không có phụ đề rõ trong khung mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01524.mp4",
+      "source_sha256": "4c5b172427825f69f88537e77769973b1870c26017f9c99b497df7f41488c7f6",
+      "source_drive_id": "1awI0EDrVnu291F5HwAe-_RN2MZ7o7ck2",
+      "duration_s": 426,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1000,
+          "key": "0x14531EDD",
+          "record_id": "story000:849:11822",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason báo có người ngay sau, on your six là hướng tương đối. Load Saved Game là giao diện, không phải thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1000,
+          "commit": "3251d44c0014a973ce19cb4bda40733e55d37935",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01525.mp4",
+      "source_sha256": "2e2c00b77e1c3baf35d311a3b105c348b63fdc7ef4f1380f16fbd1fb1eb0c30e",
+      "source_drive_id": "1h2tWnfPMpyvJxkJ3xuXeagqFHFrFiPjT",
+      "duration_s": 420,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia nhận lời qua điện thoại; Jason nói đang lánh mặt, đoạn cửa hàng có Criminal nói tiếng Tây Ban Nha; tin nhắn Mattia độc lập."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01526.mp4",
+      "source_sha256": "268817da7b28a96d1fac8965c57354b2faca299670968421c71a0d89ab582542",
+      "source_drive_id": "1u3WuqFzGMYlYz9shvnAuJis53KQEHpQF",
+      "duration_s": 426,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1094,
+          "key": "0x2C96C958",
+          "record_id": "story000:1016:219",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1095,
+          "key": "0x75305A8E",
+          "record_id": "story000:1016:642",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason gọi Méndez là đại úy VCPD và suy đoán vụ đấu giá quá tầm; Lucia nhắc chú. Giữ tách tin nhắn, lời Tourist và UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1094,
+          "commit": "f3b5ddec27ee23c600f39fa15d47b9a6ee05e8a0",
+          "n": 1
+        },
+        {
+          "patch": 1095,
+          "commit": "8be52a81b73f8d5edf79169bb9e4e029269f2fdb",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01522.mp4",
-    "part_01523.mp4"
+    "part_01527.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -12604,6 +12779,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1522,
-  "last_sequential_clip": 1521
+  "files_sample_reviewed_count": 1527,
+  "last_sequential_clip": 1526
 }
