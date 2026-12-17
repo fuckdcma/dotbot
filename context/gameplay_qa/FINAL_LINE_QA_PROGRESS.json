@@ -1664,7 +1664,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T13:26:09.945Z",
+  "updated_at": "2026-12-17T13:26:18.550Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -1672,28 +1672,28 @@
     "rebuild": "Collect exact keyed rows from V4 progress + pinned archives; only count exact record_id, key and timed cue."
   },
   "last_run": {
-    "scheduled_utc": "2026-12-17T10:51:20Z",
-    "latest_verified_qa_utc": "2026-12-17T10:56:34.470Z",
-    "updated_utc": "2026-12-17T10:56:34.470Z",
-    "schedule_to_qa_seconds": 314,
+    "scheduled_utc": "2026-12-17T13:23:56.588807Z",
+    "latest_verified_qa_utc": "2026-12-17T13:26:09.945Z",
+    "updated_utc": "2026-12-17T13:26:18.550Z",
+    "schedule_to_qa_seconds": 133,
     "start_cursor": {
-      "patch": "018",
-      "next_source_row": 1
-    },
-    "end_cursor": {
       "patch": "019",
       "next_source_row": 51
     },
-    "delta": {
-      "patches_finished": 1,
-      "source_rows_structural_checked": 1000,
-      "source_rows_semantic_reviewed": 550,
-      "rows_with_exact_gameplay_cue": 1,
-      "rows_corrected_and_verified": 55,
-      "rows_in_pending_evidence_queue": 79
+    "end_cursor": {
+      "patch": "019",
+      "next_source_row": 216
     },
-    "notes": "Chốt patch 018 (500 dòng) và 50 dòng đầu patch 019. Patch 018: loại một từ cấm ở dòng 495, không còn năm cụm cấm hay cách dịch lệch Dispatch trong phần đã kiểm; 500 dòng bản tagged khớp bản chuẩn. Đối chiếu nhãn Hostage/Con tin từ cue V4 đã lưu, không nghe lại hay xác minh người nghe. Sổ cue: context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_018_archived_cue_closeout.json @ 5147550c823a9f83c7906a218131bb0b4bc2e30b.",
-    "cutoff_reason": "Chốt patch 018 và lô đầu patch 019; chưa dùng hết khung 30 phút."
+    "delta": {
+      "patches_finished": 0,
+      "source_rows_structural_checked": 0,
+      "source_rows_semantic_reviewed": 165,
+      "rows_with_exact_gameplay_cue": 0,
+      "rows_corrected_and_verified": 13,
+      "rows_in_pending_evidence_queue": 26
+    },
+    "notes": "Lượt chạy ngay sau khi bật lại lịch: rà dòng 51–215 của patch 019, sửa 13 dòng và đọc lại, không bổ sung cue; patch chưa chốt.",
+    "cutoff_reason": "Lưu ba lô đã đọc lại; chưa dùng hết khung 30 phút."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
