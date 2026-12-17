@@ -29,7 +29,7 @@
     "patches_finished": 33,
     "source_rows_structural_checked": 16499,
     "source_rows_semantic_reviewed": 16499,
-    "rows_with_exact_gameplay_cue": 19,
+    "rows_with_exact_gameplay_cue": 21,
     "rows_corrected_and_verified": 2491,
     "rows_in_pending_evidence_queue": 2681
   },
@@ -2676,7 +2676,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T16:58:43.343Z",
+  "updated_at": "2026-12-17T16:58:49.704Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -2685,29 +2685,29 @@
   },
   "last_run": {
     "scheduled_utc": "2026-12-17T16:51:20Z",
-    "actual_start_utc": "2026-12-17T16:51:03.436Z",
-    "latest_verified_qa_utc": "2026-12-17T16:55:58.185Z",
-    "updated_utc": "2026-12-17T16:56:05.047Z",
-    "schedule_to_qa_seconds": 278,
-    "actual_to_qa_seconds": 294,
+    "actual_start_utc": "2026-12-17T16:51:20.000Z",
+    "latest_verified_qa_utc": "2026-12-17T16:58:43.343Z",
+    "updated_utc": "2026-12-17T16:58:49.704Z",
+    "schedule_to_qa_seconds": 443,
+    "actual_to_qa_seconds": 443,
     "start_cursor": {
       "patch": "031",
       "next_source_row": 1
     },
     "end_cursor": {
-      "patch": "033",
+      "patch": "034",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 2,
-      "source_rows_structural_checked": 1000,
-      "source_rows_semantic_reviewed": 1000,
-      "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 124,
-      "rows_in_pending_evidence_queue": 233
+      "patches_finished": 3,
+      "source_rows_structural_checked": 1500,
+      "source_rows_semantic_reviewed": 1500,
+      "rows_with_exact_gameplay_cue": 2,
+      "rows_corrected_and_verified": 190,
+      "rows_in_pending_evidence_queue": 359
     },
-    "notes": "Đã chốt bản rà nghĩa 031 và 032, không còn từ cấm trong hai patch đã chốt.",
-    "cutoff_reason": "Mốc giữa lượt; tiếp tục từ 033/1."
+    "notes": "Chốt 031–033, quét lại năm từ cấm. Đã khớp cue lưu trữ cho 030 (đối chiếu bổ sung, không cộng dòng) và 032. Không quy câu đã rà nghĩa là đã xác minh ngữ cảnh.",
+    "cutoff_reason": "Mốc lưu định kỳ giữa lượt; tiếp tục ngay từ 034/1."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
@@ -2782,6 +2782,18 @@
       "commit": "4f64613f304db820898ebb7c04a7f0d16ccffa7c",
       "patch": "029",
       "verified_rows": 2
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_030_archived_cue_closeout.json",
+      "commit": "ac065624c7e3ce1afdbb3e163d8d6018e0ab3247",
+      "patch": "030",
+      "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_032_archived_cue_closeout.json",
+      "commit": "a8e7f276eaa0bb0d8b575d867e21dfd696e2d25a",
+      "patch": "032",
+      "verified_rows": 1
     }
   ]
 }
