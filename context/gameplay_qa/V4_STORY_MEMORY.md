@@ -720,3 +720,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01211/202s ‘hole two’ là lỗ golf số 2; 298s Lucia nói về Mamba ở Leaf Links, Cop có tag riêng. 01212/34s Lucia nói người kia không thích hợp tác, không phải thiếu kỹ năng làm nhóm (1093/0xB176815F).
 - 01218/21s Yasmani gọi món vừa nhận là Diamond Plate, đối chiếu thoại trước đó 01209/130s xác nhận dây chuyền Covgari. Đã sửa 784/0xEC23010D và ghi glossary theo cảnh; từ trùng trong ngữ cảnh vật liệu không áp quy tắc này.
 - 01220/13s Randy nhìn xe Toros móp, chơi chữ bò tót rồi đánh dấu đã xong một chiếc (794/0x3FE665FE). 01223/226s Whitetail Doe là nhãn hươu đuôi trắng cái trên HUD, không phải tag nhân vật.
+
+### V4 01225–01234: người dẫn trò và trường đua Beau
+- 01226/10s vòng cổ trong lời đe dọa là thứ để người nói phòng bất trắc, không phải hợp đồng bảo hiểm (935/0xCACC8D5F). Cùng voice ID hiện Man trước rèm, Hunter từ 130s. 01227/130s Robot Voice là cue riêng với Hunter 106s; sau đó là cảnh Moreau River.
+- 01230/226s Stranger xuất hiện trước tag Beau. 274s câu gọi đích danh Jason nên chọn biến thể Jason. 01231/34–82s vòng làm quen, vòng bấm giờ, rồi về khu pit; Wade mời vào nhóm chat, không phải lời Beau.
+- 01234/13s Floyd Martin, 29s Chester Fuller. Chester chỉ tuyên bố nhắm ngôi đầu (1143/0xF706B914), không công bố đã đứng nhất.
