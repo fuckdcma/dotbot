@@ -761,3 +761,10 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01345/13s Marta “Bebé” thốt lên lúc bị bỏ xa, cuộc đua còn vòng 1/2 (1147/0xCD76359B). 01347 quần áo theo yêu cầu của de León và quyền được vào nhà là các câu Security Guard riêng.
 - 01349 Andrés khoe/đùa về phim; 01350/178s bands for the booth là vòng tay vào khu ghế riêng. 01351/250s Hector bảo Marti dẫn khách; 01353/274s Andrés khoe lượt xem, lời dưới dấu ~n~~m~ vẫn chưa gán. 01355–01357 phân biệt ‘rolling’ là phê và ‘coming down’ là tụt phê trong cảnh này.
 - 01361/10s Bailey đọc PEACH, chữ dưới mờ chưa gán. 178s Truth Exchange là nghi thức của nhóm; Whisper là tên vai hội viên. 01362/10s Andy nói với Lucia thân mật (807/0x23EFC13E), 178s Felix hiện tag Tender nhưng tự xưng Ten riêng của Cecilia; không đánh đồng tag hiển thị với chức danh tự xưng.
+
+### V4 01366–01390: Dre’Quan, Velvet Palm Motel, Mr. Mangrove và Rafa
+- 01366–01370: Dre’Quan nói về băng ở nhà và công việc tạo mối ở hãng; 01367/274s có hai nhãn sáng Security Guard và Dre’Quan. 01370/154s Briana cảm ơn việc mang bản ghi kín đáo (745/0x6841B0A0); bản hiện hành đã đúng.
+- 01374–01377: Andrea nói về nhập vai; Lucia đề cập máy ảnh và chi phí thi đấu; ở motel, tin nhắn Andrea là UI, nhãn Raina chỉ áp cho dòng sáng. 01377 tách cuộc trò chuyện với Kordell cạnh hồ bơi khỏi đoạn bay với Pete.
+- 01378–01381: Không đồng nhất các biến thể của Pete qua giờ hẹn. Tag Mister Mangrove riêng với Kirk; lời về Sherrick là điều nhân vật nói hay đoán, không phải xác nhận độc lập.
+- 01382/250–274s: Karim kể gửi đồ qua bưu điện tới nhà KG, Jason hỏi xác nhận người nhận; sửa cách hiểu “gửi thư” (871/0x6479E5D6). 
+- 01385–01390: Petra nói Papi với César; chuyện mất trí nhớ và anh em sinh đôi là vai diễn do Andrés kể. Rafa gọi Andrés là bố ở 01388/226s; Andrés và Lucia cùng hiện tag sáng tại 01389/13s. Nhiều biến thể lời của Rafa về Diego chưa phân biệt được; không suy từ chữ trùng.
