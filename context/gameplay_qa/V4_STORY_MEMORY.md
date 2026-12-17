@@ -699,3 +699,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01178/298s Cop số ít theo tag, 322s Lucia báo cớm tiếp tục kéo tới; bản live đã đúng. 01181/58–82s Yasmani nói ở quầy, khác Locals ở 250s.
 - 01182/58s người địa phương kể vụ ẩu đả một cách lưỡng lự, ‘it was a Tuesday’ bông đùa như chuyện thường ngày (838/0x0807FB45), không phải ‘mới thứ Ba’. 01183/106s câu giao tiếp của tài xế RydeMe.
 - 01185/202s Lucia nói cụt lủn để ngắt lời, không tự gán người nghe nam. 226s Staff hướng dẫn thư giãn và Guest chen lượt độc lập. 01186/178–346s Reps trên HUD thể dục là số lần lặp, không phải số hiệp.
+
+### V4 01187–01191: phòng tập, Billy gọi Lu và Andy chào thân mật
+- 01187/10–34s Fitness Attendant là nhân viên phòng tập. 58–202s Celine than bài tập khó rồi nhại lời Fernando; tag vẫn là Celine, không phải Fernando trực tiếp nói.
+- 01189/29–37s Billy gọi Lucia là Lu, ‘take tips’ là học hỏi, không phải tiền boa.
+- 01190/245–252s căn theo câu Lucia ngay trước nên chọn đúng nhánh Yasmani nói với Lucia (784/0xE50045DD), không gán sang bản Jason cùng câu. 318–322s Tyrone nhắc tên Bare With Me, hai khóa Lucia đáp trùng lời chưa phân biệt. 365s trở đi là cuộc gọi riêng với Andy.
+- 01191/2–10s Andy và Lucia chào thân thiết, không phải Lucia gọi Jason (CONV_314_0182). Khi QA cuối rà đồng bộ ‘thương/yêu bà’ với bản Andy hiện dùng ‘thương bà’. 34–58s Nail Tech hỏi mẫu móng, sau đó mở bảng kiểu (459/0x58B85AB1).
