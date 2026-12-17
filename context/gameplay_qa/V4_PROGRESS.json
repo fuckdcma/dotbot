@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T01:53:01.071Z",
+  "updated_at": "2026-12-17T01:54:38.858Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2510,
+  "new_tag_rows_count": 2519,
   "translation_edit_count": 363,
   "files_sample_reviewed": [
     {
@@ -9664,10 +9664,229 @@
           "n": 2
         }
       ]
+    },
+    {
+      "filename": "part_01449.mp4",
+      "source_sha256": "ceaa2c8a0236d8f51edddc224485a588a7add6403e91060e243ffd7aa17ef932",
+      "source_drive_id": "1wuvV-AKWPCGQ0ZYzEWUMlJCwmkwi6ZK-",
+      "duration_s": 379.200667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 663,
+          "key": "0x9A574833",
+          "record_id": "story000:77:205",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        },
+        {
+          "patch": 665,
+          "key": "0x13B0F5F2",
+          "record_id": "story000:77:1370",
+          "en": "Francisco",
+          "vi": "Francisco",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia nhắc Janice trong cảnh xác thực; chưa thay cách hiểu lời giới thiệu nếu chỉ dựa khung phụ đề này. 130s Francisco và Vault Manager có hai nhãn sáng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 663,
+          "commit": "f8f751ad41a96f143740cdc5981f441ebaeeca34",
+          "n": 1
+        },
+        {
+          "patch": 665,
+          "commit": "90be9560ff0f73461d787d7eadba7674ea1911bc",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01450.mp4",
+      "source_sha256": "f107f7369284d3d536de2e0dfe3cc5ea1d15615ca32d4a7a56189d8ee7331e36",
+      "source_drive_id": "1LzCeOijOGmBDjRAaXyAJ6djfoH-HTnB_",
+      "duration_s": 385.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 664,
+          "key": "0xAC4B192C",
+          "record_id": "story000:77:661",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        },
+        {
+          "patch": 665,
+          "key": "0xCD4C2C9F",
+          "record_id": "story000:77:1142",
+          "en": "Vault Manager",
+          "vi": "Quản lý kho két",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia ví các cửa như đang bị dẫn qua nhà tù, không nói họ đang ở tù. Vault Manager gọi bảo vệ ở 250s."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 664,
+          "commit": "310aa81f3e8309b6ad9f94462602d53fb6ee44d8",
+          "n": 1
+        },
+        {
+          "patch": 665,
+          "commit": "cf8c0a5340ac3e3374e806127cd3692c0dcbf86f",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01451.mp4",
+      "source_sha256": "96c20021db92cb7ab72566820c5002f2e4029fa81f4eabd7122f4d1b3515d30b",
+      "source_drive_id": "1PXjXMXep_3hCu8QLHD8vJsaaFqNcY1F3",
+      "duration_s": 374.933333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 663,
+          "key": "0x982B40BA",
+          "record_id": "story000:77:10",
+          "en": "Kordell",
+          "vi": "Kordell",
+          "timecode_s": 130
+        },
+        {
+          "patch": 665,
+          "key": "0xC4C0F18D",
+          "record_id": "story000:77:1285",
+          "en": "Nate",
+          "vi": "Nate",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Nate gọi Juice; Francisco gọi Omar. Chữ Omar mờ tại 178s không gán một cách máy móc theo nhãn Francisco."
+      ],
+      "pending_records": [
+        "82s hai bản ghi lời Raul trùng nguyên văn."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 663,
+          "commit": "7cc8c6a9b48c7ab8b0f4a3b6a0edf5faceab774c",
+          "n": 1
+        },
+        {
+          "patch": 665,
+          "commit": "d5d278f5a362e6517071ad2dd9cd323b9f73b0c9",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01452.mp4",
+      "source_sha256": "31ae801e26393ab74804ce307e79033fe7a21a891fcc9ef86f3aae39bca6c933",
+      "source_drive_id": "1v2OvQgpEaF82ZvSffJmh8DWztlCYJg_W",
+      "duration_s": 380.734,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 663,
+          "key": "0x596C09E8",
+          "record_id": "story000:77:242",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lời Lucia về Raul là điều kiện nếu máy bay cất cánh, không khẳng định chuyện đã xảy ra. Các đáp mờ ở 10s/106s/130s/370s không nhập với nhãn sáng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 663,
+          "commit": "61708f3f37b0654da591d82cce7d78598a280a93",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01453.mp4",
+      "source_sha256": "cbbdd35d08d8c7dd0f592fbcb3780e891af0fd8b08824914929ab497ce9fd252",
+      "source_drive_id": "1-f8hODdpzO84v1a_st3GGVbXj0RBBPXi",
+      "duration_s": 340.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 665,
+          "key": "0x66E22762",
+          "record_id": "story000:77:1014",
+          "en": "Omar",
+          "vi": "Omar",
+          "timecode_s": 322
+        },
+        {
+          "patch": 666,
+          "key": "0x7A1078C8",
+          "record_id": "story000:77:1452",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "226s Jason và Karim đều hiện tag sáng; 82s Tourist và Locals xen lượt, giữ chú thích Tây Ban Nha. Omar gọi Cisco trong cảnh riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 665,
+          "commit": "f9dca85ff82cdbaa0f1253a047708484adebb98c",
+          "n": 1
+        },
+        {
+          "patch": 666,
+          "commit": "d77c5e7112f00cb3ceaa2f0ec2c0f6f1d7b2c636",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01449.mp4"
+    "part_01454.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -10123,6 +10342,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1449,
-  "last_sequential_clip": 1448
+  "files_sample_reviewed_count": 1454,
+  "last_sequential_clip": 1453
 }
