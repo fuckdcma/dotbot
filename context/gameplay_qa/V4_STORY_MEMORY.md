@@ -694,3 +694,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01168/21s bản ghi 281/0xB5D0DABB hiện Staff Member ở cảnh này nhưng đã có Hostage ở cảnh khác. Giữ cả bằng chứng, không đổi nhãn toàn cục. Sửa câu van xin cho tự nhiên. 01169/130s Lucia nói tình hình căng; câu hiện trên GitHub đã đúng, không tính thêm lượt sửa.
 - 01173/130–178s Andy yêu cầu cầm điện thoại để quay và nói về vị mát khi thở ra, sau đó chọn nhạc kết; 370s là NPC mỉa ‘khó ở’, không phải Andy (102/0xF7598B92).
 - 01174/178s Lucia gọi Jason thân mật. 01175/21s là hai tag Cops/Jason đồng thời; 37s phần cuối lời Hostage không thuộc tag Cops. 01176/106s Jason ‘I dig it’ = thích/ưng.
+
+### V4 01178–01186: Yasmani, thời thế của lời kể và thư giãn
+- 01178/298s Cop số ít theo tag, 322s Lucia báo cớm tiếp tục kéo tới; bản live đã đúng. 01181/58–82s Yasmani nói ở quầy, khác Locals ở 250s.
+- 01182/58s người địa phương kể vụ ẩu đả một cách lưỡng lự, ‘it was a Tuesday’ bông đùa như chuyện thường ngày (838/0x0807FB45), không phải ‘mới thứ Ba’. 01183/106s câu giao tiếp của tài xế RydeMe.
+- 01185/202s Lucia nói cụt lủn để ngắt lời, không tự gán người nghe nam. 226s Staff hướng dẫn thư giãn và Guest chen lượt độc lập. 01186/178–346s Reps trên HUD thể dục là số lần lặp, không phải số hiệp.
