@@ -30,7 +30,7 @@
     "source_rows_structural_checked": 1499,
     "source_rows_semantic_reviewed": 1394,
     "rows_with_exact_gameplay_cue": 1,
-    "rows_corrected_and_verified": 57,
+    "rows_corrected_and_verified": 55,
     "rows_in_pending_evidence_queue": 89
   },
   "ledgers": [
@@ -91,14 +91,15 @@
     },
     {
       "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_001_421_499.json",
-      "commit": "15bbe0ad3e1e1acd5ec6aa01109ab04426b88720",
+      "commit": "1cc93975ed7b6d9be988cd901817786ebf66a7da",
       "patch": "001",
       "range": [
         421,
         499
       ],
       "structural_rows": 499,
-      "semantic_rows": 79
+      "semantic_rows": 79,
+      "supersedes_commit": "15bbe0ad3e1e1acd5ec6aa01109ab04426b88720"
     },
     {
       "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_002_1_100.json",
@@ -222,7 +223,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T03:58:19.629Z",
+  "updated_at": "2026-12-17T03:59:01.759Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -240,5 +241,17 @@
     "path": "context/gameplay_qa/final_line_qa/RESTART_20261217_PRIOR_PASS.json",
     "commit": "e7b0c26da3f5988980a48453cfafa62f890ef546",
     "old_checkpoint": "50d123488be43d0525ac974dfb723cace79c8816"
-  }
+  },
+  "errata": [
+    {
+      "patch": "001",
+      "wrong_record": "0x02F31DA9",
+      "physical_line": 443,
+      "record_id": "final:0:441",
+      "restored_commit": "88a274aaf23516625951c46569f55fb10114cc51",
+      "ledger_commit": "1cc93975ed7b6d9be988cd901817786ebf66a7da",
+      "change_count_adjustment": -2,
+      "scope": "Only one translation actually differed in the final patch 001 batch; the other logged change was identical. Verified restored entire patch matches prior verified blob."
+    }
+  ]
 }
