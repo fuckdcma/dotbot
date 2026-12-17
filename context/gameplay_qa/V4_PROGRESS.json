@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:58:11.576Z",
+  "updated_at": "2026-12-17T01:00:00.878Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2273,
-  "translation_edit_count": 350,
+  "new_tag_rows_count": 2284,
+  "translation_edit_count": 351,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -18714,10 +18714,252 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_01313.mp4",
+      "source_sha256": "1e3b1dcb4eda421c464fa5d923335d3d03c99bfc292515d3b9c9eb95958caa5b",
+      "source_drive_id": "1fXa46952Y31p6HVUqkrniPmCDhZQVcM0",
+      "duration_s": 438.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 669,
+          "key": "0x719E4FBE",
+          "record_id": "story000:81:401",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "322s Tourist nói mỉa; 370s Jason bảo chỉ được dặn tới, 394s chữ hướng dẫn trên HUD là riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 669,
+          "commit": "a8f1969cefdc4a9b8e720d278d82c05fe8d381c0",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01314.mp4",
+      "source_sha256": "44c485c8becbf4aa9c11e11b9d735af40f26cc88782289cbae6f2d631b593dc4",
+      "source_drive_id": "1sZubAAbwpWp4ck0f2jy0ZvVl3l0GTi4g",
+      "duration_s": 438.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 669,
+          "key": "0x00049D30",
+          "record_id": "story000:81:339",
+          "en": "Omar",
+          "vi": "Omar",
+          "timecode_s": 34
+        },
+        {
+          "patch": 669,
+          "key": "0xC0AE1D58",
+          "record_id": "story000:81:337",
+          "en": "Omar",
+          "vi": "Omar",
+          "timecode_s": 58
+        },
+        {
+          "patch": 669,
+          "key": "0x06DF9230",
+          "record_id": "story000:81:53",
+          "en": "Omar",
+          "vi": "Omar",
+          "timecode_s": 226
+        },
+        {
+          "patch": 669,
+          "key": "0xC620D0A1",
+          "record_id": "story000:81:20",
+          "en": "Omar",
+          "vi": "Omar",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 669,
+          "key": "0xE04ADE9D",
+          "record_id": "story000:81:375",
+          "en": "Omar",
+          "vi": "Omar",
+          "timecode_s": 10
+        }
+      ],
+      "observations": [
+        "10–58s Omar xét hồ sơ và nhắc cà phê. 34s là vế sau câu điều kiện về quy trách nhiệm tại sân bay, không gán ‘nằm trên vai’. 226–346s Omar hướng dẫn công việc."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "669",
+          "key": "0x00049D30",
+          "rec": "story000/81/339",
+          "en": "\"Vice City International, it's on you, not me.\"",
+          "old": "Sân bay Quốc tế Vice City nằm trên vai ông, không phải tôi.",
+          "vi": "Sân bay Quốc tế Vice City thì ông chịu trách nhiệm, không phải tôi.",
+          "timecode_s": 34,
+          "why": "Câu nối từ khóa 0x2E3F79A5 cùng cutscene; ‘it’s on you’ nói trách nhiệm nếu việc trước đó xảy ra, không phải sân bay nằm trên vai.",
+          "commits": [
+            "c8684c3f9bbfe6c5ab0d4af8720a62fccbf08ade",
+            "0b4843ef455a6b8dc8634395e3b91b8d9413cb67"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 669,
+          "commit": "2ee896bf617c61746ad8399c0bb47f9160c3c702",
+          "n": 4
+        }
+      ]
+    },
+    {
+      "filename": "part_01315.mp4",
+      "source_sha256": "f8bf7a124639e5e6fd220eee272b2156108a9df3ff37373545e03a52247640d6",
+      "source_drive_id": "1R-LUQctPm_LX23j5QFbAksjqCcoZh_xD",
+      "duration_s": 444.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 669,
+          "key": "0x68C80B1F",
+          "record_id": "story000:81:281",
+          "en": "Omar",
+          "vi": "Omar",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Omar và Staff Member có hai tag. 58s Omar liệt kê bài tập chứ không phải thiết bị sân bay; 202s nói về nicotine; 226s chuyển sang Karim, 322s Security Guard."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 669,
+          "commit": "a67fc965c2bfc1ed72cd7d0a6d2d72d3dd946e2d",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01316.mp4",
+      "source_sha256": "c551610fd439d37341df6b972b28bfea0552cc76d5c6e2574eb16f0c22c7a11d",
+      "source_drive_id": "19h_UmMWElbRQUo57Qp-boMvido3IYQsS",
+      "duration_s": 438.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 669,
+          "key": "0xEEA8BC81",
+          "record_id": "story000:81:324",
+          "en": "Worker",
+          "vi": "Công nhân",
+          "timecode_s": 10
+        },
+        {
+          "patch": 752,
+          "key": "0x5DC0B3A0",
+          "record_id": "story000:274:301",
+          "en": "Dre'Quan",
+          "vi": "Dre'Quan",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Worker nói đã làm hai ca đêm. 58s Jason là tin nhắn; 202–346s Dre’Quan nói ở cảnh cửa hàng/đường phố, không nối với Worker."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 669,
+          "commit": "62de3620d5c5ba06bfa96cf497bd56b13721708a",
+          "n": 1
+        },
+        {
+          "patch": 752,
+          "commit": "c367f4d723444b2abc88e0c9aa4b21f128f78631",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01317.mp4",
+      "source_sha256": "7a495d8b132e87ef367ae05048970cf4435d027d9985efaa67726478a48538c9",
+      "source_drive_id": "1vwD50U_2-GxHi6BCUpg0ELoDRLQEydn5",
+      "duration_s": 438.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 752,
+          "key": "0x4CE569D0",
+          "record_id": "story000:274:142",
+          "en": "Dre'Quan",
+          "vi": "Dre'Quan",
+          "timecode_s": 58
+        },
+        {
+          "patch": 752,
+          "key": "0xAAF36EF8",
+          "record_id": "story000:274:217",
+          "en": "Dre'Quan",
+          "vi": "Dre'Quan",
+          "timecode_s": 418
+        },
+        {
+          "patch": 752,
+          "key": "0x15FACE35",
+          "record_id": "story000:274:208",
+          "en": "Dre'Quan",
+          "vi": "Dre'Quan",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Dre’Quan nói chốt show, không phải đặt chỗ; 154s yêu cầu đổi chiếc đồng hồ bị lỗi. 346s tên bộ quần áo là UI; 418s Dre’Quan nói thà quen người khó chịu còn hơn người lạ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 752,
+          "commit": "8392646918909d813bce6b0e2a6ed879890480ad",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01313.mp4"
+    "part_01318.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -19129,6 +19371,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1313,
-  "last_sequential_clip": 1312
+  "files_sample_reviewed_count": 1318,
+  "last_sequential_clip": 1317
 }
