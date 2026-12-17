@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:38:56.254Z",
+  "updated_at": "2026-12-17T00:40:27.275Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2227,
-  "translation_edit_count": 347,
+  "new_tag_rows_count": 2234,
+  "translation_edit_count": 348,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -17210,10 +17210,214 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01265.mp4",
+      "source_sha256": "30a6ca735d9f31f3f2b627a06305c88897e2632a92e04f8b8a623ac2e16bd243",
+      "source_drive_id": "13Fj7h3DnVCGCf2D6-qXp9R1i9rHd-hMN",
+      "duration_s": 344.9,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 761,
+          "key": "0x27C5B784",
+          "record_id": "story000:295:73",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 322
+        },
+        {
+          "patch": 1024,
+          "key": "0xB71114BA",
+          "record_id": "story000:867:3995",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 226
+        },
+        {
+          "patch": 1040,
+          "key": "0x453B310C",
+          "record_id": "story000:867:11984",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s và 322s Kolt & Associates là tag nhóm; 106s và 226s là Lucia nói mỉa. Không coi những cá nhân mang tag nhóm là cùng một giọng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 761,
+          "commit": "a78208206d927926ebb86e40703508f9b07764b2",
+          "n": 1
+        },
+        {
+          "patch": 1024,
+          "commit": "9f15c1b00816cf0d0d518b38ef1ca019158c8af5",
+          "n": 1
+        },
+        {
+          "patch": 1040,
+          "commit": "c598718dcdf955e1d86f5129c0b60cd59fd75479",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01266.mp4",
+      "source_sha256": "2388ed2e3f9ab3319671da007e5a85f6766dfbfeac83664d8169cb7cab1f88b1",
+      "source_drive_id": "1qNrsQlUBCdsx0FKLd0mUR_imZHyii6Hu",
+      "duration_s": 343.833979,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 761,
+          "key": "0xC55102B5",
+          "record_id": "story000:295:59",
+          "en": "Kolt & Associates",
+          "vi": "Kolt & Associates",
+          "timecode_s": 34
+        },
+        {
+          "patch": 1020,
+          "key": "0xDFA475A7",
+          "record_id": "story000:867:1718",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10–82s Kolt & Associates, 106s Vagrant, 250s Lucia gọi Jay; phân biệt người được gọi với người nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 761,
+          "commit": "342cc8b03740c47687a6352933ef32bafe1269d9",
+          "n": 1
+        },
+        {
+          "patch": 1020,
+          "commit": "228bd0c332028e347ea93469fa49577b16664f47",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01267.mp4",
+      "source_sha256": "8d7db8bf103c55b400883fb8370b404c010f297d65feb4e17ff7aa3dd2a8acee",
+      "source_drive_id": "1Gm6WULLX_JIdbAoN2mwOc3_cfTRigfUt",
+      "duration_s": 342.800646,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 340,
+          "key": "0x15181501",
+          "record_id": "final:430:126",
+          "en": "Cops",
+          "vi": "Cảnh sát",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s Cops nói qua giọng cảnh báo, tách khỏi giao diện bản đồ/điều khiển nổi lên sau đó."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 340,
+          "commit": "4812b5238f6367699430b96e119af52fa034eaec",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01268.mp4",
+      "source_sha256": "01db92ca066c83defd3f9fd52dfd93a992f6cfb1d2c9739b7507fea9a5240740",
+      "source_drive_id": "1TID6gCHqfsB7ieFrfNnKrqO-DCLnzacD",
+      "duration_s": 346.366667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 867,
+          "key": "0xB27B6116",
+          "record_id": "story000:567:1505",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s Gellhorn Ave; 202s Lucia ngập ngừng xin lỗi Andy qua điện thoại. 298s Lucia’s Furia là mục xe."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "867",
+          "key": "0xB27B6116",
+          "rec": "story000/567/1505",
+          "en": "\"Hi. Andy. Uh, shit, I'm so sorry...\"",
+          "old": "Chào. Andy. Ờ, chết, tôi xin lỗi thật...",
+          "vi": "A-lô, Andy. Ờ, chết thật... Tôi xin lỗi bà nhiều lắm.",
+          "timecode_s": 202,
+          "why": "Cuộc gọi thấy tên Andy; giữ nhịp ngập ngừng và cách xưng hô bạn bè đã kiểm ở 01190–01191.",
+          "commits": [
+            "9c5317111bff0fbfa9544ac9659126874859369b",
+            "22b6a78900fdaeb0f1f88ea5dde47347ea6f2eaa"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 867,
+          "commit": "e60b73aef881d7d2022dc9a3862258f99669a673",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01269.mp4",
+      "source_sha256": "2c058b9d04d61049055a1554fef44fa3c7dbc2ca84c5cad23d1310a18abe680d",
+      "source_drive_id": "1p7Js2zMk0IBlHS8iWDjfSufzO9frde9b",
+      "duration_s": 344.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s biểu tượng cuộc gọi, 274s thông báo UI; 322s Locals phản ứng ‘No, wait!’, câu quá ngắn để chọn biến thể."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01265.mp4"
+    "part_01270.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -17607,6 +17811,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1265,
-  "last_sequential_clip": 1264
+  "files_sample_reviewed_count": 1270,
+  "last_sequential_clip": 1269
 }
