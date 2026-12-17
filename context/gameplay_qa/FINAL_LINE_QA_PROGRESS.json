@@ -4524,7 +4524,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T18:18:24.759Z",
+  "updated_at": "2026-12-17T18:18:32.438Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -4534,28 +4534,28 @@
   "last_run": {
     "scheduled_utc": "2026-12-17T17:51:20Z",
     "actual_start_utc": "2026-12-17T17:50:31.095Z",
-    "latest_verified_qa_utc": "2026-12-17T18:17:21.052Z",
-    "updated_utc": "2026-12-17T18:17:26.616Z",
-    "schedule_to_qa_seconds": 1561,
-    "actual_to_qa_seconds": 1609,
+    "latest_verified_qa_utc": "2026-12-17T18:18:24.759Z",
+    "updated_utc": "2026-12-17T18:18:32.438Z",
+    "schedule_to_qa_seconds": 1624,
+    "actual_to_qa_seconds": 1673,
     "start_cursor": {
       "patch": "056",
       "next_source_row": 141
     },
     "end_cursor": {
       "patch": "067",
-      "next_source_row": 1
+      "next_source_row": 161
     },
     "delta": {
       "patches_finished": 11,
-      "source_rows_structural_checked": 5000,
-      "source_rows_semantic_reviewed": 5360,
+      "source_rows_structural_checked": 5500,
+      "source_rows_semantic_reviewed": 5520,
       "rows_with_exact_gameplay_cue": 6,
-      "rows_corrected_and_verified": 889,
-      "rows_in_pending_evidence_queue": 924
+      "rows_corrected_and_verified": 914,
+      "rows_in_pending_evidence_queue": 957
     },
-    "notes": "Đóng phần còn lại của 056 và trọn 057–066; xác minh 6 mốc nhãn V4. Loại bỏ các từ loại trừ phát hiện trong 062 và 066. Đọc lại tất cả thay đổi đã ghi.",
-    "cutoff_reason": "Mốc giữa lượt; dựa vào thời gian còn lại để mở một nhóm nhỏ của patch kế tiếp."
+    "notes": "Rà phần còn lại patch 056, trọn 057–066 và 160 dòng đầu 067. Đối chiếu chính xác 6 nhãn V4 lưu sẵn theo mã, tên clip và giây. Đã sửa 3 dòng có từ loại trừ trong 062 và 066; cả hai patch không còn từ loại trừ khi đóng. Các dòng thiếu bằng chứng vẫn được phân riêng; không tính kiểm cấu trúc thay cho rà nghĩa.",
+    "cutoff_reason": "Dừng mở nhóm mới khi thời gian làm việc đạt 28 phút, lưu và kiểm lại mốc trước lượt kế tiếp."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
