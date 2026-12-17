@@ -705,3 +705,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01189/29–37s Billy gọi Lucia là Lu, ‘take tips’ là học hỏi, không phải tiền boa.
 - 01190/245–252s căn theo câu Lucia ngay trước nên chọn đúng nhánh Yasmani nói với Lucia (784/0xE50045DD), không gán sang bản Jason cùng câu. 318–322s Tyrone nhắc tên Bare With Me, hai khóa Lucia đáp trùng lời chưa phân biệt. 365s trở đi là cuộc gọi riêng với Andy.
 - 01191/2–10s Andy và Lucia chào thân thiết, không phải Lucia gọi Jason (CONV_314_0182). Khi QA cuối rà đồng bộ ‘thương/yêu bà’ với bản Andy hiện dùng ‘thương bà’. 34–58s Nail Tech hỏi mẫu móng, sau đó mở bảng kiểu (459/0x58B85AB1).
+
+### V4 01192–01201: Santino, nhãn đồng thời và đoàn quay
+- 01192/154s The Inked Mermaid là tiệm xăm trên bản đồ. 01194/274s Santino xác nhận tài xế sắp tới; 322s người địa phương gọi ông Walker, chỉ áp dụng cho lượt chào.
+- 01196/154s Security Guard buông xuôi vì chuyện không đáng bỏ mạng (361/0xC5DDCF33); Staff Member van xin ở tag riêng ngay bên dưới. 01199/10s Cop và Lucia cũng có hai tag đồng thời.
+- 01201/34–178s Dre’Quan nói về dàn cảnh và chuyển động khi quay; câu mờ sau ~n~~m~ ở 178s chưa gán người nói. Roxy 202s và Lucia 322s là các lượt riêng.
