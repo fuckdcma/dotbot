@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T01:54:38.858Z",
+  "updated_at": "2026-12-17T01:56:17.613Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2519,
-  "translation_edit_count": 363,
+  "new_tag_rows_count": 2524,
+  "translation_edit_count": 364,
   "files_sample_reviewed": [
     {
       "filename": "part_01200.mp4",
@@ -9883,10 +9883,183 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01454.mp4",
+      "source_sha256": "a9da15998ae82dd456d57ae87fbbf8caec048c0cdd9fb73e49e9343e4a2ff2c7",
+      "source_drive_id": "1yZnJzWlmHBEybgdIE_jF31TmnrR0jTTG",
+      "duration_s": 37.9,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đoạn ngắn di chuyển cạnh xe, không có phụ đề rõ trong các mốc mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01455.mp4",
+      "source_sha256": "8a1f344ffc08d4862d20511ee1ebd844f2d6f267470f7f85913ccacb19028a81",
+      "source_drive_id": "15hodmtOu1N4gTnyrzUF4qPoHcfMwy2iI",
+      "duration_s": 379.333333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 663,
+          "key": "0x8F35CA52",
+          "record_id": "story000:77:256",
+          "en": "Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Guard, Lucia và Raul có lượt riêng; tiếng cảm ơn của Raul ở đoạn sau, không gộp với lệnh HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 663,
+          "commit": "1141967490a0fe5fd9b39da5ea6ec0eababdae30",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01456.mp4",
+      "source_sha256": "c85268cf9a710157bc4432e79dc762559fdca676ddb7e62400c7a43b9c5521a7",
+      "source_drive_id": "1ViIa_u1hNK6At2ehIN9uTMiNQZF4gR79",
+      "duration_s": 381.366667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 665,
+          "key": "0x3E9BF1C0",
+          "record_id": "story000:77:1274",
+          "en": "Bartender",
+          "vi": "Nhân viên pha chế",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Bartender nhắc hai trái dừa cho ghế nằm số sáu. Lucia nói ẩn dụ bỏ trứng vào một giỏ; hai bản ghi trùng, chưa chọn mã. Thỏa thuận chưa chốt là suy luận của Jason."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 665,
+          "commit": "e75918151bcf1135a1a953bf1e37e7520021fb39",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01457.mp4",
+      "source_sha256": "8314cd38b50f3f671082035c9fdb9e592ab66300ef35fa0cff4ec9d0fab6845f",
+      "source_drive_id": "1dgrC5Fv8iOxFlqzpVX1riWa6lqZ58ck_",
+      "duration_s": 380.633333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 783,
+          "key": "0x27379DDC",
+          "record_id": "story000:351:397",
+          "en": "Pete",
+          "vi": "Pete",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Pete bảo đây là chuyến cuối trong lượt hiện tại, nhiều biến thể trùng; 226s lời khuyên nên đến thăm có bản ghi riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 783,
+          "commit": "45115dd4d3188cfe801882994c6332ee1cce6e70",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01458.mp4",
+      "source_sha256": "17790bb3d100eb0a7139bde98ab5683b59063ebd8f193af9d63d1b46f30bdc08",
+      "source_drive_id": "13TAThD1KiVijD5qa_54rZJerXC31lnuf",
+      "duration_s": 379.434,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 783,
+          "key": "0xA5931F1E",
+          "record_id": "story000:351:436",
+          "en": "Pete",
+          "vi": "Pete",
+          "timecode_s": 10
+        },
+        {
+          "patch": 783,
+          "key": "0x88A02E14",
+          "record_id": "story000:351:668",
+          "en": "Pete",
+          "vi": "Pete",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Pete nghi người kia không còn làm được phần đã hứa; câu về IAA là khả năng Pete tự nêu, không phải sự kiện xác nhận."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "783",
+          "key": "0xA5931F1E",
+          "rec": "story000/351/436",
+          "en": "\"Guess he's not in a position to hold up his end of the deal, but don't worry,\"",
+          "old": "Chắc ông ta không ở vị thế giữ lời nữa, mà đừng lo,",
+          "vi": "Chắc ông ta không thể làm tròn phần mình đã hứa, nhưng đừng lo,",
+          "timecode_s": 10,
+          "why": "Not in a position to = không thể vì tình thế, không nói vị thế; his end là phần trách nhiệm đã hứa.",
+          "commits": [
+            "d4d66ccc9242e1a28d2efe4dfeba056a36b037d6",
+            "f54da3901a4f9eb110e1fd36c617b6644de497f6"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 783,
+          "commit": "784f94df92de688dc572447551f346220d1d58b3",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01454.mp4"
+    "part_01459.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -10342,6 +10515,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1454,
-  "last_sequential_clip": 1453
+  "files_sample_reviewed_count": 1459,
+  "last_sequential_clip": 1458
 }
