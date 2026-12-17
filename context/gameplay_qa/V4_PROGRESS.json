@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T01:32:47.009Z",
+  "updated_at": "2026-12-17T01:34:18.326Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2418,
-  "translation_edit_count": 358,
+  "new_tag_rows_count": 2426,
+  "translation_edit_count": 359,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -22328,10 +22328,221 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01401.mp4",
+      "source_sha256": "62671ddc4d95466f8e01b4a55fa990c1ad11546230900da0487f83ef31a1302d",
+      "source_drive_id": "1e_H9mcTA19okyBr416yzSOSk8Hk9gTYJ",
+      "duration_s": 376,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1117,
+          "key": "0x51F1166A",
+          "record_id": "story000:1083:163",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Trang phục là UI, 274s tách lời Jason. Keep us on the hook nói việc hai người vẫn mắc vào vụ này, không phải trong một vòng vật lý."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1117",
+          "key": "0x51F1166A",
+          "rec": "story000/1083/163",
+          "en": "\"~sl:0:2.53~Yeah, it is a good way to keep us on the hook.~sl:0.23:2.14~But hey, he told us about the BilgeCo guy.~sl:0.15~We couldn't figure that out.\"",
+          "old": "~sl:0:2.53~Ừ, cũng là cách tốt để giữ mình trong vòng.~sl:0.23:2.14~Nhưng ông ấy đã kể về tay BilgeCo.~sl:0.15~Mình tự tìm còn chưa ra.",
+          "vi": "~sl:0:2.53~Ừ, cũng là cách hay để giữ mình mắc kẹt trong vụ này.~sl:0.23:2.14~Nhưng ông ấy đã kể về tay BilgeCo.~sl:0.15~Mình tự tìm còn chưa ra.",
+          "timecode_s": 274,
+          "why": "Keep us on the hook là khiến hai người chưa thoát khỏi việc này, không phải nghĩa đen trong vòng.",
+          "commits": [
+            "921fa014d5503c2d299aeaf38fedb3f50a336187",
+            "34e9030522fc7fe22420cf5a3de6fc2f5fc283b1"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1117,
+          "commit": "96cb287e2bcbfb416d1c2d5a51dbc6e10dccf4c6",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01402.mp4",
+      "source_sha256": "b272c23b4803611edb9c2408cb91938cba3e9e7c132b339a26e82cdcc369e570",
+      "source_drive_id": "1OTLTEnKpFJlSgXI7Fy9Fv4JNTejjbfvw",
+      "duration_s": 337.172667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 872,
+          "key": "0xA25DFA3F",
+          "record_id": "story000:567:3871",
+          "en": "Nate",
+          "vi": "Nate",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 865,
+          "key": "0xB8662657",
+          "record_id": "story000:567:620",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 82
+        }
+      ],
+      "observations": [
+        "Lucia hỏi Nate đang ở phòng gym; Nate đáp riêng rồi mới tới tin nhắn Lucia. It’s aromatherapy. là chữ trên điện thoại, khớp 507/0xC900811B, không nhập vào thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 872,
+          "commit": "25ec1a93d7674a773a76e65472571950cfb6d25f",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01403.mp4",
+      "source_sha256": "260fc0d53003c38ff77c6597216b8fbd648374761e497c889f672c3b26019814",
+      "source_drive_id": "1i8DeSB4oAgWs4US9UYr2iBkvinlrCQTa",
+      "duration_s": 42.833333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lái xe, chỉ đường và thông báo bị che; không xác nhận câu thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01404.mp4",
+      "source_sha256": "2c6bb3cb1519397559ba34f22e67f0c0eb8e9b96c2389a2be7863df6c864a6ca",
+      "source_drive_id": "1-FWi3JAzuTjdEORNCSCHtA8M7Yc3bRcz",
+      "duration_s": 380.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 673,
+          "key": "0x06E1B534",
+          "record_id": "story000:84:455",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 202
+        },
+        {
+          "patch": 673,
+          "key": "0x973974D0",
+          "record_id": "story000:84:450",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 298
+        },
+        {
+          "patch": 673,
+          "key": "0xD70DE51D",
+          "record_id": "story000:84:128",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Raul gọi trực tiếp Jason. 298s Receptionist và Jason có hai nhãn sáng độc lập; 346s giữ chỗ chuyển tiếng Tây Ban Nha."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 673,
+          "commit": "be0679ad9f8cd4c737cc2dadb379854342bd1efa",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_01405.mp4",
+      "source_sha256": "d860eea104626a90de149fbf3ebcc279b599c646bae446ac685568ba16a12366",
+      "source_drive_id": "1ohzHpPpSeJ_ishUrsLJrBr2I8wuEIG3e",
+      "duration_s": 378.033333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 673,
+          "key": "0x0A054B15",
+          "record_id": "story000:84:250",
+          "en": "Kordell",
+          "vi": "Kordell",
+          "timecode_s": 130
+        },
+        {
+          "patch": 673,
+          "key": "0x028AB8BF",
+          "record_id": "story000:84:537",
+          "en": "Nate",
+          "vi": "Nate",
+          "timecode_s": 202
+        },
+        {
+          "patch": 1071,
+          "key": "0x22749D36",
+          "record_id": "story000:895:447",
+          "en": "Nate",
+          "vi": "Nate",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Raul, Kordell và Nate nói ở các lượt riêng. Payday Loans… Little Cuba được đọc như tên địa điểm. HUD tách khỏi lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 673,
+          "commit": "78dd4fd396fac470118d9af408a73d416c190fde",
+          "n": 2
+        },
+        {
+          "patch": 1071,
+          "commit": "69821fc7f11991312ba7925710fa801779f91e21",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01401.mp4"
+    "part_01406.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -22761,6 +22972,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1401,
-  "last_sequential_clip": 1400
+  "files_sample_reviewed_count": 1406,
+  "last_sequential_clip": 1405
 }
