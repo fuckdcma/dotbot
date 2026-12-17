@@ -1,0 +1,53 @@
+{
+  "patch": "011",
+  "source_rows": 500,
+  "tagged_rows": 500,
+  "canonical_tagged_mirror_exact": true,
+  "term_scan": {
+    "prohibited": 0,
+    "stiff_choma": 0,
+    "dispatch_unresolved_dieu_phoi": 0
+  },
+  "supplemental_fixes": [
+    {
+      "row": 25,
+      "key": "0x5317293F",
+      "record_id": "final:3:589",
+      "expected_english": "Shit... Dispatch, I've lost 'em. I'll keep looking.",
+      "expected_key": "0x5317293F",
+      "previous_vi": "Chết tiệt... Điều phối, tôi mất dấu chúng. Tôi sẽ tìm tiếp.",
+      "vi": "Chết tiệt... Tổng đài, tôi mất dấu chúng rồi. Tôi sẽ tìm tiếp.",
+      "why": "Lời gọi mở sau khoảng ngắt; ‘Tổng đài’ không phải động từ.",
+      "commit": "587770830ba345b12ef9d1d198908a9a39e0e410",
+      "tagged_commit": "8419335a9d23cf83afe34f0282ac1a852dc615b0"
+    }
+  ],
+  "exact_gameplay_cue_matches": [
+    {
+      "row": 497,
+      "key": "0x2D0B48EE",
+      "record": "final:3:1061",
+      "en": "Stay on him! Stay on him!",
+      "clip": "part_00568.mp4",
+      "time_s": 58,
+      "tag_en": "Cops",
+      "tag_vi": "Cảnh sát",
+      "archive_path": "context/gameplay_qa/v4_archives/V4_REVIEW_ROWS_00401_00800.json",
+      "archive_commit": "cdc94ddf55e3307d272247cc714e9bd2bb12ca1e",
+      "scope": "Pinned visual subtitle-tag sample; not new listening and does not identify actual addressee."
+    },
+    {
+      "row": 123,
+      "key": "0x2E0B2FE7",
+      "record": "final:3:687",
+      "en": "I've got visual on them!",
+      "clip": "part_00574.mp4",
+      "time_s": 250,
+      "tag_en": "Cops",
+      "tag_vi": "Cảnh sát",
+      "archive_path": "context/gameplay_qa/v4_archives/V4_REVIEW_ROWS_00401_00800.json",
+      "archive_commit": "cdc94ddf55e3307d272247cc714e9bd2bb12ca1e",
+      "scope": "Pinned visual subtitle-tag sample; not new listening and does not identify actual addressee."
+    }
+  ]
+}
