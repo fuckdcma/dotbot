@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T01:26:43.694Z",
+  "updated_at": "2026-12-17T01:28:24.933Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2379,
-  "translation_edit_count": 357,
+  "new_tag_rows_count": 2392,
+  "translation_edit_count": 358,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -21434,10 +21434,283 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01381.mp4",
+      "source_sha256": "339e49e3c59450cc3510fe4b508769c3193d8b6ea9727a3467f9f08f56ddc6f2",
+      "source_drive_id": "1AyRKtejrAFCHYKeal7Oz2aTLqjCIOE7d",
+      "duration_s": 389.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 825,
+          "key": "0xEFB7A092",
+          "record_id": "story000:422:21",
+          "en": "Mister Mangrove",
+          "vi": "Ông Mangrove",
+          "timecode_s": 106
+        },
+        {
+          "patch": 825,
+          "key": "0x5AFFA209",
+          "record_id": "story000:422:50",
+          "en": "Kirk",
+          "vi": "Kirk",
+          "timecode_s": 250
+        },
+        {
+          "patch": 825,
+          "key": "0xCCE403D2",
+          "record_id": "story000:422:87",
+          "en": "Kirk",
+          "vi": "Kirk",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Mister Mangrove và Kirk có nhãn khác; Kirk chia hai phần và nói cái chết của Sherrick chỉ là giả thuyết."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 825,
+          "commit": "26fae659ea85e514cde6d21e63d2274c966d4077",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_01382.mp4",
+      "source_sha256": "3eeff93deea5ada1047a98326477e48fbd449225b3ad4f0cf1e43f255aa5ffed",
+      "source_drive_id": "1JUevogd8LTF9Ne3Bhaujs8GsaGu-j7Qb",
+      "duration_s": 392.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 864,
+          "key": "0xCCA307A0",
+          "record_id": "story000:567:134",
+          "en": "Karim",
+          "vi": "Karim",
+          "timecode_s": 298
+        },
+        {
+          "patch": 870,
+          "key": "0x562DC93E",
+          "record_id": "story000:567:3120",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 274
+        },
+        {
+          "patch": 871,
+          "key": "0x6479E5D6",
+          "record_id": "story000:567:3544",
+          "en": "Karim",
+          "vi": "Karim",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Karim nói gửi đồ qua bưu điện tới nhà KG, Jason nhắc lại người nhận ở 274s; không dịch mặc định thành gửi thư. Bulgaria hay Nga là Karim phỏng đoán."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "871",
+          "key": "0x6479E5D6",
+          "rec": "story000/567/3544",
+          "en": "\"Just have 'em mailed over to KGs house, but mentioning the US postal system triggered Raul.\"",
+          "old": "Cứ gửi thư đến nhà KG đi, mà nhắc tới bưu điện Mỹ là Raul nổi cáu.",
+          "vi": "Bảo họ gửi mấy thứ đó qua bưu điện tới nhà KG, nhưng vừa nhắc tới bưu điện Mỹ là Raul nổi cáu.",
+          "timecode_s": 250,
+          "why": "Jason xác nhận đối tượng được gửi ở lượt 274s; không mặc định là thư.",
+          "commits": [
+            "c33f14e169856e3fef5e4a06e2fd8a1b55e25cb3",
+            "7a42c055ecd7b351e6e41bef21595369fc50fd21"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 864,
+          "commit": "4a6ceaf9fa87a2466ffff4d3544bf238648ffc8e",
+          "n": 1
+        },
+        {
+          "patch": 870,
+          "commit": "0650711e58199807d1d027f1b87c2025299f46f5",
+          "n": 1
+        },
+        {
+          "patch": 871,
+          "commit": "db12e482109a10495a8a9749d883b7b163d75d7b",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01383.mp4",
+      "source_sha256": "a446160b94c195ae7164ad70c9e815d74ce6ab503929dc84eeaa7f3e0aadc545",
+      "source_drive_id": "1_-6ZvVlUiHpeQoHygFqL2tLkAxIr8EfH",
+      "duration_s": 390.334,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 866,
+          "key": "0x2E1D3FC7",
+          "record_id": "story000:567:1020",
+          "en": "Abe",
+          "vi": "Abe",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cuộc gọi nhóm có Abe ở 10s; không suy người nhận chỉ từ Jason đang chơi. Bản đồ Grassrivers và thang máy là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 866,
+          "commit": "b6f3ad9f68a9852fe6fe4db54de39ddaabd2bdb1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01384.mp4",
+      "source_sha256": "0678e422d6aa40c101e7c5620db4b527bd9f35944423bb079bebb2e3f5568a6d",
+      "source_drive_id": "1lpoMyaY9iS8t3O24rJ895WZ67H73qdmV",
+      "duration_s": 389.166667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1118,
+          "key": "0xE32F3999",
+          "record_id": "story000:1083:240",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason suy đoán phản ứng về vụ hỏng; sau đó có nhãn xe Nagasaki SFB 1000 và tin nhắn, không coi tên HUD là người nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1118,
+          "commit": "7085e9fb35381bdc00f63c5021314df205969885",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01385.mp4",
+      "source_sha256": "5d04532fec552d2caf6cf44ab30806b488499cb203d1db0fd78032ca43149348",
+      "source_drive_id": "1w-WoZ5WhI_jUU0SMMfmw9cBcabubSM4m",
+      "duration_s": 395.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1056,
+          "key": "0x5402879F",
+          "record_id": "story000:880:156",
+          "en": "Andrés",
+          "vi": "Andrés",
+          "timecode_s": 394
+        },
+        {
+          "patch": 1057,
+          "key": "0x0783D8AC",
+          "record_id": "story000:880:482",
+          "en": "Petra",
+          "vi": "Petra",
+          "timecode_s": 130
+        },
+        {
+          "patch": 1057,
+          "key": "0x03634AD7",
+          "record_id": "story000:880:223",
+          "en": "Petra",
+          "vi": "Petra",
+          "timecode_s": 154
+        },
+        {
+          "patch": 1057,
+          "key": "0xE9D29696",
+          "record_id": "story000:880:449",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 178
+        },
+        {
+          "patch": 1058,
+          "key": "0x34B93152",
+          "record_id": "story000:880:957",
+          "en": "Gustavo",
+          "vi": "Gustavo",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1057,
+          "key": "0xD2DB5207",
+          "record_id": "story000:880:366",
+          "en": "Andrés",
+          "vi": "Andrés",
+          "timecode_s": 298
+        }
+      ],
+      "observations": [
+        "Gustavo, César, Petra và Andrés có lượt riêng. Petra gọi Papi với César; chuyện mất trí nhớ và anh em sinh đôi là vai Andrés kể, không phải diễn biến của Rafa."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1056,
+          "commit": "08d36561124151d1e6276a9493e3264caf3c5272",
+          "n": 1
+        },
+        {
+          "patch": 1057,
+          "commit": "da3ca3102ed8219426cb0ac3752aa7d919a7ede3",
+          "n": 3
+        },
+        {
+          "patch": 1058,
+          "commit": "32cfac0ee086f3504f1991cbf8056b4df1ad5709",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01381.mp4"
+    "part_01386.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -21867,6 +22140,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1381,
-  "last_sequential_clip": 1380
+  "files_sample_reviewed_count": 1386,
+  "last_sequential_clip": 1385
 }
