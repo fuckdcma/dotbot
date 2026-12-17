@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:43:20.609Z",
+  "updated_at": "2026-12-17T02:45:07.391Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2646,
-  "translation_edit_count": 370,
+  "new_tag_rows_count": 2651,
+  "translation_edit_count": 371,
   "files_sample_reviewed": [
     {
       "filename": "part_01200.mp4",
@@ -14171,10 +14171,185 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01587.mp4",
+      "source_sha256": "ce28098f5cc4a69ea07312dc1d234e1b6de95fda087537a906808a81d34c2b7b",
+      "source_drive_id": "1ZhoxQ31vKLNf-RJzF2jAS_prGTIZ3C1K",
+      "duration_s": 50.267313,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Đoạn ngắn đi bộ ngoài bãi cỏ, kết ở UI xem ảnh; không có phụ đề rõ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01588.mp4",
+      "source_sha256": "ac262a56fcdb6d9a5387955013747adc0f1036b18571ec5651046e5ffbbf8755",
+      "source_drive_id": "1xPrv1Thoa6JDcy2_sXv6pw-qY_CPYSLg",
+      "duration_s": 389.000646,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 824,
+          "key": "0x28A7FD00",
+          "record_id": "story000:415:526",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Tipline có lượt riêng ở 82s nhưng chưa tách biến thể. Lucia gọi chỗ có ảnh là tòa nhà rợn người; tin Creepy Photos là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 824,
+          "commit": "d6c793f9228f5abd5a883eb71a0089ecf89e1609",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01589.mp4",
+      "source_sha256": "de78ae89418a6628bb9463fab5f6fce007d8ef7838783eb1d470ed465c2a814e",
+      "source_drive_id": "1QSLUGBYeUAO3FLfJzlXFDiNuvKjTHzog",
+      "duration_s": 384.800646,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 824,
+          "key": "0xDE11BF52",
+          "record_id": "story000:415:558",
+          "en": "Alvan",
+          "vi": "Alvan",
+          "timecode_s": 10
+        },
+        {
+          "patch": 824,
+          "key": "0xC7E1D822",
+          "record_id": "story000:415:438",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Một bản ghi cùng giọng với Tipline giờ hiện Alvan (10s). Chỉ xác nhận nhãn trong cảnh này; Lucia nói với Jason ở 178s."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 824,
+          "commit": "ff72251fc5995de66071a4894c753d9377a19ba3",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01590.mp4",
+      "source_sha256": "b68343585e4855c0f3ee289bfe4f9b4ff615365f8c5df7ff986ea81650fea969",
+      "source_drive_id": "1m_tXIUdD3KTlc9pWJS33itQvgAzA8fpn",
+      "duration_s": 388.033333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 824,
+          "key": "0xDE11BF52",
+          "record_id": "story000:415:558",
+          "en": "Alvan",
+          "vi": "Alvan",
+          "timecode_s": 130
+        }
+      ],
+      "observations": [
+        "Lặp lại cảnh Alvan với cùng câu ở 130s, xác nhận lại tag chứ không xuất bản ghi trùng. Điện thoại khác lượt thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01591.mp4",
+      "source_sha256": "76dca979dbef7bf2379540fa84df4a6ec9645a9465f61a16aef22766ecff98fc",
+      "source_drive_id": "1WKj4-hOyuatGVltOgVZa43IWUf694AnW",
+      "duration_s": 387.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 823,
+          "key": "0x00C90C98",
+          "record_id": "story000:415:222",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        },
+        {
+          "patch": 823,
+          "key": "0x13986164",
+          "record_id": "story000:415:19",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia gọi Jay, Jason đáp Lu ở hai lượt sáng. 298s/322s cùng cảnh và cùng người nghe, thống nhất anh/em."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "823",
+          "key": "0x13986164",
+          "rec": "story000/415/19",
+          "en": "\"~sl:0:3.5~Go, leave me. I'm okay, you gotta get him...\"",
+          "old": "~sl:0:3.5~Đi đi, để tôi lại. Tôi ổn, phải bắt hắn...",
+          "vi": "~sl:0:3.5~Anh đi đi, cứ để em đây. Em ổn, anh phải bắt hắn...",
+          "timecode_s": 322,
+          "why": "Cùng cảnh 274–322s, Lucia gọi Jay và nói mình ổn ở 298s; giữ cặp anh/em theo người nghe đã thấy.",
+          "commits": [
+            "ab268962c62f2dc3b90d34b25c50ec62da431371",
+            "fd814e157c62a53cd30e330d510c659f9a566d79"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 823,
+          "commit": "896ed9bfa14c6620722c38b34bebef4a0dae25f8",
+          "n": 2
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01587.mp4"
+    "part_01592.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -14648,6 +14823,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1587,
-  "last_sequential_clip": 1586
+  "files_sample_reviewed_count": 1592,
+  "last_sequential_clip": 1591
 }
