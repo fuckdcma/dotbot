@@ -23,17 +23,29 @@
   },
   "cursor": {
     "patch": "001",
-    "next_source_row": 1
+    "next_source_row": 41
   },
   "counts": {
     "patches_finished": 0,
-    "source_rows_structural_checked": 0,
-    "source_rows_semantic_reviewed": 0,
+    "source_rows_structural_checked": 499,
+    "source_rows_semantic_reviewed": 40,
     "rows_with_exact_gameplay_cue": 0,
-    "rows_corrected_and_verified": 0,
-    "rows_in_pending_evidence_queue": 0
+    "rows_corrected_and_verified": 4,
+    "rows_in_pending_evidence_queue": 4
   },
-  "ledgers": [],
+  "ledgers": [
+    {
+      "path": "context/gameplay_qa/final_line_qa/patch_001_1_40.json",
+      "commit": "5c2f0576ca3fce0ea3e6c99f8f6d98b5f45ca0c2",
+      "patch": "001",
+      "range": [
+        1,
+        40
+      ],
+      "structural_rows": 499,
+      "semantic_rows": 40
+    }
+  ],
   "next_steps": [
     "Đọc và đối chiếu từng dòng theo thứ tự patch/row. Tách bộ đếm chạy kiểm tra cấu trúc, đọc nghĩa/ngữ cảnh và khớp cue gameplay; không quy đổi rà mẫu thành QA dòng.",
     "Nối SQLite read-only bằng record_id + key_hash, xác nhận English và biến thể; so đủ mã điều khiển, placeholder, cột gốc và tag. Không mặc định hai dòng liền nhau cùng cảnh.",
@@ -55,5 +67,6 @@
     {
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
-  ]
+  ],
+  "updated_at": "2026-12-17T03:08:12.448Z"
 }
