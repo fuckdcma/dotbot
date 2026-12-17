@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T01:34:18.326Z",
+  "updated_at": "2026-12-17T01:35:54.250Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2426,
-  "translation_edit_count": 359,
+  "new_tag_rows_count": 2437,
+  "translation_edit_count": 360,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -22539,10 +22539,253 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01406.mp4",
+      "source_sha256": "cc85ae2cdf1b1e1f867a0344ffb6a71f275809dff1c2c0ed64a0d732acd950e0",
+      "source_drive_id": "1pKJo-a3YTHCl32QxJw90h9xawmYkxfcp",
+      "duration_s": 317.706,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 673,
+          "key": "0xA6A152A3",
+          "record_id": "story000:84:404",
+          "en": "Kordell",
+          "vi": "Kordell",
+          "timecode_s": 58
+        },
+        {
+          "patch": 673,
+          "key": "0x5E11F50F",
+          "record_id": "story000:84:454",
+          "en": "Francisco",
+          "vi": "Francisco",
+          "timecode_s": 250
+        },
+        {
+          "patch": 674,
+          "key": "0xE3401BAF",
+          "record_id": "story000:84:602",
+          "en": "Kordell",
+          "vi": "Kordell",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Francisco và Kordell có lượt riêng. Câu ở 58s thách thức, lay down for là chịu trận, không dịch nằm im."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "673",
+          "key": "0xA6A152A3",
+          "rec": "story000/84/404",
+          "en": "You think I'm finna just lay down for y'all?",
+          "old": "Tưởng tao cứ nằm im cho tụi mày à?",
+          "vi": "Tụi mày tưởng tao chịu trận à?",
+          "timecode_s": 58,
+          "why": "Kordell đang thách thức đối phương, lay down for là chịu trận, không nằm im theo nghĩa đen.",
+          "commits": [
+            "0247c2987c9e65b13f749ab9c2a8f9d39eecbab6",
+            "fb0323dca47ee0992de89dd2718c36af5f5fbd0f"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 673,
+          "commit": "5794bc1b079ee809d6f2eba18a709fecf9f366aa",
+          "n": 2
+        },
+        {
+          "patch": 674,
+          "commit": "f64fca6397a620e2a5e95459adc30226cc9aa4cd",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01407.mp4",
+      "source_sha256": "55e20f25950e4dd6134c9e844b31536571e42ba5276285b1d4c503ac8fa4c838",
+      "source_drive_id": "1aJnmSjDw_qaRun79i6L3YFcYm_oSR99P",
+      "duration_s": 66.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 672,
+          "key": "0xEC7DC324",
+          "record_id": "story000:84:65",
+          "en": "Kordell",
+          "vi": "Kordell",
+          "timecode_s": 13
+        },
+        {
+          "patch": 673,
+          "key": "0x4F9B3B3A",
+          "record_id": "story000:84:590",
+          "en": "Kordell",
+          "vi": "Kordell",
+          "timecode_s": 5
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Kordell phàn nàn ở 13s; lời chửi nằm ở nhân vật trong cảnh, không phải tên chính thức của địa điểm."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 672,
+          "commit": "40afcb86cb42be2ab4d20e69cd7239571109ac01",
+          "n": 1
+        },
+        {
+          "patch": 673,
+          "commit": "dff425fd9f4e00cad45b2338bd7bde609455ee8c",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01408.mp4",
+      "source_sha256": "f81051713b4c69384d24eefa2e26cb2630b05eb61c263d71fe0817c53846da4f",
+      "source_drive_id": "1tRq7lTGxsC8regqUhn9FHMZGXpgBouIN",
+      "duration_s": 377.9,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 673,
+          "key": "0x98BB57CE",
+          "record_id": "story000:84:517",
+          "en": "Kordell",
+          "vi": "Kordell",
+          "timecode_s": 82
+        },
+        {
+          "patch": 673,
+          "key": "0x6980D399",
+          "record_id": "story000:84:424",
+          "en": "Kordell",
+          "vi": "Kordell",
+          "timecode_s": 130
+        },
+        {
+          "patch": 673,
+          "key": "0x106F567B",
+          "record_id": "story000:84:474",
+          "en": "Raul",
+          "vi": "Raul",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Kordell hỏi người kia có đợi bạn trai không; câu hỏi không chứng minh quan hệ. Raul nói về tiền gửi vào cuối clip, tách khỏi chỉ dẫn HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 673,
+          "commit": "55e36be17234cd6d6354ef84e7195b6c4e7749bb",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_01409.mp4",
+      "source_sha256": "eeb3f7671472864a8419e639ea10aca8bb8e195546f614db4af4f55ff320b2d4",
+      "source_drive_id": "1pQqZKTSKWo7b5_SBSZNjFSH_g5Q_Oraq",
+      "duration_s": 378.6,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 663,
+          "key": "0xBEDA9D3B",
+          "record_id": "story000:76:417",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 370
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Jason hỏi về ổ cứng ở 370s; Yeah, I did hiện mờ là lời đáp riêng, không gán tag Jason sang dòng đó."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 663,
+          "commit": "bafabec1b78199660a5dcd024e462293aba84c7c",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01410.mp4",
+      "source_sha256": "7a56bdcacd6907d6d258a1c4f8a8b7f4011ef5b037cd181c87dd9b3484c6c150",
+      "source_drive_id": "1I2vcZY-mpQo9dIaR2P8gxDsbtOcGPwKw",
+      "duration_s": 308.146,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 662,
+          "key": "0x01B2F14E",
+          "record_id": "story000:76:254",
+          "en": "Nate",
+          "vi": "Nate",
+          "timecode_s": 250
+        },
+        {
+          "patch": 663,
+          "key": "0xA9431E40",
+          "record_id": "story000:76:436",
+          "en": "Karim",
+          "vi": "Karim",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Karim gọi người trong cuộc là nội gián và dùng lối chơi chữ; lời nói không xác nhận danh tính. 34s/178s có hai nhãn sáng độc lập (Karim/Nate và Nate/Francisco)."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 662,
+          "commit": "8f09a7de0f0035410efe5b819e67f4a8f76afcab",
+          "n": 1
+        },
+        {
+          "patch": 663,
+          "commit": "e87e4246a6aee27077af694b7aa1f2233197ca35",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01406.mp4"
+    "part_01411.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -22972,6 +23215,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1406,
-  "last_sequential_clip": 1405
+  "files_sample_reviewed_count": 1411,
+  "last_sequential_clip": 1410
 }
