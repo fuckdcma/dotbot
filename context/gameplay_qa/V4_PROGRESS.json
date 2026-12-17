@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:24:20.553Z",
+  "updated_at": "2026-12-17T00:25:51.299Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2175,
-  "translation_edit_count": 334,
+  "new_tag_rows_count": 2181,
+  "translation_edit_count": 336,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -15373,10 +15373,225 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01215.mp4",
+      "source_sha256": "99ec1f6af453fac917fed9b2421c6be5c9374816a86049b0058fa7f549cba2f5",
+      "source_drive_id": "1rJEWXwSJa-LIiOgsskfdJR3O4GUpAEtg",
+      "duration_s": 327.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1024,
+          "key": "0xE73D1437",
+          "record_id": "story000:867:3982",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "178–202s là địa danh trên bản đồ. 226s Lucia mỉa ‘hơn việc làm lương thiện’, không nhập với HUD chỉ đường."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1024,
+          "commit": "b3613d765fff4a3a7aca6ffac11a7d709f51d39f",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01216.mp4",
+      "source_sha256": "d003f33f035f45b992d8cee539b033aecd8cd7f710e31a35136836f19759e42d",
+      "source_drive_id": "1QibVhF0UBHJUeCvBON80UTdIsODmfojO",
+      "duration_s": 49.534,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1031,
+          "key": "0xA0820133",
+          "record_id": "story000:867:7509",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 21
+        }
+      ],
+      "observations": [
+        "21s Lucia trêu chuyện mua quà; 37s hai nhãn Lucia và Jason hiện đồng thời; chữ nhiệm vụ phía dưới không phải lời thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01217.mp4",
+      "source_sha256": "8a8cb4696c144dbcc26227c4efab77ff0f9ada8fc264386e9fc621b2e1eaa968",
+      "source_drive_id": "1sNhlmAZlY7XloeJVf8B5YH0WVT5ZHVSQ",
+      "duration_s": 327.033333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 164,
+          "key": "0xDBEF96AA",
+          "record_id": "final:198:337",
+          "en": "Security Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Security Guard nói dồn nhằm can người đối diện. 154s cũng có tag Security Guard nhưng câu ngắn trùng khóa. 250s Shoreline Market, 274s Downtown là địa danh."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "164",
+          "key": "0xDBEF96AA",
+          "rec": "final/198/337",
+          "en": "\"Don't fuckin' do no stupid shit, bruh! You gon' regret it! I got a whole tribe of niggas gon' come take they revenge! I'm tryin' to help you!\"",
+          "old": "\"Đừng có làm trò ngu, đồ chó! Mày sẽ hối hận! Cả đám người của tao sẽ tới trả thù! Tao đang muốn giúp mày đấy!\"",
+          "vi": "\"Đừng có làm trò ngu, nghe chưa! Mày sẽ hối hận đấy! Cả đám người của tao sẽ tới trả thù! Tao đang cố giúp mày đấy!\"",
+          "timecode_s": 34,
+          "why": "Bảo vệ vừa dọa vừa cố can; bruh không phải câu chửi ‘đồ chó’.",
+          "commits": [
+            "04470a47113ea5620f8a56217fc88b6ae4342a0d",
+            "9a2f216db095e28585bb67e58fa3d0997f2f2ee8"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 164,
+          "commit": "be7dbc2a0b7dd7309d55e0470387b4c474c76cf6",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01218.mp4",
+      "source_sha256": "fbbf0d656bf9a3c40b8931c02262213679be7366f709defb73f820cf1748048b",
+      "source_drive_id": "1E4T4vLlWHQP6XUt7fGyUP1oJS0phw7bU",
+      "duration_s": 46.133333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 784,
+          "key": "0xEC23010D",
+          "record_id": "story000:355:13",
+          "en": "Yasmani",
+          "vi": "Yasmani",
+          "timecode_s": 21
+        },
+        {
+          "patch": 786,
+          "key": "0x0638BBE0",
+          "record_id": "story000:355:900",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 29
+        },
+        {
+          "patch": 1154,
+          "key": "0xFD414C45",
+          "record_id": "story000:1223:296",
+          "en": "Yasmani",
+          "vi": "Yasmani",
+          "timecode_s": 45
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "21s Yasmani nhận ra dây chuyền Covgari dòng Diamond Plate, sửa bản dịch nhầm tấm kim loại. 29s Lucia hỏi vụ tiếp, 45s Yasmani hỏi có gì bán thêm."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "784",
+          "key": "0xEC23010D",
+          "rec": "story000/355/13",
+          "en": "Diamond plate! This thing is gonna fly off my hands.",
+          "old": "Tấm kim loại gân nổi! Món này khỏi lo ế.",
+          "vi": "Diamond Plate! Món này khỏi lo ế.",
+          "timecode_s": 21,
+          "why": "Yasmani nhận ra mẫu dây chuyền Diamond Plate của Covgari trong tuyến cửa hàng trang sức (01209/130s, 01218/21s), không phải tấm kim loại.",
+          "commits": [
+            "284725ae760293cb013d177f84f76292859ea467",
+            "8cfe06b2c7007217e445a9ca00cf9fb3f10df084"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 784,
+          "commit": "57838445b8ea590ce944f1fa8e9be13bdcc22c5d",
+          "n": 1
+        },
+        {
+          "patch": 786,
+          "commit": "47faf03fc8e3d323113a1a8f051e873a7ce4f3df",
+          "n": 1
+        },
+        {
+          "patch": 1154,
+          "commit": "fb8b980a9706deab2dd08748fd7194e45c103180",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01219.mp4",
+      "source_sha256": "17a21cd76671c9741dd66e9bbf0cb35ec3514c2608300f338913bcc3b3434366",
+      "source_drive_id": "1C9lLbT93Q1IdJSrvJFWJ-bl14qB43UBI",
+      "duration_s": 332.006,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 173,
+          "key": "0x8F4021FC",
+          "record_id": "final:209:45",
+          "en": "Locals",
+          "vi": "Dân địa phương",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s bản đồ; 298s Balsero là địa danh; 322s Locals nói ‘thôi, đủ rồi’, không gán cho người trong xe."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 173,
+          "commit": "60f4eb376d367e1c362ee2e44df80d7ce6fc0537",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01215.mp4"
+    "part_01220.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15770,6 +15985,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1215,
-  "last_sequential_clip": 1214
+  "files_sample_reviewed_count": 1220,
+  "last_sequential_clip": 1219
 }
