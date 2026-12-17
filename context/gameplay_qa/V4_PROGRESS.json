@@ -1,8 +1,8 @@
 {
   "phase": "v4",
-  "sample_pass_status": "in_progress",
+  "sample_pass_status": "complete",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T03:06:41.772Z",
+  "updated_at": "2026-12-17T03:06:48.537Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -16279,21 +16279,18 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-17T02:21:20Z",
-    "started_at": "2026-12-17T02:22:04.014Z",
-    "recorded_at": "2026-12-17T02:48:25.844Z",
-    "run_wall_seconds": 1582,
-    "seconds_from_schedule": 1626,
-    "source_seconds": 27529.231,
-    "clips_sampled": 78,
-    "new_exported_tag_rows": 65,
+    "scheduled_for": "2026-12-17T02:51:20Z",
+    "started_at": "2026-12-17T02:50:35.718Z",
+    "recorded_at": "2026-12-17T03:06:48.537Z",
+    "run_wall_seconds": 973,
+    "seconds_from_schedule": 929,
+    "source_seconds": 18684.349,
+    "clips_sampled": 53,
+    "new_exported_tag_rows": 43,
     "translation_edits": 5,
-    "prefetched": [
-      "part_01600.mp4",
-      "part_01601.mp4"
-    ],
-    "next_scheduled_for": "2026-12-17T02:51:20Z",
-    "end_reason": "Đã lưu cụm 3 clip cuối, không mở thêm cụm trước mốc 02:49:20 UTC.",
+    "prefetched": [],
+    "next_scheduled_for": "2026-12-17T03:21:20Z",
+    "end_reason": "Hết danh mục đợt V4: đủ 1653/1653, tất cả các số 00000–01652, có 00001; chuyển QA riêng từng dòng trên lịch đang có.",
     "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
   },
   "run_history": [
@@ -16728,6 +16725,24 @@
       "next_scheduled_for": "2026-12-17T02:21:20Z",
       "end_reason": "Đã lưu cụm 3 clip cuối, giữ khoảng đệm trước lượt 02:21:20 UTC.",
       "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
+    },
+    {
+      "scheduled_for": "2026-12-17T02:21:20Z",
+      "started_at": "2026-12-17T02:22:04.014Z",
+      "recorded_at": "2026-12-17T02:48:25.844Z",
+      "run_wall_seconds": 1582,
+      "seconds_from_schedule": 1626,
+      "source_seconds": 27529.231,
+      "clips_sampled": 78,
+      "new_exported_tag_rows": 65,
+      "translation_edits": 5,
+      "prefetched": [
+        "part_01600.mp4",
+        "part_01601.mp4"
+      ],
+      "next_scheduled_for": "2026-12-17T02:51:20Z",
+      "end_reason": "Đã lưu cụm 3 clip cuối, không mở thêm cụm trước mốc 02:49:20 UTC.",
+      "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
     }
   ],
   "source_upload_confirmation": {
@@ -16763,5 +16778,7 @@
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
   "files_sample_reviewed_count": 1653,
-  "last_sequential_clip": 1652
+  "last_sequential_clip": 1652,
+  "sample_pass_completed_at": "2026-12-17T03:06:48.537Z",
+  "final_line_qa_checkpoint": "context/gameplay_qa/FINAL_LINE_QA_PROGRESS.json"
 }
