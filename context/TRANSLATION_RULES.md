@@ -20,3 +20,9 @@
 ## Chửi thề và tiếng lóng Việt Nam
 - Đọc thêm `context/VI_PROFANITY.tsv`, bộ ví dụ do Tung cung cấp trực tiếp. Dùng để chọn câu tự nhiên khi phù hợp giọng, vùng, đối tượng và lực câu gốc; không thay theo bảng máy móc hoặc cố dùng hết danh sách.
 - Tách chửi bộc phát với chửi thẳng người nghe; không thêm xúc phạm gia đình, hạ nhục, kích động hay đe dọa nếu câu gốc không có. Lời thoại dân thường, bộ đàm và giang hồ không mặc định cùng mức tục. Không sửa hàng loạt những câu đã đạt chỉ vì có từ mới.
+
+## QA cuối từ đầu: khẩu ngữ chửi Việt (Tung, 17/12/2026)
+
+- Rà lại từ patch 001, giữ những sửa nghĩa đúng làm nền, không sao chép quyết định của lượt cũ. Nguồn chính vẫn là English, metadata SQLite, cue cảnh và bảng từ Tung đã cung cấp.
+- Không xuất các từ/cụm này trong phần dịch tiếng Việt: **Địt, Lồn, Buồi, Cặc, Đậu xanh**. Kiểm cả chữ hoa/thường và khi nằm trong cụm, có dấu câu, hoặc bị biến tấu để né. Không sửa nguyên văn tiếng Anh, ID, tag và mã điều khiển để đáp ứng kiểm tra này.
+- Không dịch từng tiếng chửi một cách đối xứng. **Không dùng “đồ chó má” làm câu thế mặc định**: Tung thấy cụm này máy móc, thô cứng. Đôi khi lược danh xưng và để câu chính tự mang độ gắt (chẳng hạn “Mày kiếm chuyện à?”); lúc nhân vật bực bật ra có thể dùng “Con mẹ nó”, “Đụ má”, “Vãi thật”, “Tổ sư” nếu đúng giọng; khi thật sự mắng người đối diện chọn câu cụ thể như “Mày bị ngu à?”, “Câm mồm”, “Cút mẹ mày đi” nếu đúng ý. Không áp một cách nói cho tất cả các vùng/nhân vật. Tiếng chửi đệm, hằn học, trêu thân, đuổi, mỉa và chửi thẳng phải nghe khác nhau; không tăng thành lời chửi gia đình, miệt thị hay giới tính nếu nguồn không có. Không tự nhận quan hệ/giới từ đuôi câu hoặc giọng không rõ.
