@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T01:08:56.674Z",
+  "updated_at": "2026-12-17T01:10:42.256Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2315,
-  "translation_edit_count": 355,
+  "new_tag_rows_count": 2320,
+  "translation_edit_count": 356,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -19868,10 +19868,195 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01343.mp4",
+      "source_sha256": "a9a3d9b4d031d74bc7b1ad77e52aa7cd54d9036211f176345fe8a82b34539bfa",
+      "source_drive_id": "1jwhPuS_dU6aAMZ6da4unwgC_JA8xB8wH",
+      "duration_s": 398,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s nút Sit, 226s Points of Interest và 250s Hamlet Pawn ở menu bản đồ. 394s giao diện điện thoại không đủ gán lời nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01344.mp4",
+      "source_sha256": "fd4ebc66e1d0ade20f543b975829dd138d24619ff003bb6280a854364268fecd",
+      "source_drive_id": "1DNFSkoRfRarNCoa-VOPqqFDFEpFMk_C1",
+      "duration_s": 314.94,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 655,
+          "key": "0x6B0C0F67",
+          "record_id": "story000:28:238",
+          "en": "Benicio",
+          "vi": "Benicio",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Benicio nói chuẩn bị đua. 226s Locals phản ứng trong khi đua, không phải lời tay đua; HUD chuyển vòng 1/2 và 2/2."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 655,
+          "commit": "3bc72de2e307cdecbe0f73a8a3adfc9a6d491aff",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01345.mp4",
+      "source_sha256": "a80f153d0dae93d8483ac430a7b765db54aa0972c7b21da1f82d86a48d3e406e",
+      "source_drive_id": "1--gk95Mi4FGQQwCa8koorv7lSjWxuuxs",
+      "duration_s": 71.400667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1147,
+          "key": "0xCD76359B",
+          "record_id": "story000:1203:157",
+          "en": "Marta “Bebé”",
+          "vi": "Marta “Bebé”",
+          "timecode_s": 13
+        },
+        {
+          "patch": 1148,
+          "key": "0xBAB12D39",
+          "record_id": "story000:1203:336",
+          "en": "Marta “Bebé”",
+          "vi": "Marta “Bebé”",
+          "timecode_s": 69
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s Tourist riêng; 13s Marta “Bebé” bị bỏ xa khi cuộc đua còn vòng đầu, 69s chê đối thủ mang xe tới. Không diễn đạt đã thua chung cuộc."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1147",
+          "key": "0xCD76359B",
+          "rec": "story000/1203/157",
+          "en": "You whooping me in that? Damn!",
+          "old": "Lái cái đó mà thắng tôi à? Mẹ kiếp!",
+          "vi": "Lái con đó mà đang cho tôi hít khói à? Mẹ kiếp!",
+          "timecode_s": 13,
+          "why": "Marta nói khi HUD còn vòng 1/2, đối phương đang vượt trội chứ chưa công bố kết quả.",
+          "commits": [
+            "fc000f3adec99ce7d1ecc6ec505fc21e06af3558",
+            "c4f404fa86daa932f96619487ed2e5535e8d12fd"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1147,
+          "commit": "4353949075f09cc9e3c9a83fe699a78b7dceed15",
+          "n": 1
+        },
+        {
+          "patch": 1148,
+          "commit": "53d22d2afec378c49c3c8803a0b42781e4b34fe0",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01346.mp4",
+      "source_sha256": "6daec2fc94bde2bf41bb50ab684575bace52f46961420406ecf8448eeea99a74",
+      "source_drive_id": "1ZAtXEbiK8NI_HSaRRsNzGSWALO6RLNT_",
+      "duration_s": 390.366667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1148,
+          "key": "0x6C317962",
+          "record_id": "story000:1203:240",
+          "en": "Marta “Bebé”",
+          "vi": "Marta “Bebé”",
+          "timecode_s": 10
+        }
+      ],
+      "observations": [
+        "10s Marta “Bebé” thách đối thủ; 130s Locals cùng hiện hai lời, không gộp. 106–250s phần trăm là tiến độ đua, 298s Salton Memorial Island trên bản đồ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01347.mp4",
+      "source_sha256": "2c51e6e4d5e781d886f793cbb1ab295d260483edb3ce1c7a0e51552c113e3ba2",
+      "source_drive_id": "13qWk0qIyEkI7vX8DeDMJbXO50BKpQzLV",
+      "duration_s": 354.972667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1052,
+          "key": "0x36D689A0",
+          "record_id": "story000:878:256",
+          "en": "Andrés",
+          "vi": "Andrés",
+          "timecode_s": 322
+        },
+        {
+          "patch": 1053,
+          "key": "0xED7B2089",
+          "record_id": "story000:878:860",
+          "en": "Security Guard",
+          "vi": "Bảo vệ",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s RydeMe trên điện thoại, 58s Ocean Beach. 274–298s Security Guard nói về ăn mặc và quyền vào nhà, 322s Andrés kể mức tiền tối thiểu; 346s câu đáp dưới nhãn Andrés mờ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1052,
+          "commit": "0da34f3acbf6f786c063d321d496ed59c7bd6153",
+          "n": 1
+        },
+        {
+          "patch": 1053,
+          "commit": "d1791fc1311029183be308eeb87d08bcfe55904f",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01343.mp4"
+    "part_01348.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -20283,6 +20468,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1343,
-  "last_sequential_clip": 1342
+  "files_sample_reviewed_count": 1348,
+  "last_sequential_clip": 1347
 }
