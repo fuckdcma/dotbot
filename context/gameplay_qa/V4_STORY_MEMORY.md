@@ -725,3 +725,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01226/10s vòng cổ trong lời đe dọa là thứ để người nói phòng bất trắc, không phải hợp đồng bảo hiểm (935/0xCACC8D5F). Cùng voice ID hiện Man trước rèm, Hunter từ 130s. 01227/130s Robot Voice là cue riêng với Hunter 106s; sau đó là cảnh Moreau River.
 - 01230/226s Stranger xuất hiện trước tag Beau. 274s câu gọi đích danh Jason nên chọn biến thể Jason. 01231/34–82s vòng làm quen, vòng bấm giờ, rồi về khu pit; Wade mời vào nhóm chat, không phải lời Beau.
 - 01234/13s Floyd Martin, 29s Chester Fuller. Chester chỉ tuyên bố nhắm ngôi đầu (1143/0xF706B914), không công bố đã đứng nhất.
+
+### V4 01235–01244: khẩu ngữ đường đua và cuộc đua khác nhau
+- 01235/82s ‘par for the course’ là chuyện thường xảy ra, không phải điểm golf. Beau Carson, Floyd Martin, Chester Fuller và Wade Howard hiện họ tên đầy đủ trong lượt đua; không mở rộng các tag chỉ có tên ở cảnh khác.
+- 01237 nhìn HUD chuyển từ 5 vòng sang 3 vòng sau bản đồ; không gộp thành một cuộc. 01239/21s Lucia khiêu khích đối thủ; ‘get humbled’ = ‘bị dạy cho một bài học’, cập nhật đúng nhánh đua (1146/0x50CC47E8).
+- 01241/34s ‘bring it home’ trong bản đua là lời khoe giành thắng, không phải đem một vật về nhà; không áp tự động sang khóa đối thoại chung.
