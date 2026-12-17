@@ -1,0 +1,938 @@
+{
+  "scope": "semantic review of the recorded rows only; separate from structural scan and cue match",
+  "patch": "001",
+  "range": [
+    141,
+    235
+  ],
+  "ref": "73d0646b4542360586b7bf646a3c5ac77d929b0b",
+  "source_sha": "94cd178b8ed76ff5dc35d48a2fddd8752c89413a",
+  "translation_sha_before": "fafb500feb765fa283f62b1544db809a5b334a5b",
+  "structural_scan": {
+    "rows": 499,
+    "flags": {}
+  },
+  "rows": [
+    {
+      "row": 141,
+      "record_id": "final:0:140",
+      "key_hash": "0xEA30887C",
+      "status": "retain",
+      "reason": "Giữ gọi và yêu cầu quay lại.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 142,
+      "record_id": "final:0:141",
+      "key_hash": "0x8C4C0882",
+      "status": "retain",
+      "reason": "Scooter là xe tay ga, không xe đạp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 143,
+      "record_id": "final:0:142",
+      "key_hash": "0xFC0E88E9",
+      "status": "retain",
+      "reason": "Giữ thuật ngữ vòng vây trong thoại, không áp số lượng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 144,
+      "record_id": "final:0:143",
+      "key_hash": "0xF8FD089F",
+      "status": "corrected",
+      "reason": "Nhịp chửi bật sau sự cố.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 144,
+          "key": "0xF8FD089F",
+          "record_id": "final:0:143",
+          "previous_vi": "Mất dấu rồi! Chết tiệt!",
+          "vi": "Mất dấu rồi, mẹ nó!",
+          "why": "Câu chửi bật ra sau khi báo mất dấu, nhịp khẩu ngữ.",
+          "commit": "f2467885dd887f929d4fc82b1b607b0c769c34ef"
+        }
+      ]
+    },
+    {
+      "row": 145,
+      "record_id": "final:0:144",
+      "key_hash": "0x993C08C7",
+      "status": "pending",
+      "reason": "‘Doing another one’ có thể là xử lý vụ khác hoặc chuyện riêng, cần cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 146,
+      "record_id": "final:0:145",
+      "key_hash": "0x878808D9",
+      "status": "corrected",
+      "reason": "Giữ gọi hỗ trợ gấp bằng khẩu ngữ tự nhiên.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 146,
+          "key": "0x878808D9",
+          "record_id": "final:0:145",
+          "previous_vi": "Yểm trợ tôi cái, mẹ kiếp!",
+          "vi": "Yểm trợ tôi với, nhanh lên!",
+          "why": "Ưu tiên giọng gọi gấp thay vì đính một từ tục cố định sau mệnh lệnh.",
+          "commit": "f2467885dd887f929d4fc82b1b607b0c769c34ef"
+        }
+      ]
+    },
+    {
+      "row": 147,
+      "record_id": "final:0:146",
+      "key_hash": "0x91948887",
+      "status": "retain",
+      "reason": "Giữ hai nhịp xua đi.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 148,
+      "record_id": "final:0:147",
+      "key_hash": "0x248508C7",
+      "status": "retain",
+      "reason": "391 và tín hiệu khẳng định.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 149,
+      "record_id": "final:0:148",
+      "key_hash": "0x4C7C08CF",
+      "status": "retain",
+      "reason": "442 và hướng đông.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 150,
+      "record_id": "final:0:149",
+      "key_hash": "0xC0D108F0",
+      "status": "retain",
+      "reason": "Giữ đã đến, yêu cầu cập nhật, hết lượt.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 151,
+      "record_id": "final:0:150",
+      "key_hash": "0xB71F896C",
+      "status": "retain",
+      "reason": "Mọi người nằm xuống, không tự nói ai bị thương.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 152,
+      "record_id": "final:0:151",
+      "key_hash": "0xAF3C892A",
+      "status": "corrected",
+      "reason": "Đối tượng chưa rõ số lượng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 152,
+          "key": "0xAF3C892A",
+          "record_id": "final:0:151",
+          "previous_vi": "Này, chúng chạy kìa!",
+          "vi": "Này, đối tượng bỏ chạy kìa!",
+          "why": "Không gán số lượng của they.",
+          "commit": "f2467885dd887f929d4fc82b1b607b0c769c34ef"
+        }
+      ]
+    },
+    {
+      "row": 153,
+      "record_id": "final:0:152",
+      "key_hash": "0x3C730962",
+      "status": "retain",
+      "reason": "Giữ ngay đó và đã nhìn thấy.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 154,
+      "record_id": "final:0:153",
+      "key_hash": "0x308B897B",
+      "status": "retain",
+      "reason": "Hỗ trợ trên không, không thêm phương tiện.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 155,
+      "record_id": "final:0:154",
+      "key_hash": "0x9D048916",
+      "status": "retain",
+      "reason": "Đã tới và thấy nghi phạm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 156,
+      "record_id": "final:0:155",
+      "key_hash": "0xD2D509EE",
+      "status": "retain",
+      "reason": "Giữ chào ngắn và dấu lửng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 157,
+      "record_id": "final:0:156",
+      "key_hash": "0xB35E09A6",
+      "status": "retain",
+      "reason": "Lệnh không chống cự.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 158,
+      "record_id": "final:0:157",
+      "key_hash": "0x345F89E7",
+      "status": "retain",
+      "reason": "Đang ở trên máy bay, chưa nói đang bay.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 159,
+      "record_id": "final:0:158",
+      "key_hash": "0xB84409CF",
+      "status": "retain",
+      "reason": "442 và đã lên phương tiện.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 160,
+      "record_id": "final:0:159",
+      "key_hash": "0xF0BA09FB",
+      "status": "retain",
+      "reason": "Giữ nữ và mức ‘hình như’.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 161,
+      "record_id": "final:0:160",
+      "key_hash": "0xA4F60989",
+      "status": "retain",
+      "reason": "Tự xưng cảnh sát và không cử động đột ngột.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 162,
+      "record_id": "final:0:161",
+      "key_hash": "0x974489A9",
+      "status": "pending",
+      "reason": "With me không đủ xác nhận đã bắt.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 163,
+      "record_id": "final:0:162",
+      "key_hash": "0x51AB8A60",
+      "status": "retain",
+      "reason": "Bike chưa chốt loại; từ xe phù hợp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 164,
+      "record_id": "final:0:163",
+      "key_hash": "0xD0688A08",
+      "status": "retain",
+      "reason": "Lệnh phong tỏa trong thoại game.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 165,
+      "record_id": "final:0:164",
+      "key_hash": "0xED2C0A46",
+      "status": "retain",
+      "reason": "Giữ bia tan ca và không muốn uống một mình.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 166,
+      "record_id": "final:0:165",
+      "key_hash": "0xD0830A10",
+      "status": "retain",
+      "reason": "Đáp đồng ý ngắn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 167,
+      "record_id": "final:0:166",
+      "key_hash": "0x1A388A66",
+      "status": "retain",
+      "reason": "Giữ qua đó xem thử.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 168,
+      "record_id": "final:0:167",
+      "key_hash": "0x63DA0A44",
+      "status": "retain",
+      "reason": "615 và lặp xe máy.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 169,
+      "record_id": "final:0:168",
+      "key_hash": "0x25D78A09",
+      "status": "retain",
+      "reason": "Giữ bị bắn dữ dội ở hiện trường.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 170,
+      "record_id": "final:0:169",
+      "key_hash": "0xE58F0A10",
+      "status": "retain",
+      "reason": "Giữ hướng bắc cho nhóm tới.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 171,
+      "record_id": "final:0:170",
+      "key_hash": "0xE7040AC5",
+      "status": "retain",
+      "reason": "Giữ bình tĩnh và đợi chi viện, số trung tính.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 172,
+      "record_id": "final:0:171",
+      "key_hash": "0x65D18A97",
+      "status": "retain",
+      "reason": "442 và hướng bắc.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 173,
+      "record_id": "final:0:172",
+      "key_hash": "0x842B8A93",
+      "status": "corrected",
+      "reason": "Cường độ qua lệnh quát, không thêm cụm chửi rập khuôn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 173,
+          "key": "0x842B8A93",
+          "record_id": "final:0:172",
+          "previous_vi": "Bỏ súng xuống, mẹ kiếp!",
+          "vi": "Bỏ khẩu súng xuống, mau!",
+          "why": "Giữ áp lực và nhịp quát trong game, không nhét tiếng chửi vào mọi mệnh lệnh.",
+          "commit": "f2467885dd887f929d4fc82b1b607b0c769c34ef"
+        }
+      ]
+    },
+    {
+      "row": 174,
+      "record_id": "final:0:173",
+      "key_hash": "0x3B798AAF",
+      "status": "retain",
+      "reason": "Giữ không nhúc nhích ngắn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 175,
+      "record_id": "final:0:174",
+      "key_hash": "0x35D88AE9",
+      "status": "retain",
+      "reason": "Giữ hỏi về cả hình lẫn tiếng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 176,
+      "record_id": "final:0:175",
+      "key_hash": "0x03748B31",
+      "status": "retain",
+      "reason": "Giữ ‘chắc’, không nâng thành đã xác nhận.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 177,
+      "record_id": "final:0:176",
+      "key_hash": "0xD3728B07",
+      "status": "retain",
+      "reason": "Giữ guy là nam và lời dằn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 178,
+      "record_id": "final:0:177",
+      "key_hash": "0xFD760B2A",
+      "status": "retain",
+      "reason": "Hỏi thế à, ngắn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 179,
+      "record_id": "final:0:178",
+      "key_hash": "0xD0650B16",
+      "status": "retain",
+      "reason": "391, đang bỏ chạy.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 180,
+      "record_id": "final:0:179",
+      "key_hash": "0x52A40B03",
+      "status": "retain",
+      "reason": "615 và các đơn vị tới từ phía nam.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 181,
+      "record_id": "final:0:180",
+      "key_hash": "0x2DA08B16",
+      "status": "retain",
+      "reason": "Giữ lời lệnh game và không thêm phương thức.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 182,
+      "record_id": "final:0:181",
+      "key_hash": "0x68DB0B5D",
+      "status": "retain",
+      "reason": "Giữ tự xưng và hai lần đứng yên.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 183,
+      "record_id": "final:0:182",
+      "key_hash": "0x01C48B62",
+      "status": "retain",
+      "reason": "Sắp xong, chưa nói đã xong.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 184,
+      "record_id": "final:0:183",
+      "key_hash": "0xF3940B53",
+      "status": "retain",
+      "reason": "Giữ người không hợp tác và xin thêm sĩ quan.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 185,
+      "record_id": "final:0:184",
+      "key_hash": "0x6C278B8D",
+      "status": "retain",
+      "reason": "Thán từ hỏi ngắn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 186,
+      "record_id": "final:0:185",
+      "key_hash": "0xE1210BEE",
+      "status": "retain",
+      "reason": "Giữ thán từ, ‘cứ như’ không xác nhận ý định.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 187,
+      "record_id": "final:0:186",
+      "key_hash": "0x98780B86",
+      "status": "retain",
+      "reason": "Giữ hỏi gắt vì quay lại.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 188,
+      "record_id": "final:0:187",
+      "key_hash": "0x2B940B85",
+      "status": "retain",
+      "reason": "615, mất dấu và chưa thấy.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 189,
+      "record_id": "final:0:188",
+      "key_hash": "0xE13F0B9F",
+      "status": "retain",
+      "reason": "Giữ sau chiếc xe đã chỉ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 190,
+      "record_id": "final:0:189",
+      "key_hash": "0xA13E8BEC",
+      "status": "retain",
+      "reason": "Lược đại từ không chốt số.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 191,
+      "record_id": "final:0:190",
+      "key_hash": "0x2E6E8B9D",
+      "status": "retain",
+      "reason": "Nam da trắng và số đo xấp xỉ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 192,
+      "record_id": "final:0:191",
+      "key_hash": "0x663A0BCB",
+      "status": "pending",
+      "reason": "Ở chỗ người nói không chứng minh tạm giữ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 193,
+      "record_id": "final:0:192",
+      "key_hash": "0x286B8B8F",
+      "status": "retain",
+      "reason": "Giữ trấn an và bình tĩnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 194,
+      "record_id": "final:0:193",
+      "key_hash": "0x2E1A0BF1",
+      "status": "retain",
+      "reason": "615, đã tới chưa thấy nghi phạm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 195,
+      "record_id": "final:0:194",
+      "key_hash": "0x75410C40",
+      "status": "retain",
+      "reason": "Điều phối, nhiều người bị thương và gọi cấp cứu.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 196,
+      "record_id": "final:0:195",
+      "key_hash": "0xF9E60C10",
+      "status": "pending",
+      "reason": "On arrival chưa chắc đơn vị đến hay bệnh nhân đến.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 197,
+      "record_id": "final:0:196",
+      "key_hash": "0x5E198C4D",
+      "status": "retain",
+      "reason": "391, gọi điều phối và đối tượng mất dấu.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 198,
+      "record_id": "final:0:197",
+      "key_hash": "0x83A80C08",
+      "status": "retain",
+      "reason": "391 và tẩu thoát bằng xe cảnh sát.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 199,
+      "record_id": "final:0:198",
+      "key_hash": "0x408E0C02",
+      "status": "retain",
+      "reason": "Giữ trúng rồi, không tự thêm phương thức, nghi phạm bị thương.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 200,
+      "record_id": "final:0:199",
+      "key_hash": "0x9F878C1B",
+      "status": "retain",
+      "reason": "Giữ lời cảnh báo hư cấu, không thêm gì.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 201,
+      "record_id": "final:0:200",
+      "key_hash": "0xA0F18CB3",
+      "status": "retain",
+      "reason": "Ngôi nam và giữ tại chỗ trong lời game.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 202,
+      "record_id": "final:0:201",
+      "key_hash": "0x37510CE9",
+      "status": "retain",
+      "reason": "Tự xưng và đứng im.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 203,
+      "record_id": "final:0:202",
+      "key_hash": "0x08180CFC",
+      "status": "retain",
+      "reason": "Giữ đang hỏi với giọng thúc.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 204,
+      "record_id": "final:0:203",
+      "key_hash": "0x85F28CDC",
+      "status": "retain",
+      "reason": "Giữ tôi đã bảo đi ngay.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 205,
+      "record_id": "final:0:204",
+      "key_hash": "0xAED40CAF",
+      "status": "pending",
+      "reason": "Câu hỏi xã giao hoặc gây hấn tùy cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 206,
+      "record_id": "final:0:205",
+      "key_hash": "0xEB148CDD",
+      "status": "retain",
+      "reason": "442 và gọi chi viện ngay.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 207,
+      "record_id": "final:0:206",
+      "key_hash": "0xCD580D75",
+      "status": "retain",
+      "reason": "Giữ chỉ bên này.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 208,
+      "record_id": "final:0:207",
+      "key_hash": "0xF7BF8D44",
+      "status": "retain",
+      "reason": "Giữ gọi nhóm và hỏi có chuyện gì.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 209,
+      "record_id": "final:0:208",
+      "key_hash": "0xC24A0D30",
+      "status": "corrected",
+      "reason": "Bực chờ chi viện theo nhịp nói, không gọi cả NOOSE/viện binh bằng tính từ chửi.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 209,
+          "key": "0xC24A0D30",
+          "record_id": "final:0:208",
+          "previous_vi": "Trời đất, viện binh chết tiệt đâu rồi?",
+          "vi": "Trời ơi, chi viện đâu rồi? Mẹ nó!",
+          "why": "Giữ bực vì chờ chi viện, để tiếng chửi bật thành nhịp riêng.",
+          "commit": "f2467885dd887f929d4fc82b1b607b0c769c34ef"
+        }
+      ]
+    },
+    {
+      "row": 210,
+      "record_id": "final:0:209",
+      "key_hash": "0xB7C50D25",
+      "status": "retain",
+      "reason": "391, ngập ngừng và vụ gây rối.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 211,
+      "record_id": "final:0:210",
+      "key_hash": "0xFBA10D11",
+      "status": "retain",
+      "reason": "Giữ hai lần báo tiếng súng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 212,
+      "record_id": "final:0:211",
+      "key_hash": "0x8F3B8D0C",
+      "status": "retain",
+      "reason": "Giữ muộn rồi, ngắn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 213,
+      "record_id": "final:0:212",
+      "key_hash": "0x6D278D2D",
+      "status": "retain",
+      "reason": "Giữ nhắc lần cuối và đỗ xe chỗ khác.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 214,
+      "record_id": "final:0:213",
+      "key_hash": "0xCB358D14",
+      "status": "retain",
+      "reason": "615, không có gì ở đây.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 215,
+      "record_id": "final:0:214",
+      "key_hash": "0xBAD70DAF",
+      "status": "retain",
+      "reason": "Giữ nhịp lặp ở yên.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 216,
+      "record_id": "final:0:215",
+      "key_hash": "0xE6F68DE2",
+      "status": "retain",
+      "reason": "Giữ tốt và ở yên, dấu lửng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 217,
+      "record_id": "final:0:216",
+      "key_hash": "0xE2760D84",
+      "status": "retain",
+      "reason": "Điều phối, va chạm nghiêm trọng, nhiều xe và mức có vẻ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 218,
+      "record_id": "final:0:217",
+      "key_hash": "0xF1770DE0",
+      "status": "retain",
+      "reason": "Giữ hướng nam.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 219,
+      "record_id": "final:0:218",
+      "key_hash": "0xA0820DC6",
+      "status": "retain",
+      "reason": "442, sĩ quan gục chưa xác nhận chết.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 220,
+      "record_id": "final:0:219",
+      "key_hash": "0x22A40DCE",
+      "status": "retain",
+      "reason": "615, truy đuổi nhiều đối tượng đã chạy khỏi hiện trường.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 221,
+      "record_id": "final:0:220",
+      "key_hash": "0xF1F70DE3",
+      "status": "retain",
+      "reason": "Giữ dưới nước và nhắc lại.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 222,
+      "record_id": "final:0:221",
+      "key_hash": "0x71FB8DEE",
+      "status": "retain",
+      "reason": "442 và ở dưới nước.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 223,
+      "record_id": "final:0:222",
+      "key_hash": "0x2B9F0D92",
+      "status": "retain",
+      "reason": "391, gọi đội cứu hộ xuống vị trí này.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 224,
+      "record_id": "final:0:223",
+      "key_hash": "0x6A108DC7",
+      "status": "retain",
+      "reason": "Yêu cầu tay thấy ngay.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 225,
+      "record_id": "final:0:224",
+      "key_hash": "0x2C650DAA",
+      "status": "retain",
+      "reason": "391, xin chỉ đạo và tình huống con tin.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 226,
+      "record_id": "final:0:225",
+      "key_hash": "0x568A0E1B",
+      "status": "retain",
+      "reason": "Giữ câu hỏi tu từ về kết cục.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 227,
+      "record_id": "final:0:226",
+      "key_hash": "0x5C3A0E59",
+      "status": "retain",
+      "reason": "Giữ ‘không thành’ và mỉa nhẹ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 228,
+      "record_id": "final:0:227",
+      "key_hash": "0x03648E54",
+      "status": "retain",
+      "reason": "Giữ ngập ngừng kết lượt.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 229,
+      "record_id": "final:0:228",
+      "key_hash": "0x9E160E0F",
+      "status": "retain",
+      "reason": "Điều phối và cứu hỏa cứu hộ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 230,
+      "record_id": "final:0:229",
+      "key_hash": "0xF4A28E60",
+      "status": "retain",
+      "reason": "Giữ mất dấu nhiều đối tượng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 231,
+      "record_id": "final:0:230",
+      "key_hash": "0x27E88E1B",
+      "status": "retain",
+      "reason": "Giữ chú ý khẩu súng đã nói.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 232,
+      "record_id": "final:0:231",
+      "key_hash": "0x15850EFB",
+      "status": "retain",
+      "reason": "Chỉ phía trên và tiếng gọi.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 233,
+      "record_id": "final:0:232",
+      "key_hash": "0x73A30EBB",
+      "status": "pending",
+      "reason": "Behind me có thể vị trí mô tả hoặc bảo ra sau, chờ cue.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 234,
+      "record_id": "final:0:233",
+      "key_hash": "0xB6AE0E82",
+      "status": "retain",
+      "reason": "615, bằng máy bay và đang rời hiện trường.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 235,
+      "record_id": "final:0:234",
+      "key_hash": "0x53548EEE",
+      "status": "corrected",
+      "reason": "Giữ giọng quát trực tiếp với câu hỏi đuôi, không gắn thêm công thức chửi.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 235,
+          "key": "0x53548EEE",
+          "record_id": "final:0:234",
+          "previous_vi": "Giờ đứng im, mẹ kiếp, nghe rõ chưa?",
+          "vi": "Đứng im cho tao, nghe rõ chưa?",
+          "why": "Giữ người nói quát thẳng và giọng gắt, không thêm tiếng đệm rập khuôn.",
+          "commit": "f2467885dd887f929d4fc82b1b607b0c769c34ef"
+        }
+      ]
+    }
+  ]
+}
