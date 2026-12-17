@@ -29,7 +29,7 @@
     "patches_finished": 76,
     "source_rows_structural_checked": 38499,
     "source_rows_semantic_reviewed": 38249,
-    "rows_with_exact_gameplay_cue": 40,
+    "rows_with_exact_gameplay_cue": 49,
     "rows_corrected_and_verified": 5406,
     "rows_in_pending_evidence_queue": 7572
   },
@@ -5096,7 +5096,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T18:48:02.930Z",
+  "updated_at": "2026-12-17T18:48:08.094Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -5106,28 +5106,28 @@
   "last_run": {
     "scheduled_utc": "2026-12-17T18:21:20Z",
     "actual_start_utc": "2026-12-17T18:20:42.965Z",
-    "latest_verified_qa_utc": "2026-12-17T18:34:40.745Z",
-    "updated_utc": "2026-12-17T18:34:46.464Z",
-    "schedule_to_qa_seconds": 800,
-    "actual_to_qa_seconds": 837,
+    "latest_verified_qa_utc": "2026-12-17T18:48:02.930Z",
+    "updated_utc": "2026-12-17T18:48:08.094Z",
+    "schedule_to_qa_seconds": 1602,
+    "actual_to_qa_seconds": 1639,
     "start_cursor": {
       "patch": "067",
       "next_source_row": 161
     },
     "end_cursor": {
-      "patch": "073",
-      "next_source_row": 1
+      "patch": "077",
+      "next_source_row": 251
     },
     "delta": {
-      "patches_finished": 6,
-      "source_rows_structural_checked": 2500,
-      "source_rows_semantic_reviewed": 2840,
-      "rows_with_exact_gameplay_cue": 1,
-      "rows_corrected_and_verified": 433,
-      "rows_in_pending_evidence_queue": 628
+      "patches_finished": 10,
+      "source_rows_structural_checked": 5000,
+      "source_rows_semantic_reviewed": 5090,
+      "rows_with_exact_gameplay_cue": 10,
+      "rows_corrected_and_verified": 871,
+      "rows_in_pending_evidence_queue": 930
     },
-    "notes": "Đóng patch 067–072; kiểm lại việc loại từ theo danh sách và giữ nhịp câu lặp. Câu chưa xác định hướng xưng hô hoặc ngữ cảnh nằm riêng trong hàng chờ.",
-    "cutoff_reason": "Mốc tạm kế tiếp: patch 073."
+    "notes": "Đã rà liền từ patch 067 dòng 161 tới hết dòng 250 của 077, đóng 10 patch 067–076. Đã đọc lại các bản sửa theo key và câu gốc, kiểm cấu trúc, từ cấm và bản có Tagname ở các patch đóng. Các cue ghi trong lượt lấy từ hồ sơ V4 theo đúng câu, không tính là xem video mới. Các dòng thiếu người nói/người nghe hoặc giọng được đánh dấu chờ chứng cứ.",
+    "cutoff_reason": "Chốt lượt sau khi hoàn tất nhóm 50 dòng cuối và kiểm tra lưu bền, để dư thời gian trước lượt kế tiếp và tránh chồng việc."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
@@ -5316,6 +5316,36 @@
       "commit": "2c02ab4c592b8b76677f01e5c8b8a8b0ef328bf7",
       "patch": "067",
       "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_072_archived_cue_closeout.json",
+      "commit": "b7a8e2cbac152c039ac498e34bf00412ca9f0d17",
+      "patch": "072",
+      "verified_rows": 2
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_073_archived_cue_closeout.json",
+      "commit": "2b5fbc5ae81b8107b5d069ca6e667b5a6be981d9",
+      "patch": "073",
+      "verified_rows": 2
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_074_archived_cue_closeout.json",
+      "commit": "c3ddacddacc7f9fa7e628aa66bd78be45875b412",
+      "patch": "074",
+      "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_075_archived_cue_closeout.json",
+      "commit": "f36cca811b85ca9b1bd3f2bfa36b7983b5393b95",
+      "patch": "075",
+      "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_076_archived_cue_closeout.json",
+      "commit": "12b6cfbd394c49d911127a65f9613b9640bb9d0b",
+      "patch": "076",
+      "verified_rows": 3
     }
   ]
 }
