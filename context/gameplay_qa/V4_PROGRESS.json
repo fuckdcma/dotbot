@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:37:19.848Z",
+  "updated_at": "2026-12-17T00:38:56.254Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2222,
-  "translation_edit_count": 344,
+  "new_tag_rows_count": 2227,
+  "translation_edit_count": 347,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -17006,10 +17006,214 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01260.mp4",
+      "source_sha256": "ef1403cda7a989dea9b51a8c3f82f8b0b2a95fc95a41776ea6bfc93c9f3a4562",
+      "source_drive_id": "1PHHpqlRmzJmYHR0e2ft0d3N7QiWQiXcz",
+      "duration_s": 39,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1143,
+          "key": "0x96F76689",
+          "record_id": "story000:1190:109",
+          "en": "Beau Carson",
+          "vi": "Beau Carson",
+          "timecode_s": 5
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s Beau Carson khiêu khích đối thủ rằng sẽ thắng; HUD vẫn đang vòng đua, không coi đó là kết quả."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1143",
+          "key": "0x96F76689",
+          "rec": "story000/1190/109",
+          "en": "You won't be talkin much after I win!",
+          "old": "Tao thắng rồi mày hết nói nhiều!",
+          "vi": "Đợi tao thắng rồi xem mày còn gáy được không!",
+          "timecode_s": 5,
+          "why": "Lời khiêu khích trước khi có kết quả; tránh câu có thể hiểu đã thắng.",
+          "commits": [
+            "1a628a1d9d8e490b8334293a7b8dd9c38de4dfd7",
+            "6a14a7c2b4bb7477bce04fbe0c56d1a1efe54d2c"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1143,
+          "commit": "2ca35ec4bcc7f424292299fee9860e960df7e176",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01261.mp4",
+      "source_sha256": "3ff6e165bece6ca9a6f681eddde38cbec19b4f83da48f8022a0800dbc946aaf0",
+      "source_drive_id": "1Iluyv6sh2nxYllLs5mHa5eb86nIqhn86",
+      "duration_s": 342.467313,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1143,
+          "key": "0xDF5936C9",
+          "record_id": "story000:1190:112",
+          "en": "Chester Fuller",
+          "vi": "Chester Fuller",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–130s chuyển màn trước lượt mới. 322s Chester Fuller phản ứng giật mình, không dùng nghĩa đen của lối nói phóng đại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1143,
+          "commit": "38bf5e86a1a480605ca8a495b161b22e45da63a1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01262.mp4",
+      "source_sha256": "449e785456fab3cee919734f4f04381cb6e386d580721ee8d0a9246d3eca5734",
+      "source_drive_id": "1HaaXID0UESws-TLi2npIwkois3ESVDxu",
+      "duration_s": 343.700646,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1143,
+          "key": "0xAFE5DC67",
+          "record_id": "story000:1190:202",
+          "en": "Floyd Martin",
+          "vi": "Floyd Martin",
+          "timecode_s": 58
+        },
+        {
+          "patch": 1143,
+          "key": "0xD64D0B79",
+          "record_id": "story000:1190:184",
+          "en": "Wade Howard",
+          "vi": "Wade Howard",
+          "timecode_s": 154
+        },
+        {
+          "patch": 1143,
+          "key": "0x10937E51",
+          "record_id": "story000:1190:240",
+          "en": "Chester Fuller",
+          "vi": "Chester Fuller",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Floyd Martin chọc khi vượt; 154s Wade tiếc xe vừa đánh bóng lúc bị va chạm; 322s Chester chọc những người chạy sau. SQLite xác nhận nhánh OVERTAKING và DAMAGED tương ứng."
+      ],
+      "pending_records": [],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "1143",
+          "key": "0xAFE5DC67",
+          "rec": "story000/1190/202",
+          "en": "Thanks for keepin her warm for me!",
+          "old": "Cảm ơn giữ ấm hộ nhé!",
+          "vi": "Cảm ơn đã giữ chỗ này cho tôi nhé!",
+          "timecode_s": 58,
+          "why": "Lời chọc lúc vượt xe; bản ghi quy định OVERTAKING_FM, không nói giữ nhiệt cho một người.",
+          "commits": [
+            "1681778acf25b7193482582156308fa8b596f27f",
+            "9d406b379c94b4da11bbd9e8f5d94415041281fd"
+          ]
+        },
+        {
+          "patch": "1143",
+          "key": "0xD64D0B79",
+          "rec": "story000/1190/184",
+          "en": "Oh motherfucker! I just detailed this!",
+          "old": "Ối thằng chó! Tao mới làm đẹp xe!",
+          "vi": "Ối thằng chó! Tao vừa đánh bóng xe xong!",
+          "timecode_s": 154,
+          "why": "Nhánh DAMAGED_WH: Wade tiếc xe mới được làm sạch và đánh bóng khi xảy ra va chạm.",
+          "commits": [
+            "1681778acf25b7193482582156308fa8b596f27f",
+            "9d406b379c94b4da11bbd9e8f5d94415041281fd"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1143,
+          "commit": "b925013c34b79a5d97272be3f8737f21b335f2aa",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_01263.mp4",
+      "source_sha256": "22816a7310623e44d28fa7f32fcde64589f079ed5114b9cd2dd0852bdaf6604e",
+      "source_drive_id": "1ZFCRhH8ix95wsLdac6nhmduewi6YDCYK",
+      "duration_s": 349.166667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1143,
+          "key": "0xDF5936C9",
+          "record_id": "story000:1190:112",
+          "en": "Chester Fuller",
+          "vi": "Chester Fuller",
+          "timecode_s": 34
+        }
+      ],
+      "observations": [
+        "34s Chester lặp lời giật mình ở cùng tag; 202–346s rời HUD đua, chuyển sang cảnh bên ngoài đường."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01264.mp4",
+      "source_sha256": "93e0d62f495c36f387b637e3a53c352431bbad8aa82f1e320a5ca6db105aabc1",
+      "source_drive_id": "1N3Ye3o72Jm84lhet2DO8GHRn0uKnKuE9",
+      "duration_s": 341.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154s Gellhorn Raceway là địa danh; 250s thấy Kolt & Associates nhưng câu quá ngắn để gán khóa. 274s Kingpin Bowling là địa danh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01260.mp4"
+    "part_01265.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -17403,6 +17607,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1260,
-  "last_sequential_clip": 1259
+  "files_sample_reviewed_count": 1265,
+  "last_sequential_clip": 1264
 }
