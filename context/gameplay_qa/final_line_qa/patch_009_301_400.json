@@ -1,0 +1,1137 @@
+{
+  "scope": "semantic review of the recorded rows only; separate from structural scan and cue match",
+  "patch": "009",
+  "range": [
+    301,
+    400
+  ],
+  "ref": "3d47a4b8c531f8ffbbb4dc5bc258c6359070023b",
+  "source_sha": "57126c52ecb1d68813428d89b2fb810254d3ae71",
+  "translation_sha_before": "99460c9fde0f031ea644b08129342312d97b3311",
+  "structural_scan": {
+    "rows": 500,
+    "flags": {}
+  },
+  "rows": [
+    {
+      "row": 301,
+      "record_id": "final:2:516",
+      "key_hash": "0x9F6C99DA",
+      "status": "retain",
+      "reason": "Lệnh lùi lại ngắn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 302,
+      "record_id": "final:2:517",
+      "key_hash": "0x3453F9F3",
+      "status": "corrected",
+      "reason": "Không chửi mẹ người nghe.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 302,
+          "key": "0x3453F9F3",
+          "record_id": "final:2:517",
+          "previous_vi": "Thôi, địt mẹ mày, đồ hèn!",
+          "vi": "Thôi, cút mẹ đi, đồ hèn!",
+          "why": "Không chửi thẳng mẹ người nghe.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 303,
+      "record_id": "final:2:518",
+      "key_hash": "0x0130B9A1",
+      "status": "retain",
+      "reason": "Giữ đủ rồi và không chơi nữa.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 304,
+      "record_id": "final:2:519",
+      "key_hash": "0x6BCF39A4",
+      "status": "retain",
+      "reason": "Giữ đáp ngập ngừng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 305,
+      "record_id": "final:2:520",
+      "key_hash": "0x98FBDA53",
+      "status": "retain",
+      "reason": "Giữ gọi sang xử lý trước khi mất kiểm soát, không thêm diễn biến.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 306,
+      "record_id": "final:2:521",
+      "key_hash": "0x0E5E3A72",
+      "status": "retain",
+      "reason": "Đáp đúng ngắn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 307,
+      "record_id": "final:2:522",
+      "key_hash": "0xC159FAB7",
+      "status": "pending",
+      "reason": "Ma và tự khen đẹp trai, nhưng quan hệ xưng anh/em chưa xác minh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 308,
+      "record_id": "final:2:523",
+      "key_hash": "0x4254BAD4",
+      "status": "retain",
+      "reason": "Giữ rẽ nhầm và bảo quay lại.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 309,
+      "record_id": "final:2:524",
+      "key_hash": "0x9DC75A9C",
+      "status": "retain",
+      "reason": "Giữ chê không làm gì được và đuổi tục.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 310,
+      "record_id": "final:2:525",
+      "key_hash": "0x7B0CBAB5",
+      "status": "corrected",
+      "reason": "Tục trực tiếp, không gán nam.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 310,
+          "key": "0x7B0CBAB5",
+          "record_id": "final:2:525",
+          "previous_vi": "Thằng chó đẻ!",
+          "vi": "Đồ chó má!",
+          "why": "Tục trực tiếp, không gán giới.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 311,
+      "record_id": "final:2:526",
+      "key_hash": "0xC534FA83",
+      "status": "retain",
+      "reason": "Giữ lời đe về không nghe được, không thêm cách.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 312,
+      "record_id": "final:2:527",
+      "key_hash": "0xD2245A96",
+      "status": "corrected",
+      "reason": "Giữ lời báo một người mang súng, không gán giới.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 312,
+          "key": "0xD2245A96",
+          "record_id": "final:2:527",
+          "previous_vi": "Ê, có thằng chó đẻ vác súng tới...",
+          "vi": "Ê, có một đứa chó má mang súng tới...",
+          "why": "Tục trực tiếp, không gán giới.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 313,
+      "record_id": "final:2:528",
+      "key_hash": "0x776EFA85",
+      "status": "corrected",
+      "reason": "Giữ nhóm không biến mất vô cớ và tục trực tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 313,
+          "key": "0x776EFA85",
+          "record_id": "final:2:528",
+          "previous_vi": "Đám chó đẻ này đéo thể tự nhiên biến mất được...",
+          "vi": "Cái đám chó má này đéo thể tự nhiên biến mất được...",
+          "why": "Không thêm chửi gia đình.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 314,
+      "record_id": "final:2:529",
+      "key_hash": "0x01B81AEE",
+      "status": "retain",
+      "reason": "Giữ ngôi nữ và lời đuổi theo.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 315,
+      "record_id": "final:2:530",
+      "key_hash": "0x72983AFC",
+      "status": "retain",
+      "reason": "Giữ gọi rồi phủ định mạnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 316,
+      "record_id": "final:2:531",
+      "key_hash": "0x73411ABC",
+      "status": "retain",
+      "reason": "Giữ chê nhát cáy.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 317,
+      "record_id": "final:2:532",
+      "key_hash": "0x21FEDA81",
+      "status": "retain",
+      "reason": "Tiếng gọi và hỏi cần gì.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 318,
+      "record_id": "final:2:533",
+      "key_hash": "0xAF16FA8D",
+      "status": "retain",
+      "reason": "Chào hỏi, dấu lửng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 319,
+      "record_id": "final:2:534",
+      "key_hash": "0xBD591B3F",
+      "status": "retain",
+      "reason": "Giữ câu chê không phải thứ thiệt và mức tục, không thêm slur chủng tộc.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 320,
+      "record_id": "final:2:535",
+      "key_hash": "0x13823B79",
+      "status": "corrected",
+      "reason": "Giữ ví dụ giáo án, học bài và chửi trực tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 320,
+          "key": "0x13823B79",
+          "record_id": "final:2:535",
+          "previous_vi": "Lôi giáo án ra dạy đám chó đẻ này đi. Cho chúng học được cái gì đó...",
+          "vi": "Lôi giáo án ra dạy cái đám chó má này đi. Cho chúng học được cái gì đó...",
+          "why": "Giữ ẩn dụ giáo án và tục trực tiếp.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 321,
+      "record_id": "final:2:536",
+      "key_hash": "0x8A7A7B62",
+      "status": "retain",
+      "reason": "Giữ đáp rồi đuổi.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 322,
+      "record_id": "final:2:537",
+      "key_hash": "0x85FDFB76",
+      "status": "retain",
+      "reason": "Giữ thành ngữ tận xương tủy, chưa biết nhắc việc gì.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 323,
+      "record_id": "final:2:538",
+      "key_hash": "0xF5795B72",
+      "status": "retain",
+      "reason": "Lệnh ngồi xuống.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 324,
+      "record_id": "final:2:539",
+      "key_hash": "0x6BFFFB77",
+      "status": "retain",
+      "reason": "Giữ idiom chọn nhầm người.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 325,
+      "record_id": "final:2:540",
+      "key_hash": "0x47373B0D",
+      "status": "retain",
+      "reason": "Giữ bảo đi trước khi tệ hơn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 326,
+      "record_id": "final:2:541",
+      "key_hash": "0xFD919B49",
+      "status": "retain",
+      "reason": "Giữ ở trong này và tiếp tục tìm, số cần cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 327,
+      "record_id": "final:2:542",
+      "key_hash": "0x7F9C3B7B",
+      "status": "retain",
+      "reason": "Báo có biến ở bên này.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 328,
+      "record_id": "final:2:543",
+      "key_hash": "0x9C13FB0C",
+      "status": "retain",
+      "reason": "Giữ hỏi thách muốn chơi kiểu này.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 329,
+      "record_id": "final:2:544",
+      "key_hash": "0x4A163B39",
+      "status": "corrected",
+      "reason": "Giữ hai lớp tục và hèn, không gán nam.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 329,
+          "key": "0x4A163B39",
+          "record_id": "final:2:544",
+          "previous_vi": "Thằng chó đẻ hèn nhát!",
+          "vi": "Đồ chó má hèn nhát!",
+          "why": "Giữ nhục mạ với hai sắc thái, không thêm gia đình.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 330,
+      "record_id": "final:2:545",
+      "key_hash": "0xE8157B09",
+      "status": "retain",
+      "reason": "Thán từ tục ngắn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 331,
+      "record_id": "final:2:546",
+      "key_hash": "0x3BC83B43",
+      "status": "retain",
+      "reason": "Giữ sẽ nói chuyện với người nghe sau.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 332,
+      "record_id": "final:2:547",
+      "key_hash": "0x4AD8FBE6",
+      "status": "corrected",
+      "reason": "Giữ gọi cả nhóm, tục trực tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 332,
+          "key": "0x4AD8FBE6",
+          "record_id": "final:2:547",
+          "previous_vi": "Ê! Tao thấy tụi chó đẻ chúng mày rồi!",
+          "vi": "Ê! Tao thấy cái đám chó má chúng mày rồi!",
+          "why": "Nhắm trực tiếp cả nhóm.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 333,
+      "record_id": "final:2:548",
+      "key_hash": "0x5C779BBA",
+      "status": "pending",
+      "reason": "Rip something có thể nói/giỡn/ra tay, giữ chung, chờ cue.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 334,
+      "record_id": "final:2:549",
+      "key_hash": "0x8570DB8B",
+      "status": "retain",
+      "reason": "Giữ ẩn dụ ngã ba đường.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 335,
+      "record_id": "final:2:550",
+      "key_hash": "0xEC059BE9",
+      "status": "retain",
+      "reason": "Cất vật chưa rõ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 336,
+      "record_id": "final:2:551",
+      "key_hash": "0xBCCB3BE1",
+      "status": "retain",
+      "reason": "Giữ mỉa mời thử tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 337,
+      "record_id": "final:2:552",
+      "key_hash": "0x4996FBB7",
+      "status": "retain",
+      "reason": "Giữ câu hỏi cả nhóm và lời đe hư cấu.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 338,
+      "record_id": "final:2:553",
+      "key_hash": "0x610FFBD7",
+      "status": "pending",
+      "reason": "Roach có thể là xúc phạm người, thiếu cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 339,
+      "record_id": "final:2:554",
+      "key_hash": "0xD32C5B87",
+      "status": "corrected",
+      "reason": "Giữ thách ra tay và tục trực tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 339,
+          "key": "0xD32C5B87",
+          "record_id": "final:2:554",
+          "previous_vi": "Ra tay đi, thằng chó đẻ, ghê gớm lắm cơ mà...",
+          "vi": "Ra tay đi, đồ chó má, ghê gớm lắm cơ mà...",
+          "why": "Tục trực tiếp.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 340,
+      "record_id": "final:2:555",
+      "key_hash": "0xA06EBBBF",
+      "status": "retain",
+      "reason": "Giữ không quan tâm và bận kiếm tiền.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 341,
+      "record_id": "final:2:556",
+      "key_hash": "0x20C9FBCA",
+      "status": "corrected",
+      "reason": "Giữ trách việc đã làm với chửi trực tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 341,
+          "key": "0x20C9FBCA",
+          "record_id": "final:2:556",
+          "previous_vi": "Thằng chó đẻ, nhìn mày làm cái gì kìa!",
+          "vi": "Đồ chó má, nhìn mày làm cái gì kìa!",
+          "why": "Không gán giới tính hay chửi gia đình.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 342,
+      "record_id": "final:2:557",
+      "key_hash": "0xF6EB3BAA",
+      "status": "corrected",
+      "reason": "Không áp giới khi báo có đột nhập.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 342,
+          "key": "0xF6EB3BAA",
+          "record_id": "final:2:557",
+          "previous_vi": "Ê, có thằng chó đẻ đột nhập!",
+          "vi": "Ê, có một đứa chó má đột nhập!",
+          "why": "Không gán giới tính.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 343,
+      "record_id": "final:2:558",
+      "key_hash": "0x9F34BBFD",
+      "status": "corrected",
+      "reason": "Không chửi mẹ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 343,
+          "key": "0x9F34BBFD",
+          "record_id": "final:2:558",
+          "previous_vi": "Ê, địt mẹ mày, đồ khốn!",
+          "vi": "Ê, cút mẹ đi, đồ khốn!",
+          "why": "Không thêm chửi mẹ người nghe.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 344,
+      "record_id": "final:2:559",
+      "key_hash": "0xE13AFB8D",
+      "status": "pending",
+      "reason": "Holding có thể ám chỉ mang vũ khí/hàng, dùng ‘có hàng’ để chờ cue.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 345,
+      "record_id": "final:2:560",
+      "key_hash": "0xAB4F9B96",
+      "status": "retain",
+      "reason": "Giữ tục và từ chối chơi nữa.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 346,
+      "record_id": "final:2:561",
+      "key_hash": "0x18FE1C0A",
+      "status": "retain",
+      "reason": "Giữ phí thời gian và bực.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 347,
+      "record_id": "final:2:562",
+      "key_hash": "0xFD539C19",
+      "status": "retain",
+      "reason": "Giữ ý mọi chuyện rõ dần.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 348,
+      "record_id": "final:2:563",
+      "key_hash": "0xD6DCDC09",
+      "status": "retain",
+      "reason": "Giữ không hứng thú, giọng xưng hô.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 349,
+      "record_id": "final:2:564",
+      "key_hash": "0xA5B8DC09",
+      "status": "corrected",
+      "reason": "Không gán nam cho nhóm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 349,
+          "key": "0xA5B8DC09",
+          "record_id": "final:2:564",
+          "previous_vi": "Mấy thằng chó đẻ cứ làm quá...",
+          "vi": "Cái đám chó má cứ làm quá...",
+          "why": "Không gán giới tính cho cả đám.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 350,
+      "record_id": "final:2:565",
+      "key_hash": "0xA80E7C53",
+      "status": "retain",
+      "reason": "Hỏi có một mình.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 351,
+      "record_id": "final:2:566",
+      "key_hash": "0xABC6DC01",
+      "status": "retain",
+      "reason": "Giữ bảo im và mắng hèn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 352,
+      "record_id": "final:2:567",
+      "key_hash": "0x3CB09C46",
+      "status": "retain",
+      "reason": "Giữ câu hỏi thách tưởng ghê.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 353,
+      "record_id": "final:2:568",
+      "key_hash": "0xE5745C3A",
+      "status": "retain",
+      "reason": "Giữ cả nhóm cần gì.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 354,
+      "record_id": "final:2:569",
+      "key_hash": "0xF44A7C04",
+      "status": "retain",
+      "reason": "Giữ chửi và cấm động đồ người nói.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 355,
+      "record_id": "final:2:570",
+      "key_hash": "0xCE679C0D",
+      "status": "retain",
+      "reason": "Giữ hỏi họ chạy đi đâu với độ gắt.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 356,
+      "record_id": "final:2:571",
+      "key_hash": "0xA8651C46",
+      "status": "retain",
+      "reason": "Giữ cấm làm các trò đó tại đây.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 357,
+      "record_id": "final:2:572",
+      "key_hash": "0x8A613C45",
+      "status": "corrected",
+      "reason": "Giữ phủ định gắt và tục trực tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 357,
+          "key": "0x8A613C45",
+          "record_id": "final:2:572",
+          "previous_vi": "Ồ, đéo được! Thằng chó đẻ này lên cơn rồi!",
+          "vi": "Ồ, đéo được! Cái đứa chó má này lên cơn rồi!",
+          "why": "Không gán giới tính hay tục gia đình.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 358,
+      "record_id": "final:2:573",
+      "key_hash": "0x3234FC15",
+      "status": "retain",
+      "reason": "Giữ không dây và phải chấp nhận.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 359,
+      "record_id": "final:2:574",
+      "key_hash": "0x5B185C26",
+      "status": "retain",
+      "reason": "Giữ hắng giọng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 360,
+      "record_id": "final:2:575",
+      "key_hash": "0x62415C74",
+      "status": "retain",
+      "reason": "Giữ đối chiếu người kia biết mình với mình không biết.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 361,
+      "record_id": "final:2:576",
+      "key_hash": "0x03683C99",
+      "status": "corrected",
+      "reason": "Giữ các mã và lời công kích sẵn có, không thêm chửi gia đình.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 361,
+          "key": "0x03683C99",
+          "record_id": "final:2:576",
+          "previous_vi": "~sl:0:4.09~Em, sao lại đi với cái thằng chó đẻ trắng bệch này thế?~sl:0.12:2.41~Nó còn đéo bảo vệ nổi mình khỏi nắng.~sl:0.21~Chắc chắn đéo bảo vệ nổi em.",
+          "vi": "~sl:0:4.09~Em, sao lại đi với cái thằng chó má trắng bệch này thế?~sl:0.12:2.41~Nó còn đéo bảo vệ nổi mình khỏi nắng.~sl:0.21~Chắc chắn đéo bảo vệ nổi em.",
+          "why": "Giữ lời công kích có trong nguồn và mã, không thêm chửi gia đình.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 362,
+      "record_id": "final:2:577",
+      "key_hash": "0x1557FCE8",
+      "status": "corrected",
+      "reason": "Giữ sắp nổi tiếng lý do xấu, không gán nam.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 362,
+          "key": "0x1557FCE8",
+          "record_id": "final:2:577",
+          "previous_vi": "Đám chó đẻ này... sắp nổi trên mạng vì lý do chẳng hay ho gì...",
+          "vi": "Cái đám chó má này... sắp nổi trên mạng vì lý do chẳng hay ho gì...",
+          "why": "Không gán giới tính.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 363,
+      "record_id": "final:2:578",
+      "key_hash": "0xCD2B5C82",
+      "status": "retain",
+      "reason": "Giữ mỉa người nam tưởng mình ghê.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 364,
+      "record_id": "final:2:579",
+      "key_hash": "0xE2789C96",
+      "status": "retain",
+      "reason": "Giữ ẩn dụ đi safari khu phố và giấy miễn trừ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 365,
+      "record_id": "final:2:580",
+      "key_hash": "0xA67D7C92",
+      "status": "corrected",
+      "reason": "Giữ chửi trực tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 365,
+          "key": "0xA67D7C92",
+          "record_id": "final:2:580",
+          "previous_vi": "Đám chó đẻ này bò ra từ cái quái đâu thế?",
+          "vi": "Cái đám chó má này bò ra từ cái quái đâu thế?",
+          "why": "Chửi trực tiếp, không thêm cha mẹ.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 366,
+      "record_id": "final:2:581",
+      "key_hash": "0x2C0DBCFB",
+      "status": "retain",
+      "reason": "Giữ đoán đói và ngập ngừng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 367,
+      "record_id": "final:2:582",
+      "key_hash": "0xA0B15CE8",
+      "status": "retain",
+      "reason": "Giữ lời bảo từ từ và báo thấy, số lượng thiếu cue.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 368,
+      "record_id": "final:2:583",
+      "key_hash": "0x71F03C9F",
+      "status": "retain",
+      "reason": "Lời giục ngắn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 369,
+      "record_id": "final:2:584",
+      "key_hash": "0x7FB17CF7",
+      "status": "corrected",
+      "reason": "Không thêm chửi mẹ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 369,
+          "key": "0x7FB17CF7",
+          "record_id": "final:2:584",
+          "previous_vi": "Địt mẹ mày!",
+          "vi": "Cút mẹ đi!",
+          "why": "Chửi trực tiếp không lôi mẹ người nghe.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 370,
+      "record_id": "final:2:585",
+      "key_hash": "0x1AA69D67",
+      "status": "retain",
+      "reason": "Giữ đuổi tục.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 371,
+      "record_id": "final:2:586",
+      "key_hash": "0x03EC5D10",
+      "status": "retain",
+      "reason": "Giữ lời mỉa dễ thương rồi đi tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 372,
+      "record_id": "final:2:587",
+      "key_hash": "0x9507BD02",
+      "status": "retain",
+      "reason": "Giữ dặn để ý sau lưng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 373,
+      "record_id": "final:2:588",
+      "key_hash": "0x9B16BD23",
+      "status": "retain",
+      "reason": "Hỏi chỉ thế thôi à.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 374,
+      "record_id": "final:2:589",
+      "key_hash": "0x628F7D08",
+      "status": "retain",
+      "reason": "Giữ đuổi gắt và chửi.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 375,
+      "record_id": "final:2:590",
+      "key_hash": "0x9DA01D3A",
+      "status": "pending",
+      "reason": "Trippin’ có thể nổi nóng hoặc lạc trí, không xác nhận phê thuốc.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 376,
+      "record_id": "final:2:591",
+      "key_hash": "0xE9AEBD72",
+      "status": "retain",
+      "reason": "Tiếng gọi ngắn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 377,
+      "record_id": "final:2:592",
+      "key_hash": "0xBE539D37",
+      "status": "retain",
+      "reason": "Giữ đừng ló mặt lại và chê hèn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 378,
+      "record_id": "final:2:593",
+      "key_hash": "0xFD547D62",
+      "status": "retain",
+      "reason": "Giữ lời bảo làm việc phải làm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 379,
+      "record_id": "final:2:594",
+      "key_hash": "0xEFC2FD3C",
+      "status": "retain",
+      "reason": "Tiếng đáp ừm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 380,
+      "record_id": "final:2:595",
+      "key_hash": "0xA4209D62",
+      "status": "retain",
+      "reason": "Giữ kết nhẹ và dấu lửng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 381,
+      "record_id": "final:2:596",
+      "key_hash": "0x73BC7D34",
+      "status": "retain",
+      "reason": "Giữ lấy đồ và cảm ơn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 382,
+      "record_id": "final:2:597",
+      "key_hash": "0x39BC9DD8",
+      "status": "retain",
+      "reason": "Giữ tiệc/sự kiện riêng và đuổi đi.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 383,
+      "record_id": "final:2:598",
+      "key_hash": "0x6358FDA7",
+      "status": "corrected",
+      "reason": "Không suy giới tính.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 383,
+          "key": "0x6358FDA7",
+          "record_id": "final:2:598",
+          "previous_vi": "Ồ... thằng chó đẻ này muốn có biến kìa...",
+          "vi": "Ồ... cái đứa chó má này muốn có biến kìa...",
+          "why": "Không gán giới tính.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 384,
+      "record_id": "final:2:599",
+      "key_hash": "0xE34B5DC2",
+      "status": "retain",
+      "reason": "Giữ đi trước khi phải giải thích, dấu ngắt.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 385,
+      "record_id": "final:2:600",
+      "key_hash": "0xB6E8FDE9",
+      "status": "retain",
+      "reason": "Giữ thúc đi như có việc, tục.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 386,
+      "record_id": "final:2:601",
+      "key_hash": "0x67013DFC",
+      "status": "retain",
+      "reason": "Giữ đuổi trước khi thực sự nổi khùng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 387,
+      "record_id": "final:2:602",
+      "key_hash": "0x238C5DAE",
+      "status": "corrected",
+      "reason": "Giữ lời gợi kể bí mật và chửi trực tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 387,
+          "key": "0x238C5DAE",
+          "record_id": "final:2:602",
+          "previous_vi": "Ê, tao có cảm giác mày muốn kể bí mật cho tao... Tao đang lắng nghe đây, thằng chó đẻ!",
+          "vi": "Ê, tao có cảm giác mày muốn kể bí mật cho tao... Tao đang lắng nghe đây, đồ chó má!",
+          "why": "Giữ chửi trực tiếp.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    },
+    {
+      "row": 388,
+      "record_id": "final:2:603",
+      "key_hash": "0xA51C1DBD",
+      "status": "retain",
+      "reason": "Giữ cảm ơn vì giúp theo idiom.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 389,
+      "record_id": "final:2:604",
+      "key_hash": "0xD9BAFDF0",
+      "status": "retain",
+      "reason": "Giữ đừng cho tới gần đồ nhóm, không nêu loại.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 390,
+      "record_id": "final:2:605",
+      "key_hash": "0x10B41D98",
+      "status": "retain",
+      "reason": "Chỉ lối này.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 391,
+      "record_id": "final:2:606",
+      "key_hash": "0x009F9DA2",
+      "status": "retain",
+      "reason": "Giữ lời kết nhẹ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 392,
+      "record_id": "final:2:607",
+      "key_hash": "0x6DC61D84",
+      "status": "retain",
+      "reason": "Giữ hỏi mỉa không có việc làm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 393,
+      "record_id": "final:2:608",
+      "key_hash": "0x33B9DE5E",
+      "status": "retain",
+      "reason": "Giữ hỏi cả nhóm ở đâu và không thêm từ miệt thị.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 394,
+      "record_id": "final:2:609",
+      "key_hash": "0x2A1BBE45",
+      "status": "retain",
+      "reason": "Giữ làm được từ lâu và chê hèn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 395,
+      "record_id": "final:2:610",
+      "key_hash": "0x99503E63",
+      "status": "retain",
+      "reason": "Giữ ‘kết thúc rồi’ và câu đệm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 396,
+      "record_id": "final:2:611",
+      "key_hash": "0xB7CE7E52",
+      "status": "retain",
+      "reason": "Giữ không thấy gì với mức tục.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 397,
+      "record_id": "final:2:612",
+      "key_hash": "0x69415E2A",
+      "status": "retain",
+      "reason": "Hỏi cả nhóm ai thấy, không chốt danh tính.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 398,
+      "record_id": "final:2:613",
+      "key_hash": "0x15241E5D",
+      "status": "retain",
+      "reason": "Giữ cho đi qua.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 399,
+      "record_id": "final:2:614",
+      "key_hash": "0x84EBBE11",
+      "status": "retain",
+      "reason": "Đáp hờ hững và tiếng gọi.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 400,
+      "record_id": "final:2:615",
+      "key_hash": "0x13E73E52",
+      "status": "corrected",
+      "reason": "Không thêm chửi mẹ người nghe.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 400,
+          "key": "0x13E73E52",
+          "record_id": "final:2:615",
+          "previous_vi": "Ừ? Địt mẹ mày...",
+          "vi": "Ừ? Cút mẹ đi...",
+          "why": "Không thêm chửi thẳng mẹ người nghe.",
+          "commit": "bd5d4a4722db4b01d994de9f9b66cd872ef8fd6a"
+        }
+      ]
+    }
+  ]
+}
