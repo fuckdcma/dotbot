@@ -1,0 +1,103 @@
+{
+  "reason": "Tung yêu cầu bắt đầu lại QA cuối với giọng chửi Việt và danh sách từ loại",
+  "prior_checkpoint": {
+    "path": "context/gameplay_qa/FINAL_LINE_QA_PROGRESS.json",
+    "commit": "50d123488be43d0525ac974dfb723cace79c8816",
+    "counts": {
+      "patches_finished": 8,
+      "source_rows_structural_checked": 4499,
+      "source_rows_semantic_reviewed": 4399,
+      "rows_with_exact_gameplay_cue": 1,
+      "rows_corrected_and_verified": 389,
+      "rows_in_pending_evidence_queue": 206
+    },
+    "cursor": {
+      "patch": "009",
+      "next_source_row": 401
+    }
+  },
+  "unrolled_verified_edits_before_reinstruction": [
+    {
+      "row": 418,
+      "key": "0xF4ED3F44",
+      "record_id": "final:2:633",
+      "previous_vi": "Tụi chó đẻ chúng mày ngoài này hài ghê, ông ạ...",
+      "vi": "Cái đám chó má tụi mày ngoài này hài ghê, ông ạ...",
+      "why": "Không thêm lời chửi gia đình.",
+      "commit": "3a797a92927ccf3a28e30a64cbd69fb5d11483f0"
+    },
+    {
+      "row": 433,
+      "key": "0xFDC7DFF0",
+      "record_id": "final:2:648",
+      "previous_vi": "Hừ, tao nghỉ chơi. Cãi qua cãi lại với thằng chó đẻ chẳng có việc gì làm chỉ tổ phí thời gian...",
+      "vi": "Hừ, tao nghỉ chơi. Cãi qua cãi lại với cái đứa chó má chẳng có việc gì làm chỉ tổ phí thời gian...",
+      "why": "Không tự gán nam.",
+      "commit": "3a797a92927ccf3a28e30a64cbd69fb5d11483f0"
+    },
+    {
+      "row": 440,
+      "key": "0x38B280F5",
+      "record_id": "final:3:4",
+      "previous_vi": "Đứng im! Không được nhúc nhích! Anh đã bị bắt.",
+      "vi": "Đứng im! Không được nhúc nhích! Tôi tuyên bố bắt giữ.",
+      "why": "Không gán giới tính.",
+      "commit": "3a797a92927ccf3a28e30a64cbd69fb5d11483f0"
+    },
+    {
+      "row": 444,
+      "key": "0x82660093",
+      "record_id": "final:3:8",
+      "previous_vi": "214, không thấy chúng! Chết tiệt...",
+      "vi": "214, không thấy đối tượng! Chết tiệt...",
+      "why": "Không ép số lượng.",
+      "commit": "3a797a92927ccf3a28e30a64cbd69fb5d11483f0"
+    },
+    {
+      "row": 449,
+      "key": "0xCFBE012C",
+      "record_id": "final:3:13",
+      "previous_vi": "Tôi không tới chỗ chúng được!",
+      "vi": "Tôi không tới chỗ đối tượng được!",
+      "why": "Không gán số lượng.",
+      "commit": "3a797a92927ccf3a28e30a64cbd69fb5d11483f0"
+    },
+    {
+      "row": 452,
+      "key": "0x4BC40131",
+      "record_id": "final:3:16",
+      "previous_vi": "Chi viện đang tới, cứ ghìm chúng lại.",
+      "vi": "Chi viện đang tới, cứ giữ đối tượng tại chỗ.",
+      "why": "Không gán số lượng.",
+      "commit": "3a797a92927ccf3a28e30a64cbd69fb5d11483f0"
+    },
+    {
+      "row": 464,
+      "key": "0x1D8082CD",
+      "record_id": "final:3:28",
+      "previous_vi": "Thưa bà.",
+      "vi": "Thưa chị.",
+      "why": "Không mặc định tuổi cao.",
+      "commit": "3a797a92927ccf3a28e30a64cbd69fb5d11483f0"
+    },
+    {
+      "row": 489,
+      "key": "0x8515046D",
+      "record_id": "final:3:53",
+      "previous_vi": "Không được nhúc nhích, anh đã bị bắt.",
+      "vi": "Không được nhúc nhích, tôi tuyên bố bắt giữ.",
+      "why": "Không gán giới tính.",
+      "commit": "3a797a92927ccf3a28e30a64cbd69fb5d11483f0"
+    },
+    {
+      "row": 497,
+      "key": "0x38EE049B",
+      "record_id": "final:3:61",
+      "previous_vi": "Chúng đi về đằng kia!",
+      "vi": "Đối tượng đi về đằng kia!",
+      "why": "Không tự gán số lượng.",
+      "commit": "3a797a92927ccf3a28e30a64cbd69fb5d11483f0"
+    }
+  ],
+  "scope": "Lưu số lượt cũ và các sửa cuối đã ghi; không tính chúng là đã rà theo quy chuẩn mới."
+}
