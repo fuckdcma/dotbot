@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:54:46.294Z",
+  "updated_at": "2026-12-17T00:56:19.640Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2262,
+  "new_tag_rows_count": 2268,
   "translation_edit_count": 350,
   "files_sample_reviewed": [
     {
@@ -18393,10 +18393,178 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01303.mp4",
+      "source_sha256": "a89b108a7eed884a48a9b8d932b0e19be4531a7f344bd0329847e86cce1917f6",
+      "source_drive_id": "1WzlZTOv4rD6WY6LJTzvfN1dNgLrxA1XO",
+      "duration_s": 48.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s Welcor trên giao diện/thẻ không phải lời nói. 13–45s chuyển qua sảnh và phố, không có nhãn thoại rõ ở các mốc."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01304.mp4",
+      "source_sha256": "1713a99ccfe415f1961e54e0936a5a6d24d537686c52ffb1becd69749e1fc59e",
+      "source_drive_id": "1mlPY4dPo_kFcQSCa-OgeV-TwJGfQyyE-",
+      "duration_s": 444.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 826,
+          "key": "0x3F3BF3E2",
+          "record_id": "story000:424:72",
+          "en": "Kirk",
+          "vi": "Kirk",
+          "timecode_s": 346
+        },
+        {
+          "patch": 826,
+          "key": "0xF3E99309",
+          "record_id": "story000:424:61",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 418
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 734,
+          "key": "0xF4CED436",
+          "record_id": "story000:220:69",
+          "en": "Santino",
+          "vi": "Santino",
+          "timecode_s": 10
+        }
+      ],
+      "observations": [
+        "10s Santino nói tài xế sắp đến, xác nhận lại đúng cue. 346–370s Kirk suy đoán từ vệt cỏ, không khẳng định giả thuyết. 418s Jason báo thấy gì đó."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 826,
+          "commit": "2c96180257938fe8c559184e6e1df02e0ac2b423",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01305.mp4",
+      "source_sha256": "e629a43ae4f91379293e475f2059939f9ce16bca242c7ca131948b1d9caa65d2",
+      "source_drive_id": "1Aul90MzX2GbXDHP0aqVAP9N5jbeNv4fk",
+      "duration_s": 438.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 826,
+          "key": "0x53996393",
+          "record_id": "story000:424:71",
+          "en": "Kirk",
+          "vi": "Kirk",
+          "timecode_s": 10
+        },
+        {
+          "patch": 826,
+          "key": "0x6EF71A5E",
+          "record_id": "story000:424:219",
+          "en": "Kirk",
+          "vi": "Kirk",
+          "timecode_s": 34
+        },
+        {
+          "patch": 826,
+          "key": "0xC573D133",
+          "record_id": "story000:424:22",
+          "en": "Kirk",
+          "vi": "Kirk",
+          "timecode_s": 202
+        },
+        {
+          "patch": 865,
+          "key": "0x48102060",
+          "record_id": "story000:567:537",
+          "en": "Cal",
+          "vi": "Cal",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10–226s Kirk nói trong cảnh tìm Mr. Mangrove; phân biệt phỏng đoán UFO của nhân vật và nhãn nhiệm vụ. 346s Cal qua điện thoại khen Jason câu cá, ‘fish-fluencer’ là chơi chữ."
+      ],
+      "pending_records": [
+        "226s hai biến thể Kirk trùng phần đầu, chưa khóa."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 826,
+          "commit": "94e43126f19f7a1fc06ddf2b7911f9ee7788c8e2",
+          "n": 3
+        },
+        {
+          "patch": 865,
+          "commit": "151c9401d1502b1f0bd4fe98b4c0f70410255140",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01306.mp4",
+      "source_sha256": "ffb646c4714da79fd65f5e4e1b52c4a57bf1860dead39ad8b9ca49f397bfe0cb",
+      "source_drive_id": "15a7VXSNQVYXBEtt6RjyAJS4etRWY7ZvN",
+      "duration_s": 438.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s tin nhắn Kirk riêng trên điện thoại. 154s Adult American Alligator là tên loài, không phải tag nhân vật; 202s bản đồ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01307.mp4",
+      "source_sha256": "aa3143a609101b5375550bb4a761590965c8b5638564dd5d3896aafe51e5267b",
+      "source_drive_id": "1BKqAQVfl1hAnlGbNKBBS0zav95ud3W9_",
+      "duration_s": 444.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "322s mục tiêu trên HUD nói về hình nộm, 346s và 442s là tin nhắn Kirk, không phải lời nói trong khung."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01303.mp4"
+    "part_01308.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -18808,6 +18976,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1303,
-  "last_sequential_clip": 1302
+  "files_sample_reviewed_count": 1308,
+  "last_sequential_clip": 1307
 }
