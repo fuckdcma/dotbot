@@ -1,0 +1,59 @@
+{
+  "schema": "dotbot.final-line-qa.v1",
+  "phase": "final_line_qa",
+  "status": "in_progress",
+  "started_at": "2026-12-17T03:06:52.878Z",
+  "v4_checkpoint": {
+    "commit": "bb62839260f285d6317a3a5bbba6124e3742c6c3",
+    "path": "context/gameplay_qa/V4_PROGRESS.json",
+    "sampled_clips": 1653,
+    "verified_tags_recorded": 2699,
+    "translation_edits_recorded": 376
+  },
+  "input_baseline": {
+    "repo": "fuckdcma/dotbot",
+    "branch": "main",
+    "translation_baseline_commit": "bb62839260f285d6317a3a5bbba6124e3742c6c3",
+    "sqlite_sha256": "fe529d62ef7e16105bfff2f4de6203655dfa0ccf80f8a72bee510a298415fe35",
+    "identity": "record_id + key_hash, verify EN and variant before any edit"
+  },
+  "scope": {
+    "patches": 1159,
+    "expected_source_rows": 579493
+  },
+  "cursor": {
+    "patch": "001",
+    "next_source_row": 1
+  },
+  "counts": {
+    "patches_finished": 0,
+    "source_rows_structural_checked": 0,
+    "source_rows_semantic_reviewed": 0,
+    "rows_with_exact_gameplay_cue": 0,
+    "rows_corrected_and_verified": 0,
+    "rows_in_pending_evidence_queue": 0
+  },
+  "ledgers": [],
+  "next_steps": [
+    "Đọc và đối chiếu từng dòng theo thứ tự patch/row. Tách bộ đếm chạy kiểm tra cấu trúc, đọc nghĩa/ngữ cảnh và khớp cue gameplay; không quy đổi rà mẫu thành QA dòng.",
+    "Nối SQLite read-only bằng record_id + key_hash, xác nhận English và biến thể; so đủ mã điều khiển, placeholder, cột gốc và tag. Không mặc định hai dòng liền nhau cùng cảnh.",
+    "Chỉ chốt sửa tiếng Việt khi đủ nguồn; giữ riêng tagname hiển thị, speaker/listener và dòng mờ; ghi trạng thái pending nếu không đủ bằng chứng. Các sửa trước được giữ trừ khi bằng chứng mới rõ hơn.",
+    "Kiểm toàn dải 001–1159, đọc lại commit cho từng lô; không đổi sang repo ngoài hoặc chèn record chỉ có trong SQLite. Tiếp tục cùng lịch 30 phút, chỉ báo mốc hoặc chặn."
+  ],
+  "priority_pending": [
+    {
+      "patch": "499",
+      "key": "0xD7BDCFFA",
+      "record_id": "final:752:26",
+      "reason": "Đối chiếu #NAME? với SQLite/nguồn build hoặc cue; chưa tự thay."
+    },
+    {
+      "patch": "1123",
+      "key": "0x105B527C",
+      "reason": "Khớp người nghe và nhánh của V3 184 quanh 385.3s, không suy chỉ từ HUD."
+    },
+    {
+      "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
+    }
+  ]
+}
