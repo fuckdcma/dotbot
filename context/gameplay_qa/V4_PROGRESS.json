@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:14:03.180Z",
+  "updated_at": "2026-12-17T00:15:54.998Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2161,
-  "translation_edit_count": 331,
+  "new_tag_rows_count": 2169,
+  "translation_edit_count": 333,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -14873,10 +14873,255 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_01202.mp4",
+      "source_sha256": "f4a126e12d0bc68ed2a76c77d74b9995bc573d6caa558cb97f03133e05fa6dfd",
+      "source_drive_id": "1HQZpa5ocwChintrOr6oeKXeFajn-iVUr",
+      "duration_s": 314.433333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 746,
+          "key": "0xC3FEE5BC",
+          "record_id": "story000:271:145",
+          "en": "Bae-Luxe",
+          "vi": "Bae-Luxe",
+          "timecode_s": 250
+        },
+        {
+          "patch": 747,
+          "key": "0xE0A1D0CE",
+          "record_id": "story000:271:409",
+          "en": "Roxy",
+          "vi": "Roxy",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 747,
+          "key": "0x1FEAFEDD",
+          "record_id": "story000:271:717",
+          "en": "Bae-Luxe",
+          "vi": "Bae-Luxe",
+          "timecode_s": 274
+        }
+      ],
+      "observations": [
+        "178s Roxy nói người kia ít người hơn; 250s Bae-Luxe cố giảng hòa bằng giọng suồng sã. 274s Cash City Gang và Bae-Luxe là hai tag hiện độc lập."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "746",
+          "key": "0xC3FEE5BC",
+          "rec": "story000/271/145",
+          "en": "\"~sl:0:1.93~Shit, I'm just gonna let them know we're not here to start nothing.~sl:0.14~These some grown-ass men, and we some grown-ass women, alright?\"",
+          "old": "~sl:0:1.93~Mẹ, tao chỉ nói cho họ biết mình không tới kiếm chuyện.~sl:0.14~Họ là đàn ông trưởng thành, mình cũng là đàn bà trưởng thành, được chứ?",
+          "vi": "~sl:0:1.93~Mẹ, tao chỉ nói cho họ biết mình không tới kiếm chuyện.~sl:0.14~Đàn ông bên đó lớn cả rồi, chị em mình cũng có còn con nít đâu, hiểu chưa?",
+          "timecode_s": 250,
+          "why": "Bae-Luxe nhấn mạnh hai bên đủ lớn để nói chuyện, với giọng khẩu ngữ chứ không phải mô tả độ tuổi trang trọng.",
+          "commits": [
+            "f8471ad64340a0910ab6cab7247a2ea6a72dee77",
+            "1d24afa1fd468a5297c4d81683cb82deee9bd246"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 746,
+          "commit": "d6b9919ab5a3807e044ea40a991f6a50bba2093b",
+          "n": 1
+        },
+        {
+          "patch": 747,
+          "commit": "8bfc89f9300a59e6fb40ae1e87d67eb8b7ab2847",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01203.mp4",
+      "source_sha256": "e376fecdacebc2c534c31adaf5fb913cc1a15f37a899f12d66ec539878e24509",
+      "source_drive_id": "1wt9Bg4hbu80YhkqttdqlBXkRjEEqDT2D",
+      "duration_s": 63.267333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 159,
+          "key": "0x8B4F5AF3",
+          "record_id": "final:192:229",
+          "en": "Local",
+          "vi": "Dân địa phương",
+          "timecode_s": 37
+        },
+        {
+          "patch": 747,
+          "key": "0x5AEE5C9D",
+          "record_id": "story000:271:675",
+          "en": "Roxy",
+          "vi": "Roxy",
+          "timecode_s": 21
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "21s Roxy trách bỏ mặc bạn, ‘dawg’ không phải con chó; 37s Local van xin riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 159,
+          "commit": "bea05a466bccfa9da4e008152934e4de73dea1f8",
+          "n": 1
+        },
+        {
+          "patch": 747,
+          "commit": "7a173178c2a66e0d1b41c4a79828bf0d8798de43",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01204.mp4",
+      "source_sha256": "1037eb2b7617171ed558a83870f39726891649a2047dd7c953d743d018a75923",
+      "source_drive_id": "1kWRfC15vSt7EPTewJzcHwnRcvHfSA1g9",
+      "duration_s": 374.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 746,
+          "key": "0xAC520058",
+          "record_id": "story000:271:0",
+          "en": "Dre'Quan",
+          "vi": "Dre'Quan",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s KD; 154s Dre’Quan gọi cả nhóm; 178s Bae-Luxe nhắc vừa cứu người. 226s chuyển sang thông báo, không gộp với thoại."
+      ],
+      "pending_records": [
+        "KD và Bae-Luxe ở 106s/178s trùng hai biến thể, giữ chờ."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 746,
+          "commit": "bf001fc84d26c657879c3a47e97a94673bf49d42",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01205.mp4",
+      "source_sha256": "535e10dd042d520b55885d46e8bf01cb8e6f7d5775478605045d3d97ba93a5c8",
+      "source_drive_id": "1SExyaxV8bwwL9U6UA0ROeIOxVjBxiEZb",
+      "duration_s": 374,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 459,
+          "key": "0x16E6B561",
+          "record_id": "final:588:314",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Jason và Staff Member đồng thời có nhãn riêng; 202s lời nhân viên van xin, không biết giới người sắp cưới. 226s Cops là lượt khác."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "459",
+          "key": "0x16E6B561",
+          "rec": "final/588/314",
+          "en": "\"Please! Don't! Please, I-I am so close to marrying into wealth!\"",
+          "old": "Xin đấy! Đừng! Xin đấy, t-tôi sắp lấy được chồng giàu rồi!",
+          "vi": "Xin đấy! Đừng! Xin đấy, t-tôi sắp cưới được người giàu rồi!",
+          "timecode_s": 202,
+          "why": "Lời của nhân viên đang van xin; nguồn không xác định giới của người sắp cưới.",
+          "commits": [
+            "0712fa3534297cb27bfc417b22e0cb3cab177428",
+            "25cb896842117954d147fe8bdf4e2fad30899c64"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 459,
+          "commit": "cc8e63e5fe1aafef3a3dc4d7ad1f55d972b4655b",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01206.mp4",
+      "source_sha256": "01be4acaf5cb7d736ad08495ef194643e4cb85d76b79bc4911c7282c0d732726",
+      "source_drive_id": "1G25I1UWoRlQRWF2CpvOoGXBUFDwYGVWo",
+      "duration_s": 378,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 868,
+          "key": "0xED5E7DF6",
+          "record_id": "story000:567:1957",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 106
+        },
+        {
+          "patch": 917,
+          "key": "0x1639EEED",
+          "record_id": "story000:693:409",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Lucia nói về phí luật sư, bản live đã diễn đạt đúng. 202–250s Cop nói trong cảnh quay qua camera; không nhập với cuộc gọi Lucia. 322s Downtown là địa danh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 868,
+          "commit": "b7737005cd7fff9dc2155b96a703b91cc0feb7f1",
+          "n": 1
+        },
+        {
+          "patch": 917,
+          "commit": "432313e901c7bdcb1b823ad1b5ac5180daa3f017",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01202.mp4"
+    "part_01207.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15252,6 +15497,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1202,
-  "last_sequential_clip": 1201
+  "files_sample_reviewed_count": 1207,
+  "last_sequential_clip": 1206
 }
