@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:25:51.299Z",
+  "updated_at": "2026-12-17T00:27:06.963Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2181,
-  "translation_edit_count": 336,
+  "new_tag_rows_count": 2183,
+  "translation_edit_count": 337,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -15588,10 +15588,145 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01220.mp4",
+      "source_sha256": "3064a2968413531b51ea9e8508ed83f2bb32accb9542c2aaab45e8349d616998",
+      "source_drive_id": "1nW0wzchm9iPGb9xbVTkHpCokOegMf1_T",
+      "duration_s": 41.634,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 794,
+          "key": "0x3FE665FE",
+          "record_id": "story000:361:669",
+          "en": "Randy",
+          "vi": "Randy",
+          "timecode_s": 13
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s Randy nhìn xe Toros móp và chơi chữ bò tót; ‘checked off’ là đánh dấu xong một chiếc."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "794",
+          "key": "0x3FE665FE",
+          "rec": "story000/361/669",
+          "en": "\"Oof, fucking Toros. Looks like a bull had it's way with it, huh? Oh well. Checked off.\"",
+          "old": "Úi, con Toros chó chết. Trông như bị bò đực giẫm nát nhỉ? Thôi kệ. Gạch rồi.",
+          "vi": "Úi, con Toros chó chết. Trông như vừa bị bò tót húc cho một trận nhỉ? Thôi kệ, coi như xong một chiếc.",
+          "timecode_s": 13,
+          "why": "Randy nhìn xe móp, chơi chữ Toros/bò tót rồi xác nhận đã xong một mục trong danh sách, không phải từ chối nhận.",
+          "commits": [
+            "cb5004cdfaba4e28a84fe46714b23c02f1843291",
+            "0e2b56d7476803e3f1b99e7f9ca6acec6ec18796"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 794,
+          "commit": "72d21dc41e5f62cb518a4af77dbf156e5bd62017",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01221.mp4",
+      "source_sha256": "232eaa5d4af238da88621218bb3bc6036f89c77500c6d210e5884360d22bfe23",
+      "source_drive_id": "1MfCo6kZjvvn2nri_OwaNjpK-1H_e15il",
+      "duration_s": 337.866667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 937,
+          "key": "0xC16B8225",
+          "record_id": "story000:750:53",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Stranger, 130s Jason can thiệp vào tình huống, không phải cùng người nói. 250s là menu, tách khỏi lời NPC."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 937,
+          "commit": "c7966c3a181b3d6f9e32013cd298903a48f56732",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01222.mp4",
+      "source_sha256": "ce1a3f0b3a8e59314ca4b77a1af71d6c3b0c3c22c579c0d955f877608c952f31",
+      "source_drive_id": "1vMV5tBP0kib-K1Yf8V-R_6IRoFtX3am0",
+      "duration_s": 40.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29s bản đồ là lớp phủ; các mốc khác chủ yếu di chuyển ngoài trời, không có cue đủ tin để gán tag."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01223.mp4",
+      "source_sha256": "a4c0e3975f226d407d87d58ee8904d143e27b2fe4445f8d024633aace3246c45",
+      "source_drive_id": "1oGYd40EG4XNXskoWXcOeQ2T9_YK1UQP_",
+      "duration_s": 374.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "226s Whitetail Doe là tên loài/giới tính trên HUD (hươu đuôi trắng cái), không phải tag NPC. 370s chuyển điện thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01224.mp4",
+      "source_sha256": "d2b138addd0c2ae2584af0770f9b0b460b86516295c102f0051e9cf07a72f0a8",
+      "source_drive_id": "1Sf4ZeMqTtHFkg12Clmw7WOVpqmv17_NN",
+      "duration_s": 374.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "298s West Vice-Dale County trên bản đồ; 370s Schafter S là tên mẫu xe trong giao diện điện thoại, không gán vào hội thoại."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01220.mp4"
+    "part_01225.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15985,6 +16120,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1220,
-  "last_sequential_clip": 1219
+  "files_sample_reviewed_count": 1225,
+  "last_sequential_clip": 1224
 }
