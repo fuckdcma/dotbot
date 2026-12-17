@@ -735,3 +735,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01247/29s Jason ‘open your eyes’ là mắng nhìn đường (1146/0xD409CC6C); 01248/154s lời Lucia là ‘cho cậu biết tay’ trong cuộc đua. 01249/5s Local và Locals cùng hiện nhưng khác nguồn.
 - 01253/29s Lucia mỉa tay đua kia dở; 01255/106s Wade ‘up here’ là phía trước, không phải ở trên cao. 01260/5s Beau tuyên bố sẽ thắng, chưa phải kết quả.
 - 01262/58s Floyd (1143/0xAFE5DC67, OVERTAKING_FM) mỉa đối phương giữ chỗ cho mình; 154s Wade (0xD64D0B79, DAMAGED_WH) tiếc xe vừa đánh bóng. 01264/154s Gellhorn Raceway, 274s Kingpin Bowling là địa danh.
+
+### V4 01265–01279: cuộc gọi Andy, Lorena và luyện tập với Nate
+- 01265–01266 Kolt & Associates là tag nhóm, không phải định danh giọng. 01268/202s Lucia xin lỗi Andy qua điện thoại (867/0xB27B6116), giữ cách gọi bạn bè đã kiểm ở 01190–01191.
+- 01271/154–178s Lorena trấn an Lucia về Tommy; bé vẫn ổn, hay ngã rồi tự đứng dậy, hai đứa sinh đôi thấy ngộ (870/0x704EC20A). 01272/154s Stranger tự xưng lễ tân, 178s Homeowner là người khác.
+- 01276/226–322s Nate hướng dẫn tập, quads/glutes là cơ đùi trước/cơ mông. 01277/82s Nate nói đang hướng dẫn Lucia thì Kordell đáp riêng. 01278/130s câu chào của Nate có phần mờ không xác định người đáp. 01279/178s Jason than đang ôm nhiều việc; không nhập với cuộc gọi Tyrone sau đó.
