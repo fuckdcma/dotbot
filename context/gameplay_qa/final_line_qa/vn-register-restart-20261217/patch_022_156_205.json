@@ -1,0 +1,621 @@
+{
+  "scope": "semantic review of the recorded rows only; separate from structural scan and cue match",
+  "patch": "022",
+  "range": [
+    156,
+    205
+  ],
+  "ref": "3a7780c6587040e492cd8c42a92ab89b41c4704e",
+  "source_sha": "b886ebf357f410edbcc34f62af680914e5077dbe",
+  "translation_sha_before": "346c2da08d76411bd095618c77a3c46547629f84",
+  "structural_scan": {
+    "rows": 500,
+    "flags": {}
+  },
+  "rows": [
+    {
+      "row": 156,
+      "record_id": "final:10:210",
+      "key_hash": "0xFB12697E",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 157,
+      "record_id": "final:10:211",
+      "key_hash": "0x869CB97A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 158,
+      "record_id": "final:10:212",
+      "key_hash": "0x860EF96B",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 159,
+      "record_id": "final:10:213",
+      "key_hash": "0x48D94943",
+      "status": "corrected",
+      "reason": "Giữ phản ứng khi thấy người đứng sau.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 159,
+          "key": "0x48D94943",
+          "record_id": "final:10:213",
+          "expected_english": "What are you doing back there? You're so creepy!",
+          "expected_key": "0x48D94943",
+          "previous_vi": "Đang làm gì đằng sau vậy? Quái dị quá!",
+          "vi": "Làm gì đằng sau đấy? Ghê quá đi mất!",
+          "why": "Giữ phản ứng khi thấy người đứng sau.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    },
+    {
+      "row": 160,
+      "record_id": "final:10:214",
+      "key_hash": "0xB2D7B913",
+      "status": "pending",
+      "reason": "Little thing chưa chắc là chuyện tình cảm; cần cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 161,
+      "record_id": "final:10:215",
+      "key_hash": "0x993BE97E",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 162,
+      "record_id": "final:10:216",
+      "key_hash": "0x2957E9D1",
+      "status": "pending",
+      "reason": "Giữ chơi chữ yo no sabo.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 163,
+      "record_id": "final:10:217",
+      "key_hash": "0x9508A9E7",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 164,
+      "record_id": "final:10:218",
+      "key_hash": "0x7AB7E981",
+      "status": "corrected",
+      "reason": "Thoại tự nhiên, không gán chủ thể.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 164,
+          "key": "0x7AB7E981",
+          "record_id": "final:10:218",
+          "expected_english": "Hope you like it!",
+          "expected_key": "0x7AB7E981",
+          "previous_vi": "Hy vọng thích!",
+          "vi": "Mong là thích nhé!",
+          "why": "Thoại tự nhiên, không gán chủ thể.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    },
+    {
+      "row": 165,
+      "record_id": "final:10:219",
+      "key_hash": "0x29752988",
+      "status": "corrected",
+      "reason": "Giữ khinh người nghèo, mệnh lệnh và độ gắt.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 165,
+          "key": "0x29752988",
+          "record_id": "final:10:219",
+          "expected_english": "Get your broke ass outta the VIP bro. Like now.",
+          "expected_key": "0x29752988",
+          "previous_vi": "Lết cái thân rỗng túi ra khỏi khu VIP đi, ông. Ngay.",
+          "vi": "Nghèo rớt mồng tơi thì cút khỏi khu VIP đi! Ngay!",
+          "why": "Giữ khinh người nghèo, mệnh lệnh và độ gắt.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    },
+    {
+      "row": 166,
+      "record_id": "final:10:220",
+      "key_hash": "0xAEDA0988",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 167,
+      "record_id": "final:10:221",
+      "key_hash": "0x86F6E9B3",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 168,
+      "record_id": "final:10:222",
+      "key_hash": "0xCDBE49A8",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 169,
+      "record_id": "final:10:223",
+      "key_hash": "0x783049F4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 170,
+      "record_id": "final:10:224",
+      "key_hash": "0x8958D9A0",
+      "status": "pending",
+      "reason": "Chờ sắc thái ngạc nhiên hay kết tội.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 171,
+      "record_id": "final:10:225",
+      "key_hash": "0x132A19B0",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 172,
+      "record_id": "final:10:226",
+      "key_hash": "0x203B6987",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 173,
+      "record_id": "final:10:227",
+      "key_hash": "0x94A469B1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 174,
+      "record_id": "final:10:228",
+      "key_hash": "0x7096FA77",
+      "status": "pending",
+      "reason": "Có thể là khẩu hiệu; chờ ngữ cảnh để chốt đại từ. Phần chắc chắn đã sửa: Giữ hai vế đối và ngôn ngữ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 174,
+          "key": "0x7096FA77",
+          "record_id": "final:10:228",
+          "expected_english": "In Spanish: Raised by God, united by the Devil.",
+          "expected_key": "0x7096FA77",
+          "previous_vi": "Tiếng Tây Ban Nha: Được Chúa nuôi nấng, được Quỷ tập hợp.",
+          "vi": "Tiếng Tây Ban Nha: Chúa nuôi ta lớn, Quỷ đưa ta về một phe.",
+          "why": "Giữ hai vế đối và ngôn ngữ.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    },
+    {
+      "row": 175,
+      "record_id": "final:10:229",
+      "key_hash": "0x9A4C8A5E",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 176,
+      "record_id": "final:10:230",
+      "key_hash": "0xF133AA0E",
+      "status": "pending",
+      "reason": "Xem Cubano là tên gọi đùa hay phương ngữ. Phần chắc chắn đã sửa: Cubano ở đây chỉ cách nói, không phải một ngôn ngữ riêng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 176,
+          "key": "0xF133AA0E",
+          "record_id": "final:10:230",
+          "expected_english": "No, no, no Chuchi only speaks Cubano.",
+          "expected_key": "0xF133AA0E",
+          "previous_vi": "Không, không, không, Chuchi chỉ nói tiếng Cuba thôi.",
+          "vi": "Không, không, không. Chuchi chỉ nói tiếng Tây Ban Nha kiểu Cuba thôi.",
+          "why": "Cubano ở đây chỉ cách nói, không phải một ngôn ngữ riêng.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    },
+    {
+      "row": 177,
+      "record_id": "final:10:231",
+      "key_hash": "0x2111FA5B",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 178,
+      "record_id": "final:10:232",
+      "key_hash": "0x5EFE0A12",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 179,
+      "record_id": "final:10:233",
+      "key_hash": "0xC524AA07",
+      "status": "pending",
+      "reason": "Kiểm mỉa hay khen. Phần chắc chắn đã sửa: Giữ câu có thể khen hoặc mỉa.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 179,
+          "key": "0xC524AA07",
+          "record_id": "final:10:233",
+          "expected_english": "This is seriously what I need today.",
+          "expected_key": "0xC524AA07",
+          "previous_vi": "Đúng thứ tôi cần hôm nay luôn, thật đấy.",
+          "vi": "Đúng thứ tôi cần hôm nay luôn đấy.",
+          "why": "Giữ câu có thể khen hoặc mỉa.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    },
+    {
+      "row": 180,
+      "record_id": "final:10:234",
+      "key_hash": "0xF132AA7C",
+      "status": "pending",
+      "reason": "Giữ chiquito; chưa xác định người hay thú.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 181,
+      "record_id": "final:10:235",
+      "key_hash": "0xD4B8CA4A",
+      "status": "pending",
+      "reason": "They có thể là số ít.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 182,
+      "record_id": "final:10:236",
+      "key_hash": "0x5A645A71",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 183,
+      "record_id": "final:10:237",
+      "key_hash": "0x144ECA3B",
+      "status": "pending",
+      "reason": "Chưa xác nhận ông.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 184,
+      "record_id": "final:10:238",
+      "key_hash": "0xB6409A26",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 185,
+      "record_id": "final:10:239",
+      "key_hash": "0x37BBDA5A",
+      "status": "corrected",
+      "reason": "Không tự thêm giới và giữ chắc hành động nguồn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 185,
+          "key": "0x37BBDA5A",
+          "record_id": "final:10:239",
+          "expected_english": "In Spanish: Fuck it! Someone needs to smack this idiot hard.",
+          "expected_key": "0x37BBDA5A",
+          "previous_vi": "Tiếng Tây Ban Nha: Kệ mẹ! Phải có ai tát mạnh vào mặt thằng ngu này.",
+          "vi": "Tiếng Tây Ban Nha: Kệ mẹ! Phải có ai tát cho đồ ngu này một phát thật mạnh.",
+          "why": "Không tự thêm giới và giữ chắc hành động nguồn.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    },
+    {
+      "row": 186,
+      "record_id": "final:10:240",
+      "key_hash": "0x052EEA42",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 187,
+      "record_id": "final:10:241",
+      "key_hash": "0xE87DDA15",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 188,
+      "record_id": "final:10:242",
+      "key_hash": "0xBA4B1A45",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 189,
+      "record_id": "final:10:243",
+      "key_hash": "0xDACFAA27",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 190,
+      "record_id": "final:10:244",
+      "key_hash": "0xF3DFFAC4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 191,
+      "record_id": "final:10:245",
+      "key_hash": "0x88F1BAE4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 192,
+      "record_id": "final:10:246",
+      "key_hash": "0xEC05BA9C",
+      "status": "corrected",
+      "reason": "Khẩu ngữ tự nhiên.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 192,
+          "key": "0xEC05BA9C",
+          "record_id": "final:10:246",
+          "expected_english": "Whoa, whoa, take turns, people.",
+          "expected_key": "0xEC05BA9C",
+          "previous_vi": "Này, này, lần lượt thôi mọi người.",
+          "vi": "Này, từ từ, từng người một thôi.",
+          "why": "Khẩu ngữ tự nhiên.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    },
+    {
+      "row": 193,
+      "record_id": "final:10:247",
+      "key_hash": "0x0AF30AF7",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 194,
+      "record_id": "final:10:248",
+      "key_hash": "0x82333AFE",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 195,
+      "record_id": "final:10:249",
+      "key_hash": "0x43B3FAC3",
+      "status": "pending",
+      "reason": "Giữ tiếng chửi chêm Tây Ban Nha, không tự gán người nghe.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 196,
+      "record_id": "final:10:250",
+      "key_hash": "0x7B9B9AF4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 197,
+      "record_id": "final:10:251",
+      "key_hash": "0x47A3AB5E",
+      "status": "pending",
+      "reason": "Chưa rõ rượu hay bình sữa.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 198,
+      "record_id": "final:10:252",
+      "key_hash": "0x3FF9BB4B",
+      "status": "corrected",
+      "reason": "Giữ câu khuấy động không khí.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 198,
+          "key": "0x3FF9BB4B",
+          "record_id": "final:10:252",
+          "expected_english": "Are we having a good time or what?",
+          "expected_key": "0x3FF9BB4B",
+          "previous_vi": "Mọi người đang vui hay sao nào?",
+          "vi": "Vui quá còn gì, đúng không mọi người?",
+          "why": "Giữ câu khuấy động không khí.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    },
+    {
+      "row": 199,
+      "record_id": "final:10:253",
+      "key_hash": "0x2F7BDB77",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 200,
+      "record_id": "final:10:254",
+      "key_hash": "0x2FA82B4F",
+      "status": "pending",
+      "reason": "Kiểm đang nói đồ đựng nhựa, nhãn hàng hay câu đùa. Phần chắc chắn đã sửa: Không tự xác định là chai.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 200,
+          "key": "0x2FA82B4F",
+          "record_id": "final:10:254",
+          "expected_english": "There's like five hundred calories in that plastic.",
+          "expected_key": "0x2FA82B4F",
+          "previous_vi": "Cái chai nhựa đó cỡ năm trăm calo đấy.",
+          "vi": "Cái thứ đựng trong nhựa đó chắc cỡ năm trăm calo đấy.",
+          "why": "Không tự xác định là chai.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    },
+    {
+      "row": 201,
+      "record_id": "final:10:255",
+      "key_hash": "0x58FF3B48",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 202,
+      "record_id": "final:10:256",
+      "key_hash": "0x7B6E9B3F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 203,
+      "record_id": "final:10:257",
+      "key_hash": "0x5B81BB76",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 204,
+      "record_id": "final:10:258",
+      "key_hash": "0x88749B79",
+      "status": "pending",
+      "reason": "Muốn gặp, muốn đối đầu hay đề nghị khác cần cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 205,
+      "record_id": "final:10:259",
+      "key_hash": "0x3A900B72",
+      "status": "corrected",
+      "reason": "Thoại luống cuống, giữ dấu ngôn ngữ và lời chêm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 205,
+          "key": "0x3A900B72",
+          "record_id": "final:10:259",
+          "expected_english": "In Spanish: Ay no-no, take everything, It's a gift, bye.",
+          "expected_key": "0x3A900B72",
+          "previous_vi": "Tiếng Tây Ban Nha: Ay không-không, cứ lấy hết đi, quà đó, chào.",
+          "vi": "Tiếng Tây Ban Nha: Ay, không, không. Cứ lấy hết, coi như quà. Chào nhé.",
+          "why": "Thoại luống cuống, giữ dấu ngôn ngữ và lời chêm.",
+          "commit": "8e41f7fc6681fbee9ae20b982b2290a34fb3f64a",
+          "tagged_commit": "c899aec39bc210c0598aea421c157edee9ffd1c6"
+        }
+      ]
+    }
+  ]
+}
