@@ -8979,7 +8979,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T21:18:53.724Z",
+  "updated_at": "2026-12-17T21:19:01.013Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -8987,30 +8987,30 @@
     "rebuild": "Collect exact keyed rows from V4 progress + pinned archives; only count exact record_id, key and timed cue."
   },
   "last_run": {
-    "scheduled_utc": "2026-12-17T20:21:20Z",
-    "actual_start_utc": "2026-12-17T20:20:34.136Z",
-    "latest_verified_qa_utc": "2026-12-17T20:47:34.308Z",
-    "updated_utc": "2026-12-17T21:02:02.460Z",
-    "schedule_to_qa_seconds": 1574,
-    "actual_to_qa_seconds": 1620,
+    "scheduled_utc": "2026-12-17T20:51:20Z",
+    "actual_start_utc": "2026-12-17T21:16:20.227Z",
+    "latest_verified_qa_utc": "2026-12-17T21:18:53.724Z",
+    "updated_utc": "2026-12-17T21:19:01.013Z",
+    "schedule_to_qa_seconds": 1653,
+    "actual_to_qa_seconds": 153,
     "start_cursor": {
-      "patch": "132",
-      "next_source_row": 301
-    },
-    "end_cursor": {
       "patch": "145",
       "next_source_row": 1
     },
-    "delta": {
-      "patches_finished": 13,
-      "source_rows_structural_checked": 6000,
-      "source_rows_semantic_reviewed": 6200,
-      "rows_with_exact_gameplay_cue": 2,
-      "rows_corrected_and_verified": 512,
-      "rows_in_pending_evidence_queue": 457
+    "end_cursor": {
+      "patch": "148",
+      "next_source_row": 1
     },
-    "notes": "Đã rà theo bốn luồng, chốt lần lượt từ 132 dòng 301 đến hết 144. Các bản nháp 145–148 chưa gộp. Nhãn V4 chỉ là bằng chứng hiển thị lưu trữ.",
-    "cutoff_reason": "Đã hết ngân sách lượt trước; ghi tóm tắt sau khi tiến độ từng nhóm đã lưu. Không chạy hai luồng ghi đồng thời."
+    "delta": {
+      "patches_finished": 3,
+      "source_rows_structural_checked": 1500,
+      "source_rows_semantic_reviewed": 1500,
+      "rows_with_exact_gameplay_cue": 0,
+      "rows_corrected_and_verified": 179,
+      "rows_in_pending_evidence_queue": 80
+    },
+    "notes": "Lượt bắt đầu trễ nên chỉ chốt được 145–147. Bốn luồng đã chuẩn bị rà chữ 148–156; không tính nháp chưa gộp. Kiểm từng bản sửa qua key + EN, TSV và SQLite tại mốc lưu.",
+    "cutoff_reason": "Bắt đầu lúc 21:16 UTC, sát lượt kế 21:21 UTC. Giữ đệm 2 phút, không ghi chồng."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
