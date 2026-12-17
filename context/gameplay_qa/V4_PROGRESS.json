@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:15:54.998Z",
+  "updated_at": "2026-12-17T00:17:42.305Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2169,
+  "new_tag_rows_count": 2171,
   "translation_edit_count": 333,
   "files_sample_reviewed": [
     {
@@ -15118,10 +15118,96 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01207.mp4",
+      "source_sha256": "d6cbcf94d99d0143cbada60f2d430191b1ea863dba61558cc3bd19aa086aac38",
+      "source_drive_id": "1fSy9v6cQapkhAM2J5UVfYkPz1hno2qsH",
+      "duration_s": 336.006,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 463,
+          "key": "0xDBB06F0C",
+          "record_id": "final:593:246",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "130s nhân viên cửa hàng van xin; tên Staff Member chỉ thuộc câu hiện trên khung. 322s là chữ mục tiêu, không phải một lượt nói."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 463,
+          "commit": "c55bf0a9ed01c188b2db821fdcdff45fc51f6ad3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01208.mp4",
+      "source_sha256": "36fd41a1e518c5b488c73f24686d7582ff8e3d121fc90b64028fa3fc64e65f66",
+      "source_drive_id": "1_MNmrpOtsLf3B9rxeOSz_xMYKqh4RD6J",
+      "duration_s": 40,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29s tin nhắn Jason ở cạnh HUD và hình cạnh xe; không dùng tên người gửi để gán subtitle."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01209.mp4",
+      "source_sha256": "dabf27d20548e6ce45d58ab3b4275e9885cf32e6e1bd3eedcce0947130d64fcc",
+      "source_drive_id": "1gZBgkRssBq7lAV6KfTZK2rctCHxZ6w-j",
+      "duration_s": 371.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 784,
+          "key": "0x49808651",
+          "record_id": "story000:355:94",
+          "en": "Yasmani",
+          "vi": "Yasmani",
+          "timecode_s": 106
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s tin nhắn Dre’Quan; 58s Lucia trêu chuyện làm hỏng xe, Jason đáp bằng tag riêng. 106s Yasmani mở lời ở quầy; 130s có hai bản nhận việc giống lời. 346s là màn chuyển cảnh."
+      ],
+      "pending_records": [
+        "58s hai cặp bản ghi khác nhánh với câu giống nhau; không gán theo vị trí liền nhau."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 784,
+          "commit": "a261462fb89010c35dd9e2cd71d6c2f643b37838",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01207.mp4"
+    "part_01210.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15497,6 +15583,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1207,
-  "last_sequential_clip": 1206
+  "files_sample_reviewed_count": 1210,
+  "last_sequential_clip": 1209
 }
