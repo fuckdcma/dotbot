@@ -730,3 +730,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01235/82s ‘par for the course’ là chuyện thường xảy ra, không phải điểm golf. Beau Carson, Floyd Martin, Chester Fuller và Wade Howard hiện họ tên đầy đủ trong lượt đua; không mở rộng các tag chỉ có tên ở cảnh khác.
 - 01237 nhìn HUD chuyển từ 5 vòng sang 3 vòng sau bản đồ; không gộp thành một cuộc. 01239/21s Lucia khiêu khích đối thủ; ‘get humbled’ = ‘bị dạy cho một bài học’, cập nhật đúng nhánh đua (1146/0x50CC47E8).
 - 01241/34s ‘bring it home’ trong bản đua là lời khoe giành thắng, không phải đem một vật về nhà; không áp tự động sang khóa đối thoại chung.
+
+### V4 01245–01264: đọc lời chọc theo nhánh tay đua
+- 01247/29s Jason ‘open your eyes’ là mắng nhìn đường (1146/0xD409CC6C); 01248/154s lời Lucia là ‘cho cậu biết tay’ trong cuộc đua. 01249/5s Local và Locals cùng hiện nhưng khác nguồn.
+- 01253/29s Lucia mỉa tay đua kia dở; 01255/106s Wade ‘up here’ là phía trước, không phải ở trên cao. 01260/5s Beau tuyên bố sẽ thắng, chưa phải kết quả.
+- 01262/58s Floyd (1143/0xAFE5DC67, OVERTAKING_FM) mỉa đối phương giữ chỗ cho mình; 154s Wade (0xD64D0B79, DAMAGED_WH) tiếc xe vừa đánh bóng. 01264/154s Gellhorn Raceway, 274s Kingpin Bowling là địa danh.
