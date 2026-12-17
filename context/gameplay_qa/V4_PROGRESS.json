@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:17:51.414Z",
+  "updated_at": "2026-12-17T02:17:59.901Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -12129,7 +12129,8 @@
     }
   ],
   "next_candidates": [
-    "part_01522.mp4"
+    "part_01522.mp4",
+    "part_01523.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -12138,21 +12139,21 @@
   ],
   "story_memory_path": "context/gameplay_qa/V4_STORY_MEMORY.md",
   "last_run": {
-    "scheduled_for": "2026-12-17T01:21:20Z",
-    "started_at": "2026-12-17T01:21:11.743Z",
-    "recorded_at": "2026-12-17T01:48:19.547Z",
-    "run_wall_seconds": 1628,
-    "seconds_from_schedule": 1620,
-    "source_seconds": 23874.635,
+    "scheduled_for": "2026-12-17T01:51:20Z",
+    "started_at": "2026-12-17T01:51:00.271Z",
+    "recorded_at": "2026-12-17T02:17:59.901Z",
+    "run_wall_seconds": 1620,
+    "seconds_from_schedule": 1600,
+    "source_seconds": 26578.081,
     "clips_sampled": 78,
-    "new_exported_tag_rows": 147,
-    "translation_edits": 6,
+    "new_exported_tag_rows": 92,
+    "translation_edits": 3,
     "prefetched": [
-      "part_01444.mp4",
-      "part_01445.mp4"
+      "part_01522.mp4",
+      "part_01523.mp4"
     ],
-    "next_scheduled_for": "2026-12-17T01:51:20Z",
-    "end_reason": "Đã khóa checkpoint sau cụm 3 clip cuối; không mở cụm mới để tránh chồng lượt 01:51:20 UTC.",
+    "next_scheduled_for": "2026-12-17T02:21:20Z",
+    "end_reason": "Đã lưu cụm 3 clip cuối, giữ khoảng đệm trước lượt 02:21:20 UTC.",
     "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
   },
   "run_history": [
@@ -12550,6 +12551,24 @@
       ],
       "next_scheduled_for": "2026-12-17T01:21:20Z",
       "end_reason": "Đã đạt 25–28 phút. Đã dành phần đệm để kiểm mốc và khóa hai clip tải sẵn; không mở nhóm mới.",
+      "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
+    },
+    {
+      "scheduled_for": "2026-12-17T01:21:20Z",
+      "started_at": "2026-12-17T01:21:11.743Z",
+      "recorded_at": "2026-12-17T01:48:19.547Z",
+      "run_wall_seconds": 1628,
+      "seconds_from_schedule": 1620,
+      "source_seconds": 23874.635,
+      "clips_sampled": 78,
+      "new_exported_tag_rows": 147,
+      "translation_edits": 6,
+      "prefetched": [
+        "part_01444.mp4",
+        "part_01445.mp4"
+      ],
+      "next_scheduled_for": "2026-12-17T01:51:20Z",
+      "end_reason": "Đã khóa checkpoint sau cụm 3 clip cuối; không mở cụm mới để tránh chồng lượt 01:51:20 UTC.",
       "limits": "Sampled frames and visible captions + local ASR navigation, not a full listen or final QA."
     }
   ],
