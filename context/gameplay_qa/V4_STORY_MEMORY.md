@@ -756,3 +756,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01327/418s Pete nói mình đã ngồi mòn ghế vì bay nhiều (784/0x472FE688). 01330 và 01331 các tên loài trên HUD không phải tag.
 - 01335/154s Francisco và 322s Nate là hai lượt riêng; 01336/274s Coquette là mẫu xe chứ không phải biệt danh, 322s Stranger và Nate chào nhau. 01338/274s Worker báo hết sữa lắc dâu; 298s câu dưới Nate mờ và chưa gán.
 - 01339/370–418s San4San là nhãn nhóm; 418s hai tag giống nhau không đủ kết luận cùng người. 01341/34s Stranger chửi người không để ý, không dịch sát hình ảnh ‘get your head out of your ass’ (218/0x41316821).
+
+### V4 01343–01362: đường đua Marta, Andrés và nghi thức Cellerica
+- 01345/13s Marta “Bebé” thốt lên lúc bị bỏ xa, cuộc đua còn vòng 1/2 (1147/0xCD76359B). 01347 quần áo theo yêu cầu của de León và quyền được vào nhà là các câu Security Guard riêng.
+- 01349 Andrés khoe/đùa về phim; 01350/178s bands for the booth là vòng tay vào khu ghế riêng. 01351/250s Hector bảo Marti dẫn khách; 01353/274s Andrés khoe lượt xem, lời dưới dấu ~n~~m~ vẫn chưa gán. 01355–01357 phân biệt ‘rolling’ là phê và ‘coming down’ là tụt phê trong cảnh này.
+- 01361/10s Bailey đọc PEACH, chữ dưới mờ chưa gán. 178s Truth Exchange là nghi thức của nhóm; Whisper là tên vai hội viên. 01362/10s Andy nói với Lucia thân mật (807/0x23EFC13E), 178s Felix hiện tag Tender nhưng tự xưng Ten riêng của Cecilia; không đánh đồng tag hiển thị với chức danh tự xưng.
