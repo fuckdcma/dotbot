@@ -29,7 +29,7 @@
     "patches_finished": 12,
     "source_rows_structural_checked": 5999,
     "source_rows_semantic_reviewed": 5999,
-    "rows_with_exact_gameplay_cue": 3,
+    "rows_with_exact_gameplay_cue": 4,
     "rows_corrected_and_verified": 722,
     "rows_in_pending_evidence_queue": 471
   },
@@ -1026,7 +1026,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T08:24:43.054Z",
+  "updated_at": "2026-12-17T08:25:07.577Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -1034,32 +1034,32 @@
     "rebuild": "Collect exact keyed rows from V4 progress + pinned archives; only count exact record_id, key and timed cue."
   },
   "last_run": {
-    "scheduled_utc": "2026-12-17T07:51:20Z",
-    "latest_verified_qa_utc": "2026-12-17T07:53:14.701Z",
-    "updated_utc": "2026-12-17T07:53:14.701Z",
-    "schedule_to_qa_seconds": 115,
+    "scheduled_utc": "2026-12-17T08:21:20Z",
+    "latest_verified_qa_utc": "2026-12-17T08:25:07.577Z",
+    "updated_utc": "2026-12-17T08:25:07.577Z",
+    "schedule_to_qa_seconds": 228,
     "start_cursor": {
-      "patch": "011",
-      "next_source_row": 164
+      "patch": "012",
+      "next_source_row": 1
     },
     "end_cursor": {
-      "patch": "012",
+      "patch": "013",
       "next_source_row": 1
     },
     "delta": {
       "patches_finished": 1,
-      "source_rows_structural_checked": 0,
-      "source_rows_semantic_reviewed": 337,
-      "rows_with_exact_gameplay_cue": 2,
-      "rows_corrected_and_verified": 97,
-      "rows_in_pending_evidence_queue": 27
+      "source_rows_structural_checked": 500,
+      "source_rows_semantic_reviewed": 500,
+      "rows_with_exact_gameplay_cue": 1,
+      "rows_corrected_and_verified": 139,
+      "rows_in_pending_evidence_queue": 50
     },
     "closeout": {
-      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_011_closeout.json",
-      "pin": "cd93af216afc85a18e8c51b0eacb6d962349b370"
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_012_closeout.json",
+      "pin": "238ee8893bb6da1902bd3a8a00b07addb86b4391"
     },
-    "notes": "Chốt patch 011; bản có nhãn khớp bản chuẩn. Không còn từ cấm, cụm chó má hoặc Điều phối ở câu có Dispatch trong patch này. Đối chiếu được hai cue tag hiển thị V4 từ kho đã ghim, không xem/nghe lại clip.",
-    "cutoff_reason": "Đã chốt patch 011 và đối chiếu bản có nhãn; phiên này chưa dùng hết 30 phút."
+    "notes": "Chốt patch 012; bản có nhãn đồng bộ và cả hai sạch từ cấm/cụm chó má. Không còn Điều phối sót ở câu Dispatch. Thêm một đối chiếu nhãn hiển thị Cops từ hồ sơ V4; không gán phần lời Hostage còn sót cho Cops và không tính là nghe lại.",
+    "cutoff_reason": "Chốt trọn patch và bằng chứng liên quan; phiên chưa dùng hết 30 phút."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
