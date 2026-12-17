@@ -29,7 +29,7 @@
     "patches_finished": 40,
     "source_rows_structural_checked": 19999,
     "source_rows_semantic_reviewed": 19999,
-    "rows_with_exact_gameplay_cue": 24,
+    "rows_with_exact_gameplay_cue": 25,
     "rows_corrected_and_verified": 2846,
     "rows_in_pending_evidence_queue": 3624
   },
@@ -3061,7 +3061,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T17:13:49.112Z",
+  "updated_at": "2026-12-17T17:13:58.411Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -3071,28 +3071,28 @@
   "last_run": {
     "scheduled_utc": "2026-12-17T16:51:20Z",
     "actual_start_utc": "2026-12-17T16:51:20.000Z",
-    "latest_verified_qa_utc": "2026-12-17T17:08:10.841Z",
-    "updated_utc": "2026-12-17T17:08:16.163Z",
-    "schedule_to_qa_seconds": 1010,
-    "actual_to_qa_seconds": 1010,
+    "latest_verified_qa_utc": "2026-12-17T17:13:49.112Z",
+    "updated_utc": "2026-12-17T17:13:58.411Z",
+    "schedule_to_qa_seconds": 1349,
+    "actual_to_qa_seconds": 1349,
     "start_cursor": {
       "patch": "031",
       "next_source_row": 1
     },
     "end_cursor": {
-      "patch": "038",
+      "patch": "041",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 7,
-      "source_rows_structural_checked": 3500,
-      "source_rows_semantic_reviewed": 3500,
-      "rows_with_exact_gameplay_cue": 5,
-      "rows_corrected_and_verified": 394,
-      "rows_in_pending_evidence_queue": 834
+      "patches_finished": 10,
+      "source_rows_structural_checked": 5000,
+      "source_rows_semantic_reviewed": 5000,
+      "rows_with_exact_gameplay_cue": 6,
+      "rows_corrected_and_verified": 545,
+      "rows_in_pending_evidence_queue": 1302
     },
-    "notes": "Rà xong patch 031–037. Lưu theo lô nhỏ và nối tiếp sang 038; các dòng thiếu căn cứ vẫn nằm ở hàng chờ riêng.",
-    "cutoff_reason": "Lưu giữa lượt, tiếp tục ngay"
+    "notes": "Rà xong 031–040, tiếp tục theo mốc dòng sang 041 thay vì chờ lượt mới. Câu thiếu ngữ cảnh không được tính là đã chốt.",
+    "cutoff_reason": "Mốc lưu giữa lượt; tiếp tục ngay"
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
@@ -3196,6 +3196,12 @@
       "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_036_archived_cue_closeout.json",
       "commit": "d061df9c93885a7817129d1db852f799f3246c94",
       "patch": "036",
+      "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_040_archived_cue_closeout.json",
+      "commit": "e8803b67d8d30212fc069bd8112caaebca2127bf",
+      "patch": "040",
       "verified_rows": 1
     }
   ]
