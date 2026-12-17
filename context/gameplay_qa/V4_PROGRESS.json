@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:16:27.733Z",
+  "updated_at": "2026-12-17T02:17:51.414Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,7 +15,7 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2588,
+  "new_tag_rows_count": 2591,
   "translation_edit_count": 366,
   "files_sample_reviewed": [
     {
@@ -12034,10 +12034,102 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01519.mp4",
+      "source_sha256": "845f2ce82decbac39c9ced5ac43e6e1c6acdfa8098573c220996452c98a00b87",
+      "source_drive_id": "1RSuY3lIG6xOe66DKyXwAHeSiCR4JTHsr",
+      "duration_s": 450,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 705,
+          "key": "0xE5B9423D",
+          "record_id": "story000:122:75",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 322
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Save found headwear là lời nhắc lưu đồ đội đầu trong tủ, không phải thoại. Jason nhắc chuyện người bị xích trong hang; Meet Abe là chỉ dẫn HUD."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 705,
+          "commit": "d15ecc161a0ff6ba6844d04e1bb185d07ea18314",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01520.mp4",
+      "source_sha256": "823b3704b45c5f7ca4ef5567ed336728ac6d07625aeb29925a37201ba461130d",
+      "source_drive_id": "1Pg8TxDx7JMNAyEdGncVdyYxw7y9xmi5M",
+      "duration_s": 456,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 705,
+          "key": "0x2F909DA3",
+          "record_id": "story000:122:43",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        },
+        {
+          "patch": 705,
+          "key": "0xF350A8E4",
+          "record_id": "story000:122:16",
+          "en": "Abe",
+          "vi": "Abe",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Lucia đùa về bố giàu; Abe nói Camila phải đứng ra chịu rủi ro dưới dạng điều kiện, chưa xác nhận đã giúp. Tin nhắn tách khỏi cuộc gặp."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 705,
+          "commit": "95fc5184d64632a91ad4e3910bce5bbd0d038163",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01521.mp4",
+      "source_sha256": "c492f889cd9749ff86e68fbdf655b43edd03d9fe78b86d9c16768b2f8f04fdf4",
+      "source_drive_id": "1K-V7gG0h-h3oOs5uZqyS05LuTKy8nLvv",
+      "duration_s": 208.016667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Menu tóc/trang điểm và danh sách 1/15; không có phụ đề thoại rõ trong các mốc đã lấy."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01519.mp4"
+    "part_01522.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -12493,6 +12585,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1519,
-  "last_sequential_clip": 1518
+  "files_sample_reviewed_count": 1522,
+  "last_sequential_clip": 1521
 }
