@@ -29,7 +29,7 @@
     "patches_finished": 82,
     "source_rows_structural_checked": 40999,
     "source_rows_semantic_reviewed": 40999,
-    "rows_with_exact_gameplay_cue": 49,
+    "rows_with_exact_gameplay_cue": 54,
     "rows_corrected_and_verified": 5822,
     "rows_in_pending_evidence_queue": 7943
   },
@@ -5404,7 +5404,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T19:03:17.455Z",
+  "updated_at": "2026-12-17T19:03:27.504Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -5412,30 +5412,30 @@
     "rebuild": "Collect exact keyed rows from V4 progress + pinned archives; only count exact record_id, key and timed cue."
   },
   "last_run": {
-    "scheduled_utc": "2026-12-17T18:21:20Z",
-    "actual_start_utc": "2026-12-17T18:20:42.965Z",
-    "latest_verified_qa_utc": "2026-12-17T18:48:02.930Z",
-    "updated_utc": "2026-12-17T18:48:08.094Z",
-    "schedule_to_qa_seconds": 1602,
-    "actual_to_qa_seconds": 1639,
+    "scheduled_utc": "2026-12-17T18:51:20Z",
+    "actual_start_utc": "2026-12-17T18:51:20.000Z",
+    "latest_verified_qa_utc": "2026-12-17T19:03:17.455Z",
+    "updated_utc": "2026-12-17T19:03:27.504Z",
+    "schedule_to_qa_seconds": 717,
+    "actual_to_qa_seconds": 717,
     "start_cursor": {
-      "patch": "067",
-      "next_source_row": 161
-    },
-    "end_cursor": {
       "patch": "077",
       "next_source_row": 251
     },
-    "delta": {
-      "patches_finished": 10,
-      "source_rows_structural_checked": 5000,
-      "source_rows_semantic_reviewed": 5090,
-      "rows_with_exact_gameplay_cue": 10,
-      "rows_corrected_and_verified": 871,
-      "rows_in_pending_evidence_queue": 930
+    "end_cursor": {
+      "patch": "083",
+      "next_source_row": 1
     },
-    "notes": "Đã rà liền từ patch 067 dòng 161 tới hết dòng 250 của 077, đóng 10 patch 067–076. Đã đọc lại các bản sửa theo key và câu gốc, kiểm cấu trúc, từ cấm và bản có Tagname ở các patch đóng. Các cue ghi trong lượt lấy từ hồ sơ V4 theo đúng câu, không tính là xem video mới. Các dòng thiếu người nói/người nghe hoặc giọng được đánh dấu chờ chứng cứ.",
-    "cutoff_reason": "Chốt lượt sau khi hoàn tất nhóm 50 dòng cuối và kiểm tra lưu bền, để dư thời gian trước lượt kế tiếp và tránh chồng việc."
+    "delta": {
+      "patches_finished": 6,
+      "source_rows_structural_checked": 2500,
+      "source_rows_semantic_reviewed": 2750,
+      "rows_with_exact_gameplay_cue": 5,
+      "rows_corrected_and_verified": 416,
+      "rows_in_pending_evidence_queue": 371
+    },
+    "notes": "Mốc giữa lượt: luồng chính chốt phần còn lại patch 077 và lần lượt kiểm/gộp 078–082 từ bốn agent chỉ đọc. Các đề xuất ngoài con trỏ chưa tính. Tag dựa hồ sơ V4; chưa xem clip mới.",
+    "cutoff_reason": "Mốc lưu giữa lượt, không phải kết thúc."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
@@ -5654,6 +5654,30 @@
       "commit": "12b6cfbd394c49d911127a65f9613b9640bb9d0b",
       "patch": "076",
       "verified_rows": 3
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_077_archived_cue_closeout.json",
+      "commit": "d3ca57a5477020ff0011b10ad553f00e69622485",
+      "patch": "077",
+      "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_079_archived_cue_closeout.json",
+      "commit": "62ed8b4d0227c3e4b652f836fdba8563b8919d45",
+      "patch": "079",
+      "verified_rows": 2
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_080_archived_cue_closeout.json",
+      "commit": "022b4f3c34ee70d79ed573cdbe1d542c89592eeb",
+      "patch": "080",
+      "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_082_archived_cue_closeout.json",
+      "commit": "b0691a60d0d8ada1b47a8e38a1e4aab3b4ada02a",
+      "patch": "082",
+      "verified_rows": 1
     }
   ]
 }
