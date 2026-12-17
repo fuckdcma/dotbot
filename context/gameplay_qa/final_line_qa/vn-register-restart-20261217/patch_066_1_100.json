@@ -1,0 +1,1125 @@
+{
+  "scope": "semantic review of the recorded rows only; separate from structural scan and cue match",
+  "patch": "066",
+  "range": [
+    1,
+    100
+  ],
+  "ref": "cef59eee25ea1a1bce0c7ce3fc914860fc4f6e7b",
+  "source_sha": "2e39ec146003a3bc7b23e19f3cd6c98efa459379",
+  "translation_sha_before": "c1ac230f866d2ba7e9c60b5a50f9e16a86f107ae",
+  "structural_scan": {
+    "rows": 500,
+    "flags": {}
+  },
+  "rows": [
+    {
+      "row": 1,
+      "record_id": "final:63:293",
+      "key_hash": "0xCA940C5B",
+      "status": "pending",
+      "reason": "Cần kênh cuộc gọi và giữ nhận định anti-cop là lời đoán.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 2,
+      "record_id": "final:63:294",
+      "key_hash": "0x9C7BFC48",
+      "status": "pending",
+      "reason": "Cần xác định her.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 3,
+      "record_id": "final:63:295",
+      "key_hash": "0x539F6C01",
+      "status": "corrected",
+      "reason": "Khẩu ngữ không áp vai",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 3,
+          "key": "0x539F6C01",
+          "record_id": "final:63:295",
+          "expected_english": "You can keep talkin' if you want, but I'm done with you.",
+          "expected_key": "0x539F6C01",
+          "previous_vi": "Muốn nói tiếp thì nói, còn tôi không dây với bạn nữa.",
+          "vi": "Muốn nói tiếp thì nói. Tôi không dây vào nữa.",
+          "why": "Khẩu ngữ không áp vai",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "record_id": "final:63:296",
+      "key_hash": "0x8A3D2C71",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 5,
+      "record_id": "final:63:297",
+      "key_hash": "0x3C268C72",
+      "status": "pending",
+      "reason": "Cần giọng chơi chữ tên thị trấn bịa.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 6,
+      "record_id": "final:63:298",
+      "key_hash": "0x6C186C55",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 7,
+      "record_id": "final:63:299",
+      "key_hash": "0xE55F1C1B",
+      "status": "pending",
+      "reason": "Cần giọng xác minh roasts; giữ marker.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 8,
+      "record_id": "final:63:300",
+      "key_hash": "0xE640BC5A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 9,
+      "record_id": "final:63:301",
+      "key_hash": "0x4997FBB1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 10,
+      "record_id": "final:63:302",
+      "key_hash": "0x9F71DC7C",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 11,
+      "record_id": "final:63:303",
+      "key_hash": "0x9AFAFC98",
+      "status": "corrected",
+      "reason": "Bỏ calque",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 11,
+          "key": "0x9AFAFC98",
+          "record_id": "final:63:303",
+          "expected_english": "Don't know 'bout you guys, but I don't want none of this shit...",
+          "expected_key": "0x9AFAFC98",
+          "previous_vi": "Không biết mọi người sao chứ tôi không muốn dây vào trò cứt này...",
+          "vi": "Không biết mọi người sao chứ tôi chẳng muốn dây vào vụ này...",
+          "why": "Bỏ calque",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 12,
+      "record_id": "final:63:304",
+      "key_hash": "0x9E5C5C99",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 13,
+      "record_id": "final:63:305",
+      "key_hash": "0xA00F0CEF",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 14,
+      "record_id": "final:63:306",
+      "key_hash": "0xF5B89CE7",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 15,
+      "record_id": "final:63:307",
+      "key_hash": "0x30244CB3",
+      "status": "pending",
+      "reason": "Cần giữ username và marker.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 16,
+      "record_id": "final:63:308",
+      "key_hash": "0xE6767C8B",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 17,
+      "record_id": "final:63:309",
+      "key_hash": "0xB55FFC8D",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 18,
+      "record_id": "final:63:310",
+      "key_hash": "0xA1118CE2",
+      "status": "pending",
+      "reason": "Cần ngữ điệu giữ lặp chơi chữ fuck, marker.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 19,
+      "record_id": "final:63:311",
+      "key_hash": "0x6F76BCA2",
+      "status": "corrected",
+      "reason": "Nhịp quát tự nhiên",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 19,
+          "key": "0x6F76BCA2",
+          "record_id": "final:63:311",
+          "expected_english": "Come on shithead, move!",
+          "expected_key": "0x6F76BCA2",
+          "previous_vi": "Mau lên, đồ đầu cứt, tránh ra!",
+          "vi": "Mau lên, đồ ngu! Tránh ra!",
+          "why": "Nhịp quát tự nhiên",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 20,
+      "record_id": "final:63:312",
+      "key_hash": "0xE922BCC5",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 21,
+      "record_id": "final:63:313",
+      "key_hash": "0x07C06CF9",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 22,
+      "record_id": "final:63:314",
+      "key_hash": "0xF3827D51",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 23,
+      "record_id": "final:63:315",
+      "key_hash": "0x0C603D6E",
+      "status": "corrected",
+      "reason": "Hot take là ý kiến gây tranh cãi; giữ marker",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 23,
+          "key": "0x0C603D6E",
+          "record_id": "final:63:315",
+          "expected_english": "~sl:0:3.55~Fuck! That better not be broken, I swear to God!~sl:0:2.83~That phone is my fuckin' paycheck, asshole!~sl:0:2.4~I'm out here droppin' hot takes left and right~sl:0~and this is gonna mess up all my momentum, fuck!",
+          "expected_key": "0x0C603D6E",
+          "previous_vi": "~sl:0:3.55~Đụ má! Đừng có hỏng đấy, thề có Chúa!~sl:0:2.83~Cái điện thoại đó là cần câu cơm của tao, đồ khốn!~sl:0:2.4~Tao đang tung ý kiến nóng bỏng khắp nơi,~sl:0~vụ này làm tao mất đà hết, đụ má!",
+          "vi": "~sl:0:3.55~Đụ má! Đừng có hỏng đấy, thề có Chúa!~sl:0:2.83~Cái điện thoại đó là cần câu cơm của tao, đồ khốn!~sl:0:2.4~Tao đang đăng bài gây bão liên tục,~sl:0~vụ này làm tao mất đà hết, đụ má!",
+          "why": "Hot take là ý kiến gây tranh cãi; giữ marker",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 24,
+      "record_id": "final:63:316",
+      "key_hash": "0x15A14D01",
+      "status": "corrected",
+      "reason": "Lời mắng tự nhiên",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 24,
+          "key": "0x15A14D01",
+          "record_id": "final:63:316",
+          "expected_english": "You fucked in the head or somethin'?",
+          "expected_key": "0x15A14D01",
+          "previous_vi": "Mày bị hỏng mẹ não hay gì?",
+          "vi": "Đầu óc mày có vấn đề à?",
+          "why": "Lời mắng tự nhiên",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 25,
+      "record_id": "final:63:317",
+      "key_hash": "0x539FDD3C",
+      "status": "pending",
+      "reason": "Cần giọng và mức tục; giữ marker.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 26,
+      "record_id": "final:63:318",
+      "key_hash": "0x2A409D7D",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 27,
+      "record_id": "final:63:319",
+      "key_hash": "0x3D243D27",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 28,
+      "record_id": "final:63:320",
+      "key_hash": "0x6D440D44",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 29,
+      "record_id": "final:63:321",
+      "key_hash": "0x25BD4D39",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 30,
+      "record_id": "final:63:322",
+      "key_hash": "0x30361D68",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 31,
+      "record_id": "final:63:323",
+      "key_hash": "0x5C0B0D6B",
+      "status": "pending",
+      "reason": "Cần quan hệ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 32,
+      "record_id": "final:63:324",
+      "key_hash": "0x3CAE0D6D",
+      "status": "pending",
+      "reason": "Cần phân biệt tự hỏi và hỏi người bên cạnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 33,
+      "record_id": "final:63:325",
+      "key_hash": "0xAEBA0DF4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 34,
+      "record_id": "final:63:326",
+      "key_hash": "0xDC3ECDBA",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 35,
+      "record_id": "final:63:327",
+      "key_hash": "0xC5879D8E",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 36,
+      "record_id": "final:63:328",
+      "key_hash": "0x769DFDD7",
+      "status": "pending",
+      "reason": "Cần nghĩa tới kiếm trên mạng hay ngoài đời.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 37,
+      "record_id": "final:63:329",
+      "key_hash": "0xD7AA1D86",
+      "status": "corrected",
+      "reason": "Lời dọa mỉa tự nhiên",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 37,
+          "key": "0xD7AA1D86",
+          "record_id": "final:63:329",
+          "expected_english": "Cops are comin'! You look forward to that now!",
+          "expected_key": "0xD7AA1D86",
+          "previous_vi": "Cảnh sát đang tới! Cứ mong chờ đi!",
+          "vi": "Cảnh sát tới kìa! Lo mà đón đi!",
+          "why": "Lời dọa mỉa tự nhiên",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 38,
+      "record_id": "final:63:330",
+      "key_hash": "0x8C5F8DF6",
+      "status": "corrected",
+      "reason": "Nhịp thúc rời đi",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 38,
+          "key": "0x8C5F8DF6",
+          "record_id": "final:63:330",
+          "expected_english": "Let's just get the hell outta here y'all...",
+          "expected_key": "0x8C5F8DF6",
+          "previous_vi": "Mọi người, đi mẹ khỏi đây thôi...",
+          "vi": "Mọi người, chuồn mẹ khỏi đây thôi...",
+          "why": "Nhịp thúc rời đi",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 39,
+      "record_id": "final:63:331",
+      "key_hash": "0x03309DFB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 40,
+      "record_id": "final:63:332",
+      "key_hash": "0x5DB26DE3",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 41,
+      "record_id": "final:63:333",
+      "key_hash": "0x9035EDB5",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 42,
+      "record_id": "final:63:334",
+      "key_hash": "0x0EC02DB2",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 43,
+      "record_id": "final:63:335",
+      "key_hash": "0x907EAE64",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 44,
+      "record_id": "final:63:336",
+      "key_hash": "0x08418E40",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 45,
+      "record_id": "final:63:337",
+      "key_hash": "0xE7F1BE15",
+      "status": "pending",
+      "reason": "Cần xác nhận stun chỉ làm choáng hay dùng thiết bị.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 46,
+      "record_id": "final:63:338",
+      "key_hash": "0x44D1CE34",
+      "status": "corrected",
+      "reason": "Khẩu ngữ dứt khoát",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 46,
+          "key": "0x44D1CE34",
+          "record_id": "final:63:338",
+          "expected_english": "Leave us the hell alone!",
+          "expected_key": "0x44D1CE34",
+          "previous_vi": "Để bọn tao yên, mẹ kiếp!",
+          "vi": "Để bọn tao yên đi!",
+          "why": "Khẩu ngữ dứt khoát",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 47,
+      "record_id": "final:63:339",
+      "key_hash": "0x88987E43",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 48,
+      "record_id": "final:63:340",
+      "key_hash": "0x4BBD2E38",
+      "status": "pending",
+      "reason": "Cần cảnh xác định có thông tin bóc phốt hay chỉ hăm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 49,
+      "record_id": "final:63:341",
+      "key_hash": "0xAF5C8E54",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 50,
+      "record_id": "final:63:342",
+      "key_hash": "0x33DDAE5E",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 51,
+      "record_id": "final:63:343",
+      "key_hash": "0x701D2E3A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 52,
+      "record_id": "final:63:344",
+      "key_hash": "0x2C80BE6F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 53,
+      "record_id": "final:63:345",
+      "key_hash": "0x893B5E50",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 54,
+      "record_id": "final:63:346",
+      "key_hash": "0x28593EE6",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 55,
+      "record_id": "final:63:347",
+      "key_hash": "0x878CDEED",
+      "status": "corrected",
+      "reason": "Chửi tự nhiên",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 55,
+          "key": "0x878CDEED",
+          "record_id": "final:63:347",
+          "expected_english": "Fuck you!",
+          "expected_key": "0x878CDEED",
+          "previous_vi": "Đéo mẹ mày!",
+          "vi": "Đụ má mày!",
+          "why": "Chửi tự nhiên",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 56,
+      "record_id": "final:63:348",
+      "key_hash": "0x60BA9E83",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 57,
+      "record_id": "final:63:349",
+      "key_hash": "0x79445EEE",
+      "status": "pending",
+      "reason": "Hashtag và marker giữ nguyên, đây là caption nhân vật hư cấu.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 58,
+      "record_id": "final:63:350",
+      "key_hash": "0xDF679ECB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 59,
+      "record_id": "final:63:351",
+      "key_hash": "0xB0B1BEB7",
+      "status": "pending",
+      "reason": "Cần quan hệ girl.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 60,
+      "record_id": "final:63:352",
+      "key_hash": "0xD4B2AF7C",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 61,
+      "record_id": "final:63:353",
+      "key_hash": "0x76C8CF03",
+      "status": "corrected",
+      "reason": "Giữ giọng mỉa và bỏ calque",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 61,
+          "key": "0x76C8CF03",
+          "record_id": "final:63:353",
+          "expected_english": "Good luck with the cops, shithead!",
+          "expected_key": "0x76C8CF03",
+          "previous_vi": "Chúc may mắn với cảnh sát, đồ đầu cứt!",
+          "vi": "Chúc chơi vui với cảnh sát nhé, đồ ngu!",
+          "why": "Giữ giọng mỉa và bỏ calque",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 62,
+      "record_id": "final:63:354",
+      "key_hash": "0xB5387F26",
+      "status": "corrected",
+      "reason": "Lời quát tự nhiên",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 62,
+          "key": "0xB5387F26",
+          "record_id": "final:63:354",
+          "expected_english": "Jesus, fucking stop!",
+          "expected_key": "0xB5387F26",
+          "previous_vi": "Trời ơi, dừng mẹ lại!",
+          "vi": "Trời ơi, dừng lại ngay!",
+          "why": "Lời quát tự nhiên",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 63,
+      "record_id": "final:63:355",
+      "key_hash": "0xF2169F25",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 64,
+      "record_id": "final:63:356",
+      "key_hash": "0x5D571F03",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 65,
+      "record_id": "final:63:357",
+      "key_hash": "0xEA48AF0C",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 66,
+      "record_id": "final:63:358",
+      "key_hash": "0x52543F3B",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 67,
+      "record_id": "final:63:359",
+      "key_hash": "0xE6FAAF0B",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 68,
+      "record_id": "final:63:360",
+      "key_hash": "0xEB3D0F9D",
+      "status": "pending",
+      "reason": "Cần giọng khen hay mỉa.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 69,
+      "record_id": "final:63:361",
+      "key_hash": "0x92E97FA4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 70,
+      "record_id": "final:63:362",
+      "key_hash": "0xE85B6FCC",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 71,
+      "record_id": "final:63:363",
+      "key_hash": "0x5DA60F94",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 72,
+      "record_id": "final:63:364",
+      "key_hash": "0x73067FC8",
+      "status": "pending",
+      "reason": "Cần vật one. Phần chắc chắn đã sửa: Giữ chắc chắn và lắp, không gán vật",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 72,
+          "key": "0x73067FC8",
+          "record_id": "final:63:364",
+          "expected_english": "You... you bet your ass I got one, too!",
+          "expected_key": "0x73067FC8",
+          "previous_vi": "Mày... tao chắc chắn cũng có một cái đấy!",
+          "vi": "Mày... đừng tưởng tao không có. Tao cũng có một cái đấy!",
+          "why": "Giữ chắc chắn và lắp, không gán vật",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 73,
+      "record_id": "final:63:365",
+      "key_hash": "0x07571FB0",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 74,
+      "record_id": "final:63:366",
+      "key_hash": "0xDB72EFFA",
+      "status": "corrected",
+      "reason": "Lời xua tự nhiên",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 74,
+          "key": "0xDB72EFFA",
+          "record_id": "final:63:366",
+          "expected_english": "Get the fuck away from me!",
+          "expected_key": "0xDB72EFFA",
+          "previous_vi": "Tránh mẹ ra xa tao!",
+          "vi": "Biến mẹ ra xa tao!",
+          "why": "Lời xua tự nhiên",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 75,
+      "record_id": "final:63:367",
+      "key_hash": "0xA7C3BF8A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 76,
+      "record_id": "final:63:368",
+      "key_hash": "0xC8B2EFF8",
+      "status": "pending",
+      "reason": "Cần giữ chơi chữ trigger warning và snowflake.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 77,
+      "record_id": "final:63:369",
+      "key_hash": "0xBBAE6FFF",
+      "status": "corrected",
+      "reason": "Lời quát tự nhiên",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 77,
+          "key": "0xBBAE6FFF",
+          "record_id": "final:63:369",
+          "expected_english": "Outta the fuckin' car, come on!",
+          "expected_key": "0xBBAE6FFF",
+          "previous_vi": "Ra khỏi xe mẹ đi, mau!",
+          "vi": "Cút ra khỏi xe, mau!",
+          "why": "Lời quát tự nhiên",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 78,
+      "record_id": "final:63:370",
+      "key_hash": "0xB64D3FC2",
+      "status": "pending",
+      "reason": "Cần hình xác nhận xuống, cúi hay nằm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 79,
+      "record_id": "final:63:371",
+      "key_hash": "0xEFF9EF8F",
+      "status": "pending",
+      "reason": "Cần hình xác nhận xuống, cúi hay nằm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 80,
+      "record_id": "final:63:372",
+      "key_hash": "0xB3CF1F8B",
+      "status": "pending",
+      "reason": "Cần giọng khen hay mỉa.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 81,
+      "record_id": "final:63:373",
+      "key_hash": "0x4AF30FDB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 82,
+      "record_id": "final:63:374",
+      "key_hash": "0xA95F5F86",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 83,
+      "record_id": "final:63:375",
+      "key_hash": "0x8BE05FDC",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 84,
+      "record_id": "final:64:0",
+      "key_hash": "0x141B4023",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 85,
+      "record_id": "final:64:1",
+      "key_hash": "0x4F00F043",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 86,
+      "record_id": "final:64:2",
+      "key_hash": "0x1A1B5072",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 87,
+      "record_id": "final:64:3",
+      "key_hash": "0xEE31301E",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 88,
+      "record_id": "final:64:4",
+      "key_hash": "0xA72FF070",
+      "status": "pending",
+      "reason": "Cần xác định strike theo tình huống.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 89,
+      "record_id": "final:64:5",
+      "key_hash": "0xB25AE026",
+      "status": "pending",
+      "reason": "Cần phân biệt từ chối và xác nhận ổn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 90,
+      "record_id": "final:64:6",
+      "key_hash": "0x4BEE5088",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 91,
+      "record_id": "final:64:7",
+      "key_hash": "0xB00490D4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 92,
+      "record_id": "final:64:8",
+      "key_hash": "0x8A1640DB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 93,
+      "record_id": "final:64:9",
+      "key_hash": "0x08FFC0AA",
+      "status": "corrected",
+      "reason": "Bỏ calque",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 93,
+          "key": "0x08FFC0AA",
+          "record_id": "final:64:9",
+          "expected_english": "Look I ain't wit' the all bullshit, so what's up?",
+          "expected_key": "0x08FFC0AA",
+          "previous_vi": "Nghe đây, tao không thích trò nhảm cứt này, sao nào?",
+          "vi": "Nghe này, tao đéo rảnh dây vào mấy trò đó. Sao nào?",
+          "why": "Bỏ calque",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 94,
+      "record_id": "final:64:10",
+      "key_hash": "0x879AA0B0",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 95,
+      "record_id": "final:64:11",
+      "key_hash": "0x614660F6",
+      "status": "corrected",
+      "reason": "Giữ catch a charge, rút gọn giọng nói",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 95,
+          "key": "0x614660F6",
+          "record_id": "final:64:11",
+          "expected_english": "Yo! Help me out 'fore I catch another charge!",
+          "expected_key": "0x614660F6",
+          "previous_vi": "Ê! Giúp tôi trước khi tôi lại bị khởi tố thêm tội!",
+          "vi": "Ê! Qua giúp tôi với, trước khi tôi lại dính thêm tội!",
+          "why": "Giữ catch a charge, rút gọn giọng nói",
+          "commit": "a05ce874b9d99783599e243c333608e3f4acff76"
+        }
+      ]
+    },
+    {
+      "row": 96,
+      "record_id": "final:64:12",
+      "key_hash": "0x36DA60C5",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 97,
+      "record_id": "final:64:13",
+      "key_hash": "0xACBB40DB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 98,
+      "record_id": "final:64:14",
+      "key_hash": "0x06A150C2",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 99,
+      "record_id": "final:64:15",
+      "key_hash": "0xB8AFE0DA",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 100,
+      "record_id": "final:64:16",
+      "key_hash": "0x6AC3A17F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    }
+  ]
+}
