@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T02:59:16.112Z",
+  "updated_at": "2026-12-17T03:00:59.320Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2679,
-  "translation_edit_count": 373,
+  "new_tag_rows_count": 2690,
+  "translation_edit_count": 374,
   "files_sample_reviewed": [
     {
       "filename": "part_01200.mp4",
@@ -15495,10 +15495,268 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01630.mp4",
+      "source_sha256": "ffa0a415eaad501bdfad281b4ba0fa7e0e686af6dffbc7ef78f19b8672698bdc",
+      "source_drive_id": "1nGhs4by03XFMfmbQ7uBQR90d9Tnweif_",
+      "duration_s": 456,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 325,
+          "key": "0xD183872B",
+          "record_id": "final:407:149",
+          "en": "Locals",
+          "vi": "Người địa phương",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Cửa hàng/quần áo trước rồi bản đồ, 202s Locals khen ngoại hình. Giữ nhãn số nhiều EN; Stockyard ở 346s là địa danh."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 325,
+          "commit": "cdcd33dd63539e65cf539a1829b8c4a8bb4d1ff0",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01631.mp4",
+      "source_sha256": "1cc3b8cc5dba5395296bd37cf7d4dc06a62d0b611aefffb5bce86262558e9f29",
+      "source_drive_id": "1yLA1caR66UGjHS9_n6V3oiCxzqK1QLEV",
+      "duration_s": 450,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 981,
+          "key": "0xE5C48417",
+          "record_id": "story000:849:1981",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 418
+        },
+        {
+          "patch": 983,
+          "key": "0xC65CCCAF",
+          "record_id": "story000:849:3049",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 442
+        },
+        {
+          "patch": 75,
+          "key": "0xC5BC2A6E",
+          "record_id": "final:79:156",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 418
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 729,
+          "key": "0x46B7DE03",
+          "record_id": "story000:175:467",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 250
+        }
+      ],
+      "observations": [
+        "226/250s Stranger kể chuyện khu căn hộ, 370s Security Guard là nhãn thoại khác. 418s Staff Member và Jason là hai dòng sáng riêng; người bán bực, Jason nói gọi cảnh sát là hơi quá. 442s Jason nói lần khác trên nền giao diện quần áo."
+      ],
+      "pending_records": [
+        "370s có nhiều key nguyên văn; chưa chốt voice/variant cho Security Guard."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "075",
+          "key": "0xC5BC2A6E",
+          "rec": "final/79/156",
+          "en": "I'm done. I don't have the patience for this today",
+          "old": "Tôi thôi. Hôm nay tôi không đủ kiên nhẫn với vụ này.",
+          "vi": "Thôi, đủ rồi. Hôm nay tôi không có hơi đâu mà dây vào chuyện này.",
+          "timecode_s": 418,
+          "why": "Nhân viên bực và muốn dừng tương tác; giữ separate nhãn Jason ở dòng sáng bên dưới; không dịch chữ done thành bỏ việc.",
+          "commits": [
+            "42a1ab24196c2045ddf23175ec36df902dd12c05",
+            "cb501886b0889b501d7b4c8f083a4cc19d4e930c"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 981,
+          "commit": "bf352f8a3fdf277a275b583ed237814a60c3859e",
+          "n": 1
+        },
+        {
+          "patch": 983,
+          "commit": "f44b30438347b38eba27ee3a5bb2643c34d323de",
+          "n": 1
+        },
+        {
+          "patch": 75,
+          "commit": "479cb8a90321629b863ef4794a4b11e939e13eb4",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01632.mp4",
+      "source_sha256": "4cc22b9d804c23ac3a765e5fba99c0171bc7cb97dc06cb726cbb985540125efc",
+      "source_drive_id": "1RrR4mRivno108WsHVPICY92Xtk-e-5z_",
+      "duration_s": 455.566667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 832,
+          "key": "0x930A1198",
+          "record_id": "story000:436:346",
+          "en": "Local",
+          "vi": "Người địa phương",
+          "timecode_s": 394
+        },
+        {
+          "patch": 832,
+          "key": "0xAFC40A93",
+          "record_id": "story000:436:209",
+          "en": "Dr. Merle",
+          "vi": "Tiến sĩ Merle",
+          "timecode_s": 418
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "250s tin nhắn trên điện thoại, 370s Frank's Waffles là địa điểm. 394s cùng voice REA xuất hiện Local, 418s nhãn đổi Dr. Merle, xác nhận khác nhãn hiển thị theo cảnh, không nhân bản nhãn ra cả nhóm."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 832,
+          "commit": "43f52132818158be35ba1499ec6b430e16661402",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01633.mp4",
+      "source_sha256": "5710eba42a49474ee8d7426402489a4dcd7d9bc6460f8af9063318dce22d1e40",
+      "source_drive_id": "1QT007HR4_S6lDOZyJNgIu_mv_M8AGe9M",
+      "duration_s": 456,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 831,
+          "key": "0x3E1FA648",
+          "record_id": "story000:436:134",
+          "en": "Dr. Merle",
+          "vi": "Tiến sĩ Merle",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "Dr. Merle kể về phép kiểm thiết bị, còn Jason có lượt riêng 82s. 322s nhận xét về tư duy/phương pháp, 370s chính Merle nói mẫu tới cơ sở xử lý nước thải; không coi lời suy đoán của nhân vật là kết luận."
+      ],
+      "pending_records": [
+        "322s và 370s mỗi cue có hai biến thể giống text, giữ pending."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 831,
+          "commit": "715c08591d0bd09b3c018390cb5b3e690521de4f",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01634.mp4",
+      "source_sha256": "561867d7f506b12663dfe603ea396ebbb3a9d1274313ca4e1c2b8a59bcdb050c",
+      "source_drive_id": "1pf2Qe9syb6jU2larOWB4Y3tJ1_B7MbEl",
+      "duration_s": 450,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 831,
+          "key": "0x347C25B5",
+          "record_id": "story000:436:121",
+          "en": "Dr. Merle",
+          "vi": "Tiến sĩ Merle",
+          "timecode_s": 10
+        },
+        {
+          "patch": 832,
+          "key": "0x89BD58FC",
+          "record_id": "story000:436:491",
+          "en": "Dr. Merle",
+          "vi": "Tiến sĩ Merle",
+          "timecode_s": 154
+        },
+        {
+          "patch": 832,
+          "key": "0xEDB69490",
+          "record_id": "story000:436:408",
+          "en": "Dr. Merle",
+          "vi": "Tiến sĩ Merle",
+          "timecode_s": 178
+        },
+        {
+          "patch": 832,
+          "key": "0x6C71F08D",
+          "record_id": "story000:436:317",
+          "en": "Dr. Merle",
+          "vi": "Tiến sĩ Merle",
+          "timecode_s": 250
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s 'powers that be' về giới cầm quyền, 58s Merle đùa về hai tuần làm tiến sĩ, 154s viện cớ bảo trì, 178s nói tới phe Node, 250s thiết bị chỉ vị trí phía dưới. Các dòng cùng bước nhiệm vụ nhưng không đổi trạng thái nghi vấn thành sự thật."
+      ],
+      "pending_records": [
+        "58s có hai key thoại giống nhau, chưa gắn tag từng bản ghi."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 831,
+          "commit": "c8b5f442cbb231e561ecfd4c1acd22dcaad2a0ac",
+          "n": 1
+        },
+        {
+          "patch": 832,
+          "commit": "f3526a9cfa84e6c2e4421a75dc967ed9674a4025",
+          "n": 3
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01630.mp4"
+    "part_01635.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15990,6 +16248,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1630,
-  "last_sequential_clip": 1629
+  "files_sample_reviewed_count": 1635,
+  "last_sequential_clip": 1634
 }
