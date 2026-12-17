@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:34:40.577Z",
+  "updated_at": "2026-12-17T00:36:00.679Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2215,
-  "translation_edit_count": 342,
+  "new_tag_rows_count": 2218,
+  "translation_edit_count": 343,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -16684,10 +16684,167 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01250.mp4",
+      "source_sha256": "9dc278c3ebca2e340325bfff841b79bef41a94b1d85f568e0aeba46e698ee7cd",
+      "source_drive_id": "1r7GhbNQkEienrzfVsHKsmc1ueEUBuWyN",
+      "duration_s": 309.472688,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1146,
+          "key": "0xE20108D1",
+          "record_id": "story000:1198:245",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Lucia hỏi có thử đua chưa theo giọng mỉa trong vòng 2/2; 34s chuyển lượt mới, không gộp thành một vòng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1146,
+          "commit": "0463526a93fc2d2759af1cbfbca40d186badfdf3",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01251.mp4",
+      "source_sha256": "530772c815e045d9be93a54478b556116784e002a512792addebba37ad5971e2",
+      "source_drive_id": "1s4AeUD9qLUwdBRYF2UVs4_MqjKv50-bj",
+      "duration_s": 31.4,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "5s xe Buffalo có chữ Lärss&Elbö; HUD vòng 2/2 và thứ hạng. Không lấy tên nhà tài trợ làm tag."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01252.mp4",
+      "source_sha256": "bf4eb3662acfdec0e41d6718a1e358778265eca92c9ad242c00dd0ac6ddc2f7e",
+      "source_drive_id": "1uOhCRZJGhc6GJu9CqF4Pyf5B4sdXEcjU",
+      "duration_s": 313.146021,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s vòng 2/2, tới 34s vào lại vòng 1/2; 250s xe lệch đường đua, không thấy tag rõ ở mẫu."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01253.mp4",
+      "source_sha256": "bb72c9d19261116cc90055d7909623f7c353a114301474807c36da66f940d80a",
+      "source_drive_id": "1JC_BqxsK018T2R_g-SGNOg20dajB6d0Q",
+      "duration_s": 33,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1145,
+          "key": "0x6B866384",
+          "record_id": "story000:1198:98",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 13
+        },
+        {
+          "patch": 1146,
+          "key": "0x5C9B7E04",
+          "record_id": "story000:1198:397",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 29
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "13s và 29s Lucia chọc đối thủ trên đường đua; ‘suck at this’ ở đây là đua dở."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1146",
+          "key": "0x5C9B7E04",
+          "rec": "story000/1198/397",
+          "en": "\"Huh, I always wondered what it was like to suck at this.\"",
+          "old": "Hử, tôi luôn thắc mắc dở món này là cảm giác thế nào.",
+          "vi": "Ủa, tôi vẫn thắc mắc đua dở tới vậy thì thấy thế nào.",
+          "timecode_s": 29,
+          "why": "Lời mỉa trên đường đua; nêu rõ đang nói lái đua thay vì dùng ‘món này’ mơ hồ.",
+          "commits": [
+            "206152e2c80afcab31d1a4cb1d75cf77cb3057c5",
+            "1f305ef1671a0eb9b9feb511ba21fdaf339ee639"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1145,
+          "commit": "660a08b50c7ff9369b49c9591c04a7dd44a84a8b",
+          "n": 1
+        },
+        {
+          "patch": 1146,
+          "commit": "9d81473da910bc9a97121e2b584285c9d88b09d1",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01254.mp4",
+      "source_sha256": "99f086bb831b02acbb98b5da2d1fe1e6795f48807f9aadde7c4865562773bf57",
+      "source_drive_id": "1JgsBFCFtiHq1nbigjfzyQ0FNcQ90LIYl",
+      "duration_s": 343.3,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 1143,
+          "key": "0x0CFC7225",
+          "record_id": "story000:1190:38",
+          "en": "Chester Fuller",
+          "vi": "Chester Fuller",
+          "timecode_s": 274
+        }
+      ],
+      "observations": [
+        "154s bảng thuộc tính xe là UI; 274s Chester nói trúng cú đó trong lượt khác, xác nhận lại tag đã gắn."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01250.mp4"
+    "part_01255.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -17081,6 +17238,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1250,
-  "last_sequential_clip": 1249
+  "files_sample_reviewed_count": 1255,
+  "last_sequential_clip": 1254
 }
