@@ -715,3 +715,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01202/178s Roxy nói bên kia đông hơn; 250s Bae-Luxe nhấn hai bên đều trưởng thành trong lúc dàn hòa (746/0xC3FEE5BC). 274s Cash City Gang và Bae-Luxe có hai tag hiện riêng. 01203/21s ‘dawg’ là bạn/đồng bọn, không phải chó.
 - 01204/106s thấy KD nhưng hai biến thể giống chữ; 154s Dre’Quan gọi cả nhóm; 178s Bae-Luxe nói vừa cứu người, còn trùng biến thể.
 - 01205/202s nhân viên nói sắp cưới người giàu, không xác nhận giới người sắp cưới (459/0x16E6B561). 01206/106s Lucia lo gánh nặng phí luật sư, bản live đã đúng; 202–250s lời Cop ở cảnh khác.
+
+### V4 01210–01224: Leaf Links, Diamond Plate và xe Toros
+- 01211/202s ‘hole two’ là lỗ golf số 2; 298s Lucia nói về Mamba ở Leaf Links, Cop có tag riêng. 01212/34s Lucia nói người kia không thích hợp tác, không phải thiếu kỹ năng làm nhóm (1093/0xB176815F).
+- 01218/21s Yasmani gọi món vừa nhận là Diamond Plate, đối chiếu thoại trước đó 01209/130s xác nhận dây chuyền Covgari. Đã sửa 784/0xEC23010D và ghi glossary theo cảnh; từ trùng trong ngữ cảnh vật liệu không áp quy tắc này.
+- 01220/13s Randy nhìn xe Toros móp, chơi chữ bò tót rồi đánh dấu đã xong một chiếc (794/0x3FE665FE). 01223/226s Whitetail Doe là nhãn hươu đuôi trắng cái trên HUD, không phải tag nhân vật.
