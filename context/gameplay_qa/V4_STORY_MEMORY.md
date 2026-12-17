@@ -745,3 +745,8 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01295/82–130s Bret Vogel ở quầy; 322s Andre chơi chữ tên Ye và tiệc tùng. 01296/13s hai biến thể câu đồ bơi chưa chốt; 21s Andre mời đến tiệc.
 - 01302/82s Cobia là tên cá (cá bớp, 523/0x00FA3742); 274s lời Tourists chỉ suy đoán có người bám đuôi. 01304–01305 Kirk suy đoán trong cảnh Mr. Mangrove, 01305/346s Cal chuyển sang lời đùa ‘fish-fluencer’ qua điện thoại. 01306/154s Adult American Alligator là nhãn loài.
 - 01309/178–202s Joey nói về một bất ngờ; 274s tin nhắn Jason nhắc chiếc Phoenix. 01312/346s Jason và Tyrone có hai tag độc lập; 370s Tyrone nhắc Rocky trông như trên quảng cáo.
+
+### V4 01313–01322: hồ sơ sân bay, Dre’Quan và buổi tập
+- 01314/34s Omar nối theo câu điều kiện ngay trước ở AIR_SCOPE_MCS1_ARRIVE; ‘it’s on you’ là ông chịu trách nhiệm, không phải sân bay nằm trên vai (669/0x00049D30). 226s Baby Blues là cách Omar gọi Jason. 01316/10s Worker nói đã làm hai ca đêm.
+- 01317/58s Dre’Quan nói cần chốt show, 154s yêu cầu đổi đồng hồ vì hàng lỗi. 01318/226–274s KD nói việc lẽ ra tìm hiểu kỹ và quan hệ qua chị gái; 346s ‘record’ là bài nhạc, phần sau mờ chưa gán.
+- 01319/346s Nate hô cổ vũ lúc tập (729/0xA9125CEC), không dịch ‘pump it’ thành bơm cơ. 01321/34–58s Andy nói điều kiện hội viên, còn hai biến thể. 01322/154s Washington Beach không đồng nhất với Washington Island ở 226s.
