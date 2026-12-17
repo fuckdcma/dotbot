@@ -796,3 +796,10 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01535/58s she là chiếc xe vừa chỉnh. 01538/82s và /178s, 01540/10s, 01541/21s có nhiều lượt sáng: không ghép theo tag hoặc người đang được điều khiển.
 - 01544 Lucia nói Lorena sẽ báo và đùa về thiệp Giáng sinh. 01546 trunks là quần bơi, hai lượt Staff Member có cùng nhãn nhưng không mặc định là một câu. 01550/154s nghe thấy người đang nói, không phải ảo giác.
 - 01554/322s Lucia gọi Jason papi trong cuộc gọi thân mật. 01554/418s giữ ba biến thể trùng của Yasmani chưa chọn mã. Không áp cách gọi này cho nhân vật khác.
+
+### V4 01557–01596: Ân xá, Buffalo Skull Chain và Alvan
+- 01558/106s Jason nói sẽ gọi sau khi văn bản ân xá có chữ ký, rồi 01563/34s Abe nhấn chưa ký là chưa xong. 01561 tag xuất hiện lần lượt Stranger và Statewide Prosecutor, không hồi tố sang các cue chưa rõ.
+- 01564/10s và /82s có hai lượt sáng riêng. 01567/34s Lucia trách Jay suýt làm mất tập tin; 01570 yêu cầu Abe sắp xếp cuộc gặp. 01571 credits không phải thoại, Everything changes có nhiều biến thể.
+- 01574/226s hiện tên Buffalo Skull Chain; 01575/53s Jason nhắn ‘Got the buffalo chain’, 01576/250s Yasmani gọi là Tatanka chain. Giữ khác biệt giữa nhãn UI và lời nhân vật.
+- 01581 và 01584 Kelly County Tip Line có câu ghi âm/lời đáp, nhiều bản ghi trùng. 01589/10s giọng cùng mã với Tipline hiện Alvan; 01590/130s tái xác nhận, không áp tag ngược cho toàn bộ đường dây.
+- 01591/274–322s Lucia nói với Jason, đối chiếu xưng anh/em và sửa 823/0x13986164. 01592/34s Alvan gọi Jason, không lấy biến thể gọi Lucia. 01596/130s nhãn Stranger khác trường speaker Jaylah trong SQLite.
