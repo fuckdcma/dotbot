@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:17:52.590Z",
+  "updated_at": "2026-12-17T00:24:20.553Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2171,
-  "translation_edit_count": 333,
+  "new_tag_rows_count": 2175,
+  "translation_edit_count": 334,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -15204,11 +15204,179 @@
           "n": 1
         }
       ]
+    },
+    {
+      "filename": "part_01210.mp4",
+      "source_sha256": "a52d8d2ea07525abc941ac9540ea9855ecb930c4b698a18a7b9b07ee8ffc2977",
+      "source_drive_id": "1CMYj8jTE_i6fREDcrHTKPo1AN2ssCrL5",
+      "duration_s": 376.733333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 984,
+          "key": "0x5110FD61",
+          "record_id": "story000:849:3757",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 226
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "82s Billy nhắc Final Chapter qua điện thoại, không phải tiêu đề chương. 130s Lucia mở cuộc gọi khác. 226s Jason khen lớp trang điểm của Lucia."
+      ],
+      "pending_records": [
+        "82s Billy có 2 khóa giống nhau."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 984,
+          "commit": "5658a48dfec0d130895bb675885e7f269137b185",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01211.mp4",
+      "source_sha256": "5606b3c68461c02347e5b8c10e7f7778813d4bdb51b0027f0ed9e99dad044eb3",
+      "source_drive_id": "1AQLbOjl1ZaRTfAo_6N8C6sjJbpbxIj3J",
+      "duration_s": 372.834,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 864,
+          "key": "0x546F04D9",
+          "record_id": "story000:567:80",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "178–202s Jason và Randy nói qua điện thoại; ‘hole two’ là lỗ golf số 2. 298s Lucia nhắc Mamba ở Leaf Links, Cop chen lượt có tag riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 864,
+          "commit": "eceefe18191b7ec43bb7288383794935a68ae4fb",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01212.mp4",
+      "source_sha256": "47c42a7f681950cad37afb92ac21839651a608506048d58d00049ce73114304b",
+      "source_drive_id": "1l0Q8UvV-NpVAh3fmgPa8IMkeXEM23VwG",
+      "duration_s": 319.266667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1093,
+          "key": "0xB176815F",
+          "record_id": "story000:1014:13",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s Lucia phỏng đoán người kia không thích phối hợp; tin nhắn Tyrone không phải câu nói đó. 274–298s Felipe có lượt tiếng Tây Ban Nha và nói về Raul."
+      ],
+      "pending_records": [
+        "298s hai biến thể chỉ khác mã nhịp, chưa gán."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "1093",
+          "key": "0xB176815F",
+          "rec": "story000/1014/13",
+          "en": "Guess he's not a team player.",
+          "old": "Chắc ông ấy không biết làm việc nhóm.",
+          "vi": "Chắc ông ấy không thích hợp tác cho lắm.",
+          "timecode_s": 34,
+          "why": "Lucia nhận xét người kia không chịu phối hợp, không phải thiếu kỹ năng làm việc nhóm.",
+          "commits": [
+            "0e6b99cecd68765d784ec67851ecfdee3f355091",
+            "4e28f253089a8751a47f4017776efeeb09801e1d"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 1093,
+          "commit": "a8fae181dfd27f7fa1b02cce0e527735359a6d23",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01213.mp4",
+      "source_sha256": "1610fbbc4208903a1955f5f9d0dc7a517a668305847d72d8df9eab67497d9509",
+      "source_drive_id": "1d4a6FYy3H17o1sr_rUZ4e-ni_3lyqxAS",
+      "duration_s": 56.134,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "37s thông báo Jason là tin nhắn. 53s Forest Mill Rd là địa danh bản đồ."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01214.mp4",
+      "source_sha256": "0872701bb61423e75fe1f32cc5b5ce0f46ab9bb701fa86de32fbd1af6eacae8f",
+      "source_drive_id": "1hJNB8EtovSOKZohhntLHV5NAGO2-m8lk",
+      "duration_s": 375.400667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1018,
+          "key": "0xB0B4408D",
+          "record_id": "story000:867:940",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 58
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "58s Lucia đáp sẽ theo người kia; không suy lời thề từ một câu ngẫu hứng. 154–250s menu chỉnh xe, 370s địa danh Salton."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1018,
+          "commit": "3d1a5682bfa1d5f46a2ee41991f5c4fd6af36559",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01210.mp4",
-    "part_01211.mp4"
+    "part_01215.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -15602,6 +15770,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1210,
-  "last_sequential_clip": 1209
+  "files_sample_reviewed_count": 1215,
+  "last_sequential_clip": 1214
 }
