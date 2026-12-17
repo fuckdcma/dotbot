@@ -1,0 +1,263 @@
+{
+  "checked_at": "2026-12-17T08:31:22.502Z",
+  "baseline": "10988b9ed51ee093bc725707247f26c9cd814eee",
+  "scope": "Retroactive terminology and style only; no additional semantic, count of verified fixes in the sequential pass, pending-evidence resolution, or gameplay credit.",
+  "rows_checked": 5999,
+  "rows_changed": 11,
+  "dispatch_addresses_fixed": 3,
+  "mechanical_motherfucker_vocatives_reworked": 8,
+  "prohibited_matches": 0,
+  "checks": [
+    {
+      "patch": "001",
+      "rows": 499,
+      "changes": 0,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": false
+    },
+    {
+      "patch": "002",
+      "rows": 500,
+      "changes": 0,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": true
+    },
+    {
+      "patch": "003",
+      "rows": 500,
+      "changes": 0,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": true
+    },
+    {
+      "patch": "004",
+      "rows": 500,
+      "changes": 0,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": false
+    },
+    {
+      "patch": "005",
+      "rows": 500,
+      "changes": 1,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": false
+    },
+    {
+      "patch": "006",
+      "rows": 500,
+      "changes": 0,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": false
+    },
+    {
+      "patch": "007",
+      "rows": 500,
+      "changes": 1,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": false
+    },
+    {
+      "patch": "008",
+      "rows": 500,
+      "changes": 1,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": false
+    },
+    {
+      "patch": "009",
+      "rows": 500,
+      "changes": 7,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": false
+    },
+    {
+      "patch": "010",
+      "rows": 500,
+      "changes": 1,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": false
+    },
+    {
+      "patch": "011",
+      "rows": 500,
+      "changes": 0,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": true
+    },
+    {
+      "patch": "012",
+      "rows": 500,
+      "changes": 0,
+      "remaining_dispatch_candidates": 0,
+      "remaining_mechanical_vocatives": 0,
+      "has_tagged": true
+    }
+  ],
+  "wrong_line_regression": {
+    "patch": "001",
+    "data_row": 442,
+    "record_id": "final:0:441",
+    "key": "0x02F31DA9",
+    "en": "391, negative.",
+    "vi": "391, không.",
+    "expected_wrong_anchor_rejected": true,
+    "live_blob_unchanged": true
+  },
+  "verified_fixes": [
+    {
+      "row": 23,
+      "key": "0xB70107FF",
+      "record_id": "final:1:126",
+      "expected_english": "Dispatch go ahead and get rescue down here.",
+      "expected_key": "0xB70107FF",
+      "previous_vi": "Điều phối, điều đội cứu hộ xuống đây.",
+      "vi": "Tổng đài, điều đội cứu hộ xuống đây.",
+      "why": "Lời gọi vô dấu phẩy; go ahead mở yêu cầu, động từ ‘điều’ giữ riêng.",
+      "commit": "a268b6980477d80ee4ec976354685c2aac15be88",
+      "patch": "005",
+      "ambiguity_still_pending": false
+    },
+    {
+      "row": 11,
+      "key": "0x0ADECAC5",
+      "record_id": "final:1:1114",
+      "expected_english": "Dispatch they just pulled out a handgun.",
+      "expected_key": "0x0ADECAC5",
+      "previous_vi": "Điều phối, đối tượng vừa rút súng ngắn.",
+      "vi": "Tổng đài, đối tượng vừa rút súng ngắn.",
+      "why": "‘They just pulled out’ là mệnh đề độc lập sau lời gọi; không suy giới/số.",
+      "commit": "c004fdebeb5a63da9e79f1210e952db563d35737",
+      "patch": "007",
+      "ambiguity_still_pending": false
+    },
+    {
+      "row": 431,
+      "key": "0xC5B6878A",
+      "record_id": "final:2:146",
+      "expected_english": "Yo! Ooh, you violated, motherfucker. You got a problem now...",
+      "expected_key": "0xC5B6878A",
+      "previous_vi": "Ê! Ồ, mày quá giới hạn rồi, đồ chó má. Giờ mày có chuyện đấy...",
+      "vi": "Ê! Ồ, mày quá giới hạn rồi đấy, mẹ kiếp. Giờ thì mày có chuyện rồi...",
+      "why": "Lời cảnh cáo nhắm trực tiếp; giữ lực chửi và không thêm đối tượng.",
+      "commit": "de07a103a94514709ca6098baccd1a307fd3bb6f",
+      "patch": "008",
+      "ambiguity_still_pending": false
+    },
+    {
+      "row": 36,
+      "key": "0xC8146C44",
+      "record_id": "final:2:251",
+      "expected_english": "What's the hold up, motherfucker? Run somethin'.",
+      "expected_key": "0xC8146C44",
+      "previous_vi": "Chờ cái đéo gì, đồ chó má? Làm gì đi.",
+      "vi": "Mày chờ cái đéo gì? Làm gì đi.",
+      "why": "Chửi nằm trong câu thúc giục; nghĩa cụ thể của ‘Run somethin’ vẫn chờ.",
+      "commit": "134a6a5e9561f02d62cc18543b5c4621c66ff0e3",
+      "patch": "009",
+      "ambiguity_still_pending": true
+    },
+    {
+      "row": 38,
+      "key": "0xF444CC34",
+      "record_id": "final:2:253",
+      "expected_english": "Motherfucker, whatever you took, don't take that shit no more. You tweakin'...",
+      "expected_key": "0xF444CC34",
+      "previous_vi": "Đồ chó má, mày chơi thứ gì thì đừng chơi nữa. Mày lên cơn rồi...",
+      "vi": "Mẹ kiếp, mày chơi thứ gì thì đừng chơi nữa. Mày lên cơn rồi...",
+      "why": "Chuyển lời chửi thành phản ứng, giữ ý can và không gán quan hệ.",
+      "commit": "134a6a5e9561f02d62cc18543b5c4621c66ff0e3",
+      "patch": "009",
+      "ambiguity_still_pending": false
+    },
+    {
+      "row": 161,
+      "key": "0x1BF47234",
+      "record_id": "final:2:376",
+      "expected_english": "Let's get it, motherfucker, go off.",
+      "expected_key": "0x1BF47234",
+      "previous_vi": "Tới luôn, đồ chó má, làm tới đi.",
+      "vi": "Tới luôn, mẹ kiếp, làm tới đi!",
+      "why": "Không gán đồ khốn cho lời có thể cổ vũ hoặc khích; sắc thái vẫn chờ.",
+      "commit": "134a6a5e9561f02d62cc18543b5c4621c66ff0e3",
+      "patch": "009",
+      "ambiguity_still_pending": true
+    },
+    {
+      "row": 209,
+      "key": "0x161294C8",
+      "record_id": "final:2:424",
+      "expected_english": "Ay, don't do no shit I wouldn't do, motherfucker...",
+      "expected_key": "0x161294C8",
+      "previous_vi": "Ê, đừng làm trò gì mà tao không dám làm, đồ chó má...",
+      "vi": "Ê, mẹ kiếp, đừng làm trò gì mà tao không dám làm...",
+      "why": "Giữ giọng nhắc pha chửi; không mặc định xúc phạm đích danh.",
+      "commit": "134a6a5e9561f02d62cc18543b5c4621c66ff0e3",
+      "patch": "009",
+      "ambiguity_still_pending": false
+    },
+    {
+      "row": 233,
+      "key": "0xD965D659",
+      "record_id": "final:2:448",
+      "expected_english": "Argh! Motherfucker, twelve 'bout to light yo' ass up!",
+      "expected_key": "0xD965D659",
+      "previous_vi": "Á! Đồ chó má, cảnh sát sắp nã đạn vào mày đấy!",
+      "vi": "Á! Mẹ kiếp, cảnh sát sắp nã đạn vào mày đấy!",
+      "why": "Cảnh báo gấp, không biến lời gọi thành mắng người được cảnh báo.",
+      "commit": "134a6a5e9561f02d62cc18543b5c4621c66ff0e3",
+      "patch": "009",
+      "ambiguity_still_pending": false
+    },
+    {
+      "row": 250,
+      "key": "0xCEECD6F1",
+      "record_id": "final:2:465",
+      "expected_english": "Ay, motherfucker... now they out. Wassup?",
+      "expected_key": "0xCEECD6F1",
+      "previous_vi": "Ê, đồ chó má... giờ chúng đi rồi. Sao nào?",
+      "vi": "Ê, mẹ kiếp... giờ chúng đi rồi. Sao nào?",
+      "why": "Giữ ngắt và độ nặng; chưa xác minh ‘out’ ở cảnh này.",
+      "commit": "134a6a5e9561f02d62cc18543b5c4621c66ff0e3",
+      "patch": "009",
+      "ambiguity_still_pending": true
+    },
+    {
+      "row": 339,
+      "key": "0xD32C5B87",
+      "record_id": "final:2:554",
+      "expected_english": "Get to bussin', motherfucker, since you bad...",
+      "expected_key": "0xD32C5B87",
+      "previous_vi": "Ra tay đi, đồ chó má, ghê gớm lắm cơ mà...",
+      "vi": "Ra tay đi, mẹ kiếp, mày ghê gớm lắm cơ mà...",
+      "why": "Giữ khích bác, không chốt ‘bussin’ là hành động cụ thể.",
+      "commit": "134a6a5e9561f02d62cc18543b5c4621c66ff0e3",
+      "patch": "009",
+      "ambiguity_still_pending": true
+    },
+    {
+      "row": 130,
+      "key": "0xC7808DCF",
+      "record_id": "final:3:194",
+      "expected_english": "Dispatch everyone's... Please, I don't wanna die!",
+      "expected_key": "0xC7808DCF",
+      "previous_vi": "Điều phối, mọi người đều... Làm ơn, tôi không muốn chết!",
+      "vi": "Tổng đài, mọi người đều... Làm ơn, tôi không muốn chết!",
+      "why": "Lời gọi trước đoạn gãy; giữ mọi nội dung bỏ lửng, không xác nhận ý còn thiếu.",
+      "commit": "279b4b324287fd03c3ffaa6055fe05f1f04ada35",
+      "patch": "010",
+      "ambiguity_still_pending": true
+    }
+  ]
+}
