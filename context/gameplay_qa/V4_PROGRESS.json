@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:07:55.440Z",
+  "updated_at": "2026-12-17T00:10:29.770Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2133,
-  "translation_edit_count": 328,
+  "new_tag_rows_count": 2149,
+  "translation_edit_count": 330,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -14194,10 +14194,328 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01187.mp4",
+      "source_sha256": "0861dd1c493e010c0ffb05a288c1d15d31085d89f261e336cb692ae954ba59a9",
+      "source_drive_id": "1ZfZ4I1VZPWEmNSJhEh2UQHZjIaw1ZP2b",
+      "duration_s": 377.766667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 453,
+          "key": "0xEA2D9104",
+          "record_id": "final:582:248",
+          "en": "Fitness Attendant",
+          "vi": "Nhân viên phòng tập",
+          "timecode_s": 34
+        },
+        {
+          "patch": 737,
+          "key": "0xC471D851",
+          "record_id": "story000:234:10",
+          "en": "Celine",
+          "vi": "Celine",
+          "timecode_s": 58
+        },
+        {
+          "patch": 737,
+          "key": "0x1B5C23FF",
+          "record_id": "story000:234:98",
+          "en": "Celine",
+          "vi": "Celine",
+          "timecode_s": 82
+        },
+        {
+          "patch": 737,
+          "key": "0x70179887",
+          "record_id": "story000:234:22",
+          "en": "Celine",
+          "vi": "Celine",
+          "timecode_s": 202
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10–34s nhân viên phòng tập hỏi khách có cần giúp thêm; 58–202s Celine than chuyện tập rồi nhại lời Fernando, tag vẫn là Celine."
+      ],
+      "pending_records": [
+        "10s có hai bản nguồn trùng lời, chưa gán."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 453,
+          "commit": "d4399b29e36b7775d891f2e301f2442987de65d7",
+          "n": 1
+        },
+        {
+          "patch": 737,
+          "commit": "835e6cc6f314ec04ba14b21dbfea63cbd462519a",
+          "n": 3
+        }
+      ]
+    },
+    {
+      "filename": "part_01188.mp4",
+      "source_sha256": "8f044bcb64e77f61d02798c05f5613d771fb8b3a06be512c917a02ca862208f9",
+      "source_drive_id": "1zev5M-BH0odEz9h-kwQZDV7AFxnTBcSq",
+      "duration_s": 337.28,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 223,
+          "key": "0x526A84F9",
+          "record_id": "final:280:104",
+          "en": "Local",
+          "vi": "Dân địa phương",
+          "timecode_s": 298
+        },
+        {
+          "patch": 800,
+          "key": "0x4147CC23",
+          "record_id": "story000:375:348",
+          "en": "Ian",
+          "vi": "Ian",
+          "timecode_s": 106
+        },
+        {
+          "patch": 800,
+          "key": "0x091C4B9A",
+          "record_id": "story000:375:333",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "106s Ian và 130s Lucia là các lượt riêng; 226–274s Clerk/Billy xuất hiện; 298s Local có chú dẫn tiếng Tây Ban Nha."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 223,
+          "commit": "8d6a470264902f63783e0bdea4fee9fac3b067c7",
+          "n": 1
+        },
+        {
+          "patch": 800,
+          "commit": "7942dc6137e6d209f51092acdaa32ff82652670b",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01189.mp4",
+      "source_sha256": "f3b45c705c7e3c8160577ade97ede636a78e54d0e1c2bbd72b1e79b3a2336396",
+      "source_drive_id": "1PM3W05EYBBmPlfH-tJuhEwGIY20UEP_N",
+      "duration_s": 38.500667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 800,
+          "key": "0xC6CBBA8E",
+          "record_id": "story000:375:282",
+          "en": "Billy",
+          "vi": "Billy",
+          "timecode_s": 29
+        },
+        {
+          "patch": 800,
+          "key": "0xDCA06637",
+          "record_id": "story000:375:168",
+          "en": "Billy",
+          "vi": "Billy",
+          "timecode_s": 37
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "29–37s Billy trêu Lucia, gọi Lu. ‘Take tips’ ở đây là học hỏi, không phải lấy tiền boa."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 800,
+          "commit": "1484c0d3834c02c6fa9843e2be9ed4271fb6d95e",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01190.mp4",
+      "source_sha256": "070c4606952b4e7c9a4a4132e9d68b29717310ac6df950847234ceae21333a42",
+      "source_drive_id": "1Npg8aYFSBV-QFrrXATyZbdY9Q0bQLhay",
+      "duration_s": 373.400667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 784,
+          "key": "0x4AB7914E",
+          "record_id": "story000:355:259",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 245
+        },
+        {
+          "patch": 784,
+          "key": "0xE50045DD",
+          "record_id": "story000:355:83",
+          "en": "Yasmani",
+          "vi": "Yasmani",
+          "timecode_s": 252
+        },
+        {
+          "patch": 870,
+          "key": "0x82EEB26E",
+          "record_id": "story000:567:2758",
+          "en": "Andy",
+          "vi": "Andy",
+          "timecode_s": 370
+        },
+        {
+          "patch": 871,
+          "key": "0x5504D69B",
+          "record_id": "story000:567:3323",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 365
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "245–252s xác nhận Yasmani đang đáp Lucia bằng khóa liền trước, không là bản Jason. 318–322s Tyrone và Lucia nhắc Bare With Me; 365–372s chuyển sang cuộc gọi Andy, không nối hai cuộc."
+      ],
+      "pending_records": [
+        "Câu ‘You had me at strip club’ hai khóa còn trùng, cần giữ để rà thành ‘nghe tới đó là đồng ý’ khi phân biệt được biến thể."
+      ],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 784,
+          "commit": "1561b4500d2845dc3f38f8c98a00595c647e29dc",
+          "n": 2
+        },
+        {
+          "patch": 870,
+          "commit": "62a0e835e55fd80ffd54b19b68e7fa380880143c",
+          "n": 1
+        },
+        {
+          "patch": 871,
+          "commit": "3be57de17d62b0b5408137bdfb48a372dc52b32a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01191.mp4",
+      "source_sha256": "4dd656b8c909ba7335ae35434bb968e1a0da45d0901b8827425d84ae37e49faf",
+      "source_drive_id": "1Rgr0AIJlKV7tUKqRBBmlP8kcjsxDIiDV",
+      "duration_s": 377.066667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 459,
+          "key": "0x58B85AB1",
+          "record_id": "final:589:253",
+          "en": "Nail Tech",
+          "vi": "Thợ làm móng",
+          "timecode_s": 34
+        },
+        {
+          "patch": 865,
+          "key": "0xBD9227B8",
+          "record_id": "story000:567:645",
+          "en": "Andy",
+          "vi": "Andy",
+          "timecode_s": 6
+        },
+        {
+          "patch": 869,
+          "key": "0x47399B5B",
+          "record_id": "story000:567:2394",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 10
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "2–10s Andy chào Lucia như bạn thân và Lucia đáp lại, không phải tỏ tình với Jason; khớp cuộc thoại CONV_314_0182. 34s Nail Tech hỏi chọn kiểu móng; 58s mở bảng kiểu."
+      ],
+      "pending_records": [
+        "Bản Andy live đã dùng ‘thương bà’; rà lại đồng bộ thương/yêu cho câu đáp ở QA cuối."
+      ],
+      "translation_edits": 2,
+      "translation_changes": [
+        {
+          "patch": "459",
+          "key": "0x58B85AB1",
+          "rec": "final/589/253",
+          "en": "What you have in mind?",
+          "old": "Đang tính gì?",
+          "vi": "Mình muốn làm kiểu nào ạ?",
+          "timecode_s": 34,
+          "why": "Nhân viên hỏi khách chọn mẫu móng trước khi mở danh sách kiểu; không phải hỏi một kế hoạch chung.",
+          "commits": [
+            "fc0ce0e2b22af5cb8aed42b54780bf6a884e56d9",
+            "42d39ca230dc5f1ffae15a1cd8851e0c4f6ba70a"
+          ]
+        },
+        {
+          "patch": "869",
+          "key": "0x47399B5B",
+          "rec": "story000/567/2394",
+          "en": "\"Love you, too.\"",
+          "old": "Tôi cũng yêu cậu.",
+          "vi": "Tôi cũng yêu bà nha.",
+          "timecode_s": 10,
+          "why": "Đáp lại Andy vừa chào; khớp chuỗi thoại CONV_314_0182, không gán đối tượng là Jason.",
+          "commits": [
+            "84394baac07489fcd19c29b1a15376f157c7fc0c",
+            "9114e58bf6064aa98386dbd6f478636c0b5eb851"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 459,
+          "commit": "c355e0e7b01e866d83d3c6f4446274d0d9b77866",
+          "n": 1
+        },
+        {
+          "patch": 865,
+          "commit": "967a6dbf1d1d5f72d82a42d3b9a856f9eddcb30f",
+          "n": 1
+        },
+        {
+          "patch": 869,
+          "commit": "9c5912a2a64e60a32a3e2b9e12abbc259b026e27",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01187.mp4"
+    "part_01192.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -14573,6 +14891,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1187,
-  "last_sequential_clip": 1186
+  "files_sample_reviewed_count": 1192,
+  "last_sequential_clip": 1191
 }
