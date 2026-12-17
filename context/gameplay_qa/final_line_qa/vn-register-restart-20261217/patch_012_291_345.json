@@ -1,0 +1,694 @@
+{
+  "scope": "semantic review of the recorded rows only; separate from structural scan and cue match",
+  "patch": "012",
+  "range": [
+    291,
+    345
+  ],
+  "ref": "f113abd7de28878f10158a561638f0143b51252b",
+  "source_sha": "9ee590cc702088db3337eb44e3f562fd9a9a46b2",
+  "translation_sha_before": "b23e2e2cfdf3d228e703e8f06ad58f406f59cd1b",
+  "structural_scan": {
+    "rows": 500,
+    "flags": {}
+  },
+  "rows": [
+    {
+      "row": 291,
+      "record_id": "final:3:1355",
+      "key_hash": "0x990FDD79",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng bộ đàm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 292,
+      "record_id": "final:3:1356",
+      "key_hash": "0x7908DD48",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 293,
+      "record_id": "final:3:1357",
+      "key_hash": "0xE16BDD55",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 294,
+      "record_id": "final:3:1358",
+      "key_hash": "0x2FC95D19",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 295,
+      "record_id": "final:3:1359",
+      "key_hash": "0xCB045D37",
+      "status": "corrected",
+      "reason": "Khôi phục lời yêu cầu cấp cứu, giữ mã.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 295,
+          "key": "0xCB045D37",
+          "record_id": "final:3:1359",
+          "expected_english": "569, injured at scene require EMT.",
+          "expected_key": "0xCB045D37",
+          "previous_vi": "569, người bị thương tại hiện trường cần nhân viên cấp cứu.",
+          "vi": "569, có người bị thương tại hiện trường, cần đội cấp cứu.",
+          "why": "Khôi phục lời yêu cầu cấp cứu, giữ mã.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 296,
+      "record_id": "final:3:1360",
+      "key_hash": "0x50095D99",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 297,
+      "record_id": "final:3:1361",
+      "key_hash": "0x8AB55DF1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 298,
+      "record_id": "final:3:1362",
+      "key_hash": "0x2BB1DDB6",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 299,
+      "record_id": "final:3:1363",
+      "key_hash": "0xB9215D81",
+      "status": "corrected",
+      "reason": "Giữ lặp, cảm thán hốt hoảng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 299,
+          "key": "0xB9215D81",
+          "record_id": "final:3:1363",
+          "expected_english": "Oh fuck! Shots fired, I'm hit! I'm fucking hit!",
+          "expected_key": "0xB9215D81",
+          "previous_vi": "Ôi đệt! Có tiếng súng, tôi trúng đạn! Tôi trúng đạn rồi, mẹ kiếp!",
+          "vi": "Ôi mẹ kiếp! Có tiếng súng, tôi trúng đạn! Mẹ kiếp, tôi trúng đạn rồi!",
+          "why": "Giữ lặp, cảm thán hốt hoảng.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 300,
+      "record_id": "final:3:1364",
+      "key_hash": "0x2176DD99",
+      "status": "pending",
+      "reason": "Nguồn lặp ‘subject’, chưa đủ chốt đã bắt hay nhìn thấy; chỉ sửa lời gọi. Phần chắc chắn đã sửa: Dispatch là đầu mối bộ đàm, dùng Tổng đài theo yêu cầu.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 300,
+          "key": "0x2176DD99",
+          "record_id": "final:3:1364",
+          "expected_english": "Dispatch, subject we have the subject.",
+          "expected_key": "0x2176DD99",
+          "previous_vi": "Điều phối, đã bắt được đối tượng.",
+          "vi": "Tổng đài, đã bắt được đối tượng.",
+          "why": "Dispatch là đầu mối bộ đàm, dùng Tổng đài theo yêu cầu.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 301,
+      "record_id": "final:3:1365",
+      "key_hash": "0x25825E6E",
+      "status": "corrected",
+      "reason": "‘Just’ thúc giục, không phải cho phép.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 301,
+          "key": "0x25825E6E",
+          "record_id": "final:3:1365",
+          "expected_english": "Just get those hands up, now!",
+          "expected_key": "0x25825E6E",
+          "previous_vi": "Cứ giơ hai tay lên, ngay!",
+          "vi": "Giơ tay lên, ngay!",
+          "why": "‘Just’ thúc giục, không phải cho phép.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 302,
+      "record_id": "final:3:1366",
+      "key_hash": "0x7186DE7C",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 303,
+      "record_id": "final:3:1367",
+      "key_hash": "0xADD2DE4F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 304,
+      "record_id": "final:3:1368",
+      "key_hash": "0xE65B5E6F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 305,
+      "record_id": "final:3:1369",
+      "key_hash": "0x0A56DE55",
+      "status": "pending",
+      "reason": "Got ’em chưa đủ rõ bắt, thấy, hay bắn trúng.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 306,
+      "record_id": "final:3:1370",
+      "key_hash": "0xB9A85E5A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 307,
+      "record_id": "final:3:1371",
+      "key_hash": "0xB7ABDE7E",
+      "status": "corrected",
+      "reason": "Dispatch là đầu mối bộ đàm, dùng Tổng đài theo yêu cầu.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 307,
+          "key": "0xB7ABDE7E",
+          "record_id": "final:3:1371",
+          "expected_english": "Dispatch, subject is swimming. Repeat. Swimming.",
+          "expected_key": "0xB7ABDE7E",
+          "previous_vi": "Điều phối, đối tượng đang bơi. Nhắc lại, đang bơi.",
+          "vi": "Tổng đài, đối tượng đang bơi. Nhắc lại, đang bơi.",
+          "why": "Dispatch là đầu mối bộ đàm, dùng Tổng đài theo yêu cầu.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 308,
+      "record_id": "final:3:1372",
+      "key_hash": "0x7861DE2A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 309,
+      "record_id": "final:3:1373",
+      "key_hash": "0x36ACDE47",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 310,
+      "record_id": "final:3:1374",
+      "key_hash": "0x1AEBDE53",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 311,
+      "record_id": "final:3:1375",
+      "key_hash": "0xA05BDE92",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 312,
+      "record_id": "final:3:1376",
+      "key_hash": "0x6099DEF6",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 313,
+      "record_id": "final:3:1377",
+      "key_hash": "0xC7DCDEA8",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 314,
+      "record_id": "final:3:1378",
+      "key_hash": "0xF8145E89",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 315,
+      "record_id": "final:3:1379",
+      "key_hash": "0x6FBE5EF4",
+      "status": "corrected",
+      "reason": "Tách lời báo về lúc tới hiện trường, tránh câu mơ hồ ai tới.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 315,
+          "key": "0x6FBE5EF4",
+          "record_id": "final:3:1379",
+          "expected_english": "214, we've got a body. Dead on arrival.",
+          "expected_key": "0x6FBE5EF4",
+          "previous_vi": "214, có một người đã tử vong khi tới nơi.",
+          "vi": "214, có một người tử vong. Đến nơi thì người đó đã chết.",
+          "why": "Tách lời báo về lúc tới hiện trường, tránh câu mơ hồ ai tới.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 316,
+      "record_id": "final:3:1380",
+      "key_hash": "0x8AF8DEEF",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 317,
+      "record_id": "final:3:1381",
+      "key_hash": "0xE6F65F58",
+      "status": "corrected",
+      "reason": "Dispatch là đầu mối bộ đàm, dùng Tổng đài theo yêu cầu.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 317,
+          "key": "0xE6F65F58",
+          "record_id": "final:3:1381",
+          "expected_english": "Dispatch, I'm gonna have to PIT them, can I do that?",
+          "expected_key": "0xE6F65F58",
+          "previous_vi": "Điều phối, tôi sẽ phải dùng PIT. Cho phép chứ?",
+          "vi": "Tổng đài, tôi sẽ phải dùng PIT. Cho phép chứ?",
+          "why": "Dispatch là đầu mối bộ đàm, dùng Tổng đài theo yêu cầu.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 318,
+      "record_id": "final:3:1382",
+      "key_hash": "0x48A55F56",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 319,
+      "record_id": "final:3:1383",
+      "key_hash": "0x4716DF4C",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 320,
+      "record_id": "final:3:1384",
+      "key_hash": "0xE5785F40",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng bộ đàm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 321,
+      "record_id": "final:3:1385",
+      "key_hash": "0x0A175F2F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng bộ đàm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 322,
+      "record_id": "final:3:1386",
+      "key_hash": "0xB10F5FF9",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 323,
+      "record_id": "final:3:1387",
+      "key_hash": "0x35ED5FD4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 324,
+      "record_id": "final:3:1388",
+      "key_hash": "0xB20D5FE1",
+      "status": "corrected",
+      "reason": "Giọng báo qua bộ đàm, không thêm kết luận bỏ trốn hẳn.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 324,
+          "key": "0xB20D5FE1",
+          "record_id": "final:3:1388",
+          "expected_english": "569, subjects are gone. Goddammit...",
+          "expected_key": "0xB20D5FE1",
+          "previous_vi": "569, các đối tượng biến mất rồi. Mẹ kiếp...",
+          "vi": "569, mất dấu các đối tượng rồi. Mẹ kiếp...",
+          "why": "Giọng báo qua bộ đàm, không thêm kết luận bỏ trốn hẳn.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 325,
+      "record_id": "final:3:1389",
+      "key_hash": "0x62EF5FEA",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng bộ đàm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 326,
+      "record_id": "final:3:1390",
+      "key_hash": "0x084C5FAC",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng bộ đàm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 327,
+      "record_id": "final:3:1391",
+      "key_hash": "0xC06A6014",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 328,
+      "record_id": "final:3:1392",
+      "key_hash": "0xE13EE057",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 329,
+      "record_id": "final:3:1393",
+      "key_hash": "0x8AA5E059",
+      "status": "corrected",
+      "reason": "Giữ ý vòng ngang, không thêm chi tiết.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 329,
+          "key": "0x8AA5E059",
+          "record_id": "final:3:1393",
+          "expected_english": "Alright, I'm flanking!",
+          "expected_key": "0x8AA5E059",
+          "previous_vi": "Rồi, tôi sẽ vòng sang bên sườn!",
+          "vi": "Rồi, tôi vòng sang bên!",
+          "why": "Giữ ý vòng ngang, không thêm chi tiết.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 330,
+      "record_id": "final:3:1394",
+      "key_hash": "0x1415E0C1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 331,
+      "record_id": "final:3:1395",
+      "key_hash": "0xDE94E0A4",
+      "status": "corrected",
+      "reason": "Nguồn không xác nhận có tai nạn; khôi phục phạm vi ‘incident’.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 331,
+          "key": "0xDE94E0A4",
+          "record_id": "final:3:1395",
+          "expected_english": "Dispatch, I'm looking at a major traffic incident. It's a mess out here...",
+          "expected_key": "0xDE94E0A4",
+          "previous_vi": "Điều phối, trước mặt tôi có vụ tai nạn giao thông nghiêm trọng. Ngoài này rối tung...",
+          "vi": "Tổng đài, trước mặt tôi có sự cố giao thông nghiêm trọng. Ngoài này rối tung...",
+          "why": "Nguồn không xác nhận có tai nạn; khôi phục phạm vi ‘incident’.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 332,
+      "record_id": "final:3:1396",
+      "key_hash": "0xC9B460CC",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 333,
+      "record_id": "final:3:1397",
+      "key_hash": "0x68A060D0",
+      "status": "corrected",
+      "reason": "Lời tuyên bố bắt trực tiếp.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 333,
+          "key": "0x68A060D0",
+          "record_id": "final:3:1397",
+          "expected_english": "You are under arrest!",
+          "expected_key": "0x68A060D0",
+          "previous_vi": "Anh đã bị bắt!",
+          "vi": "Anh bị bắt!",
+          "why": "Lời tuyên bố bắt trực tiếp.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 334,
+      "record_id": "final:3:1398",
+      "key_hash": "0xFC34E0F8",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 335,
+      "record_id": "final:3:1399",
+      "key_hash": "0x65C1E0DB",
+      "status": "pending",
+      "reason": "Hit chưa rõ trúng đạn hay va đập.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 336,
+      "record_id": "final:3:1400",
+      "key_hash": "0x2006E0CB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng bộ đàm.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 337,
+      "record_id": "final:3:1401",
+      "key_hash": "0xFF9760A8",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 338,
+      "record_id": "final:3:1402",
+      "key_hash": "0x5D60E0D3",
+      "status": "corrected",
+      "reason": "Dịch thành ngữ cảnh báo kết cục, không dịch ‘game’ sát chữ.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 338,
+          "key": "0x5D60E0D3",
+          "record_id": "final:3:1402",
+          "expected_english": "Look around you! The game's up!",
+          "expected_key": "0x5D60E0D3",
+          "previous_vi": "Nhìn quanh đi! Hết trò rồi!",
+          "vi": "Nhìn quanh đi! Hết đường rồi!",
+          "why": "Dịch thành ngữ cảnh báo kết cục, không dịch ‘game’ sát chữ.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 339,
+      "record_id": "final:3:1403",
+      "key_hash": "0x08D8616F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 340,
+      "record_id": "final:3:1404",
+      "key_hash": "0xD3CDE170",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 341,
+      "record_id": "final:3:1405",
+      "key_hash": "0xA5A8E13C",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 342,
+      "record_id": "final:3:1406",
+      "key_hash": "0x8167612B",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 343,
+      "record_id": "final:3:1407",
+      "key_hash": "0x805DE107",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 344,
+      "record_id": "final:3:1408",
+      "key_hash": "0x193C6150",
+      "status": "corrected",
+      "reason": "Dispatch là đầu mối bộ đàm, dùng Tổng đài theo yêu cầu.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 344,
+          "key": "0x193C6150",
+          "record_id": "final:3:1408",
+          "expected_english": "Dispatch, be advised, subject has taken an armored vehicle.",
+          "expected_key": "0x193C6150",
+          "previous_vi": "Điều phối, lưu ý, đối tượng đã lấy xe bọc thép.",
+          "vi": "Tổng đài, lưu ý, đối tượng đã lấy xe bọc thép.",
+          "why": "Dispatch là đầu mối bộ đàm, dùng Tổng đài theo yêu cầu.",
+          "commit": "1fda6295ee32ef747e3a7a94d8aaa8198dd994a3",
+          "tagged_commit": "3d8ac908830b0b10d955c191700800244bd992a2"
+        }
+      ]
+    },
+    {
+      "row": 345,
+      "record_id": "final:3:1409",
+      "key_hash": "0x2AC5610C",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    }
+  ]
+}
