@@ -29,7 +29,7 @@
     "patches_finished": 65,
     "source_rows_structural_checked": 32499,
     "source_rows_semantic_reviewed": 32499,
-    "rows_with_exact_gameplay_cue": 37,
+    "rows_with_exact_gameplay_cue": 38,
     "rows_corrected_and_verified": 4430,
     "rows_in_pending_evidence_queue": 6502
   },
@@ -4447,7 +4447,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T18:15:04.643Z",
+  "updated_at": "2026-12-17T18:15:11.090Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -4457,28 +4457,28 @@
   "last_run": {
     "scheduled_utc": "2026-12-17T17:51:20Z",
     "actual_start_utc": "2026-12-17T17:50:31.095Z",
-    "latest_verified_qa_utc": "2026-12-17T18:12:34.589Z",
-    "updated_utc": "2026-12-17T18:12:40.420Z",
-    "schedule_to_qa_seconds": 1274,
-    "actual_to_qa_seconds": 1323,
+    "latest_verified_qa_utc": "2026-12-17T18:15:04.643Z",
+    "updated_utc": "2026-12-17T18:15:11.090Z",
+    "schedule_to_qa_seconds": 1424,
+    "actual_to_qa_seconds": 1473,
     "start_cursor": {
       "patch": "056",
       "next_source_row": 141
     },
     "end_cursor": {
-      "patch": "065",
+      "patch": "066",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 9,
-      "source_rows_structural_checked": 4000,
-      "source_rows_semantic_reviewed": 4360,
-      "rows_with_exact_gameplay_cue": 4,
-      "rows_corrected_and_verified": 729,
-      "rows_in_pending_evidence_queue": 715
+      "patches_finished": 10,
+      "source_rows_structural_checked": 4500,
+      "source_rows_semantic_reviewed": 4860,
+      "rows_with_exact_gameplay_cue": 5,
+      "rows_corrected_and_verified": 809,
+      "rows_in_pending_evidence_queue": 817
     },
-    "notes": "Đóng patch 056–064. Đã kiểm lại các nhóm theo mã dòng, bản Anh và bản Việt; 4 mốc nhãn V4 khớp, các trường hợp thiếu cảnh giữ trong hàng chờ.",
-    "cutoff_reason": "Mốc lưu giữa lượt; tiếp patch 065."
+    "notes": "Đóng phần còn lại 056 và các patch 057–065; giữ nguyên mã hiệu, nhãn và ID. Xác minh 5 mốc V4 lưu sẵn, không ghi nhận là xem lại clip.",
+    "cutoff_reason": "Lưu giữa lượt; tiếp patch 066."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
@@ -4648,6 +4648,12 @@
       "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_062_archived_cue_closeout.json",
       "commit": "d30fb6b8958429a3c0d8a9932f0022f11299804e",
       "patch": "062",
+      "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_064_archived_cue_closeout.json",
+      "commit": "15e440cff3030653208cba287cb0d49ca3573430",
+      "patch": "064",
       "verified_rows": 1
     }
   ]
