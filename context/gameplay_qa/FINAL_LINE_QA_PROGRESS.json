@@ -29,7 +29,7 @@
     "patches_finished": 24,
     "source_rows_structural_checked": 12499,
     "source_rows_semantic_reviewed": 12184,
-    "rows_with_exact_gameplay_cue": 9,
+    "rows_with_exact_gameplay_cue": 11,
     "rows_corrected_and_verified": 1872,
     "rows_in_pending_evidence_queue": 1565
   },
@@ -2159,7 +2159,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T16:31:21.298Z",
+  "updated_at": "2026-12-17T16:31:26.855Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -2169,28 +2169,28 @@
   "last_run": {
     "scheduled_utc": "2026-12-17T16:21:20Z",
     "actual_start_utc": "2026-12-17T16:22:45.791Z",
-    "latest_verified_qa_utc": "2026-12-17T16:26:56.015Z",
-    "updated_utc": "2026-12-17T16:27:13.313Z",
-    "schedule_to_qa_seconds": 336,
-    "actual_to_qa_seconds": 250,
+    "latest_verified_qa_utc": "2026-12-17T16:31:21.298Z",
+    "updated_utc": "2026-12-17T16:31:26.855Z",
+    "schedule_to_qa_seconds": 601,
+    "actual_to_qa_seconds": 515,
     "start_cursor": {
       "patch": "022",
       "next_source_row": 256
     },
     "end_cursor": {
-      "patch": "024",
-      "next_source_row": 1
+      "patch": "025",
+      "next_source_row": 186
     },
     "delta": {
-      "patches_finished": 2,
-      "source_rows_structural_checked": 500,
-      "source_rows_semantic_reviewed": 745,
-      "rows_with_exact_gameplay_cue": 1,
-      "rows_corrected_and_verified": 120,
-      "rows_in_pending_evidence_queue": 157
+      "patches_finished": 3,
+      "source_rows_structural_checked": 1500,
+      "source_rows_semantic_reviewed": 1430,
+      "rows_with_exact_gameplay_cue": 3,
+      "rows_corrected_and_verified": 241,
+      "rows_in_pending_evidence_queue": 313
     },
-    "notes": "Chốt 245 dòng còn lại của 022 và 500 dòng 023. Quét toàn bộ cả hai patch không còn năm từ cấm, bản tagged 022 khớp 500 cặp nguồn/dịch, 023 không có bản tagged. Khớp một cue Staff Member/Nhân viên ở 022/169 trên kho V4 đã lưu, không tính nghe/xem mới.",
-    "cutoff_reason": "Đây là mốc giữa lượt; tiếp tục ngay 024/1."
+    "notes": "Chốt 245 dòng 022, trọn 023–024 và 185 dòng đầu 025; quét ba patch đã rà hết không còn năm từ cấm; 022 và 024 khớp bản tagged. Đối chiếu một cue Staff Member và hai cue Local/Locals từ V4 lưu trữ. Không tính nghe/xem mới.",
+    "cutoff_reason": "Mốc giữa lượt; nối từ 025/186."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
@@ -2235,6 +2235,12 @@
       "commit": "3cc4a490e706fa9d2fab6d864e0e035e8aeaacb8",
       "patch": "022",
       "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_024_archived_cue_closeout.json",
+      "commit": "5b4f2b3cc472853e835bc4c22dc85d69f655dc96",
+      "patch": "024",
+      "verified_rows": 2
     }
   ]
 }
