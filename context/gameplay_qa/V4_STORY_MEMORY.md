@@ -775,3 +775,10 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01414–01415: Pete kể Rusty từng bay rải thuốc; 01415/154s depth perception là khả năng nhìn xa gần (783/0x38327B76). 
 - 01416–01422: Billy nói dự tính doanh thu từ vé; Final Chapter là tên nhóm. 01419/13s sửa câu hoảng hốt của Billy (799/0xA9F79860); 01422/298s Stranger và Staff Member là hai tag khác nhau.
 - 01428/322s lời Lucia về quen biết rộng tách khỏi hai bản ghi Kordell; 01430/34s mamita không xác nhận quan hệ gia đình. Những bản ghi trùng câu chưa chắc biến thể vẫn để trong hàng chờ.
+
+### V4 01444–01468: VYB, Andy, Janice và Pete
+- 01444–01445: lời hát The Dimez, lời dẫn Stevie J và lời nói Royce/Lucia cần tách. 01446/370s Bailey chỉ nói Andy không còn làm với Cellerica, không nói lý do.
+- 01448–01450: Nate tự giới thiệu Patrick nhưng hiện tag Nate. 01448/322s có hai tag sáng Janice/Nate. 01449/10s chưa đủ chứng cứ từ một khung để quyết định Janice là lời gọi hay giới thiệu trong vai; 01450 Lucia ví chỗ đi qua như nhà tù.
+- 01453/226s Jason và Karim hiện hai tag sáng. 01456/34s Bartender gọi hai dừa tới ghế nằm số sáu; lời chưa chốt thỏa thuận là suy luận của Jason.
+- 01458/10s Pete nói người kia không thể làm phần đã hứa (783/0xA5931F1E); câu về IAA không phải xác nhận sự kiện. 01463 Abe chưa chọn đối tác.
+- 01460/82s và 01467/370s có ba tag sáng riêng cùng màn hình. 01468/21s unclench your ass là bảo bớt căng, chưa xác định biến thể do hai mã trùng.
