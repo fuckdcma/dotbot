@@ -750,3 +750,9 @@ Các mốc tính trong từng file. Đây là ghi chú ngữ cảnh và bằng c
 - 01314/34s Omar nối theo câu điều kiện ngay trước ở AIR_SCOPE_MCS1_ARRIVE; ‘it’s on you’ là ông chịu trách nhiệm, không phải sân bay nằm trên vai (669/0x00049D30). 226s Baby Blues là cách Omar gọi Jason. 01316/10s Worker nói đã làm hai ca đêm.
 - 01317/58s Dre’Quan nói cần chốt show, 154s yêu cầu đổi đồng hồ vì hàng lỗi. 01318/226–274s KD nói việc lẽ ra tìm hiểu kỹ và quan hệ qua chị gái; 346s ‘record’ là bài nhạc, phần sau mờ chưa gán.
 - 01319/346s Nate hô cổ vũ lúc tập (729/0xA9125CEC), không dịch ‘pump it’ thành bơm cơ. 01321/34–58s Andy nói điều kiện hội viên, còn hai biến thể. 01322/154s Washington Beach không đồng nhất với Washington Island ở 226s.
+
+### V4 01323–01342: giấy chấp thuận, Pete và nhãn nhóm San4San
+- 01323/250–274s Judd nói về làm mẫu và giấy chấp thuận; 01324/202s Francisco cảm ơn giúp lấy tiền rồi khen Lucia diễn. 01325/274s Andrés hẹn ở Starfish Island, không nhập cuộc Dook ở 346s.
+- 01327/418s Pete nói mình đã ngồi mòn ghế vì bay nhiều (784/0x472FE688). 01330 và 01331 các tên loài trên HUD không phải tag.
+- 01335/154s Francisco và 322s Nate là hai lượt riêng; 01336/274s Coquette là mẫu xe chứ không phải biệt danh, 322s Stranger và Nate chào nhau. 01338/274s Worker báo hết sữa lắc dâu; 298s câu dưới Nate mờ và chưa gán.
+- 01339/370–418s San4San là nhãn nhóm; 418s hai tag giống nhau không đủ kết luận cùng người. 01341/34s Stranger chửi người không để ý, không dịch sát hình ảnh ‘get your head out of your ass’ (218/0x41316821).
