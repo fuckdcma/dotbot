@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:01:19.470Z",
+  "updated_at": "2026-12-17T00:03:01.274Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2108,
-  "translation_edit_count": 323,
+  "new_tag_rows_count": 2111,
+  "translation_edit_count": 324,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -13377,10 +13377,187 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01167.mp4",
+      "source_sha256": "8668f52dbea0b344f8902664a62c3a970e2267d8db4de8d426fc327a9e58c738",
+      "source_drive_id": "1a3LS8W0itb2BzifJhBK2vJHzb9YREnnZ",
+      "duration_s": 328.846,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 1038,
+          "key": "0xFF32DEEB",
+          "record_id": "story000:867:10780",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 298
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "250s Staff Member, 274s Jason, 298s Lucia là các lượt riêng; Photo Studio ở 106–130s là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 1038,
+          "commit": "d0700dc4a2874cc634ef6b8fd386add312e2789a",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01168.mp4",
+      "source_sha256": "42ced9fa7c16d744e4a0b2fdd768677be1af58c791cb0bdf98cd1ec1b4280820",
+      "source_drive_id": "1VqHM0FDAbt5dd2CGkRCWbldNmRW9u0T0",
+      "duration_s": 47.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 282,
+          "key": "0xA8123F3E",
+          "record_id": "final:350:404",
+          "en": "Staff Member",
+          "vi": "Nhân viên",
+          "timecode_s": 45
+        }
+      ],
+      "observations": [
+        "21–45s Staff Member nói dồn và van xin trong cửa tiệm. Viết lại câu câu giờ cho tự nhiên; giữ ghi chú nhãn thay đổi Staff Member/Hostage theo tình huống."
+      ],
+      "pending_records": [
+        "29s câu ‘Whatever it is…’ trùng nhiều khóa; chưa gán.",
+        "21s: 0xB5D0DABB (final:350:283) hiện nhãn Staff Member; bản đang xuất giữ Hostage. Lưu cả hai bằng chứng theo cảnh, không ghi đè."
+      ],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "281",
+          "key": "0xB5D0DABB",
+          "rec": "final/350/283",
+          "en": "\"Wait, wait, wait, can we just chill? Please, just like, take a sec and chill!\"",
+          "old": "“Khoan, khoan, khoan, mình cứ bình tĩnh được không? Làm ơn, dừng một chút rồi bình tĩnh!”",
+          "vi": "“Khoan, khoan, khoan, bình tĩnh chút được không? Xin đấy, từ từ thôi, bình tĩnh lại đã!”",
+          "timecode_s": 21,
+          "why": "Nhân viên lặp lời van xin trong lúc hoảng, không đưa ra hai hành động tuần tự.",
+          "commits": [
+            "44d772dcf42ced150fbd3f5efc01491bffd1371b",
+            "71debaa60adf1dc8abae0c66eed279f3610988c6"
+          ]
+        }
+      ],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01169.mp4",
+      "source_sha256": "4f023586b8430f5456ac91534d07cdaa5c595f446b2e29ad8de5fe5fb2ccabe3",
+      "source_drive_id": "1pV7nySCBcY-_h8YOlwSSotf9Cyzwh2dj",
+      "duration_s": 322.872667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 785,
+          "key": "0xF5F21D89",
+          "record_id": "story000:355:437",
+          "en": "Clerk",
+          "vi": "Nhân viên",
+          "timecode_s": 226
+        },
+        {
+          "patch": 18,
+          "key": "0xF6FBDEE4",
+          "record_id": "final:6:535",
+          "en": "Hostage",
+          "vi": "Con tin",
+          "timecode_s": 34
+        }
+      ],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 997,
+          "key": "0xE2DAAC5D",
+          "record_id": "story000:849:10136",
+          "en": "Jason",
+          "vi": "Jason",
+          "timecode_s": 106
+        },
+        {
+          "patch": 1033,
+          "key": "0x8052366C",
+          "record_id": "story000:867:8314",
+          "en": "Lucia",
+          "vi": "Lucia",
+          "timecode_s": 130
+        }
+      ],
+      "observations": [
+        "34s Hostage; 106s Jason muốn quay lại xe; 130s Lucia báo tình hình căng, bản dịch hiện tại đã đúng; 226s Clerk gửi chi tiết địa điểm."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 785,
+          "commit": "8b83e99f2d04b12e3f8175c885904b5bdfb6a85d",
+          "n": 1
+        },
+        {
+          "patch": 18,
+          "commit": "8d5fce79c0aa630768ee0735f6eaa87209d8c1e0",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01170.mp4",
+      "source_sha256": "134aeccbd645fc80d1836df1ab604d292f3369d0710e95e4a5410a40cc1638b6",
+      "source_drive_id": "11MAFFe0xtX9NOrK4WmbNjlCLb2t2hYKR",
+      "duration_s": 55.8,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "21–29s là thông báo giao diện và tin nhắn Jason, không phải subtitle nhân vật cạnh xe."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01171.mp4",
+      "source_sha256": "d9a06cedcba6e3a25f5e2f130b66d4a1539b1cf29390aece38226437371c2633",
+      "source_drive_id": "1eJPgRBflZ1oYf7J_BSaoIO0F_MaYl1SI",
+      "duration_s": 369.567333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34s và 178s bản đồ; 226s điện thoại; 346s ‘Tag’ là thao tác giao diện, không liên quan Tagname phụ đề."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01167.mp4"
+    "part_01172.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -13756,6 +13933,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1167,
-  "last_sequential_clip": 1166
+  "files_sample_reviewed_count": 1172,
+  "last_sequential_clip": 1171
 }
