@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T00:40:27.275Z",
+  "updated_at": "2026-12-17T00:42:03.887Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2234,
-  "translation_edit_count": 348,
+  "new_tag_rows_count": 2239,
+  "translation_edit_count": 349,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -17414,10 +17414,190 @@
       "translation_edits": 0,
       "translation_changes": [],
       "tag_commits": []
+    },
+    {
+      "filename": "part_01270.mp4",
+      "source_sha256": "c52fa126c3bd51ed66c6f5ee7584a52c0068ac4e6f3c5a29995624de09635d5d",
+      "source_drive_id": "1I_K1QKoYxdyQsTnLpGjLxY-6WTK8vwxJ",
+      "duration_s": 345.533333,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s biểu tượng liên lạc, 106s La Perle trên HUD. 226s cảnh trong nhà, 298–322s bản đồ; mẫu không có subtitle đủ gán."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01271.mp4",
+      "source_sha256": "f368465948b60a764e23419b676411b8c4b6acf51787cc5022418435629b7abb",
+      "source_drive_id": "12pOY1rB6KIy9GaRdlSoFFyj3-vCYnbbM",
+      "duration_s": 340.7,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 870,
+          "key": "0x704EC20A",
+          "record_id": "story000:567:3007",
+          "en": "Lorena",
+          "vi": "Lorena",
+          "timecode_s": 178
+        },
+        {
+          "patch": 871,
+          "key": "0xB831D1D7",
+          "record_id": "story000:567:3246",
+          "en": "Lorena",
+          "vi": "Lorena",
+          "timecode_s": 154
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "154–178s Lorena hỏi thăm Lucia rồi trấn an Tommy vẫn ổn. 298s bìa sách là vật thể, 322s Lucia nói nhận được gói."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "870",
+          "key": "0x704EC20A",
+          "rec": "story000/567/3007",
+          "en": "\"Tommy's perfect. He keeps falling on his little butt, but he just gets back up again. The twins think he's so funny.\"",
+          "old": "Tommy tuyệt lắm. Cứ ngã ngồi xuống mông, mà lại tự đứng lên. Hai đứa sinh đôi thấy nó buồn cười lắm.",
+          "vi": "Tommy vẫn ổn lắm. Thằng bé cứ ngã ngồi phịch xuống rồi lại tự đứng dậy. Hai đứa sinh đôi thấy nó ngộ lắm.",
+          "timecode_s": 178,
+          "why": "Lorena trấn an Lucia và kể chuyện Tommy bằng giọng trìu mến, không đánh giá em bé ‘hoàn hảo’.",
+          "commits": [
+            "4c875cc9e74971f86fd01a9f62377ceb54b4e657",
+            "5445a6310d9d2296c47eceeea4e6e504087c5d13"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 870,
+          "commit": "fdd97d339e91fc834a53f7a4cddba8ed13483b3c",
+          "n": 1
+        },
+        {
+          "patch": 871,
+          "commit": "7cfe762a55cb8ce5a17fcc80f2a84891802a8323",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01272.mp4",
+      "source_sha256": "2ffb4f1437e7ea9990ad144f85909d3c9a79ab258fa51d66decf431d47827b0c",
+      "source_drive_id": "1qm0fF7M6aIIPTJ52iILGRsFaPrjSxxUB",
+      "duration_s": 346.466667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 807,
+          "key": "0xCA606ED9",
+          "record_id": "story000:385:157",
+          "en": "Stranger",
+          "vi": "Người lạ",
+          "timecode_s": 154
+        },
+        {
+          "patch": 807,
+          "key": "0x32D11560",
+          "record_id": "story000:385:123",
+          "en": "Homeowner",
+          "vi": "Chủ nhà",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10–58s Lucia gọi Andy; ‘the Y’ là nơi ở, không tự gán biến thể. 154s Stranger tự xưng lễ tân, 178s Homeowner nhắc chồng; giữ hai vai riêng."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 807,
+          "commit": "1fdb8bcc54c523fa84f54f8f564f07aa6972bcfd",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01273.mp4",
+      "source_sha256": "1f85bab0c256c49a67f1377aa2948ee25b05b6653693cb5ab77b3f6adc51497c",
+      "source_drive_id": "1JEHCV3iUohR4J9VPBeD2oNn2MryijstO",
+      "duration_s": 341.867313,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 801,
+          "key": "0x7481E570",
+          "record_id": "story000:376:31",
+          "en": "Cop",
+          "vi": "Cảnh sát",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "178s Cop kể lại tình huống đã xảy ra. 274s hai lời gắn tag Cop hiện đồng thời, không gộp thành một bản ghi. 202s chữ mục tiêu là UI."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 801,
+          "commit": "6ed79cbadd2f55ca65fe8d5a79863b0ca5b375dc",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01274.mp4",
+      "source_sha256": "6a8eb1d43ab73ae4044a6dc3c25f2d7b8fc1e0a35534367a28272b5d6abd2735",
+      "source_drive_id": "165f9BUARLUEMsCjXxMnnz-b6T8hdMV6P",
+      "duration_s": 345.600646,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [
+        {
+          "patch": 349,
+          "key": "0x15CF5C1A",
+          "record_id": "final:442:313",
+          "en": "Local",
+          "vi": "Dân địa phương",
+          "timecode_s": 154
+        }
+      ],
+      "observations": [
+        "82s Jason nhắc quyền lực của FC ở Kelly County, khóa trùng lời. 154s Local mắng người lái; 250–298s là tin nhắn Jason, Wyman và Lucia."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
     }
   ],
   "next_candidates": [
-    "part_01270.mp4"
+    "part_01275.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -17811,6 +17991,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1270,
-  "last_sequential_clip": 1269
+  "files_sample_reviewed_count": 1275,
+  "last_sequential_clip": 1274
 }
