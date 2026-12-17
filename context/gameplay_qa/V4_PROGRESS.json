@@ -2,7 +2,7 @@
   "phase": "v4",
   "sample_pass_status": "in_progress",
   "source_upload_confirmed_complete": true,
-  "updated_at": "2026-12-17T01:00:00.878Z",
+  "updated_at": "2026-12-17T01:01:44.031Z",
   "scheduled_for": "2026-12-16T13:51:20Z",
   "catalog": {
     "visible_video_count": 1653,
@@ -15,8 +15,8 @@
     "note": "User confirmed V4 upload complete on 2026-12-17 VN time. Catalog counts are verified; numbering gaps are not assumed to be missing footage."
   },
   "final_line_qa_count": 0,
-  "new_tag_rows_count": 2284,
-  "translation_edit_count": 351,
+  "new_tag_rows_count": 2292,
+  "translation_edit_count": 352,
   "files_sample_reviewed": [
     {
       "filename": "part_00800.mp4",
@@ -18956,10 +18956,217 @@
           "n": 3
         }
       ]
+    },
+    {
+      "filename": "part_01318.mp4",
+      "source_sha256": "20a1bc95acdcfc44bd922d56728a392a29c6db3be7e5ca8256ce9d583de3fa92",
+      "source_drive_id": "1vPUYc1dbLJ_rB_uOdfhRZSZRZw0ui_Z5",
+      "duration_s": 444.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 751,
+          "key": "0x7000C198",
+          "record_id": "story000:274:15",
+          "en": "Dre'Quan",
+          "vi": "Dre'Quan",
+          "timecode_s": 346
+        },
+        {
+          "patch": 752,
+          "key": "0xEF066AA7",
+          "record_id": "story000:274:153",
+          "en": "KD",
+          "vi": "KD",
+          "timecode_s": 226
+        },
+        {
+          "patch": 752,
+          "key": "0x1853FA2E",
+          "record_id": "story000:274:391",
+          "en": "KD",
+          "vi": "KD",
+          "timecode_s": 274
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "226s KD nhìn lại việc lẽ ra tìm hiểu kỹ; 274s nói chị gái. 346s Dre’Quan nhắc bài nhạc đang nổi, phần ‘Don’t matter’ mờ không gán cho Dre’Quan."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 751,
+          "commit": "e022e0b0cf983f02b531984369c278f1a62b9060",
+          "n": 1
+        },
+        {
+          "patch": 752,
+          "commit": "d01df6b8996ce637485792aadb9d612e47a5fe53",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "filename": "part_01319.mp4",
+      "source_sha256": "ec566befb32dac8af7bd6ded32e55591131686757a850c24adb7d6b025988a26",
+      "source_drive_id": "13QInzyj7sbhCa-ARxWU283Pj47RBKFQq",
+      "duration_s": 438.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 729,
+          "key": "0xA9125CEC",
+          "record_id": "story000:179:64",
+          "en": "Nate",
+          "vi": "Nate",
+          "timecode_s": 346
+        },
+        {
+          "patch": 729,
+          "key": "0x86F67828",
+          "record_id": "story000:179:2",
+          "en": "Nate",
+          "vi": "Nate",
+          "timecode_s": 394
+        },
+        {
+          "patch": 784,
+          "key": "0xBE42A9C7",
+          "record_id": "story000:354:27",
+          "en": "Nate",
+          "vi": "Nate",
+          "timecode_s": 178
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "178s Nate nói tập các máy cho cân đối, 346–394s hô cổ vũ. Tách số lần lặp UI khỏi thoại; ‘pump it’ không dịch bơm cơ."
+      ],
+      "pending_records": [],
+      "translation_edits": 1,
+      "translation_changes": [
+        {
+          "patch": "729",
+          "key": "0xA9125CEC",
+          "rec": "story000/179/64",
+          "en": "\"~sl:0:3.69~Pump it, baby! Lightweight, yes! Yeah!~sl:1.32:3.07~Push through that pain! Fuck yeah!~sl:2.47:2.16~One more push, baby, you got this!\"",
+          "old": "~sl:0:3.69~Bơm cơ đi, cưng! Nhẹ hều, đúng rồi! Ừ!~sl:1.32:3.07~Đẩy qua cơn đau! Quá đã!~sl:2.47:2.16~Đẩy thêm một lần, cưng, làm được mà!",
+          "vi": "~sl:0:3.69~Lên nào, cưng! Nhẹ hều, đúng rồi! Hay!~sl:1.32:3.07~Ráng đẩy tiếp nào! Quá đã!~sl:2.47:2.16~Đẩy thêm một lần, cưng, làm được mà!",
+          "timecode_s": 346,
+          "why": "Nate hô cổ vũ trong phòng tập; ‘pump it’ không phải ‘bơm cơ’. Giữ giọng hô và mã nhịp.",
+          "commits": [
+            "c4b3e0342b2ed804e5e079cdb378134c06c4081d",
+            "1cffdc0d63e634dc674c6d891689428dbee5890e"
+          ]
+        }
+      ],
+      "tag_commits": [
+        {
+          "patch": 729,
+          "commit": "6567f613540c513cd34d2014cb4833f4d3d252e4",
+          "n": 2
+        },
+        {
+          "patch": 784,
+          "commit": "42448eaa553d2dfe1178edcc05e975a6120d957f",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01320.mp4",
+      "source_sha256": "5fa033d7b5cb8090e50c0ea32769c3dc9a34db0bd532075ef85a2b643659a8cd",
+      "source_drive_id": "1pgD13btu3HTGhxkORD9ea1A70ARYA-ZC",
+      "duration_s": 438.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 942,
+          "key": "0x6C7DE516",
+          "record_id": "story000:765:22",
+          "en": "Creep",
+          "vi": "Gã biến thái",
+          "timecode_s": 394
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Francisco; 274–322s câu Abe và Jason qua liên lạc, nhiều bản ghi trùng câu. 370s Locals và Lucia có hai tag. 394s Creep tán tỉnh; không mặc định cách xưng hô này cho người khác."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 942,
+          "commit": "059cd885d817b37f23711c0b39807fc2965fd8ac",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "filename": "part_01321.mp4",
+      "source_sha256": "4ff1b80b8b45ff70c58bdf5cb102517a663fcdc5dd080cecaf8a6e6b2c86b007",
+      "source_drive_id": "1Ub_wdoQ4Y09poqpYwxWKuj363DrwlxIe",
+      "duration_s": 444.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "34–58s Andy nói điều kiện hội viên và đóng tiền, hai bản giống chữ chưa phân biệt. 226s Nate là tin nhắn, 370s bảng trang điểm."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": []
+    },
+    {
+      "filename": "part_01322.mp4",
+      "source_sha256": "70555d6efcdb49ba565d19b69143e6326f712e0fa5708712208e765e05f1b504",
+      "source_drive_id": "1JBHEKu-ZbjzcJw8BwZFRP1w1nskomiJg",
+      "duration_s": 438.000667,
+      "scope": "sample_pass_not_line_complete",
+      "frame_evidence": "timeline frames and targeted subtitle crops",
+      "audio_evidence": "local ASR for navigation, not direct listening or voice confirmation",
+      "new_exported_tags": [
+        {
+          "patch": 661,
+          "key": "0x58301CDC",
+          "record_id": "story000:74:483",
+          "en": "Francisco",
+          "vi": "Francisco",
+          "timecode_s": 346
+        }
+      ],
+      "existing_tag_reconfirmed": [],
+      "observations": [
+        "10s Bae-Luxe là thông báo; 154s Washington Beach, 226s Washington Island là địa danh riêng; 346s Francisco nói về khoản tiền bằng khẩu ngữ, giữ mano."
+      ],
+      "pending_records": [],
+      "translation_edits": 0,
+      "translation_changes": [],
+      "tag_commits": [
+        {
+          "patch": 661,
+          "commit": "19a941483040e83954b1ac93eb69ac7866b1cacc",
+          "n": 1
+        }
+      ]
     }
   ],
   "next_candidates": [
-    "part_01318.mp4"
+    "part_01323.mp4"
   ],
   "pending": [
     "Do not join scenes across file-number gaps.",
@@ -19371,6 +19578,6 @@
     }
   ],
   "sample_ledger_note": "Concatenate pinned archive rows in review order, then files_sample_reviewed. Review order is not clip-number order.",
-  "files_sample_reviewed_count": 1318,
-  "last_sequential_clip": 1317
+  "files_sample_reviewed_count": 1323,
+  "last_sequential_clip": 1322
 }
