@@ -29,7 +29,7 @@
     "patches_finished": 51,
     "source_rows_structural_checked": 25499,
     "source_rows_semantic_reviewed": 25499,
-    "rows_with_exact_gameplay_cue": 28,
+    "rows_with_exact_gameplay_cue": 29,
     "rows_corrected_and_verified": 3403,
     "rows_in_pending_evidence_queue": 5271
   },
@@ -3666,7 +3666,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-17T17:39:43.230Z",
+  "updated_at": "2026-12-17T17:39:53.404Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -3676,28 +3676,28 @@
   "last_run": {
     "scheduled_utc": "2026-12-17T17:21:20Z",
     "actual_start_utc": "2026-12-17T17:22:29.230098+00:00",
-    "latest_verified_qa_utc": "2026-12-17T17:34:06.852Z",
-    "updated_utc": "2026-12-17T17:34:15.818Z",
-    "schedule_to_qa_seconds": 766,
-    "actual_to_qa_seconds": 697,
+    "latest_verified_qa_utc": "2026-12-17T17:39:43.230Z",
+    "updated_utc": "2026-12-17T17:39:53.404Z",
+    "schedule_to_qa_seconds": 1103,
+    "actual_to_qa_seconds": 1034,
     "start_cursor": {
       "patch": "043",
       "next_source_row": 91
     },
     "end_cursor": {
-      "patch": "049",
+      "patch": "052",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 6,
-      "source_rows_structural_checked": 2500,
-      "source_rows_semantic_reviewed": 2910,
-      "rows_with_exact_gameplay_cue": 2,
-      "rows_corrected_and_verified": 287,
-      "rows_in_pending_evidence_queue": 920
+      "patches_finished": 9,
+      "source_rows_structural_checked": 4000,
+      "source_rows_semantic_reviewed": 4410,
+      "rows_with_exact_gameplay_cue": 3,
+      "rows_corrected_and_verified": 446,
+      "rows_in_pending_evidence_queue": 1256
     },
-    "notes": "Đã rà nối tiếp đến hết 048; thống nhất cách gọi Tổng đài ở các câu có ngữ cảnh bộ đàm, giữ số hiệu và đối chiếu lại từng sửa. Chưa xác nhận số lượng đối tượng khi nguồn không nói rõ.",
-    "cutoff_reason": "Mốc lưu giữa lượt; tiếp tục 049"
+    "notes": "Đã chốt đến hết 051, báo cáo bộ đàm dùng Tổng đài, các mã hiệu và marker được giữ nguyên. Đã xác minh thêm một cue V4 cho 051, không đếm trùng với sửa cũ.",
+    "cutoff_reason": "Mốc lưu giữa lượt; tiếp tục 052"
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
@@ -3825,6 +3825,12 @@
       "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_044_archived_cue_closeout.json",
       "commit": "d9349c2e07fdf754cba8f63c1735ef1144221606",
       "patch": "044",
+      "verified_rows": 1
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_051_archived_cue_closeout.json",
+      "commit": "83f75f61fd5d0e665008456a47938a4e5fe17bf9",
+      "patch": "051",
       "verified_rows": 1
     }
   ]
