@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "675",
+    "patch": "676",
     "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 674,
-    "source_rows_structural_checked": 336999,
-    "source_rows_semantic_reviewed": 336999,
+    "patches_finished": 675,
+    "source_rows_structural_checked": 337499,
+    "source_rows_semantic_reviewed": 337499,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 30998,
-    "rows_in_pending_evidence_queue": 27449
+    "rows_corrected_and_verified": 31009,
+    "rows_in_pending_evidence_queue": 27452
   },
   "ledgers": [
     {
@@ -28084,6 +28084,17 @@
       ],
       "structural_rows": 500,
       "semantic_rows": 500
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_675_1_500.json",
+      "commit": "b3ddf2476436f85c13b9045f2e00bbc3bada830c",
+      "patch": "675",
+      "range": [
+        1,
+        500
+      ],
+      "structural_rows": 500,
+      "semantic_rows": 500
     }
   ],
   "next_steps": [
@@ -28108,7 +28119,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T14:08:38.686Z",
+  "updated_at": "2026-12-18T14:08:55.882Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -28124,16 +28135,16 @@
       "next_source_row": 1
     },
     "end_cursor": {
-      "patch": "675",
+      "patch": "676",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 40,
-      "source_rows_structural_checked": 20000,
-      "source_rows_semantic_reviewed": 20000,
+      "patches_finished": 41,
+      "source_rows_structural_checked": 20500,
+      "source_rows_semantic_reviewed": 20500,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 254,
-      "rows_in_pending_evidence_queue": 198
+      "rows_corrected_and_verified": 265,
+      "rows_in_pending_evidence_queue": 201
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -28144,8 +28155,8 @@
       "accepted": "2026-12-18T13:51:48.106Z",
       "readback": "2026-12-18T13:51:52.877Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T14:08:38.686Z",
-    "actual_to_qa_seconds": 1037,
+    "latest_verified_qa_utc": "2026-12-18T14:08:55.882Z",
+    "actual_to_qa_seconds": 1054,
     "experiment": "4-agent test 2/2; read-only workers, one writer",
     "first_worker_group_ready_utc": "2026-12-18T13:52:02Z",
     "first_worker_group_readback_utc": "2026-12-18T13:52:26.535Z",
