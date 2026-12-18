@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "551",
-    "next_source_row": 251
+    "next_source_row": 376
   },
   "counts": {
     "patches_finished": 550,
-    "source_rows_structural_checked": 275249,
-    "source_rows_semantic_reviewed": 275249,
+    "source_rows_structural_checked": 275374,
+    "source_rows_semantic_reviewed": 275374,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 29233,
-    "rows_in_pending_evidence_queue": 25282
+    "rows_corrected_and_verified": 29248,
+    "rows_in_pending_evidence_queue": 25292
   },
   "ledgers": [
     {
@@ -25917,6 +25917,17 @@
       ],
       "structural_rows": 125,
       "semantic_rows": 125
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_551_251_375.json",
+      "commit": "b93177a86f96a069b062914bde88003091d41cf6",
+      "patch": "551",
+      "range": [
+        251,
+        375
+      ],
+      "structural_rows": 125,
+      "semantic_rows": 125
     }
   ],
   "next_steps": [
@@ -25941,7 +25952,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T12:39:16.009Z",
+  "updated_at": "2026-12-18T12:39:43.546Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -25958,15 +25969,15 @@
     },
     "end_cursor": {
       "patch": "551",
-      "next_source_row": 251
+      "next_source_row": 376
     },
     "delta": {
       "patches_finished": 9,
-      "source_rows_structural_checked": 4520,
-      "source_rows_semantic_reviewed": 4520,
+      "source_rows_structural_checked": 4645,
+      "source_rows_semantic_reviewed": 4645,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 452,
-      "rows_in_pending_evidence_queue": 424
+      "rows_corrected_and_verified": 467,
+      "rows_in_pending_evidence_queue": 434
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -25977,8 +25988,9 @@
       "accepted": "2026-12-18T12:22:37.185Z",
       "readback": "2026-12-18T12:22:42.406Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T12:39:16.009Z",
-    "actual_to_qa_seconds": 1021
+    "latest_verified_qa_utc": "2026-12-18T12:39:43.546Z",
+    "actual_to_qa_seconds": 1048,
+    "tsv_quoted_tab_recovery": "551/332, 0x352D4CCD: TSV thô có tab hợp lệ bên trong trường trích dẫn của hóa đơn; lệnh split tab báo Unsafe TSV alignment. Đã thay bằng trình tách hiểu trường có dấu ngoặc kép, không thay đổi TSV nguồn và không bỏ dòng."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
