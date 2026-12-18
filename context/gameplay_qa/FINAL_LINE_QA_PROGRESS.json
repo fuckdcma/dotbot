@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "560",
-    "next_source_row": 391
+    "patch": "561",
+    "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 559,
-    "source_rows_structural_checked": 279889,
-    "source_rows_semantic_reviewed": 279889,
+    "patches_finished": 560,
+    "source_rows_structural_checked": 279999,
+    "source_rows_semantic_reviewed": 279999,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 29624,
-    "rows_in_pending_evidence_queue": 25755
+    "rows_corrected_and_verified": 29630,
+    "rows_in_pending_evidence_queue": 25770
   },
   "ledgers": [
     {
@@ -26335,6 +26335,17 @@
       ],
       "structural_rows": 130,
       "semantic_rows": 130
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_560_391_500.json",
+      "commit": "fdc272b62f00831a4059517ed5c98c3eeb1b973f",
+      "patch": "560",
+      "range": [
+        391,
+        500
+      ],
+      "structural_rows": 110,
+      "semantic_rows": 110
     }
   ],
   "next_steps": [
@@ -26359,7 +26370,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T12:58:30.479Z",
+  "updated_at": "2026-12-18T12:58:51.876Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -26375,16 +26386,16 @@
       "next_source_row": 101
     },
     "end_cursor": {
-      "patch": "560",
-      "next_source_row": 391
+      "patch": "561",
+      "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 3,
-      "source_rows_structural_checked": 1790,
-      "source_rows_semantic_reviewed": 1790,
+      "patches_finished": 4,
+      "source_rows_structural_checked": 1900,
+      "source_rows_semantic_reviewed": 1900,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 142,
-      "rows_in_pending_evidence_queue": 184
+      "rows_corrected_and_verified": 148,
+      "rows_in_pending_evidence_queue": 199
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -26395,8 +26406,9 @@
       "accepted": "2026-12-18T12:53:12.174Z",
       "readback": "2026-12-18T12:53:17.285Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T12:58:30.479Z",
-    "actual_to_qa_seconds": 340
+    "latest_verified_qa_utc": "2026-12-18T12:58:51.876Z",
+    "actual_to_qa_seconds": 361,
+    "cross_reference": "560/391 nguồn xác nhận Cellerica là tổ chức có khuôn viên tại Bellville; không suy nó là tên cố định trong mọi ngữ cảnh."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
