@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "537",
-    "next_source_row": 116
+    "next_source_row": 236
   },
   "counts": {
     "patches_finished": 536,
-    "source_rows_structural_checked": 268114,
-    "source_rows_semantic_reviewed": 268114,
+    "source_rows_structural_checked": 268234,
+    "source_rows_semantic_reviewed": 268234,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 28589,
-    "rows_in_pending_evidence_queue": 24469
+    "rows_corrected_and_verified": 28595,
+    "rows_in_pending_evidence_queue": 24508
   },
   "ledgers": [
     {
@@ -25257,6 +25257,17 @@
       ],
       "structural_rows": 115,
       "semantic_rows": 115
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_537_116_235.json",
+      "commit": "3e7ec965de1d0a067478bf08854a0559bd0d20c4",
+      "patch": "537",
+      "range": [
+        116,
+        235
+      ],
+      "structural_rows": 120,
+      "semantic_rows": 120
     }
   ],
   "next_steps": [
@@ -25281,7 +25292,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T12:08:35.397Z",
+  "updated_at": "2026-12-18T12:08:54.402Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -25298,15 +25309,15 @@
     },
     "end_cursor": {
       "patch": "537",
-      "next_source_row": 116
+      "next_source_row": 236
     },
     "delta": {
       "patches_finished": 10,
-      "source_rows_structural_checked": 5115,
-      "source_rows_semantic_reviewed": 5115,
+      "source_rows_structural_checked": 5235,
+      "source_rows_semantic_reviewed": 5235,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 323,
-      "rows_in_pending_evidence_queue": 1503
+      "rows_corrected_and_verified": 329,
+      "rows_in_pending_evidence_queue": 1542
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -25317,9 +25328,8 @@
       "accepted": "2026-12-18T11:51:08.184Z",
       "readback": "2026-12-18T11:51:13.062Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T12:08:35.397Z",
-    "actual_to_qa_seconds": 1079,
-    "agents": "Hai agent GPT-6.2 Astra rà đọc riêng trên patch 531, sau khi phiên không hỗ trợ GPT-6.3 Astra; root đối chiếu và ghi, không bổ sung người ghi."
+    "latest_verified_qa_utc": "2026-12-18T12:08:54.402Z",
+    "actual_to_qa_seconds": 1098
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
