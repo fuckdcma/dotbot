@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "715",
+    "patch": "716",
     "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 714,
-    "source_rows_structural_checked": 356999,
-    "source_rows_semantic_reviewed": 356999,
+    "patches_finished": 715,
+    "source_rows_structural_checked": 357499,
+    "source_rows_semantic_reviewed": 357499,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 31235,
-    "rows_in_pending_evidence_queue": 27631
+    "rows_corrected_and_verified": 31242,
+    "rows_in_pending_evidence_queue": 27633
   },
   "ledgers": [
     {
@@ -28546,6 +28546,17 @@
       ],
       "structural_rows": 500,
       "semantic_rows": 500
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_715_1_500.json",
+      "commit": "6a3fb392f9f012dfa18012ac1e6a6cc5018eb706",
+      "patch": "715",
+      "range": [
+        1,
+        500
+      ],
+      "structural_rows": 500,
+      "semantic_rows": 500
     }
   ],
   "next_steps": [
@@ -28570,7 +28581,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T14:27:30.882Z",
+  "updated_at": "2026-12-18T14:27:48.692Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -28586,16 +28597,16 @@
       "next_source_row": 1
     },
     "end_cursor": {
-      "patch": "715",
+      "patch": "716",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 12,
-      "source_rows_structural_checked": 6000,
-      "source_rows_semantic_reviewed": 6000,
+      "patches_finished": 13,
+      "source_rows_structural_checked": 6500,
+      "source_rows_semantic_reviewed": 6500,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 65,
-      "rows_in_pending_evidence_queue": 50
+      "rows_corrected_and_verified": 72,
+      "rows_in_pending_evidence_queue": 52
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -28606,194 +28617,8 @@
       "accepted": "2026-12-18T14:23:00.187Z",
       "readback": "2026-12-18T14:23:09.534Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T14:27:30.882Z",
-    "actual_to_qa_seconds": 297,
-    "archived_cues_checked": [
-      [
-        "v4-cues.jsonl",
-        244,
-        "story000:129:113",
-        {
-          "key": "0xC6B645ED",
-          "record_id": "story000:129:113",
-          "filename": "part_00146.mp4",
-          "timecode_s": 106,
-          "kind": "tag_added",
-          "tag_en": "Staff Member",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        423,
-        "story000:129:292",
-        {
-          "key": "0xC1F0D083",
-          "record_id": "story000:129:292",
-          "filename": "part_00146.mp4",
-          "timecode_s": 130,
-          "kind": "tag_added",
-          "tag_en": "Lucia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        498,
-        "story000:129:367",
-        {
-          "key": "0x46D4348D",
-          "record_id": "story000:129:367",
-          "filename": "part_00146.mp4",
-          "timecode_s": 202,
-          "kind": "tag_added",
-          "tag_en": "Staff Member",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        423,
-        "story000:129:292",
-        {
-          "key": "0xC1F0D083",
-          "record_id": "story000:129:292",
-          "filename": "part_00146.mp4",
-          "timecode_s": 130,
-          "kind": "verified_edit",
-          "why": "Lucia gọi Jason đang bất tỉnh; lời tha thiết, không phải gọi đùa. Giữ vế mờ riêng.",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        427,
-        "story000:129:296",
-        {
-          "key": "0x5F8190A6",
-          "record_id": "story000:129:296",
-          "filename": "part_00147.mp4",
-          "timecode_s": 10,
-          "kind": "tag_added",
-          "tag_en": "Jason",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        247,
-        "story000:129:116",
-        {
-          "key": "0xFF924661",
-          "record_id": "story000:129:116",
-          "filename": "part_00147.mp4",
-          "timecode_s": 82,
-          "kind": "tag_added",
-          "tag_en": "Lucia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        247,
-        "story000:129:116",
-        {
-          "key": "0xFF924661",
-          "record_id": "story000:129:116",
-          "filename": "part_00147.mp4",
-          "timecode_s": 82,
-          "kind": "verified_edit",
-          "why": "Lucia đùa trực tiếp với Jason: 'you' là Jason, 'us' là cả hai. Không xác định kiểu máy bay từ câu này.",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        44,
-        "story000:128:393",
-        {
-          "key": "0x71FC1A17",
-          "record_id": "story000:128:393",
-          "filename": "part_00854.mp4",
-          "timecode_s": 29,
-          "kind": "tag_added",
-          "tag_en": "Jason",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        44,
-        "story000:128:393",
-        {
-          "key": "0x71FC1A17",
-          "record_id": "story000:128:393",
-          "filename": "part_00854.mp4",
-          "timecode_s": 29,
-          "kind": "verified_edit",
-          "why": "‘Unit’ là một ô kho thuê, không phải thuê cả kho. HUD xác nhận tên dịch vụ.",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        435,
-        "story000:129:304",
-        {
-          "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00040-00040_verified_fixes.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "714",
-          "key": "0x6BABD12D",
-          "text": "07:20: Lucia đứng bên giường kể với Jason về chuyện xảy ra ở nhà. Biến cố nhắm vào Lucia theo lời cô.",
-          "record_id": null,
-          "clip": "00040",
-          "time": "440",
-          "change_commit": "e466d61716f34bb75d226a1418f0bf62e7bd3e21",
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        289,
-        "story000:129:158",
-        {
-          "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00040-00040_verified_fixes.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "714",
-          "key": "0x009768A8",
-          "text": "10:20: Jason kiệt sức trên xe lăn gọi đích danh Lu đang đẩy xe. Cùng cảnh bệnh viện với cặp Jason–Lucia.",
-          "record_id": null,
-          "clip": "00040",
-          "time": "620",
-          "change_commit": "e466d61716f34bb75d226a1418f0bf62e7bd3e21",
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        376,
-        "story000:129:245",
-        {
-          "phase": "V3",
-          "pinned_report": "context/gameplay_qa/v3_00071-00075_tag_evidence.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "714",
-          "key": "0xEA38CE49",
-          "text": "Jason phản ứng ngoài khung, hình đang chiếu người đối diện",
-          "record_id": null,
-          "clip": "75",
-          "time": "168.1",
-          "display_tag": "Jason",
-          "display_tag_vi": "Jason",
-          "speaker": "Jason",
-          "listener": "chưa xác định hết",
-          "change_commit": null,
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ]
-    ]
+    "latest_verified_qa_utc": "2026-12-18T14:27:48.692Z",
+    "actual_to_qa_seconds": 314
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
