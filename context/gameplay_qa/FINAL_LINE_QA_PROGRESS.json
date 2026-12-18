@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "767",
+    "patch": "768",
     "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 766,
-    "source_rows_structural_checked": 382999,
-    "source_rows_semantic_reviewed": 382999,
+    "patches_finished": 767,
+    "source_rows_structural_checked": 383499,
+    "source_rows_semantic_reviewed": 383499,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 31529,
-    "rows_in_pending_evidence_queue": 27755
+    "rows_corrected_and_verified": 31531,
+    "rows_in_pending_evidence_queue": 27758
   },
   "ledgers": [
     {
@@ -29129,6 +29129,17 @@
       ],
       "structural_rows": 460,
       "semantic_rows": 460
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_767_1_500.json",
+      "commit": "66804e07b11c833bcedf379381516dcae878f755",
+      "patch": "767",
+      "range": [
+        1,
+        500
+      ],
+      "structural_rows": 500,
+      "semantic_rows": 500
     }
   ],
   "next_steps": [
@@ -29153,7 +29164,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T15:13:28.016Z",
+  "updated_at": "2026-12-18T15:15:36.943Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -29169,16 +29180,16 @@
       "next_source_row": 1
     },
     "end_cursor": {
-      "patch": "767",
+      "patch": "768",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 1,
-      "source_rows_structural_checked": 500,
-      "source_rows_semantic_reviewed": 500,
+      "patches_finished": 2,
+      "source_rows_structural_checked": 1000,
+      "source_rows_semantic_reviewed": 1000,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 7,
-      "rows_in_pending_evidence_queue": 5
+      "rows_corrected_and_verified": 9,
+      "rows_in_pending_evidence_queue": 8
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -29189,136 +29200,8 @@
       "accepted": "2026-12-18T15:11:21.890Z",
       "readback": "2026-12-18T15:11:29.016Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T15:13:28.016Z",
-    "actual_to_qa_seconds": 961,
-    "archived_cues_checked": [
-      [
-        "v4-cues.jsonl",
-        286,
-        "story000:310:698",
-        {
-          "key": "0x4AB8E40B",
-          "record_id": "story000:310:698",
-          "filename": "part_01514.mp4",
-          "timecode_s": 418,
-          "kind": "tag_added",
-          "tag_en": "Vinny",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        353,
-        "story000:310:765",
-        {
-          "key": "0xFF01685B",
-          "record_id": "story000:310:765",
-          "filename": "part_01516.mp4",
-          "timecode_s": 226,
-          "kind": "tag_added",
-          "tag_en": "Vinny",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        131,
-        "story000:310:543",
-        {
-          "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00183-00183_verified_fixes.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "766",
-          "key": "0x15FF5D06",
-          "text": "Giorgio đón cả Jason và Lucia; lời khen phấn khích, không phải lời miệt thị.",
-          "record_id": null,
-          "clip": "183",
-          "time": "903",
-          "change_commit": "8cb44bc0cbb292dac2a9383bfc3105f5f8942de9",
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        384,
-        "story000:310:796",
-        {
-          "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00183-00183_verified_fixes.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "766",
-          "key": "0x3C5629B3",
-          "text": "Hình xác nhận cả hai ngồi trước bàn; giữ lối nói đùa nối sang câu sau.",
-          "record_id": null,
-          "clip": "183",
-          "time": "913",
-          "change_commit": "8cb44bc0cbb292dac2a9383bfc3105f5f8942de9",
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        476,
-        "story000:310:888",
-        {
-          "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00183-00183_verified_fixes.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "766",
-          "key": "0xBF2BAF5C",
-          "text": "Cảnh cắt cận Jason nhưng Giorgio vẫn đang nói với cả Jason và Lucia.",
-          "record_id": null,
-          "clip": "183",
-          "time": "917",
-          "change_commit": "8cb44bc0cbb292dac2a9383bfc3105f5f8942de9",
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        235,
-        "story000:310:647",
-        {
-          "phase": "V3",
-          "pinned_report": "context/gameplay_qa/v3_00270-00274_tag_evidence.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "766",
-          "key": "0x4FD12216",
-          "text": "Tag Camila hiện trên phụ đề; tên đầy đủ trong SQLite không thay tag. Giorgio là người được gọi.",
-          "record_id": null,
-          "clip": "274",
-          "time": "467.5",
-          "display_tag": "Camila",
-          "display_tag_vi": "Camila",
-          "speaker": "Camila",
-          "listener": "Giorgio",
-          "change_commit": null,
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        183,
-        "story000:310:595",
-        {
-          "phase": "V3",
-          "pinned_report": "context/gameplay_qa/v3_00275-00279_tag_evidence.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "766",
-          "key": "0xCC3B1F78",
-          "text": "Tag Giorgio, lời đùa nước Mỹ có luật sư, không phải quy định pháp lý.",
-          "record_id": null,
-          "clip": "275",
-          "time": "14.2",
-          "display_tag": "Giorgio",
-          "display_tag_vi": "Giorgio",
-          "speaker": "Giorgio",
-          "listener": "Lucia",
-          "change_commit": null,
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ]
-    ]
+    "latest_verified_qa_utc": "2026-12-18T15:15:36.943Z",
+    "actual_to_qa_seconds": 1090
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
