@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "558",
-    "next_source_row": 251
+    "next_source_row": 376
   },
   "counts": {
     "patches_finished": 557,
-    "source_rows_structural_checked": 278749,
-    "source_rows_semantic_reviewed": 278749,
+    "source_rows_structural_checked": 278874,
+    "source_rows_semantic_reviewed": 278874,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 29531,
-    "rows_in_pending_evidence_queue": 25640
+    "rows_corrected_and_verified": 29542,
+    "rows_in_pending_evidence_queue": 25654
   },
   "ledgers": [
     {
@@ -26236,6 +26236,17 @@
       ],
       "structural_rows": 125,
       "semantic_rows": 125
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_558_251_375.json",
+      "commit": "bf4b786e8b277cac5a4bcab11658e47311204f18",
+      "patch": "558",
+      "range": [
+        251,
+        375
+      ],
+      "structural_rows": 125,
+      "semantic_rows": 125
     }
   ],
   "next_steps": [
@@ -26260,7 +26271,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T12:55:07.054Z",
+  "updated_at": "2026-12-18T12:55:30.141Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -26277,15 +26288,15 @@
     },
     "end_cursor": {
       "patch": "558",
-      "next_source_row": 251
+      "next_source_row": 376
     },
     "delta": {
       "patches_finished": 1,
-      "source_rows_structural_checked": 650,
-      "source_rows_semantic_reviewed": 650,
+      "source_rows_structural_checked": 775,
+      "source_rows_semantic_reviewed": 775,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 49,
-      "rows_in_pending_evidence_queue": 69
+      "rows_corrected_and_verified": 60,
+      "rows_in_pending_evidence_queue": 83
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -26296,8 +26307,9 @@
       "accepted": "2026-12-18T12:53:12.174Z",
       "readback": "2026-12-18T12:53:17.285Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T12:55:07.054Z",
-    "actual_to_qa_seconds": 136
+    "latest_verified_qa_utc": "2026-12-18T12:55:30.141Z",
+    "actual_to_qa_seconds": 159,
+    "cross_reference": "558/282 xác nhận có Delights Cabaret; 558/372 xác nhận All That Glitters là tiệm trang sức."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
