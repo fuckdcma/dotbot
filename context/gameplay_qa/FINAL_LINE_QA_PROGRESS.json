@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "542",
-    "next_source_row": 201
+    "next_source_row": 231
   },
   "counts": {
     "patches_finished": 541,
-    "source_rows_structural_checked": 270699,
-    "source_rows_semantic_reviewed": 270699,
+    "source_rows_structural_checked": 270729,
+    "source_rows_semantic_reviewed": 270729,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 28779,
-    "rows_in_pending_evidence_queue": 24855
+    "rows_corrected_and_verified": 28781,
+    "rows_in_pending_evidence_queue": 24858
   },
   "ledgers": [
     {
@@ -25499,6 +25499,17 @@
       ],
       "structural_rows": 80,
       "semantic_rows": 80
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_542_201_230.json",
+      "commit": "7d141c6173989bf8f583b61244d5bd789ccfb141",
+      "patch": "542",
+      "range": [
+        201,
+        230
+      ],
+      "structural_rows": 30,
+      "semantic_rows": 30
     }
   ],
   "next_steps": [
@@ -25523,7 +25534,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T12:17:54.025Z",
+  "updated_at": "2026-12-18T12:18:11.547Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -25540,15 +25551,15 @@
     },
     "end_cursor": {
       "patch": "542",
-      "next_source_row": 201
+      "next_source_row": 231
     },
     "delta": {
       "patches_finished": 15,
-      "source_rows_structural_checked": 7700,
-      "source_rows_semantic_reviewed": 7700,
+      "source_rows_structural_checked": 7730,
+      "source_rows_semantic_reviewed": 7730,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 513,
-      "rows_in_pending_evidence_queue": 1889
+      "rows_corrected_and_verified": 515,
+      "rows_in_pending_evidence_queue": 1892
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -25559,8 +25570,8 @@
       "accepted": "2026-12-18T11:51:08.184Z",
       "readback": "2026-12-18T11:51:13.062Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T12:17:54.025Z",
-    "actual_to_qa_seconds": 1638,
+    "latest_verified_qa_utc": "2026-12-18T12:18:11.547Z",
+    "actual_to_qa_seconds": 1655,
     "agents": "Hai agent GPT-6.2 Astra hỗ trợ đọc patch 531 sau khi tài khoản từ chối GPT-6.3 Astra.",
     "archived_cue_rechecks": [
       {
@@ -25597,7 +25608,7 @@
     "self_recovered": [
       "Khi nạp 532/111, phản hồi đọc theo SHA từ tìm kiếm commit không khớp cursor. Đọc lại main thấy 532/111 và tải lại cùng phạm vi thành công, không ghi lặp."
     ],
-    "stop_reason": "Nhóm cuối vừa đủ trong cửa sổ 25–28 phút; chừa thời gian xác minh GitHub và cập nhật Activity.",
+    "stop_reason": "Đã hoàn tất nhóm ngắn cuối trong cửa sổ 25–28 phút; không còn đủ thời gian đọc, ghi và xác minh thêm nhóm.",
     "checkpoint_recovery_539": "GitHub trả UNKNOWN cho mốc 539/375 sau khi bản dịch và ledger đã ghi. Xác minh hai tệp trên main và ledger theo commit; chỉ ghi lại mốc. Đọc lại thành công 12:13:48 UTC, không ghi lặp bản dịch.",
     "first_commit_verified_utc": "2026-12-18T11:51:13.062Z"
   },
