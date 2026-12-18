@@ -21211,7 +21211,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T07:17:15.429Z",
+  "updated_at": "2026-12-18T07:17:36.869Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -21222,7 +21222,7 @@
     "scheduled_utc": "2026-12-18T06:51:20Z",
     "actual_start_utc": "2026-12-18T06:50:13.414Z",
     "latest_verified_qa_utc": "2026-12-18T07:17:15.429Z",
-    "updated_utc": "2026-12-18T07:17:15.429Z",
+    "updated_utc": "2026-12-18T07:17:36.869Z",
     "start_cursor": {
       "patch": "349",
       "next_source_row": 401
@@ -21239,7 +21239,12 @@
       "rows_corrected_and_verified": 1113,
       "rows_in_pending_evidence_queue": 1954
     },
-    "notes": "Chốt patch 349; hai bản TSV và ledger đọc lại cùng commit trước cập nhật main. Lượt còn tiếp."
+    "notes": "QA từ 349/401 đến hết 374, dùng bốn subagent 6.2 sau khi tài khoản từ chối 6.3. Chỉ root ghi main; đọc lại TSV và ledger tại SHA đã ghim trước khi công bố mốc. Patch 352: thao tác tạo cây trả Action failed/UNKNOWN; main vẫn giữ SHA cũ. Chia nhóm nhỏ, ghi và đọc lại thành công. Patch 357: chốt chặn key từ chối một đề xuất sai khóa ở dòng 344; khóa đúng được đối chiếu lại trước khi ghi. Đối chiếu 22 nhãn V4 trong hồ sơ cũ, không tính là xem lại video hoặc xác nhận giọng/ngữ cảnh.",
+    "actual_to_qa_seconds": 1622,
+    "schedule_to_qa_seconds": 1555,
+    "archived_v4_tags_rechecked": 22,
+    "archived_v4_tag_report": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/v4_archived_tags_349_370_0651.json",
+    "cutoff_reason": "Đã dùng khoảng 27 phút thực; chừa đệm trước lượt kế để lưu báo cáo và xác minh, không mở nhóm mới."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
