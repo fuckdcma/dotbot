@@ -1,0 +1,1177 @@
+{
+  "scope": "semantic review of the recorded rows only; separate from structural scan and cue match",
+  "patch": "333",
+  "range": [
+    1,
+    100
+  ],
+  "ref": "6fda5d62b0c86c46b968fe124269e7daca818fdf",
+  "source_sha": "2f95263c95cbf47d51119856e6444092c46367ee",
+  "translation_sha_before": "6a0e85edfd65adbbea3329cf419d50530ac1c35b",
+  "structural_scan": {
+    "rows": 500,
+    "flags": {}
+  },
+  "rows": [
+    {
+      "row": 1,
+      "record_id": "final:418:163",
+      "key_hash": "0x2933A60E",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 2,
+      "record_id": "final:418:164",
+      "key_hash": "0x8D79D684",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 3,
+      "record_id": "final:418:165",
+      "key_hash": "0x090646AC",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 4,
+      "record_id": "final:418:166",
+      "key_hash": "0x6B54C6A2",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 5,
+      "record_id": "final:418:167",
+      "key_hash": "0xE2A6269A",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 5,
+          "key": "0xE2A6269A",
+          "record_id": "final:418:167",
+          "expected_english": "Hey, private fuckin' property!",
+          "expected_key": "0xE2A6269A",
+          "previous_vi": "Ê, đây là tài sản tư nhân, đụ má!",
+          "vi": "Ê, khu tư nhân đấy, đụ má!",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "record_id": "final:418:168",
+      "key_hash": "0x174CA6D5",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 7,
+      "record_id": "final:418:169",
+      "key_hash": "0xF8D8D69D",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 8,
+      "record_id": "final:418:170",
+      "key_hash": "0x07936696",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 9,
+      "record_id": "final:418:171",
+      "key_hash": "0x469AE6CF",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 9,
+          "key": "0x469AE6CF",
+          "record_id": "final:418:171",
+          "expected_english": "Where'd this fuckhead come from?",
+          "expected_key": "0x469AE6CF",
+          "previous_vi": "Thằng mặt cứt này từ đâu chui ra?",
+          "vi": "Thằng ngu chó chết này từ đâu chui ra?",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "record_id": "final:418:172",
+      "key_hash": "0xDD95272B",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 11,
+      "record_id": "final:418:173",
+      "key_hash": "0x4488D707",
+      "status": "pending",
+      "reason": "Off of there may indicate elevated object; avoid specificity. Phần chắc chắn đã sửa: Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 11,
+          "key": "0x4488D707",
+          "record_id": "final:418:173",
+          "expected_english": "Get the fuck off of there!",
+          "expected_key": "0x4488D707",
+          "previous_vi": "Tránh mẹ khỏi chỗ đó!",
+          "vi": "Cút mẹ khỏi chỗ đó!",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 12,
+      "record_id": "final:418:174",
+      "key_hash": "0xEFBB1711",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 13,
+      "record_id": "final:418:175",
+      "key_hash": "0x8EC68735",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 13,
+          "key": "0x8EC68735",
+          "record_id": "final:418:175",
+          "expected_english": "Was I talkin' to you, lady?",
+          "expected_key": "0x8EC68735",
+          "previous_vi": "Tôi có nói với cô à, thưa cô?",
+          "vi": "Tôi đang nói với cô đấy à?",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 14,
+      "record_id": "final:418:176",
+      "key_hash": "0x16A6872D",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 15,
+      "record_id": "final:418:177",
+      "key_hash": "0x6CADB7D5",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 16,
+      "record_id": "final:418:178",
+      "key_hash": "0x623D47F9",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 16,
+          "key": "0x623D47F9",
+          "record_id": "final:418:178",
+          "expected_english": "Goddamn it! They're fuckin' movin'",
+          "expected_key": "0x623D47F9",
+          "previous_vi": "Đụ má! Tụi nó đang di chuyển!",
+          "vi": "Đụ má! Tụi nó đi rồi kìa!",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 17,
+      "record_id": "final:418:179",
+      "key_hash": "0xFF10B7A9",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 18,
+      "record_id": "final:418:180",
+      "key_hash": "0x4A1537A5",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 19,
+      "record_id": "final:418:181",
+      "key_hash": "0x87074792",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 20,
+      "record_id": "final:418:182",
+      "key_hash": "0x012307C6",
+      "status": "pending",
+      "reason": "One enough could mean one casualty or adversary; retain underlying pronoun.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 21,
+      "record_id": "final:418:183",
+      "key_hash": "0x0B289795",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 21,
+          "key": "0x0B289795",
+          "record_id": "final:418:183",
+          "expected_english": "I'm done with your worthless ass.",
+          "expected_key": "0x0B289795",
+          "previous_vi": "Tao chịu đủ cái đồ vô dụng như mày rồi.",
+          "vi": "Tao chịu đủ cái mặt vô dụng của mày rồi.",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 22,
+      "record_id": "final:418:184",
+      "key_hash": "0xFA10A7A1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 23,
+      "record_id": "final:418:185",
+      "key_hash": "0x6F5357C4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 24,
+      "record_id": "final:418:186",
+      "key_hash": "0xF173C7C9",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 25,
+      "record_id": "final:418:187",
+      "key_hash": "0xF532E821",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 26,
+      "record_id": "final:418:188",
+      "key_hash": "0x8AB9D83A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 27,
+      "record_id": "final:418:189",
+      "key_hash": "0xE105C873",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 28,
+      "record_id": "final:418:190",
+      "key_hash": "0x92F83828",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 28,
+          "key": "0x92F83828",
+          "record_id": "final:418:190",
+          "expected_english": "Stop fuckin' around, do it if you're gonna!",
+          "expected_key": "0x92F83828",
+          "previous_vi": "Đừng đùa nữa, định làm thì làm đi!",
+          "vi": "Thôi nhây đi. Định làm thì làm mẹ đi!",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 29,
+      "record_id": "final:418:191",
+      "key_hash": "0x814AF86F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 30,
+      "record_id": "final:418:192",
+      "key_hash": "0xAC2FD810",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 31,
+      "record_id": "final:418:193",
+      "key_hash": "0xB9CA5800",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 32,
+      "record_id": "final:418:194",
+      "key_hash": "0xF7D1280A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 33,
+      "record_id": "final:418:195",
+      "key_hash": "0x5CF5A8B2",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 34,
+      "record_id": "final:418:196",
+      "key_hash": "0xE9EB48D1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 35,
+      "record_id": "final:418:197",
+      "key_hash": "0xD2B8D8DE",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 36,
+      "record_id": "final:418:198",
+      "key_hash": "0x034E988C",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 37,
+      "record_id": "final:418:199",
+      "key_hash": "0x55C5D8CB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 38,
+      "record_id": "final:418:200",
+      "key_hash": "0xC2C4D8DD",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 38,
+          "key": "0xC2C4D8DD",
+          "record_id": "final:418:200",
+          "expected_english": "People like you go missing all the time over here.",
+          "expected_key": "0xC2C4D8DD",
+          "previous_vi": "Loại như mày biến mất ở đây suốt.",
+          "vi": "Loại như mày hay mất tích ở khu này lắm.",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 39,
+      "record_id": "final:418:201",
+      "key_hash": "0x479A48BF",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 40,
+      "record_id": "final:418:202",
+      "key_hash": "0x9E20A8FB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 41,
+      "record_id": "final:418:203",
+      "key_hash": "0xCF9368F6",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 42,
+      "record_id": "final:418:204",
+      "key_hash": "0x2B86396C",
+      "status": "pending",
+      "reason": "They moving may be not yet escaping; choose if cue.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 43,
+      "record_id": "final:418:205",
+      "key_hash": "0x59345947",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 44,
+      "record_id": "final:418:206",
+      "key_hash": "0x085DC964",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 45,
+      "record_id": "final:418:207",
+      "key_hash": "0x1C54C960",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 46,
+      "record_id": "final:418:208",
+      "key_hash": "0x2A8EE927",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 47,
+      "record_id": "final:418:209",
+      "key_hash": "0xF943B94C",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 48,
+      "record_id": "final:418:210",
+      "key_hash": "0x3239A921",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 49,
+      "record_id": "final:418:211",
+      "key_hash": "0xFB759977",
+      "status": "pending",
+      "reason": "Walk of shame idiom shame or sexual joke, generic okay.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 50,
+      "record_id": "final:418:212",
+      "key_hash": "0x91ECB942",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 51,
+      "record_id": "final:418:213",
+      "key_hash": "0x99A0897E",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 51,
+          "key": "0x99A0897E",
+          "record_id": "final:418:213",
+          "expected_english": "Are you crazy?",
+          "expected_key": "0x99A0897E",
+          "previous_vi": "Điên à?",
+          "vi": "Mày điên à?",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 52,
+      "record_id": "final:418:214",
+      "key_hash": "0xBE55297F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 53,
+      "record_id": "final:418:215",
+      "key_hash": "0x7859096A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 54,
+      "record_id": "final:418:216",
+      "key_hash": "0xE289C975",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 55,
+      "record_id": "final:418:217",
+      "key_hash": "0x2E9419A5",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 55,
+          "key": "0x2E9419A5",
+          "record_id": "final:418:217",
+          "expected_english": "God fucking damn it...",
+          "expected_key": "0x2E9419A5",
+          "previous_vi": "Đụ mẹ...",
+          "vi": "Đụ má nó...",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 56,
+      "record_id": "final:418:218",
+      "key_hash": "0x08DB19DB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 57,
+      "record_id": "final:418:219",
+      "key_hash": "0x0D1929BD",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 58,
+      "record_id": "final:418:220",
+      "key_hash": "0xCFCA19D1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 59,
+      "record_id": "final:418:221",
+      "key_hash": "0xA5DE49D0",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 60,
+      "record_id": "final:418:222",
+      "key_hash": "0xE85D99F4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 61,
+      "record_id": "final:418:223",
+      "key_hash": "0xF9B1F9C7",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 62,
+      "record_id": "final:418:224",
+      "key_hash": "0xCBDC49C7",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 63,
+      "record_id": "final:418:225",
+      "key_hash": "0xECF3D9DF",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 63,
+          "key": "0xECF3D9DF",
+          "record_id": "final:418:225",
+          "expected_english": "This guy looks real soft to me.",
+          "expected_key": "0xECF3D9DF",
+          "previous_vi": "Tao thấy thằng này mềm yếu thật.",
+          "vi": "Tao thấy thằng này yếu xìu.",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 64,
+      "record_id": "final:418:226",
+      "key_hash": "0x3767A9AC",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 65,
+      "record_id": "final:418:227",
+      "key_hash": "0x2424F9E9",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 66,
+      "record_id": "final:418:228",
+      "key_hash": "0x5D91A9EE",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 67,
+      "record_id": "final:418:229",
+      "key_hash": "0x0C7E69EC",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 68,
+      "record_id": "final:418:230",
+      "key_hash": "0x2A3B69D1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 69,
+      "record_id": "final:418:231",
+      "key_hash": "0x50FF6A78",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 70,
+      "record_id": "final:418:232",
+      "key_hash": "0x5A993A0A",
+      "status": "pending",
+      "reason": "Get away with that can mean impunity or item carried away; proposed latter, use prior till confirmed. Phần chắc chắn đã sửa: Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 70,
+          "key": "0x5A993A0A",
+          "record_id": "final:418:232",
+          "expected_english": "Don't let her get away with that!",
+          "expected_key": "0x5A993A0A",
+          "previous_vi": "Đừng để nó làm thế rồi thoát!",
+          "vi": "Đừng để nó cuỗm được cái đó rồi chạy!",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 71,
+      "record_id": "final:418:233",
+      "key_hash": "0x1D732A30",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 71,
+          "key": "0x1D732A30",
+          "record_id": "final:418:233",
+          "expected_english": "I'm done fuckin' tellin' you!",
+          "expected_key": "0x1D732A30",
+          "previous_vi": "Tao đéo nhắc nữa!",
+          "vi": "Tao đéo nhắc lại nữa đâu!",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 72,
+      "record_id": "final:418:234",
+      "key_hash": "0x3D537A07",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 73,
+      "record_id": "final:418:235",
+      "key_hash": "0x5F50EA06",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 74,
+      "record_id": "final:418:236",
+      "key_hash": "0x9C1B5A4F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 75,
+      "record_id": "final:418:237",
+      "key_hash": "0xDA26DA37",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 76,
+      "record_id": "final:418:238",
+      "key_hash": "0x0AD73A52",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 76,
+          "key": "0x0AD73A52",
+          "record_id": "final:418:238",
+          "expected_english": "Oh, damn, I didn't recognize you! Sorry 'bout that.",
+          "expected_key": "0x0AD73A52",
+          "previous_vi": "Ồ, đụ má, tôi không nhận ra đằng ấy! Xin lỗi nhé.",
+          "vi": "Ối, đụ má, nãy tôi không nhận ra cậu! Xin lỗi nhé.",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 77,
+      "record_id": "final:418:239",
+      "key_hash": "0x82273A7F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 78,
+      "record_id": "final:418:240",
+      "key_hash": "0xD88E3A7E",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 78,
+          "key": "0xD88E3A7E",
+          "record_id": "final:418:240",
+          "expected_english": "Fuckin' shithead...",
+          "expected_key": "0xD88E3A7E",
+          "previous_vi": "Thằng đầu cứt chó chết...",
+          "vi": "Thằng ngu chó chết...",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 79,
+      "record_id": "final:418:241",
+      "key_hash": "0x6A958A9E",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 80,
+      "record_id": "final:418:242",
+      "key_hash": "0xDCDB6AA7",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 80,
+          "key": "0xDCDB6AA7",
+          "record_id": "final:418:242",
+          "expected_english": "Agh... Fuck you!",
+          "expected_key": "0xDCDB6AA7",
+          "previous_vi": "Á... đụ mẹ mày!",
+          "vi": "Á... mẹ mày!",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 81,
+      "record_id": "final:418:243",
+      "key_hash": "0x019CCADD",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 82,
+      "record_id": "final:418:244",
+      "key_hash": "0x67FBAAA4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 83,
+      "record_id": "final:418:245",
+      "key_hash": "0xA2856AB8",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 84,
+      "record_id": "final:418:246",
+      "key_hash": "0x0E554AA4",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 85,
+      "record_id": "final:418:247",
+      "key_hash": "0x022A5AFF",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 86,
+      "record_id": "final:418:248",
+      "key_hash": "0xA53F7AA1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 87,
+      "record_id": "final:418:249",
+      "key_hash": "0xF65B7AAB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 88,
+      "record_id": "final:418:250",
+      "key_hash": "0x8AB4FAB1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 89,
+      "record_id": "final:418:251",
+      "key_hash": "0xB49D9AAD",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 89,
+          "key": "0xB49D9AAD",
+          "record_id": "final:418:251",
+          "expected_english": "Stop fuckin' talkin'!",
+          "expected_key": "0xB49D9AAD",
+          "previous_vi": "Thôi nói đi, đụ má!",
+          "vi": "Câm mẹ mồm lại!",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 90,
+      "record_id": "final:418:252",
+      "key_hash": "0x744FAA9F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 91,
+      "record_id": "final:418:253",
+      "key_hash": "0x514F5ACB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 92,
+      "record_id": "final:418:254",
+      "key_hash": "0x88566A8B",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 93,
+      "record_id": "final:418:255",
+      "key_hash": "0x5D66AACC",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 94,
+      "record_id": "final:418:256",
+      "key_hash": "0x5E384AB7",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 94,
+          "key": "0x5E384AB7",
+          "record_id": "final:418:256",
+          "expected_english": "You losers travel together for safety?",
+          "expected_key": "0x5E384AB7",
+          "previous_vi": "Lũ thất bại tụi bây đi chung cho an toàn à?",
+          "vi": "Lũ vô dụng tụi bây phải đi theo bầy cho đỡ sợ à?",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 95,
+      "record_id": "final:418:257",
+      "key_hash": "0xBE718B0B",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 96,
+      "record_id": "final:418:258",
+      "key_hash": "0x11A98B65",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 96,
+          "key": "0x11A98B65",
+          "record_id": "final:418:258",
+          "expected_english": "Fuck you, little bitch!",
+          "expected_key": "0x11A98B65",
+          "previous_vi": "Đụ mẹ mày, đồ nhãi ranh!",
+          "vi": "Mẹ mày, đồ nhãi!",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 97,
+      "record_id": "final:418:259",
+      "key_hash": "0xA103EB16",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 98,
+      "record_id": "final:418:260",
+      "key_hash": "0x30CFCB76",
+      "status": "corrected",
+      "reason": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 98,
+          "key": "0x30CFCB76",
+          "record_id": "final:418:260",
+          "expected_english": "I said move your ass!",
+          "expected_key": "0x30CFCB76",
+          "previous_vi": "Tao bảo nhấc đít lên!",
+          "vi": "Tao bảo tránh ra!",
+          "why": "Đối chiếu nguyên văn, chỉnh nghĩa và khẩu ngữ",
+          "commit": "e6c45c3d5086c7d767fb350777b2b35084c846ac"
+        }
+      ]
+    },
+    {
+      "row": 99,
+      "record_id": "final:418:261",
+      "key_hash": "0x66528B06",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 100,
+      "record_id": "final:418:262",
+      "key_hash": "0x967C3B0D",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    }
+  ]
+}
