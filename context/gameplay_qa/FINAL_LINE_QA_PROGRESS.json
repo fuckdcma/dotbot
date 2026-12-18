@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "563",
-    "next_source_row": 311
+    "patch": "564",
+    "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 562,
-    "source_rows_structural_checked": 281309,
-    "source_rows_semantic_reviewed": 281309,
+    "patches_finished": 563,
+    "source_rows_structural_checked": 281499,
+    "source_rows_semantic_reviewed": 281499,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 29717,
-    "rows_in_pending_evidence_queue": 25903
+    "rows_corrected_and_verified": 29728,
+    "rows_in_pending_evidence_queue": 25923
   },
   "ledgers": [
     {
@@ -26434,6 +26434,17 @@
       ],
       "structural_rows": 165,
       "semantic_rows": 165
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_563_311_500.json",
+      "commit": "f0fa1acaf7afd228ce0252437a634409ea527ae2",
+      "patch": "563",
+      "range": [
+        311,
+        500
+      ],
+      "structural_rows": 190,
+      "semantic_rows": 190
     }
   ],
   "next_steps": [
@@ -26458,7 +26469,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T13:02:09.641Z",
+  "updated_at": "2026-12-18T13:02:37.151Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -26474,16 +26485,16 @@
       "next_source_row": 101
     },
     "end_cursor": {
-      "patch": "563",
-      "next_source_row": 311
+      "patch": "564",
+      "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 6,
-      "source_rows_structural_checked": 3210,
-      "source_rows_semantic_reviewed": 3210,
+      "patches_finished": 7,
+      "source_rows_structural_checked": 3400,
+      "source_rows_semantic_reviewed": 3400,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 235,
-      "rows_in_pending_evidence_queue": 332
+      "rows_corrected_and_verified": 246,
+      "rows_in_pending_evidence_queue": 352
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -26494,9 +26505,8 @@
       "accepted": "2026-12-18T12:53:12.174Z",
       "readback": "2026-12-18T12:53:17.285Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T13:02:09.641Z",
-    "actual_to_qa_seconds": 559,
-    "cross_reference": "563/282 xác nhận KD là người quảng bá hộp đêm, Royce Jones cũng quảng bá, Cash City bắt cóc Dre’Quan. Không suy người nói/thứ tự khác ngoài mô tả."
+    "latest_verified_qa_utc": "2026-12-18T13:02:37.151Z",
+    "actual_to_qa_seconds": 586
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
