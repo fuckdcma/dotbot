@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "634",
+    "patch": "635",
     "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 633,
-    "source_rows_structural_checked": 316499,
-    "source_rows_semantic_reviewed": 316499,
+    "patches_finished": 634,
+    "source_rows_structural_checked": 316999,
+    "source_rows_semantic_reviewed": 316999,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 30739,
-    "rows_in_pending_evidence_queue": 27249
+    "rows_corrected_and_verified": 30744,
+    "rows_in_pending_evidence_queue": 27251
   },
   "ledgers": [
     {
@@ -27611,6 +27611,17 @@
       ],
       "structural_rows": 500,
       "semantic_rows": 500
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_634_1_500.json",
+      "commit": "1ee0a87a520a46351efaa3cbf8c7771e6e7deac4",
+      "patch": "634",
+      "range": [
+        1,
+        500
+      ],
+      "structural_rows": 500,
+      "semantic_rows": 500
     }
   ],
   "next_steps": [
@@ -27635,7 +27646,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T13:48:30.962Z",
+  "updated_at": "2026-12-18T13:48:51.414Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -27651,16 +27662,16 @@
       "next_source_row": 251
     },
     "end_cursor": {
-      "patch": "634",
+      "patch": "635",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 61,
-      "source_rows_structural_checked": 30250,
-      "source_rows_semantic_reviewed": 30250,
+      "patches_finished": 62,
+      "source_rows_structural_checked": 30750,
+      "source_rows_semantic_reviewed": 30750,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 678,
-      "rows_in_pending_evidence_queue": 730
+      "rows_corrected_and_verified": 683,
+      "rows_in_pending_evidence_queue": 732
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -27671,12 +27682,19 @@
       "accepted": "2026-12-18T13:22:45.789Z",
       "readback": "2026-12-18T13:22:51.058Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T13:48:30.962Z",
-    "actual_to_qa_seconds": 1570,
+    "latest_verified_qa_utc": "2026-12-18T13:48:51.414Z",
+    "actual_to_qa_seconds": 1590,
     "experiment": "4-agent test 1/2; read-only workers, one writer",
     "first_worker_group_ready_utc": "2026-12-18T13:22:59Z",
     "first_worker_group_readback_utc": "2026-12-18T13:24:03.405Z",
-    "first_worker_ready_to_readback_s": 64.405
+    "first_worker_ready_to_readback_s": 64.405,
+    "stop_reason": "Dừng trước đệm 2 phút; đã chốt hết nháp đã rà theo thứ tự, lô mới chưa đủ thời gian đọc, ghi và kiểm lại.",
+    "first_commit_from_entry_s": 29.739,
+    "first_root_ready_to_readback_s": 12.834,
+    "max_readback_interval_s": 54.119,
+    "validated_source_boundary": "601 chuyển sang source/600 file 2. Đã tìm từ danh mục GitHub, đối chiếu riêng source/translated/tagged (nếu có) và SQLite.",
+    "archived_recheck": "Đọc lại báo cáo gốc V2 571/291, 573/490, 574/411: giữ VI lần lượt cảnh áo phản quang, biệt danh Ngân hàng, Vicki gửi cả Jason lẫn Lucia. Phát hiện thêm cue archive cho một số nhãn, không xem gameplay mới hoặc tăng số cue.",
+    "benchmark_caveat": "Nhiều patch là nhãn UI, xe, trang phục và bình luận ngắn; tốc độ không thể quy hết cho số agent."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
