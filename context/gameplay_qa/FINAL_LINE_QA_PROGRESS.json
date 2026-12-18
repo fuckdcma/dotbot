@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "710",
+    "patch": "711",
     "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 709,
-    "source_rows_structural_checked": 354499,
-    "source_rows_semantic_reviewed": 354499,
+    "patches_finished": 710,
+    "source_rows_structural_checked": 354999,
+    "source_rows_semantic_reviewed": 354999,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 31214,
-    "rows_in_pending_evidence_queue": 27620
+    "rows_corrected_and_verified": 31216,
+    "rows_in_pending_evidence_queue": 27623
   },
   "ledgers": [
     {
@@ -28491,6 +28491,17 @@
       ],
       "structural_rows": 500,
       "semantic_rows": 500
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_710_1_500.json",
+      "commit": "fe9bb0a2849a9b81fc627ba03e6204a5e95c9ea4",
+      "patch": "710",
+      "range": [
+        1,
+        500
+      ],
+      "structural_rows": 500,
+      "semantic_rows": 500
     }
   ],
   "next_steps": [
@@ -28515,7 +28526,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T14:25:53.038Z",
+  "updated_at": "2026-12-18T14:26:08.494Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -28531,16 +28542,16 @@
       "next_source_row": 1
     },
     "end_cursor": {
-      "patch": "710",
+      "patch": "711",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 7,
-      "source_rows_structural_checked": 3500,
-      "source_rows_semantic_reviewed": 3500,
+      "patches_finished": 8,
+      "source_rows_structural_checked": 4000,
+      "source_rows_semantic_reviewed": 4000,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 44,
-      "rows_in_pending_evidence_queue": 39
+      "rows_corrected_and_verified": 46,
+      "rows_in_pending_evidence_queue": 42
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -28551,243 +28562,132 @@
       "accepted": "2026-12-18T14:23:00.187Z",
       "readback": "2026-12-18T14:23:09.534Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T14:25:53.038Z",
-    "actual_to_qa_seconds": 199,
+    "latest_verified_qa_utc": "2026-12-18T14:26:08.494Z",
+    "actual_to_qa_seconds": 214,
     "archived_cues_checked": [
       [
         "v4-cues.jsonl",
-        471,
-        "story000:126:68",
+        226,
+        "story000:126:323",
         {
-          "key": "0x91AD043F",
-          "record_id": "story000:126:68",
-          "filename": "part_01566.mp4",
+          "key": "0x6D5990CE",
+          "record_id": "story000:126:323",
+          "filename": "part_01560.mp4",
           "timecode_s": 58,
           "kind": "tag_added",
-          "tag_en": "Jason",
+          "tag_en": "Abe",
           "scope": "record-specific V4 sample cue, not full clip QA"
         }
       ],
       [
         "v4-cues.jsonl",
-        219,
-        "story000:125:1001",
+        421,
+        "story000:126:518",
         {
-          "key": "0xA008B552",
-          "record_id": "story000:125:1001",
-          "filename": "part_00141.mp4",
-          "timecode_s": 274,
+          "key": "0x062F9B6A",
+          "record_id": "story000:126:518",
+          "filename": "part_01561.mp4",
+          "timecode_s": 394,
           "kind": "tag_added",
-          "tag_en": "Mattia",
+          "tag_en": "Statewide Prosecutor",
           "scope": "record-specific V4 sample cue, not full clip QA"
         }
       ],
       [
         "v4-cues.jsonl",
-        214,
-        "story000:125:996",
+        95,
+        "story000:126:192",
         {
-          "key": "0xE0EEB4FD",
-          "record_id": "story000:125:996",
-          "filename": "part_00141.mp4",
-          "timecode_s": 322,
-          "kind": "tag_added",
-          "tag_en": "Kat",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        102,
-        "story000:125:884",
-        {
-          "key": "0xF349AF95",
-          "record_id": "story000:125:884",
-          "filename": "part_00143.mp4",
-          "timecode_s": 178,
-          "kind": "tag_added",
-          "tag_en": "Méndez",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        139,
-        "story000:125:921",
-        {
-          "key": "0x3ED2B15D",
-          "record_id": "story000:125:921",
-          "filename": "part_00143.mp4",
-          "timecode_s": 322,
-          "kind": "tag_added",
-          "tag_en": "Cop",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        255,
-        "story000:125:1037",
-        {
-          "key": "0xF82737C2",
-          "record_id": "story000:125:1037",
-          "filename": "part_00144.mp4",
-          "timecode_s": 370,
+          "key": "0xBD2F0AC6",
+          "record_id": "story000:126:192",
+          "filename": "part_01562.mp4",
+          "timecode_s": 34,
           "kind": "tag_added",
           "tag_en": "Lucia",
           "scope": "record-specific V4 sample cue, not full clip QA"
         }
       ],
       [
+        "v4-cues.jsonl",
+        475,
+        "story000:126:572",
+        {
+          "key": "0x476C9E3F",
+          "record_id": "story000:126:572",
+          "filename": "part_01563.mp4",
+          "timecode_s": 322,
+          "kind": "tag_added",
+          "tag_en": "Fitzroy",
+          "scope": "record-specific V4 sample cue, not full clip QA"
+        }
+      ],
+      [
+        "v4-cues.jsonl",
+        277,
+        "story000:126:374",
+        {
+          "key": "0x972593C8",
+          "record_id": "story000:126:374",
+          "filename": "part_01564.mp4",
+          "timecode_s": 106,
+          "kind": "tag_added",
+          "tag_en": "Fitzroy",
+          "scope": "record-specific V4 sample cue, not full clip QA"
+        }
+      ],
+      [
         "v2-v3-candidates.jsonl",
-        114,
-        "story000:125:896",
+        87,
+        "story000:126:184",
         {
           "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00037-00038_verified_fixes.tsv",
+          "pinned_report": "context/gameplay_qa/v2_00184-00184_verified_fixes.tsv",
           "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "709",
-          "key": "0xDA49F05B",
-          "text": "00038 · 15:16: Jason và Lucia ở lan can trước nhà, nói chuyện riêng. Stick together là nhắc giữ đoàn kết, không phải chỉ dẫn di chuyển.",
+          "patch": "710",
+          "key": "0xA92D8A04",
+          "text": "Jason trấn an Lucia về tiền; been down là từng túng thiếu, không nhất thiết đã xuống đáy.",
           "record_id": null,
-          "clip": "00038",
-          "time": "916",
-          "change_commit": "8dd42588d75df70de209e6465c416076e587ac58",
+          "clip": "184",
+          "time": "846",
+          "change_commit": "c45663e505096d11d4613a29d53f791224e6e9ec",
           "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
         }
       ],
       [
         "v2-v3-candidates.jsonl",
-        264,
-        "story000:125:1046",
-        {
-          "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00039-00039_verified_fixes.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "709",
-          "key": "0xE5B1386D",
-          "text": "11:20: Jason bị thương, ngồi sát quầy và gọi thẳng Lucia (Lu) đỡ dậy.",
-          "record_id": null,
-          "clip": "00039",
-          "time": "680",
-          "change_commit": "32ce1521182dba8f63837499e868bc8cf5665353",
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        268,
-        "story000:125:1050",
-        {
-          "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00039-00039_verified_fixes.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "709",
-          "key": "0x0E3FB80C",
-          "text": "15:40: Lucia cầm lái, HUD hiện Cal đang nghe điện thoại; man là tiếng đệm lúc hoảng, không phải gọi Cal là ông bạn.",
-          "record_id": null,
-          "clip": "00039",
-          "time": "940",
-          "change_commit": "32ce1521182dba8f63837499e868bc8cf5665353",
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        486,
-        "story000:126:83",
+        247,
+        "story000:126:344",
         {
           "phase": "V2",
           "pinned_report": "context/gameplay_qa/v2_00185-00185_verified_fixes.tsv",
           "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "709",
-          "key": "0xDA940483",
-          "text": "Phụ đề và hình xác nhận công tố viên đang nói riêng với Lucia; SQLite xác nhận người nghe.",
+          "patch": "710",
+          "key": "0xE0C5D1F3",
+          "text": "Lucia hỏi lại về khả năng Jason phải chịu toàn bộ trách nhiệm, không phải đã nhận tội; đối chiếu cùng đoạn miễn truy tố.",
           "record_id": null,
           "clip": "00185",
-          "time": "77",
-          "change_commit": "c22809ffc538131f1fced5b3cd3e64ab7e98aca0",
+          "time": "172",
+          "change_commit": "8047290322055d425a274fdd14ddc23f34ced5d5",
           "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
         }
       ],
       [
         "v2-v3-candidates.jsonl",
-        239,
-        "story000:125:1021",
-        {
-          "phase": "V3",
-          "pinned_report": "context/gameplay_qa/v3_00071-00075_tag_evidence.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "709",
-          "key": "0xDF3DB6CF",
-          "text": "Lời giả định của Mattia trong cảnh ở nhà, không khẳng định sự kiện đã xảy ra",
-          "record_id": null,
-          "clip": "72",
-          "time": "118.5",
-          "display_tag": "Mattia",
-          "display_tag_vi": "Mattia",
-          "speaker": "Mattia",
-          "listener": "chưa xác định hết",
-          "change_commit": null,
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        149,
-        "story000:125:931",
-        {
-          "phase": "V3",
-          "pinned_report": "context/gameplay_qa/v3_00071-00075_tag_evidence.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "709",
-          "key": "0x33F6B20E",
-          "text": "Galecki yêu cầu người khác ra ngoài để làm việc; từ interview không buộc phải là hỏi cung",
-          "record_id": null,
-          "clip": "73",
-          "time": "13",
-          "display_tag": "Galecki",
-          "display_tag_vi": "Galecki",
-          "speaker": "Galecki",
-          "listener": "người đang đối thoại",
-          "change_commit": null,
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        149,
-        "story000:125:931",
-        {
-          "phase": "V3",
-          "pinned_report": "context/gameplay_qa/v3_00071-00075_verified_fixes.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "709",
-          "key": "0x33F6B20E",
-          "record_id": null,
-          "clip": "73",
-          "time": "13",
-          "change_commit": "65ca88786ef8198db4071311e0d7b87c93f86f09",
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        486,
-        "story000:126:83",
+        368,
+        "story000:126:465",
         {
           "phase": "V3",
           "pinned_report": "context/gameplay_qa/v3_00275-00279_tag_evidence.tsv",
           "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "709",
-          "key": "0xDA940483",
-          "text": "Hai phần đầu của hàng hiển thị Stranger; ghi bằng chứng riêng, không gán cả hàng.",
+          "patch": "710",
+          "key": "0x01D318BC",
+          "text": "Tag Abe chỉ vế sáng. Vế mờ ghi Jason đang bị giam; jail trong cảnh chưa hàm ý chấp hành án tù.",
           "record_id": null,
-          "clip": "278",
-          "time": "124/127.5",
-          "display_tag": "Stranger",
-          "display_tag_vi": "Người lạ",
-          "speaker": "Stranger",
+          "clip": "279",
+          "time": "127.5",
+          "display_tag": "Abe",
+          "display_tag_vi": "Abe",
+          "speaker": "Abe",
           "listener": "Lucia",
           "change_commit": null,
           "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
@@ -28795,23 +28695,40 @@
       ],
       [
         "v2-v3-candidates.jsonl",
-        486,
-        "story000:126:83",
+        134,
+        "story000:126:231",
         {
           "phase": "V3",
           "pinned_report": "context/gameplay_qa/v3_00275-00279_tag_evidence.tsv",
           "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "709",
-          "key": "0xDA940483",
-          "text": "Vế cuối cùng hàng đổi tag sau giới thiệu. Không xuất một nhãn duy nhất cho cue nhiều tag.",
+          "patch": "710",
+          "key": "0xFBF84CB2",
+          "text": "Tag Lucia ở cuộc trao đổi; she chỉ người khác, không tự thêm tên.",
           "record_id": null,
-          "clip": "278",
-          "time": "130",
-          "display_tag": "Statewide Prosecutor",
-          "display_tag_vi": "Công tố viên cấp bang",
-          "speaker": "Statewide Prosecutor",
-          "listener": "Lucia",
+          "clip": "279",
+          "time": "184.2",
+          "display_tag": "Lucia",
+          "display_tag_vi": "Lucia",
+          "speaker": "Lucia",
+          "listener": "",
           "change_commit": null,
+          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
+        }
+      ],
+      [
+        "v2-v3-candidates.jsonl",
+        368,
+        "story000:126:465",
+        {
+          "phase": "V3",
+          "pinned_report": "context/gameplay_qa/v3_00275-00279_verified_fixes.tsv",
+          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
+          "patch": "710",
+          "key": "0x01D318BC",
+          "record_id": null,
+          "clip": "279",
+          "time": "127.5",
+          "change_commit": "8518ec778b0e622142410643228acb38dff4cf1e",
           "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
         }
       ]
