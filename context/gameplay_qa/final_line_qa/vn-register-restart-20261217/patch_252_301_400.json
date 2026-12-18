@@ -1,0 +1,1580 @@
+{
+  "scope": "semantic review of the recorded rows only; separate from structural scan and cue match",
+  "patch": "252",
+  "range": [
+    301,
+    400
+  ],
+  "ref": "c16958273bfa32ecb718b5d763c17e84b6517ecc",
+  "source_sha": "818907968df56dc809991f4a5b4287c38abdaa97",
+  "translation_sha_before": "d1afe2331a225cc1cbe9c41e2fc35f66cd424db4",
+  "structural_scan": {
+    "rows": 500,
+    "flags": {}
+  },
+  "rows": [
+    {
+      "row": 301,
+      "record_id": "final:317:45",
+      "key_hash": "0x84DCA2A7",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 302,
+      "record_id": "final:317:46",
+      "key_hash": "0x6F0862F0",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 303,
+      "record_id": "final:317:47",
+      "key_hash": "0x3DE70293",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 304,
+      "record_id": "final:317:48",
+      "key_hash": "0x24CD42B3",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 304,
+          "key": "0x24CD42B3",
+          "record_id": "final:317:48",
+          "expected_english": "If you're not the delivery guy for my fucking sandwich you're in the wrong place, bro...",
+          "expected_key": "0x24CD42B3",
+          "previous_vi": "Không phải người giao cái bánh mì kẹp chó chết của tôi thì cậu ở nhầm chỗ rồi, ông bạn...",
+          "vi": "Không phải người giao bánh mì kẹp cho tôi thì cậu đến nhầm chỗ mẹ rồi...",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 305,
+      "record_id": "final:317:49",
+      "key_hash": "0x9B1B8297",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 305,
+          "key": "0x9B1B8297",
+          "record_id": "final:317:49",
+          "expected_english": "In Spanish: Okay, I'm on it.",
+          "expected_key": "0x9B1B8297",
+          "previous_vi": "In Spanish: Rồi, để tôi lo.",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Rồi, để tôi lo.",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 306,
+      "record_id": "final:317:50",
+      "key_hash": "0x8D5842E7",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 306,
+          "key": "0x8D5842E7",
+          "record_id": "final:317:50",
+          "expected_english": "In Spanish: Okay.",
+          "expected_key": "0x8D5842E7",
+          "previous_vi": "In Spanish: Được rồi.",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Được rồi.",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 307,
+      "record_id": "final:317:51",
+      "key_hash": "0xEAA6E2AC",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 308,
+      "record_id": "final:317:52",
+      "key_hash": "0xAD2182B3",
+      "status": "pending",
+      "reason": "intent flirt vs irritated tone; maintain explicit wording Phần chắc chắn đã sửa: Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 308,
+          "key": "0xAD2182B3",
+          "record_id": "final:317:52",
+          "expected_english": "Want me to fuck you or what? Why you following me?",
+          "expected_key": "0xAD2182B3",
+          "previous_vi": "Muốn tôi đụ hay sao? Sao cứ bám theo tôi?",
+          "vi": "Muốn tôi đụ cậu hay gì? Sao cứ bám theo tôi?",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 309,
+      "record_id": "final:317:53",
+      "key_hash": "0x65AFA2ED",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 309,
+          "key": "0x65AFA2ED",
+          "record_id": "final:317:53",
+          "expected_english": "In Spanish: Yeah, uh huh, fuck off!",
+          "expected_key": "0x65AFA2ED",
+          "previous_vi": "In Spanish: Ừ, ừ hử, cút mẹ đi!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Ừ, ừ hử, cút mẹ đi!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 310,
+      "record_id": "final:317:54",
+      "key_hash": "0x78D3E29F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 311,
+      "record_id": "final:317:55",
+      "key_hash": "0xBF1DE2AD",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 312,
+      "record_id": "final:317:56",
+      "key_hash": "0xF0840319",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 313,
+      "record_id": "final:317:57",
+      "key_hash": "0xF26D0363",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 313,
+          "key": "0xF26D0363",
+          "record_id": "final:317:57",
+          "expected_english": "In Spanish: Hey! Come here!",
+          "expected_key": "0xF26D0363",
+          "previous_vi": "In Spanish: Ê! Lại đây!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Ê! Lại đây!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 314,
+      "record_id": "final:317:58",
+      "key_hash": "0x47D80319",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 315,
+      "record_id": "final:317:59",
+      "key_hash": "0x116D03DC",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 315,
+          "key": "0x116D03DC",
+          "record_id": "final:317:59",
+          "expected_english": "Give me that shit or I shoot you in the FUCKING face!",
+          "expected_key": "0x116D03DC",
+          "previous_vi": "Đưa cái đó đây, không tao bắn thẳng vào cái MẶT chó của mày!",
+          "vi": "Đưa cái đó đây, không tao bắn thẳng vào MẶT mày đấy!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 316,
+      "record_id": "final:317:60",
+      "key_hash": "0xCDC963BE",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 316,
+          "key": "0xCDC963BE",
+          "record_id": "final:317:60",
+          "expected_english": "Bro, fuck you!",
+          "expected_key": "0xCDC963BE",
+          "previous_vi": "Ông bạn, địt mẹ mày!",
+          "vi": "Này, cút mẹ mày đi!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 317,
+      "record_id": "final:317:61",
+      "key_hash": "0xF80B63DF",
+      "status": "pending",
+      "reason": "literal warmed or ready as implied",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 318,
+      "record_id": "final:317:62",
+      "key_hash": "0xE908C3FA",
+      "status": "pending",
+      "reason": "sexual impact softened in proposal; context rating may favor original level Phần chắc chắn đã sửa: Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 318,
+          "key": "0xE908C3FA",
+          "record_id": "final:317:62",
+          "expected_english": "You fuck homeless bitches, don't you, bro? You got that look...",
+          "expected_key": "0xE908C3FA",
+          "previous_vi": "Mày hay đụ gái vô gia cư, phải không ông bạn? Nhìn cái mặt là biết...",
+          "vi": "Mày hay ngủ với mấy cô vô gia cư, phải không? Nhìn mặt là biết...",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 319,
+      "record_id": "final:317:63",
+      "key_hash": "0xCE9843BB",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 319,
+          "key": "0xCE9843BB",
+          "record_id": "final:317:63",
+          "expected_english": "We not fuckin' feeling you...",
+          "expected_key": "0xCE9843BB",
+          "previous_vi": "Bọn tôi đéo có hứng với cậu...",
+          "vi": "Bọn tôi đéo ưa cái kiểu của cậu...",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 320,
+      "record_id": "final:317:64",
+      "key_hash": "0xED9023F5",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 321,
+      "record_id": "final:317:65",
+      "key_hash": "0xCCE8C3EE",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 321,
+          "key": "0xCCE8C3EE",
+          "record_id": "final:317:65",
+          "expected_english": "This not none of your fuckin' concern...",
+          "expected_key": "0xCCE8C3EE",
+          "previous_vi": "Cái này chẳng phải chuyện của mày...",
+          "vi": "Cái này đéo phải việc của mày...",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 322,
+      "record_id": "final:317:66",
+      "key_hash": "0xB71363E5",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 323,
+      "record_id": "final:317:67",
+      "key_hash": "0xCE7663CA",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 324,
+      "record_id": "final:317:68",
+      "key_hash": "0x8DC083FF",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 325,
+      "record_id": "final:317:69",
+      "key_hash": "0xB2524409",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 325,
+          "key": "0xB2524409",
+          "record_id": "final:317:69",
+          "expected_english": "Listen good, bitch.",
+          "expected_key": "0xB2524409",
+          "previous_vi": "Nghe kỹ đây, đồ chó.",
+          "vi": "Nghe cho kỹ đây, đồ khốn.",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 326,
+      "record_id": "final:317:70",
+      "key_hash": "0x2DBF845F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 327,
+      "record_id": "final:317:71",
+      "key_hash": "0xA0C7C477",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 328,
+      "record_id": "final:317:72",
+      "key_hash": "0x6B5B647A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 329,
+      "record_id": "final:317:73",
+      "key_hash": "0x2F50C435",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 329,
+          "key": "0x2F50C435",
+          "record_id": "final:317:73",
+          "expected_english": "Go off on these bitches!",
+          "expected_key": "0x2F50C435",
+          "previous_vi": "Cho lũ chó này biết tay!",
+          "vi": "Qua chửi cho lũ khốn đó một trận đi!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 330,
+      "record_id": "final:317:74",
+      "key_hash": "0xA49E2473",
+      "status": "pending",
+      "reason": "get down duck/descend/get off",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 331,
+      "record_id": "final:317:75",
+      "key_hash": "0x586DA43E",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 332,
+      "record_id": "final:317:76",
+      "key_hash": "0x4F73841D",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 333,
+      "record_id": "final:317:77",
+      "key_hash": "0xDCBB8460",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 334,
+      "record_id": "final:317:78",
+      "key_hash": "0x15E024DC",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 334,
+          "key": "0x15E024DC",
+          "record_id": "final:317:78",
+          "expected_english": "In Spanish: Got everything you need.",
+          "expected_key": "0x15E024DC",
+          "previous_vi": "In Spanish: Có mọi thứ cậu cần đây.",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Có mọi thứ cậu cần đây.",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 335,
+      "record_id": "final:317:79",
+      "key_hash": "0xAA6D24A5",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 335,
+          "key": "0xAA6D24A5",
+          "record_id": "final:317:79",
+          "expected_english": "In Spanish: Whoa... Fuck!",
+          "expected_key": "0xAA6D24A5",
+          "previous_vi": "In Spanish: Khoan... Địt!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Khoan đã... Mẹ kiếp!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 336,
+      "record_id": "final:317:80",
+      "key_hash": "0x5A3F44F7",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 337,
+      "record_id": "final:317:81",
+      "key_hash": "0xB5B984F1",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 338,
+      "record_id": "final:317:82",
+      "key_hash": "0xA27E44F8",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 338,
+          "key": "0xA27E44F8",
+          "record_id": "final:317:82",
+          "expected_english": "In Spanish: Where they at?",
+          "expected_key": "0xA27E44F8",
+          "previous_vi": "In Spanish: Tụi nó đâu?",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Tụi nó đâu?",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 339,
+      "record_id": "final:317:83",
+      "key_hash": "0xC5DAC4E4",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 339,
+          "key": "0xC5DAC4E4",
+          "record_id": "final:317:83",
+          "expected_english": "In Spanish: Bro, stop being a dick!",
+          "expected_key": "0xC5DAC4E4",
+          "previous_vi": "In Spanish: Ông bạn, thôi khốn nạn đi!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Ông bạn, thôi khốn nạn đi!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 340,
+      "record_id": "final:317:84",
+      "key_hash": "0xD631C493",
+      "status": "pending",
+      "reason": "swallow object contextual Phần chắc chắn đã sửa: Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 340,
+          "key": "0xD631C493",
+          "record_id": "final:317:84",
+          "expected_english": "In Spanish: Okay, swallow that and go.",
+          "expected_key": "0xD631C493",
+          "previous_vi": "In Spanish: Rồi, nuốt cái đó rồi đi.",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Rồi, nuốt cái đó rồi đi.",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 341,
+      "record_id": "final:317:85",
+      "key_hash": "0x3CE8E4AA",
+      "status": "pending",
+      "reason": "could literally have sex rather than fuck me over; review alternate targets Phần chắc chắn đã sửa: Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 341,
+          "key": "0x3CE8E4AA",
+          "record_id": "final:317:85",
+          "expected_english": "Yeah stop trying to fuck me.",
+          "expected_key": "0x3CE8E4AA",
+          "previous_vi": "Ừ, thôi cố đụ tao đi.",
+          "vi": "Ừ, thôi cái trò giỡn mặt với tao đi.",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 342,
+      "record_id": "final:317:86",
+      "key_hash": "0x6032251F",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 343,
+      "record_id": "final:317:87",
+      "key_hash": "0xF466A573",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 343,
+          "key": "0xF466A573",
+          "record_id": "final:317:87",
+          "expected_english": "In Spanish: No one comes in! No one!",
+          "expected_key": "0xF466A573",
+          "previous_vi": "In Spanish: Không ai được vào! Không một ai!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Không ai được vào! Không một ai!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 344,
+      "record_id": "final:317:88",
+      "key_hash": "0x8FF76578",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 344,
+          "key": "0x8FF76578",
+          "record_id": "final:317:88",
+          "expected_english": "Yeah, you pissed lil' homie off!",
+          "expected_key": "0x8FF76578",
+          "previous_vi": "Ừ, mày làm ông bạn nhóc nổi điên rồi!",
+          "vi": "Ừ, mày chọc thằng em tao nổi điên rồi!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 345,
+      "record_id": "final:317:89",
+      "key_hash": "0x4F4D050A",
+      "status": "pending",
+      "reason": "barkin at could address person vs content Phần chắc chắn đã sửa: Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 345,
+          "key": "0x4F4D050A",
+          "record_id": "final:317:89",
+          "expected_english": "In Spanish: The fuck you barkin at?",
+          "expected_key": "0x4F4D050A",
+          "previous_vi": "In Spanish: Mày sủa cái đéo gì thế?",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Mày sủa cái đéo gì vậy?",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 346,
+      "record_id": "final:317:90",
+      "key_hash": "0x1B9CC551",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 347,
+      "record_id": "final:317:91",
+      "key_hash": "0xF0A0257F",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 347,
+          "key": "0xF0A0257F",
+          "record_id": "final:317:91",
+          "expected_english": "Muzzle that fucker.",
+          "expected_key": "0xF0A0257F",
+          "previous_vi": "Rọ mõm thằng chó đó lại.",
+          "vi": "Rọ mõm thằng khốn đó lại.",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 348,
+      "record_id": "final:317:92",
+      "key_hash": "0x0DF62577",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 349,
+      "record_id": "final:317:93",
+      "key_hash": "0xCFF38521",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 350,
+      "record_id": "final:317:94",
+      "key_hash": "0x77A325ED",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 350,
+          "key": "0x77A325ED",
+          "record_id": "final:317:94",
+          "expected_english": "Let me get some, stingy!",
+          "expected_key": "0x77A325ED",
+          "previous_vi": "Cho tôi ít đi, đồ keo kiệt!",
+          "vi": "Cho tôi xin một ít đi, đồ keo kiệt!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 351,
+      "record_id": "final:317:95",
+      "key_hash": "0x815105D6",
+      "status": "pending",
+      "reason": "edge literal cliff vs metaphor, retain Phần chắc chắn đã sửa: Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 351,
+          "key": "0x815105D6",
+          "record_id": "final:317:95",
+          "expected_english": "You're on the fucking edge.",
+          "expected_key": "0x815105D6",
+          "previous_vi": "Mày đang đứng bên bờ vực rồi, đụ má.",
+          "vi": "Mày đang đi sát mép vực đấy, mẹ kiếp.",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 352,
+      "record_id": "final:317:96",
+      "key_hash": "0xDDEA05F0",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 352,
+          "key": "0xDDEA05F0",
+          "record_id": "final:317:96",
+          "expected_english": "In Spanish: Someone's in!",
+          "expected_key": "0xDDEA05F0",
+          "previous_vi": "In Spanish: Có người vào rồi!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Có người vào rồi!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 353,
+      "record_id": "final:317:97",
+      "key_hash": "0xA90AE5D8",
+      "status": "pending",
+      "reason": "catch object or chase Phần chắc chắn đã sửa: Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 353,
+          "key": "0xA90AE5D8",
+          "record_id": "final:317:97",
+          "expected_english": "In Spanish: Catch! Go!",
+          "expected_key": "0xA90AE5D8",
+          "previous_vi": "In Spanish: Bắt lấy! Đi!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Bắt lấy! Đi!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 354,
+      "record_id": "final:317:98",
+      "key_hash": "0xDE7245C7",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 355,
+      "record_id": "final:317:99",
+      "key_hash": "0x4A1665B4",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 355,
+          "key": "0x4A1665B4",
+          "record_id": "final:317:99",
+          "expected_english": "In Spanish: Do it dude!",
+          "expected_key": "0x4A1665B4",
+          "previous_vi": "In Spanish: Làm đi, ông bạn!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Làm đi, ông bạn!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 356,
+      "record_id": "final:317:100",
+      "key_hash": "0x09E625BE",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 356,
+          "key": "0x09E625BE",
+          "record_id": "final:317:100",
+          "expected_english": "In Spanish: Shut your fucking mouth! Fuck outta here!",
+          "expected_key": "0x09E625BE",
+          "previous_vi": "In Spanish: Câm cái mồm chết tiệt! Cút mẹ khỏi đây!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Câm mẹ mồm lại! Cút mẹ khỏi đây!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 357,
+      "record_id": "final:317:101",
+      "key_hash": "0x6A9045C0",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 357,
+          "key": "0x6A9045C0",
+          "record_id": "final:317:101",
+          "expected_english": "In Spanish: Fuck they doin'?",
+          "expected_key": "0x6A9045C0",
+          "previous_vi": "In Spanish: Tụi nó làm cái đéo gì thế?",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Tụi nó làm cái đéo gì thế?",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 358,
+      "record_id": "final:317:102",
+      "key_hash": "0x8A74467A",
+      "status": "pending",
+      "reason": "Vamos code switch not stage cue",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 359,
+      "record_id": "final:317:103",
+      "key_hash": "0xD389A620",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 360,
+      "record_id": "final:317:104",
+      "key_hash": "0xAFCD660A",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 361,
+      "record_id": "final:317:105",
+      "key_hash": "0xA8B1865B",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 361,
+          "key": "0xA8B1865B",
+          "record_id": "final:317:105",
+          "expected_english": "Sounds like they're trying you...",
+          "expected_key": "0xA8B1865B",
+          "previous_vi": "Nghe như chúng định thử cậu...",
+          "vi": "Nghe như chúng nó đang kiếm chuyện với cậu...",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 362,
+      "record_id": "final:317:106",
+      "key_hash": "0x6F46462F",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 362,
+          "key": "0x6F46462F",
+          "record_id": "final:317:106",
+          "expected_english": "In Spanish: You fucked up motherfucker!",
+          "expected_key": "0x6F46462F",
+          "previous_vi": "In Spanish: Mày làm hỏng chuyện rồi, thằng chó!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Mày làm chuyện ngu lắm rồi, thằng khốn!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 363,
+      "record_id": "final:317:107",
+      "key_hash": "0x2FD00626",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 363,
+          "key": "0x2FD00626",
+          "record_id": "final:317:107",
+          "expected_english": "In Spanish: Okay, don't speak but get outta here!",
+          "expected_key": "0x2FD00626",
+          "previous_vi": "In Spanish: Rồi, đừng lên tiếng, nhưng biến khỏi đây!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Rồi, đừng nói gì nữa, biến khỏi đây!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 364,
+      "record_id": "final:317:108",
+      "key_hash": "0x3EED8600",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 364,
+          "key": "0x3EED8600",
+          "record_id": "final:317:108",
+          "expected_english": "In Spanish: Get moving! Get!",
+          "expected_key": "0x3EED8600",
+          "previous_vi": "In Spanish: Đi đi! Biến!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Đi đi! Biến!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 365,
+      "record_id": "final:317:109",
+      "key_hash": "0x246C261E",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 366,
+      "record_id": "final:317:110",
+      "key_hash": "0x652D0606",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 367,
+      "record_id": "final:317:111",
+      "key_hash": "0xD0A1E623",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 368,
+      "record_id": "final:317:112",
+      "key_hash": "0xE19CC68A",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 368,
+          "key": "0xE19CC68A",
+          "record_id": "final:317:112",
+          "expected_english": "In Spanish: Please. Just fucking stop and think about this shit for a second! You don't want these problems!",
+          "expected_key": "0xE19CC68A",
+          "previous_vi": "In Spanish: Làm ơn. Dừng mẹ lại, nghĩ kỹ một giây đi! Cậu không muốn mấy rắc rối này đâu!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Làm ơn. Dừng lại, nghĩ cho kỹ một giây đi! Cậu không muốn rước họa vào thân đâu!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 369,
+      "record_id": "final:317:113",
+      "key_hash": "0x882E86B6",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 369,
+          "key": "0x882E86B6",
+          "record_id": "final:317:113",
+          "expected_english": "In Spanish: Fuck! No fucking way.",
+          "expected_key": "0x882E86B6",
+          "previous_vi": "In Spanish: Địt! Đéo đời nào.",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Mẹ kiếp! Đéo có chuyện đó.",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 370,
+      "record_id": "final:317:114",
+      "key_hash": "0xDCE266B2",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 371,
+      "record_id": "final:317:115",
+      "key_hash": "0x1E07C6AA",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 371,
+          "key": "0x1E07C6AA",
+          "record_id": "final:317:115",
+          "expected_english": "In Spanish: You saw that?",
+          "expected_key": "0x1E07C6AA",
+          "previous_vi": "In Spanish: Thấy cái đó không?",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Thấy cái đó không?",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 372,
+      "record_id": "final:317:116",
+      "key_hash": "0xC9D866BB",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 372,
+          "key": "0xC9D866BB",
+          "record_id": "final:317:116",
+          "expected_english": "In Spanish: Find them! Now!",
+          "expected_key": "0xC9D866BB",
+          "previous_vi": "In Spanish: Tìm tụi nó! Ngay!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Tìm tụi nó! Ngay!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 373,
+      "record_id": "final:317:117",
+      "key_hash": "0x745AC700",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 373,
+          "key": "0x745AC700",
+          "record_id": "final:317:117",
+          "expected_english": "In Spanish: Careful!",
+          "expected_key": "0x745AC700",
+          "previous_vi": "In Spanish: Coi chừng!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Coi chừng!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 374,
+      "record_id": "final:317:118",
+      "key_hash": "0x6236A753",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 375,
+      "record_id": "final:317:119",
+      "key_hash": "0x1A2F8709",
+      "status": "pending",
+      "reason": "eyes on visual vs threat, preserve Phần chắc chắn đã sửa: Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 375,
+          "key": "0x1A2F8709",
+          "record_id": "final:317:119",
+          "expected_english": "In Spanish: Got eyes on you!",
+          "expected_key": "0x1A2F8709",
+          "previous_vi": "In Spanish: Thấy mày rồi!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Thấy mày rồi!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 376,
+      "record_id": "final:317:120",
+      "key_hash": "0xED420725",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 377,
+      "record_id": "final:317:121",
+      "key_hash": "0x7C6E877B",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 378,
+      "record_id": "final:317:122",
+      "key_hash": "0x38DFE77C",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 378,
+          "key": "0x38DFE77C",
+          "record_id": "final:317:122",
+          "expected_english": "In Spanish: Asshole.",
+          "expected_key": "0x38DFE77C",
+          "previous_vi": "In Spanish: Đồ khốn.",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Đồ khốn.",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 379,
+      "record_id": "final:317:123",
+      "key_hash": "0xF13147EE",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 380,
+      "record_id": "final:317:124",
+      "key_hash": "0x4FF427C2",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 381,
+      "record_id": "final:317:125",
+      "key_hash": "0xD391479B",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 381,
+          "key": "0xD391479B",
+          "record_id": "final:317:125",
+          "expected_english": "In Spanish: Now you get it?",
+          "expected_key": "0xD391479B",
+          "previous_vi": "In Spanish: Giờ hiểu chưa?",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Giờ hiểu chưa?",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 382,
+      "record_id": "final:317:126",
+      "key_hash": "0xA304C7F8",
+      "status": "pending",
+      "reason": "hit drug, physical, action; don't infer substance",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 383,
+      "record_id": "final:317:127",
+      "key_hash": "0xA3D007BF",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 383,
+          "key": "0xA3D007BF",
+          "record_id": "final:317:127",
+          "expected_english": "And you? I look at you, all I see is broke. If broke was a bitch it would be you.",
+          "expected_key": "0xA3D007BF",
+          "previous_vi": "Còn mày? Tao nhìn chỉ thấy nghèo kiết xác. Nếu nghèo mà hóa thành một đứa chó thì là mày.",
+          "vi": "Còn mày á? Nhìn chỉ thấy nghèo kiết xác. Cái nghèo mà có mặt thì mặt nó giống y mày.",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 384,
+      "record_id": "final:317:128",
+      "key_hash": "0x01DB27F9",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 384,
+          "key": "0x01DB27F9",
+          "record_id": "final:317:128",
+          "expected_english": "Naah, fuck you!",
+          "expected_key": "0x01DB27F9",
+          "previous_vi": "Không, địt mẹ mày!",
+          "vi": "Không, cút mẹ mày đi!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 385,
+      "record_id": "final:317:129",
+      "key_hash": "0x95996848",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 386,
+      "record_id": "final:317:130",
+      "key_hash": "0x947DE820",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 387,
+      "record_id": "final:317:131",
+      "key_hash": "0xB9572814",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 388,
+      "record_id": "final:317:132",
+      "key_hash": "0x86034845",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 388,
+          "key": "0x86034845",
+          "record_id": "final:317:132",
+          "expected_english": "Shit! The fuck?",
+          "expected_key": "0x86034845",
+          "previous_vi": "Địt! Cái đéo gì thế?",
+          "vi": "Mẹ kiếp! Cái đéo gì vậy?",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 389,
+      "record_id": "final:317:133",
+      "key_hash": "0xD48C081D",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 390,
+      "record_id": "final:317:134",
+      "key_hash": "0x7690883C",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 390,
+          "key": "0x7690883C",
+          "record_id": "final:317:134",
+          "expected_english": "In Spanish: You have bad breath.",
+          "expected_key": "0x7690883C",
+          "previous_vi": "In Spanish: Hơi thở cậu hôi quá.",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Hơi thở cậu hôi quá.",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 391,
+      "record_id": "final:317:135",
+      "key_hash": "0x062AC8C6",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 391,
+          "key": "0x062AC8C6",
+          "record_id": "final:317:135",
+          "expected_english": "In Spanish: Dude!",
+          "expected_key": "0x062AC8C6",
+          "previous_vi": "In Spanish: Ông bạn!",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Ông bạn!",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 392,
+      "record_id": "final:317:136",
+      "key_hash": "0x715D88DB",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 393,
+      "record_id": "final:317:137",
+      "key_hash": "0xA9A528CB",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 393,
+          "key": "0xA9A528CB",
+          "record_id": "final:317:137",
+          "expected_english": "Oye! Welcome back, motherfucker!",
+          "expected_key": "0xA9A528CB",
+          "previous_vi": "Oye! Mừng quay lại nhé, thằng chó!",
+          "vi": "Oye! Mừng quay lại nhé, thằng khốn!",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 394,
+      "record_id": "final:317:138",
+      "key_hash": "0xF03AC8B9",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 395,
+      "record_id": "final:317:139",
+      "key_hash": "0xE975889C",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 396,
+      "record_id": "final:317:140",
+      "key_hash": "0x0C9A0896",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    },
+    {
+      "row": 397,
+      "record_id": "final:317:141",
+      "key_hash": "0x458C28F0",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 397,
+          "key": "0x458C28F0",
+          "record_id": "final:317:141",
+          "expected_english": "In Spanish: Okay, I see them.",
+          "expected_key": "0x458C28F0",
+          "previous_vi": "In Spanish: Rồi, tôi thấy tụi nó.",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Rồi, tôi thấy tụi nó.",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 398,
+      "record_id": "final:317:142",
+      "key_hash": "0xFE4348F7",
+      "status": "corrected",
+      "reason": "Sát nghĩa, tự nhiên hơn",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 398,
+          "key": "0xFE4348F7",
+          "record_id": "final:317:142",
+          "expected_english": "You round here to buy a fuckin empanada? Take some pictures of it?",
+          "expected_key": "0xFE4348F7",
+          "previous_vi": "Ra đây mua cái bánh empanada chết tiệt à? Chụp mấy tấm ảnh nó?",
+          "vi": "Ra đây mua cái bánh empanada hả? Rồi chụp vài tấm khoe nữa chứ gì?",
+          "why": "Sát nghĩa, tự nhiên hơn",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 399,
+      "record_id": "final:317:143",
+      "key_hash": "0xD0166887",
+      "status": "corrected",
+      "reason": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+      "metadata_issues": [],
+      "gameplay_confirmation": null,
+      "verified_fixes": [
+        {
+          "row": 399,
+          "key": "0xD0166887",
+          "record_id": "final:317:143",
+          "expected_english": "In Spanish: No fam, wrong address. Turn that GPS on.",
+          "expected_key": "0xD0166887",
+          "previous_vi": "In Spanish: Không, ông bạn, nhầm địa chỉ. Bật GPS lên.",
+          "vi": "Nói bằng tiếng Tây Ban Nha: Không, ông bạn, nhầm địa chỉ. Bật GPS lên.",
+          "why": "Việt hóa chỉ dẫn chuyển ngôn ngữ",
+          "commit": "25cc857c74254f784a52b08a86052d24d87a0b08"
+        }
+      ]
+    },
+    {
+      "row": 400,
+      "record_id": "final:317:144",
+      "key_hash": "0x6506C8B9",
+      "status": "retain",
+      "reason": "Đã đọc EN–VI; giữ nghĩa và giọng lượt thoại trong cảnh.",
+      "metadata_issues": [],
+      "gameplay_confirmation": null
+    }
+  ]
+}
