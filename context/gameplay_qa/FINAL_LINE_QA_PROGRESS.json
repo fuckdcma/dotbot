@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "538",
-    "next_source_row": 1
+    "next_source_row": 126
   },
   "counts": {
     "patches_finished": 537,
-    "source_rows_structural_checked": 268499,
-    "source_rows_semantic_reviewed": 268499,
+    "source_rows_structural_checked": 268624,
+    "source_rows_semantic_reviewed": 268624,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 28611,
-    "rows_in_pending_evidence_queue": 24591
+    "rows_corrected_and_verified": 28619,
+    "rows_in_pending_evidence_queue": 24630
   },
   "ledgers": [
     {
@@ -25301,6 +25301,17 @@
       ],
       "structural_rows": 25,
       "semantic_rows": 25
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_538_1_125.json",
+      "commit": "eb523916805e7458c4126c6f3cde398bb6b02090",
+      "patch": "538",
+      "range": [
+        1,
+        125
+      ],
+      "structural_rows": 125,
+      "semantic_rows": 125
     }
   ],
   "next_steps": [
@@ -25325,7 +25336,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T12:10:08.467Z",
+  "updated_at": "2026-12-18T12:10:30.400Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -25342,15 +25353,15 @@
     },
     "end_cursor": {
       "patch": "538",
-      "next_source_row": 1
+      "next_source_row": 126
     },
     "delta": {
       "patches_finished": 11,
-      "source_rows_structural_checked": 5500,
-      "source_rows_semantic_reviewed": 5500,
+      "source_rows_structural_checked": 5625,
+      "source_rows_semantic_reviewed": 5625,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 345,
-      "rows_in_pending_evidence_queue": 1625
+      "rows_corrected_and_verified": 353,
+      "rows_in_pending_evidence_queue": 1664
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -25361,44 +25372,8 @@
       "accepted": "2026-12-18T11:51:08.184Z",
       "readback": "2026-12-18T11:51:13.062Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T12:10:08.467Z",
-    "actual_to_qa_seconds": 1172,
-    "agents": "Hai agent GPT-6.2 Astra hỗ trợ đọc patch 531 sau khi tài khoản từ chối GPT-6.3 Astra.",
-    "archived_cue_rechecks": [
-      {
-        "source": [
-          532,
-          278,
-          "0xF1133A44",
-          "final:898:14849"
-        ],
-        "cue": {
-          "key": "0xF1133A44",
-          "record_id": "final:898:14849",
-          "filename": "part_00054.mp4",
-          "timecode_s": 346,
-          "kind": "verified_edit",
-          "why": "Tin nhắn hiển thị từ Lucia nối lời hẹn ở Fleeca. Giữ cách xưng hô anh/em, đây là lời xin dời sang ngày mai chứ không xác nhận đã đi.",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      }
-    ],
-    "cross_patch_evidence": [
-      {
-        "patch": 535,
-        "row": 71,
-        "key": "0x783B8106",
-        "earlier": {
-          "patch": 528,
-          "row": 14,
-          "key": "0xA00AC114"
-        },
-        "note": "The current row expressly uses Offshore Investments as a financial product Family Savings transfers into, so earlier standalone label merits corroboration before later repair."
-      }
-    ],
-    "self_recovered": [
-      "Khi nạp 532/111, phản hồi đọc theo SHA từ tìm kiếm commit không khớp cursor. Đọc lại main thấy 532/111 và tải lại cùng phạm vi thành công, không ghi lặp."
-    ]
+    "latest_verified_qa_utc": "2026-12-18T12:10:30.400Z",
+    "actual_to_qa_seconds": 1194
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
