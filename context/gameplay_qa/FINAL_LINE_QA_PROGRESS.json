@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "635",
-    "next_source_row": 106
+    "patch": "636",
+    "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 634,
-    "source_rows_structural_checked": 317104,
-    "source_rows_semantic_reviewed": 317104,
+    "patches_finished": 635,
+    "source_rows_structural_checked": 317499,
+    "source_rows_semantic_reviewed": 317499,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 30750,
-    "rows_in_pending_evidence_queue": 27264
+    "rows_corrected_and_verified": 30758,
+    "rows_in_pending_evidence_queue": 27267
   },
   "ledgers": [
     {
@@ -27644,6 +27644,17 @@
       ],
       "structural_rows": 65,
       "semantic_rows": 65
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_635_106_500.json",
+      "commit": "4b8026aee0f1af7e9cfc60feb31101503f75f213",
+      "patch": "635",
+      "range": [
+        106,
+        500
+      ],
+      "structural_rows": 395,
+      "semantic_rows": 395
     }
   ],
   "next_steps": [
@@ -27668,7 +27679,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T13:52:23.352Z",
+  "updated_at": "2026-12-18T13:52:48.948Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -27684,16 +27695,16 @@
       "next_source_row": 1
     },
     "end_cursor": {
-      "patch": "635",
-      "next_source_row": 106
+      "patch": "636",
+      "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 0,
-      "source_rows_structural_checked": 105,
-      "source_rows_semantic_reviewed": 105,
+      "patches_finished": 1,
+      "source_rows_structural_checked": 500,
+      "source_rows_semantic_reviewed": 500,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 6,
-      "rows_in_pending_evidence_queue": 13
+      "rows_corrected_and_verified": 14,
+      "rows_in_pending_evidence_queue": 16
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -27704,12 +27715,12 @@
       "accepted": "2026-12-18T13:51:48.106Z",
       "readback": "2026-12-18T13:51:52.877Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T13:52:23.352Z",
-    "actual_to_qa_seconds": 61,
+    "latest_verified_qa_utc": "2026-12-18T13:52:48.948Z",
+    "actual_to_qa_seconds": 87,
     "experiment": "4-agent test 2/2; read-only workers, one writer",
     "first_worker_group_ready_utc": "2026-12-18T13:52:02Z",
-    "first_worker_group_readback_utc": null,
-    "first_worker_ready_to_readback_s": null
+    "first_worker_group_readback_utc": "2026-12-18T13:52:26.535Z",
+    "first_worker_ready_to_readback_s": 24.535
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
