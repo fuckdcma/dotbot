@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "704",
+    "patch": "705",
     "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 703,
-    "source_rows_structural_checked": 351499,
-    "source_rows_semantic_reviewed": 351499,
+    "patches_finished": 704,
+    "source_rows_structural_checked": 351999,
+    "source_rows_semantic_reviewed": 351999,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 31181,
-    "rows_in_pending_evidence_queue": 27592
+    "rows_corrected_and_verified": 31188,
+    "rows_in_pending_evidence_queue": 27601
   },
   "ledgers": [
     {
@@ -28425,6 +28425,17 @@
       ],
       "structural_rows": 400,
       "semantic_rows": 400
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_704_1_500.json",
+      "commit": "940f72bc6687470d86fc6a34c224e4913ba6335c",
+      "patch": "704",
+      "range": [
+        1,
+        500
+      ],
+      "structural_rows": 500,
+      "semantic_rows": 500
     }
   ],
   "next_steps": [
@@ -28449,7 +28460,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T14:23:55.638Z",
+  "updated_at": "2026-12-18T14:24:14.036Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -28465,16 +28476,16 @@
       "next_source_row": 1
     },
     "end_cursor": {
-      "patch": "704",
+      "patch": "705",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 1,
-      "source_rows_structural_checked": 500,
-      "source_rows_semantic_reviewed": 500,
+      "patches_finished": 2,
+      "source_rows_structural_checked": 1000,
+      "source_rows_semantic_reviewed": 1000,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 11,
-      "rows_in_pending_evidence_queue": 11
+      "rows_corrected_and_verified": 18,
+      "rows_in_pending_evidence_queue": 20
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -28485,18 +28496,18 @@
       "accepted": "2026-12-18T14:23:00.187Z",
       "readback": "2026-12-18T14:23:09.534Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T14:23:55.638Z",
-    "actual_to_qa_seconds": 81,
+    "latest_verified_qa_utc": "2026-12-18T14:24:14.036Z",
+    "actual_to_qa_seconds": 100,
     "archived_cues_checked": [
       [
         "v4-cues.jsonl",
-        478,
-        "story000:120:1124",
+        204,
+        "story000:120:1350",
         {
-          "key": "0xE44334D2",
-          "record_id": "story000:120:1124",
-          "filename": "part_00113.mp4",
-          "timecode_s": 82,
+          "key": "0x480CBFB6",
+          "record_id": "story000:120:1350",
+          "filename": "part_00114.mp4",
+          "timecode_s": 5,
           "kind": "tag_added",
           "tag_en": "Mattia",
           "scope": "record-specific V4 sample cue, not full clip QA"
@@ -28504,209 +28515,214 @@
       ],
       [
         "v4-cues.jsonl",
-        376,
-        "story000:120:1022",
+        109,
+        "story000:120:1255",
         {
-          "key": "0xC3202F3C",
-          "record_id": "story000:120:1022",
-          "filename": "part_00113.mp4",
-          "timecode_s": 178,
+          "key": "0x1E36FBCC",
+          "record_id": "story000:120:1255",
+          "filename": "part_00117.mp4",
+          "timecode_s": 11,
+          "kind": "tag_added",
+          "tag_en": "Mattia",
+          "scope": "record-specific V4 sample cue, not full clip QA"
+        }
+      ],
+      [
+        "v4-cues.jsonl",
+        109,
+        "story000:120:1255",
+        {
+          "key": "0x1E36FBCC",
+          "record_id": "story000:120:1255",
+          "filename": "part_00117.mp4",
+          "timecode_s": 11,
+          "kind": "verified_edit",
+          "why": "Cảnh ở cửa quán và câu hỏi trước đó xác nhận đang nói về khách đến, không phải đếm sáu đồ vật.",
+          "scope": "record-specific V4 sample cue, not full clip QA"
+        }
+      ],
+      [
+        "v4-cues.jsonl",
+        122,
+        "story000:120:1268",
+        {
+          "key": "0x06FE7C8C",
+          "record_id": "story000:120:1268",
+          "filename": "part_00119.mp4",
+          "timecode_s": 82,
+          "kind": "tag_reconfirmed",
+          "tag_en": "Jason",
+          "scope": "record-specific V4 sample cue, not full clip QA"
+        }
+      ],
+      [
+        "v4-cues.jsonl",
+        499,
+        "story000:121:294",
+        {
+          "key": "0x5C280D67",
+          "record_id": "story000:121:294",
+          "filename": "part_00144.mp4",
+          "timecode_s": 442,
+          "kind": "tag_added",
+          "tag_en": "Gang Member",
+          "scope": "record-specific V4 sample cue, not full clip QA"
+        }
+      ],
+      [
+        "v4-cues.jsonl",
+        423,
+        "story000:121:218",
+        {
+          "key": "0x8A4AE9AC",
+          "record_id": "story000:121:218",
+          "filename": "part_00145.mp4",
+          "timecode_s": 10,
+          "kind": "tag_added",
+          "tag_en": "Gang Member",
+          "scope": "record-specific V4 sample cue, not full clip QA"
+        }
+      ],
+      [
+        "v4-cues.jsonl",
+        395,
+        "story000:121:190",
+        {
+          "key": "0x88A1F80C",
+          "record_id": "story000:121:190",
+          "filename": "part_00145.mp4",
+          "timecode_s": 154,
+          "kind": "tag_added",
+          "tag_en": "Police",
+          "scope": "record-specific V4 sample cue, not full clip QA"
+        }
+      ],
+      [
+        "v4-cues.jsonl",
+        267,
+        "story000:121:62",
+        {
+          "key": "0xAC3A42E9",
+          "record_id": "story000:121:62",
+          "filename": "part_00145.mp4",
+          "timecode_s": 226,
+          "kind": "tag_added",
+          "tag_en": "Police",
+          "scope": "record-specific V4 sample cue, not full clip QA"
+        }
+      ],
+      [
+        "v4-cues.jsonl",
+        397,
+        "story000:121:192",
+        {
+          "key": "0x31C24893",
+          "record_id": "story000:121:192",
+          "filename": "part_00146.mp4",
+          "timecode_s": 10,
           "kind": "tag_added",
           "tag_en": "Lucia",
           "scope": "record-specific V4 sample cue, not full clip QA"
         }
       ],
       [
-        "v4-cues.jsonl",
-        152,
-        "story000:120:798",
-        {
-          "key": "0x335D2536",
-          "record_id": "story000:120:798",
-          "filename": "part_00114.mp4",
-          "timecode_s": 37,
-          "kind": "tag_added",
-          "tag_en": "Mattia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        261,
-        "story000:120:907",
-        {
-          "key": "0xBAA12AE6",
-          "record_id": "story000:120:907",
-          "filename": "part_00114.mp4",
-          "timecode_s": 61,
-          "kind": "tag_added",
-          "tag_en": "Jason",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        261,
-        "story000:120:907",
-        {
-          "key": "0xBAA12AE6",
-          "record_id": "story000:120:907",
-          "filename": "part_00114.mp4",
-          "timecode_s": 61,
-          "kind": "verified_edit",
-          "why": "Jason vừa nhìn thấy chiếc thuyền Mattia chỉ; câu cảm thán là lời trầm trồ, không miêu tả nó di chuyển dữ dội.",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        379,
-        "story000:120:1025",
-        {
-          "key": "0x322B7002",
-          "record_id": "story000:120:1025",
-          "filename": "part_00115.mp4",
-          "timecode_s": 274,
-          "kind": "tag_added",
-          "tag_en": "Mattia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        344,
-        "story000:120:990",
-        {
-          "key": "0xB8A9AE92",
-          "record_id": "story000:120:990",
-          "filename": "part_00116.mp4",
-          "timecode_s": 34,
-          "kind": "tag_added",
-          "tag_en": "Jason",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        356,
-        "story000:120:1002",
-        {
-          "key": "0x96866F09",
-          "record_id": "story000:120:1002",
-          "filename": "part_00116.mp4",
-          "timecode_s": 58,
-          "kind": "tag_added",
-          "tag_en": "Maleek Rivers",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        132,
-        "story000:120:778",
-        {
-          "key": "0xF2CB24F5",
-          "record_id": "story000:120:778",
-          "filename": "part_00117.mp4",
-          "timecode_s": 7,
-          "kind": "tag_added",
-          "tag_en": "Mattia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        210,
-        "story000:120:856",
-        {
-          "key": "0xB470A841",
-          "record_id": "story000:120:856",
-          "filename": "part_00117.mp4",
-          "timecode_s": 16,
-          "kind": "tag_added",
-          "tag_en": "Mattia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        191,
-        "story000:120:837",
-        {
-          "key": "0x5B482759",
-          "record_id": "story000:120:837",
-          "filename": "part_00118.mp4",
-          "timecode_s": 178,
-          "kind": "tag_added",
-          "tag_en": "Mattia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        445,
-        "story000:120:1091",
-        {
-          "key": "0x64ADB37E",
-          "record_id": "story000:120:1091",
-          "filename": "part_00119.mp4",
-          "timecode_s": 58,
-          "kind": "tag_added",
-          "tag_en": "Mattia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
         "v2-v3-candidates.jsonl",
-        380,
-        "story000:120:1026",
+        446,
+        "story000:121:241",
         {
           "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00023-00024_verified_fixes.tsv",
+          "pinned_report": "context/gameplay_qa/v2_00040-00040_verified_fixes.tsv",
           "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "703",
-          "key": "0x9F97F067",
-          "text": "Hai phụ đề trên du thuyền là hỏi và đáp. When I want it là câu khoe khi muốn dùng, không phải phủ định hoặc phỏng đoán.",
+          "patch": "704",
+          "key": "0xE15A7AF8",
+          "text": "04:40: Andy hỏi có cần đợi không; Lucia vừa cảm ơn Andy đã chở tới viện. Đây là lời cảm kích giữa hai người, không phải phàn nàn.",
           "record_id": null,
-          "clip": "part_00024.mkv",
-          "time": "560",
-          "change_commit": "713ba27b232866636f2837cfa2c6948c3567106a",
+          "clip": "00040",
+          "time": "280",
+          "change_commit": "b1ca414f5af847c7a7c3db35397c0a0cb1c55774",
           "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
         }
       ],
       [
         "v2-v3-candidates.jsonl",
-        215,
-        "story000:120:861",
+        122,
+        "story000:120:1268",
         {
-          "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv",
+          "phase": "V3",
+          "pinned_report": "context/gameplay_qa/v3_00056-00060_tag_evidence.tsv",
           "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "703",
-          "key": "0xDAFA2869",
-          "text": "Lucia vừa từ mô tô nước lên và đang đứng trước váy mượn. Salty là dính nước biển, không phải chỉ có mùi.",
+          "patch": "704",
+          "key": "0x06FE7C8C",
+          "text": "Jason hỏi Lucia đang lo gì; đại từ thân mật trong cảnh riêng",
           "record_id": null,
-          "clip": "part_00025.mkv",
-          "time": "200",
-          "change_commit": "1bef69822d6c5b4678b507013018172f8af81025",
+          "clip": "60",
+          "time": "179.6",
+          "display_tag": "Jason",
+          "display_tag_vi": "Jason",
+          "speaker": "Jason",
+          "listener": "Lucia",
+          "change_commit": null,
           "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
         }
       ],
       [
         "v2-v3-candidates.jsonl",
-        213,
-        "story000:120:859",
+        122,
+        "story000:120:1268",
         {
-          "phase": "V2",
-          "pinned_report": "context/gameplay_qa/v2_00025-00026_verified_fixes.tsv",
+          "phase": "V3",
+          "pinned_report": "context/gameplay_qa/v3_00056-00060_verified_fixes.tsv",
           "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "703",
-          "key": "0x8B23280A",
-          "text": "Câu gọi thẳng Jay trong lúc Jason và Lucia ra sàn nhảy. Moves là điệu nhảy; chưa cần thêm đại từ ở góc tối.",
+          "patch": "704",
+          "key": "0x06FE7C8C",
           "record_id": null,
-          "clip": "part_00025.mkv",
-          "time": "860",
-          "change_commit": "1bef69822d6c5b4678b507013018172f8af81025",
+          "clip": "60",
+          "time": "179.6",
+          "change_commit": "ad04b16ec1fe63c0484ae2d222ec45d64f424345",
+          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
+        }
+      ],
+      [
+        "v2-v3-candidates.jsonl",
+        443,
+        "story000:121:238",
+        {
+          "phase": "V3",
+          "pinned_report": "context/gameplay_qa/v3_00071-00075_tag_evidence.tsv",
+          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
+          "patch": "704",
+          "key": "0x9D139A19",
+          "text": "Cảnh sát đặt câu hỏi, không xác nhận người được nhắc có bạn gái hay bạn cùng nhà",
+          "record_id": null,
+          "clip": "74",
+          "time": "325",
+          "display_tag": "Cop",
+          "display_tag_vi": "Cảnh sát",
+          "speaker": "Cop",
+          "listener": "người dân trong cảnh",
+          "change_commit": null,
+          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
+        }
+      ],
+      [
+        "v2-v3-candidates.jsonl",
+        346,
+        "story000:121:141",
+        {
+          "phase": "V3",
+          "pinned_report": "context/gameplay_qa/v3_00071-00075_tag_evidence.tsv",
+          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
+          "patch": "704",
+          "key": "0x778BD5E0",
+          "text": "Tag Local và SMS Andy đồng thời nhưng là hai nguồn riêng",
+          "record_id": null,
+          "clip": "74",
+          "time": "377",
+          "display_tag": "Local",
+          "display_tag_vi": "Người dân",
+          "speaker": "Local",
+          "listener": "chưa xác định hết",
+          "change_commit": null,
           "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
         }
       ]
