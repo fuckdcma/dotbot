@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "569",
-    "next_source_row": 1
+    "next_source_row": 201
   },
   "counts": {
     "patches_finished": 568,
-    "source_rows_structural_checked": 283999,
-    "source_rows_semantic_reviewed": 283999,
+    "source_rows_structural_checked": 284199,
+    "source_rows_semantic_reviewed": 284199,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 29909,
-    "rows_in_pending_evidence_queue": 26217
+    "rows_corrected_and_verified": 29925,
+    "rows_in_pending_evidence_queue": 26236
   },
   "ledgers": [
     {
@@ -26610,6 +26610,17 @@
       ],
       "structural_rows": 150,
       "semantic_rows": 150
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_569_1_200.json",
+      "commit": "2e54b8181ed3bd4058f46bbe7732df4f05458345",
+      "patch": "569",
+      "range": [
+        1,
+        200
+      ],
+      "structural_rows": 200,
+      "semantic_rows": 200
     }
   ],
   "next_steps": [
@@ -26634,7 +26645,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T13:11:02.478Z",
+  "updated_at": "2026-12-18T13:11:32.141Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -26651,15 +26662,15 @@
     },
     "end_cursor": {
       "patch": "569",
-      "next_source_row": 1
+      "next_source_row": 201
     },
     "delta": {
       "patches_finished": 12,
-      "source_rows_structural_checked": 5900,
-      "source_rows_semantic_reviewed": 5900,
+      "source_rows_structural_checked": 6100,
+      "source_rows_semantic_reviewed": 6100,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 427,
-      "rows_in_pending_evidence_queue": 646
+      "rows_corrected_and_verified": 443,
+      "rows_in_pending_evidence_queue": 665
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -26670,8 +26681,9 @@
       "accepted": "2026-12-18T12:53:12.174Z",
       "readback": "2026-12-18T12:53:17.285Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T13:11:02.478Z",
-    "actual_to_qa_seconds": 1092
+    "latest_verified_qa_utc": "2026-12-18T13:11:32.141Z",
+    "actual_to_qa_seconds": 1121,
+    "cross_reference": "569/8 xác nhận Kitty Litter lab là nơi điều chế chất hư cấu; mạch câu 561/20 và 562/468. Không tự áp cho mọi lab."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
