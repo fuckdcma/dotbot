@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "708",
+    "patch": "709",
     "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 707,
-    "source_rows_structural_checked": 353499,
-    "source_rows_semantic_reviewed": 353499,
+    "patches_finished": 708,
+    "source_rows_structural_checked": 353999,
+    "source_rows_semantic_reviewed": 353999,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 31201,
-    "rows_in_pending_evidence_queue": 27609
+    "rows_corrected_and_verified": 31211,
+    "rows_in_pending_evidence_queue": 27617
   },
   "ledgers": [
     {
@@ -28469,6 +28469,17 @@
       ],
       "structural_rows": 500,
       "semantic_rows": 500
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_708_1_500.json",
+      "commit": "3d9b07e0571b01159ae37ec49f818e5caf9f2c18",
+      "patch": "708",
+      "range": [
+        1,
+        500
+      ],
+      "structural_rows": 500,
+      "semantic_rows": 500
     }
   ],
   "next_steps": [
@@ -28493,7 +28504,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T14:25:15.269Z",
+  "updated_at": "2026-12-18T14:25:35.829Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -28509,16 +28520,16 @@
       "next_source_row": 1
     },
     "end_cursor": {
-      "patch": "708",
+      "patch": "709",
       "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 5,
-      "source_rows_structural_checked": 2500,
-      "source_rows_semantic_reviewed": 2500,
+      "patches_finished": 6,
+      "source_rows_structural_checked": 3000,
+      "source_rows_semantic_reviewed": 3000,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 31,
-      "rows_in_pending_evidence_queue": 28
+      "rows_corrected_and_verified": 41,
+      "rows_in_pending_evidence_queue": 36
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -28529,175 +28540,8 @@
       "accepted": "2026-12-18T14:23:00.187Z",
       "readback": "2026-12-18T14:23:09.534Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T14:25:15.269Z",
-    "actual_to_qa_seconds": 161,
-    "archived_cues_checked": [
-      [
-        "v4-cues.jsonl",
-        98,
-        "story000:124:444",
-        {
-          "key": "0x662618D6",
-          "record_id": "story000:124:444",
-          "filename": "part_01566.mp4",
-          "timecode_s": 274,
-          "kind": "tag_added",
-          "tag_en": "Cal",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        181,
-        "story000:124:527",
-        {
-          "key": "0xB4A97E2B",
-          "record_id": "story000:124:527",
-          "filename": "part_01570.mp4",
-          "timecode_s": 298,
-          "kind": "tag_added",
-          "tag_en": "Lucia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        389,
-        "story000:125:171",
-        {
-          "key": "0xAB4BC998",
-          "record_id": "story000:125:171",
-          "filename": "part_00141.mp4",
-          "timecode_s": 370,
-          "kind": "tag_added",
-          "tag_en": "Mattia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        499,
-        "story000:125:281",
-        {
-          "key": "0xE53ECE91",
-          "record_id": "story000:125:281",
-          "filename": "part_00142.mp4",
-          "timecode_s": 21,
-          "kind": "tag_added",
-          "tag_en": "Jason",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        499,
-        "story000:125:281",
-        {
-          "key": "0xE53ECE91",
-          "record_id": "story000:125:281",
-          "filename": "part_00142.mp4",
-          "timecode_s": 21,
-          "kind": "verified_edit",
-          "why": "Jason nói với Lucia, người vừa ra tù và còn bị giám sát; không phải án tù cho hưởng án treo.",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        404,
-        "story000:125:186",
-        {
-          "key": "0x8F5FCA1E",
-          "record_id": "story000:125:186",
-          "filename": "part_00143.mp4",
-          "timecode_s": 418,
-          "kind": "tag_added",
-          "tag_en": "Jason",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        467,
-        "story000:125:249",
-        {
-          "key": "0x8C6CCD58",
-          "record_id": "story000:125:249",
-          "filename": "part_00143.mp4",
-          "timecode_s": 394,
-          "kind": "tag_added",
-          "tag_en": "Jason",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        404,
-        "story000:125:186",
-        {
-          "key": "0x8F5FCA1E",
-          "record_id": "story000:125:186",
-          "filename": "part_00143.mp4",
-          "timecode_s": 418,
-          "kind": "verified_edit",
-          "why": "Jason nói với Lucia ngay sau khi bị thương, giọng gấp; sửa xưng hô chưa đúng người nghe.",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v4-cues.jsonl",
-        342,
-        "story000:125:124",
-        {
-          "key": "0x68E186CC",
-          "record_id": "story000:125:124",
-          "filename": "part_00144.mp4",
-          "timecode_s": 322,
-          "kind": "tag_added",
-          "tag_en": "Lucia",
-          "scope": "record-specific V4 sample cue, not full clip QA"
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        38,
-        "story000:124:384",
-        {
-          "phase": "V3",
-          "pinned_report": "context/gameplay_qa/v3_00280-00284_tag_evidence.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "707",
-          "key": "0x2C1834CC",
-          "text": "Tag Cal đùa xin xem trước. First dibs là được ưu tiên lượt đầu, không tự khẳng định có quyền pháp lý.",
-          "record_id": null,
-          "clip": "282",
-          "time": "297.5",
-          "display_tag": "Cal",
-          "display_tag_vi": "Cal",
-          "speaker": "Cal",
-          "listener": "",
-          "change_commit": null,
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ],
-      [
-        "v2-v3-candidates.jsonl",
-        38,
-        "story000:124:384",
-        {
-          "phase": "V3",
-          "pinned_report": "context/gameplay_qa/v3_00280-00284_verified_fixes.tsv",
-          "pin": "6bd38f99a69c2410d6a012844582294db0245f6a",
-          "patch": "707",
-          "key": "0x2C1834CC",
-          "record_id": null,
-          "clip": "282",
-          "time": "297.5",
-          "change_commit": "8e4cba53d7a524d31b6e87cb2c6fb7c6b2b546c2",
-          "scope": "Candidate from old verified report; if no record ID, uniquely re-join patch + key to pinned source and exact EN before counting."
-        }
-      ]
-    ]
+    "latest_verified_qa_utc": "2026-12-18T14:25:35.829Z",
+    "actual_to_qa_seconds": 182
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
