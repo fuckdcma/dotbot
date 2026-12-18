@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "564",
-    "next_source_row": 351
+    "patch": "565",
+    "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 563,
-    "source_rows_structural_checked": 281849,
-    "source_rows_semantic_reviewed": 281849,
+    "patches_finished": 564,
+    "source_rows_structural_checked": 281999,
+    "source_rows_semantic_reviewed": 281999,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 29752,
-    "rows_in_pending_evidence_queue": 25963
+    "rows_corrected_and_verified": 29762,
+    "rows_in_pending_evidence_queue": 25984
   },
   "ledgers": [
     {
@@ -26467,6 +26467,17 @@
       ],
       "structural_rows": 170,
       "semantic_rows": 170
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_564_351_500.json",
+      "commit": "d38f62c1588fb3c789977e0b40b17d2ae77fb150",
+      "patch": "564",
+      "range": [
+        351,
+        500
+      ],
+      "structural_rows": 150,
+      "semantic_rows": 150
     }
   ],
   "next_steps": [
@@ -26491,7 +26502,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T13:03:34.111Z",
+  "updated_at": "2026-12-18T13:04:02.937Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -26507,16 +26518,16 @@
       "next_source_row": 101
     },
     "end_cursor": {
-      "patch": "564",
-      "next_source_row": 351
+      "patch": "565",
+      "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 7,
-      "source_rows_structural_checked": 3750,
-      "source_rows_semantic_reviewed": 3750,
+      "patches_finished": 8,
+      "source_rows_structural_checked": 3900,
+      "source_rows_semantic_reviewed": 3900,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 270,
-      "rows_in_pending_evidence_queue": 392
+      "rows_corrected_and_verified": 280,
+      "rows_in_pending_evidence_queue": 413
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -26527,9 +26538,8 @@
       "accepted": "2026-12-18T12:53:12.174Z",
       "readback": "2026-12-18T12:53:17.285Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T13:03:34.111Z",
-    "actual_to_qa_seconds": 643,
-    "cross_reference": "564/301 nối chuỗi Offshore Investment; 564/343 xác nhận nhãn siêu anh hùng trên thẻ đã dịch Cánh Hữu ở một biến thể, không tự áp cho mọi biến thể."
+    "latest_verified_qa_utc": "2026-12-18T13:04:02.937Z",
+    "actual_to_qa_seconds": 672
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
