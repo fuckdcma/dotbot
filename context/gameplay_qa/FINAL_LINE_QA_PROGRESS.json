@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "557",
-    "next_source_row": 1
+    "next_source_row": 101
   },
   "counts": {
     "patches_finished": 556,
-    "source_rows_structural_checked": 277999,
-    "source_rows_semantic_reviewed": 277999,
+    "source_rows_structural_checked": 278099,
+    "source_rows_semantic_reviewed": 278099,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 29476,
-    "rows_in_pending_evidence_queue": 25562
+    "rows_corrected_and_verified": 29482,
+    "rows_in_pending_evidence_queue": 25571
   },
   "ledgers": [
     {
@@ -26159,6 +26159,17 @@
       ],
       "structural_rows": 125,
       "semantic_rows": 125
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_557_1_100.json",
+      "commit": "05b2718e62657ea34e5358621345455968e45875",
+      "patch": "557",
+      "range": [
+        1,
+        100
+      ],
+      "structural_rows": 100,
+      "semantic_rows": 100
     }
   ],
   "next_steps": [
@@ -26183,7 +26194,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T12:48:48.618Z",
+  "updated_at": "2026-12-18T12:49:10.506Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -26200,15 +26211,15 @@
     },
     "end_cursor": {
       "patch": "557",
-      "next_source_row": 1
+      "next_source_row": 101
     },
     "delta": {
       "patches_finished": 15,
-      "source_rows_structural_checked": 7270,
-      "source_rows_semantic_reviewed": 7270,
+      "source_rows_structural_checked": 7370,
+      "source_rows_semantic_reviewed": 7370,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 695,
-      "rows_in_pending_evidence_queue": 704
+      "rows_corrected_and_verified": 701,
+      "rows_in_pending_evidence_queue": 713
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -26219,8 +26230,27 @@
       "accepted": "2026-12-18T12:22:37.185Z",
       "readback": "2026-12-18T12:22:42.406Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T12:48:48.618Z",
-    "actual_to_qa_seconds": 1594
+    "latest_verified_qa_utc": "2026-12-18T12:49:10.506Z",
+    "actual_to_qa_seconds": 1615,
+    "stop_reason": "Dừng trước đệm 2 phút của lượt kế; không đủ thời gian cho một lô đọc–ghi–đọc lại nữa.",
+    "first_commit_verified_utc": "2026-12-18T12:22:42.406Z",
+    "first_commit_seconds_from_entry": 27.334,
+    "first_ready_to_readback_seconds": 17.902,
+    "agent_count": 2,
+    "agent_model": "6.2 Astra; tài khoản không hỗ trợ 6.3 ở hai lần thử trước",
+    "v2_archive_recheck": "543/332, 0xE8946FEC, final:898:20403, part_00053.mkv 00:20; không cộng cue mới.",
+    "tsv_quoted_tab_recovery": "551/332, 0x352D4CCD: TSV thô có tab hợp lệ bên trong trường trích dẫn của hóa đơn; lệnh split tab báo Unsafe TSV alignment. Đã thay bằng trình tách hiểu trường có dấu ngoặc kép, không thay đổi TSV nguồn và không bỏ dòng.",
+    "receipt_check": {
+      "rid": "final:898:24404",
+      "key": "0x352D4CCD",
+      "idok": true,
+      "enok": true,
+      "sourceTabs": 11,
+      "translationTabs": 11
+    },
+    "attach_note": "Lệnh đầu chưa thấy phiên vừa gắn; lệnh tiếp theo đã sử dụng được SQLite chỉ đọc.",
+    "explicit_exclusion_rechecks": "545/283, 549/218, 549/348, 551/334, 551/455",
+    "comparison": "Lượt chẩn đoán liền trước 36.738 s vào lượt → commit đã kiểm chứng, 13.689 s kể từ khi batch sẵn sàng; lượt này 27.334 s và 17.902 s. Không đủ căn cứ quy nguyên nhân gián đoạn cho số agent."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
