@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "562",
-    "next_source_row": 151
+    "next_source_row": 321
   },
   "counts": {
     "patches_finished": 561,
-    "source_rows_structural_checked": 280649,
-    "source_rows_semantic_reviewed": 280649,
+    "source_rows_structural_checked": 280819,
+    "source_rows_semantic_reviewed": 280819,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 29668,
-    "rows_in_pending_evidence_queue": 25837
+    "rows_corrected_and_verified": 29681,
+    "rows_in_pending_evidence_queue": 25854
   },
   "ledgers": [
     {
@@ -26390,6 +26390,17 @@
       ],
       "structural_rows": 150,
       "semantic_rows": 150
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_562_151_320.json",
+      "commit": "521ffa525e074085545f060d94f2ee4c21cc7e90",
+      "patch": "562",
+      "range": [
+        151,
+        320
+      ],
+      "structural_rows": 170,
+      "semantic_rows": 170
     }
   ],
   "next_steps": [
@@ -26414,7 +26425,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T13:00:30.213Z",
+  "updated_at": "2026-12-18T13:00:55.607Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -26431,15 +26442,15 @@
     },
     "end_cursor": {
       "patch": "562",
-      "next_source_row": 151
+      "next_source_row": 321
     },
     "delta": {
       "patches_finished": 5,
-      "source_rows_structural_checked": 2550,
-      "source_rows_semantic_reviewed": 2550,
+      "source_rows_structural_checked": 2720,
+      "source_rows_semantic_reviewed": 2720,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 186,
-      "rows_in_pending_evidence_queue": 266
+      "rows_corrected_and_verified": 199,
+      "rows_in_pending_evidence_queue": 283
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -26450,9 +26461,9 @@
       "accepted": "2026-12-18T12:53:12.174Z",
       "readback": "2026-12-18T12:53:17.285Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T13:00:30.213Z",
-    "actual_to_qa_seconds": 459,
-    "cross_reference": "562/4 cho thấy Courtyard bar được dùng như tên địa điểm; có khả năng nên giữ Courtyard trong 561/137 nhưng chưa chứng minh là cùng quán. 562/124 có nhãn Central West đứng riêng."
+    "latest_verified_qa_utc": "2026-12-18T13:00:55.607Z",
+    "actual_to_qa_seconds": 485,
+    "explicit_exclusion": "562/264 đã sửa từ thuộc danh sách loại trừ."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
