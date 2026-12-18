@@ -22,16 +22,16 @@
     "expected_source_rows": 579493
   },
   "cursor": {
-    "patch": "361",
-    "next_source_row": 376
+    "patch": "362",
+    "next_source_row": 1
   },
   "counts": {
-    "patches_finished": 360,
+    "patches_finished": 361,
     "source_rows_structural_checked": 180499,
-    "source_rows_semantic_reviewed": 180374,
+    "source_rows_semantic_reviewed": 180499,
     "rows_with_exact_gameplay_cue": 81,
-    "rows_corrected_and_verified": 24092,
-    "rows_in_pending_evidence_queue": 16114
+    "rows_corrected_and_verified": 24100,
+    "rows_in_pending_evidence_queue": 16137
   },
   "ledgers": [
     {
@@ -20604,6 +20604,17 @@
       ],
       "structural_rows": 500,
       "semantic_rows": 125
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_361_376_500.json",
+      "commit": "f4908bef1eef01fa3fc87474bced89f0001fb9e0",
+      "patch": "361",
+      "range": [
+        376,
+        500
+      ],
+      "structural_rows": 500,
+      "semantic_rows": 125
     }
   ],
   "next_steps": [
@@ -20628,7 +20639,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T07:06:29.777Z",
+  "updated_at": "2026-12-18T07:06:37.052Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -20638,23 +20649,23 @@
   "last_run": {
     "scheduled_utc": "2026-12-18T06:51:20Z",
     "actual_start_utc": "2026-12-18T06:50:13.414Z",
-    "latest_verified_qa_utc": "2026-12-18T07:06:29.777Z",
-    "updated_utc": "2026-12-18T07:06:29.777Z",
+    "latest_verified_qa_utc": "2026-12-18T07:06:37.052Z",
+    "updated_utc": "2026-12-18T07:06:37.052Z",
     "start_cursor": {
       "patch": "349",
       "next_source_row": 401
     },
     "end_cursor": {
-      "patch": "361",
-      "next_source_row": 376
+      "patch": "362",
+      "next_source_row": 1
     },
     "delta": {
-      "patches_finished": 12,
+      "patches_finished": 13,
       "source_rows_structural_checked": 6000,
-      "source_rows_semantic_reviewed": 5975,
+      "source_rows_semantic_reviewed": 6100,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 634,
-      "rows_in_pending_evidence_queue": 880
+      "rows_corrected_and_verified": 642,
+      "rows_in_pending_evidence_queue": 903
     },
     "notes": "Chốt patch 349; hai bản TSV và ledger đọc lại cùng commit trước cập nhật main. Lượt còn tiếp."
   },
