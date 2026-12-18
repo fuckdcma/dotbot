@@ -15062,7 +15062,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T01:31:21.789Z",
+  "updated_at": "2026-12-18T02:27:24.580Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -15070,30 +15070,30 @@
     "rebuild": "Collect exact keyed rows from V4 progress + pinned archives; only count exact record_id, key and timed cue."
   },
   "last_run": {
-    "scheduled_utc": "2026-12-18T00:51:20Z",
-    "actual_start_utc": "2026-12-18T00:51:36.010Z",
-    "latest_verified_qa_utc": "2026-12-18T01:18:41.318Z",
-    "updated_utc": "2026-12-18T01:18:51.325Z",
-    "schedule_to_qa_seconds": 1641,
-    "actual_to_qa_seconds": 1625,
+    "scheduled_utc": "2026-12-18T01:21:20Z",
+    "actual_start_utc": null,
+    "latest_verified_qa_utc": "2026-12-18T01:31:21.789Z",
+    "updated_utc": "2026-12-18T02:27:24.580Z",
+    "schedule_to_qa_seconds": 601,
+    "actual_to_qa_seconds": null,
     "start_cursor": {
-      "patch": "217",
-      "next_source_row": 401
-    },
-    "end_cursor": {
       "patch": "250",
       "next_source_row": 1
     },
-    "delta": {
-      "patches_finished": 33,
-      "source_rows_structural_checked": 16000,
-      "source_rows_semantic_reviewed": 16100,
-      "rows_with_exact_gameplay_cue": 6,
-      "rows_corrected_and_verified": 3217,
-      "rows_in_pending_evidence_queue": 808
+    "end_cursor": {
+      "patch": "258",
+      "next_source_row": 1
     },
-    "notes": "Qua hết patch 249; sửa bản dịch lệch câu ở patch 222 dòng 200 theo khóa và EN. Nhãn hiển thị V4 được đối chiếu ở các patch 218, 223, 226, 237, 239, 240 bằng báo cáo đã lưu, không xem lại video.",
-    "cutoff_reason": "Không còn đủ đệm để mở nhóm kế tiếp; đã đọc lại mốc tiến độ."
+    "delta": {
+      "patches_finished": 8,
+      "source_rows_structural_checked": 4000,
+      "source_rows_semantic_reviewed": 4000,
+      "rows_with_exact_gameplay_cue": 0,
+      "rows_corrected_and_verified": 1002,
+      "rows_in_pending_evidence_queue": 267
+    },
+    "notes": "Đọc lại và xác minh đã chốt 250–257. Patch 258 trở đi chưa gộp, không tính đề xuất nháp.",
+    "cutoff_reason": "Phiên chuyển trước khi chốt báo cáo; khi nối lại, khung 01:51 cũng đã hết nên không mở lượt ghi muộn."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
