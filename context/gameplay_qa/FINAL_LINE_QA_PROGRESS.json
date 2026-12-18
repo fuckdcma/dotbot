@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "566",
-    "next_source_row": 166
+    "next_source_row": 336
   },
   "counts": {
     "patches_finished": 565,
-    "source_rows_structural_checked": 282664,
-    "source_rows_semantic_reviewed": 282664,
+    "source_rows_structural_checked": 282834,
+    "source_rows_semantic_reviewed": 282834,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 29809,
-    "rows_in_pending_evidence_queue": 26057
+    "rows_corrected_and_verified": 29824,
+    "rows_in_pending_evidence_queue": 26077
   },
   "ledgers": [
     {
@@ -26522,6 +26522,17 @@
       ],
       "structural_rows": 165,
       "semantic_rows": 165
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_566_166_335.json",
+      "commit": "85cb227d2005b065f6957e6b330a4b79b889743a",
+      "patch": "566",
+      "range": [
+        166,
+        335
+      ],
+      "structural_rows": 170,
+      "semantic_rows": 170
     }
   ],
   "next_steps": [
@@ -26546,7 +26557,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T13:06:02.327Z",
+  "updated_at": "2026-12-18T13:06:31.887Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -26563,15 +26574,15 @@
     },
     "end_cursor": {
       "patch": "566",
-      "next_source_row": 166
+      "next_source_row": 336
     },
     "delta": {
       "patches_finished": 9,
-      "source_rows_structural_checked": 4565,
-      "source_rows_semantic_reviewed": 4565,
+      "source_rows_structural_checked": 4735,
+      "source_rows_semantic_reviewed": 4735,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 327,
-      "rows_in_pending_evidence_queue": 486
+      "rows_corrected_and_verified": 342,
+      "rows_in_pending_evidence_queue": 506
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -26582,9 +26593,9 @@
       "accepted": "2026-12-18T12:53:12.174Z",
       "readback": "2026-12-18T12:53:17.285Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T13:06:02.327Z",
-    "actual_to_qa_seconds": 791,
-    "explicit_exclusion": "566/89 đã sửa từ thuộc danh sách loại trừ."
+    "latest_verified_qa_utc": "2026-12-18T13:06:31.887Z",
+    "actual_to_qa_seconds": 821,
+    "cross_reference": "566/228 xác nhận Cooties xuất hiện là tên MV; không khẳng định mọi Cooties cùng thực thể."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
