@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "510",
-    "next_source_row": 281
+    "next_source_row": 366
   },
   "counts": {
     "patches_finished": 509,
-    "source_rows_structural_checked": 254779,
-    "source_rows_semantic_reviewed": 254779,
+    "source_rows_structural_checked": 254864,
+    "source_rows_semantic_reviewed": 254864,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 27980,
-    "rows_in_pending_evidence_queue": 21992
+    "rows_corrected_and_verified": 27982,
+    "rows_in_pending_evidence_queue": 21998
   },
   "ledgers": [
     {
@@ -23948,6 +23948,17 @@
       ],
       "structural_rows": 90,
       "semantic_rows": 90
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_510_281_365.json",
+      "commit": "af4cd7269888b6bf64d673aca28658a95a923698",
+      "patch": "510",
+      "range": [
+        281,
+        365
+      ],
+      "structural_rows": 85,
+      "semantic_rows": 85
     }
   ],
   "next_steps": [
@@ -23972,7 +23983,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T11:25:56.406Z",
+  "updated_at": "2026-12-18T11:26:29.194Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -23989,17 +24000,17 @@
     },
     "end_cursor": {
       "patch": "510",
-      "next_source_row": 281
+      "next_source_row": 366
     },
     "delta": {
       "patches_finished": 2,
-      "source_rows_structural_checked": 1255,
-      "source_rows_semantic_reviewed": 1255,
+      "source_rows_structural_checked": 1340,
+      "source_rows_semantic_reviewed": 1340,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 36,
-      "rows_in_pending_evidence_queue": 86
+      "rows_corrected_and_verified": 38,
+      "rows_in_pending_evidence_queue": 92
     },
-    "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
+    "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả. Đọc main tạm thời không khớp SHA trước cập nhật mốc 510/365; kiểm lại thấy cùng SHA cũ, đối chiếu đủ bản dịch/ledger đã ghi rồi mới ghi riêng cursor.",
     "first_batch": {
       "started": "2026-12-18T11:21:10.709Z",
       "ready": "2026-12-18T11:21:42.970Z",
@@ -24008,7 +24019,7 @@
       "accepted": "2026-12-18T11:22:07.681Z",
       "readback": "2026-12-18T11:22:13.150Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T11:25:56.406Z",
+    "latest_verified_qa_utc": "2026-12-18T11:26:29.194Z",
     "actual_to_qa_seconds": 286
   },
   "pass_id": "vn-register-restart-20261217",
