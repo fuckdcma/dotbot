@@ -23,15 +23,15 @@
   },
   "cursor": {
     "patch": "573",
-    "next_source_row": 181
+    "next_source_row": 251
   },
   "counts": {
     "patches_finished": 572,
-    "source_rows_structural_checked": 286179,
-    "source_rows_semantic_reviewed": 286179,
+    "source_rows_structural_checked": 286249,
+    "source_rows_semantic_reviewed": 286249,
     "rows_with_exact_gameplay_cue": 105,
-    "rows_corrected_and_verified": 30056,
-    "rows_in_pending_evidence_queue": 26505
+    "rows_corrected_and_verified": 30061,
+    "rows_in_pending_evidence_queue": 26519
   },
   "ledgers": [
     {
@@ -26786,6 +26786,17 @@
       ],
       "structural_rows": 80,
       "semantic_rows": 80
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_573_181_250.json",
+      "commit": "b87e36e4afb535c7e0a83ef16df7bcda8a26380e",
+      "patch": "573",
+      "range": [
+        181,
+        250
+      ],
+      "structural_rows": 70,
+      "semantic_rows": 70
     }
   ],
   "next_steps": [
@@ -26810,7 +26821,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-18T13:18:10.556Z",
+  "updated_at": "2026-12-18T13:18:30.395Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -26827,15 +26838,15 @@
     },
     "end_cursor": {
       "patch": "573",
-      "next_source_row": 181
+      "next_source_row": 251
     },
     "delta": {
       "patches_finished": 16,
-      "source_rows_structural_checked": 8080,
-      "source_rows_semantic_reviewed": 8080,
+      "source_rows_structural_checked": 8150,
+      "source_rows_semantic_reviewed": 8150,
       "rows_with_exact_gameplay_cue": 0,
-      "rows_corrected_and_verified": 574,
-      "rows_in_pending_evidence_queue": 934
+      "rows_corrected_and_verified": 579,
+      "rows_in_pending_evidence_queue": 948
     },
     "notes": "Rà nghĩa EN–VI và RECORD SQLite, không xem clip mới; lưu nhóm liền cursor, không dùng nháp làm kết quả.",
     "first_batch": {
@@ -26846,16 +26857,17 @@
       "accepted": "2026-12-18T12:53:12.174Z",
       "readback": "2026-12-18T12:53:17.285Z"
     },
-    "latest_verified_qa_utc": "2026-12-18T13:18:10.556Z",
-    "actual_to_qa_seconds": 1520,
-    "stop_reason": "Dừng trước đệm 2 phút của lượt kế.",
+    "latest_verified_qa_utc": "2026-12-18T13:18:30.395Z",
+    "actual_to_qa_seconds": 1539,
+    "stop_reason": "Dừng trước đệm 2 phút của lượt kế, chừa đủ thời gian đọc lại và bàn giao.",
     "first_commit_verified_utc": "2026-12-18T12:53:17.285Z",
     "first_commit_seconds_from_entry": 26.373,
     "first_ready_to_readback_seconds": 11.794,
     "agent_count_max": 4,
     "agent_model": "6.2 Astra (6.3 chưa khả dụng)",
     "experiment_scope": "Đầu lượt tối đa 2; sau yêu cầu 20:06 VN giao 4 agent chỉ đọc 567–570, một luồng ghi; chưa phải lượt so sánh đủ.",
-    "archived_exact_rechecks": "566/218, 568/98, 569/131, 572/34 và 572/389 thấy cue V4 khớp record; ghi chú 571/291 còn mâu thuẫn cần đối chiếu, không xem clip mới."
+    "archived_exact_rechecks": "566/218, 568/98, 569/131; phát hiện thêm cue V4 khớp record 572/34 và 572/389. Ghi chú 571/291 mâu thuẫn, không xem clip mới.",
+    "followup": "Kiểm tra lại chứng cứ đã lưu 572/389 (tên cửa hàng Stock 305) để giải quyết pending; 571/291 đối chiếu báo cáo V2 trước khi đụng bản dịch."
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
