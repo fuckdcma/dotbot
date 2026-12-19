@@ -1,7 +1,7 @@
 {
   "schema": "dotbot.final-line-qa.v1",
   "phase": "final_line_qa",
-  "status": "in_progress",
+  "status": "completed",
   "started_at": "2026-12-17T03:46:42.717Z",
   "v4_checkpoint": {
     "commit": "bb62839260f285d6317a3a5bbba6124e3742c6c3",
@@ -21,17 +21,14 @@
     "patches": 1159,
     "expected_source_rows": 579493
   },
-  "cursor": {
-    "patch": "1159",
-    "next_source_row": 1
-  },
+  "cursor": null,
   "counts": {
-    "patches_finished": 1158,
-    "source_rows_structural_checked": 578999,
-    "source_rows_semantic_reviewed": 578999,
+    "patches_finished": 1159,
+    "source_rows_structural_checked": 579493,
+    "source_rows_semantic_reviewed": 579493,
     "rows_with_exact_gameplay_cue": 1335,
-    "rows_corrected_and_verified": 36088,
-    "rows_in_pending_evidence_queue": 29998
+    "rows_corrected_and_verified": 36094,
+    "rows_in_pending_evidence_queue": 30003
   },
   "ledgers": [
     {
@@ -33740,13 +33737,22 @@
       ],
       "structural_rows": 500,
       "semantic_rows": 500
+    },
+    {
+      "path": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_1159_1_494.json",
+      "commit": "8d4f524f063feadf283121e7741cddb095bd7bb8",
+      "patch": "1159",
+      "range": [
+        1,
+        494
+      ],
+      "structural_rows": 494,
+      "semantic_rows": 494
     }
   ],
   "next_steps": [
-    "Đọc và đối chiếu từng dòng theo thứ tự patch/row. Tách bộ đếm chạy kiểm tra cấu trúc, đọc nghĩa/ngữ cảnh và khớp cue gameplay; không quy đổi rà mẫu thành QA dòng.",
-    "Nối SQLite read-only bằng record_id + key_hash, xác nhận English và biến thể; so đủ mã điều khiển, placeholder, cột gốc và tag. Không mặc định hai dòng liền nhau cùng cảnh.",
-    "Chỉ chốt sửa tiếng Việt khi đủ nguồn; giữ riêng tagname hiển thị, speaker/listener và dòng mờ; ghi trạng thái pending nếu không đủ bằng chứng. Các sửa trước được giữ trừ khi bằng chứng mới rõ hơn.",
-    "Kiểm toàn dải 001–1159, đọc lại commit cho từng lô; không đổi sang repo ngoài hoặc chèn record chỉ có trong SQLite. Tiếp tục cùng lịch 30 phút, chỉ báo mốc hoặc chặn."
+    "Tra các dòng trạng thái pending trong ledgers và priority_pending; chỉ sửa khi có thêm bằng chứng.",
+    "Không coi lượt rà văn bản là xác nhận đã xem hoặc nghe lại mọi cảnh gameplay."
   ],
   "priority_pending": [
     {
@@ -33764,7 +33770,7 @@
       "reason": "Đối soát 83 chênh lệch English, 2 record SQLite-only và bốn xung đột speaker; các số là kết quả đối soát trước, kiểm lại tại pin."
     }
   ],
-  "updated_at": "2026-12-19T02:57:53.068Z",
+  "updated_at": "2026-12-19T02:58:04.865Z",
   "local_evidence_index": {
     "scope": "V4 evidence only; no whole-clip or whole-game QA",
     "cue_rows": 3193,
@@ -33779,21 +33785,18 @@
       "patch": "1128",
       "next_source_row": 1
     },
-    "end_cursor": {
-      "patch": "1159",
-      "next_source_row": 1
-    },
+    "end_cursor": null,
     "delta": {
-      "patches_finished": 31,
-      "source_rows_structural_checked": 15500,
-      "source_rows_semantic_reviewed": 15500,
+      "patches_finished": 32,
+      "source_rows_structural_checked": 15994,
+      "source_rows_semantic_reviewed": 15994,
       "rows_with_exact_gameplay_cue": 120,
-      "rows_corrected_and_verified": 378,
-      "rows_in_pending_evidence_queue": 155
+      "rows_corrected_and_verified": 384,
+      "rows_in_pending_evidence_queue": 160
     },
     "notes": "Rà nghĩa EN–VI với SQLite; cue là nhãn lưu sẵn, không xem clip mới.",
-    "latest_verified_qa_utc": "2026-12-19T02:57:53.068Z",
-    "actual_to_qa_seconds": 450
+    "latest_verified_qa_utc": "2026-12-19T02:58:04.865Z",
+    "actual_to_qa_seconds": 462
   },
   "pass_id": "vn-register-restart-20261217",
   "translation_style": "Vietnamese colloquial profanity, contextual; no automatic replacement; do not default to đồ chó má",
@@ -34136,5 +34139,8 @@
       "patch": "218–240",
       "verified_rows": 6
     }
-  ]
+  ],
+  "pending_evidence_status": "open",
+  "completed_at": "2026-12-19T02:58:04.864Z",
+  "completion_scope": "Đã rà toàn bộ TSV Anh–Việt, đối chiếu SQLite và cue gameplay có sẵn. Các dòng pending cần bằng chứng bổ sung; không xác nhận đã xem hoặc nghe toàn bộ gameplay."
 }
