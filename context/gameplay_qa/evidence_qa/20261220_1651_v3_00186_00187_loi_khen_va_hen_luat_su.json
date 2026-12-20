@@ -1,0 +1,81 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "069b28f647b74c82f210d581ec3d38585b146cb9",
+  "rows": [
+    {
+      "patch": "926",
+      "row": 410,
+      "key_hash": "0xF12489E1",
+      "record_id": "story000:719:29",
+      "english": "~sl:0:2.62~No. I know exactly who you are.~sl:0.19:2.72~You're the smartest guy in this whole fucking room.~sl:0~You just don't know it yet.",
+      "speaker": "Local",
+      "listener": "người đối diện",
+      "after": "~sl:0:2.62~Không. Tôi biết rõ anh là ai.~sl:0.19:2.72~Cả cái phòng này đéo ai thông minh bằng anh.~sl:0~Chỉ là anh chưa nhận ra thôi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00186.mp4",
+        "clip_sha256": "b6e52ead0a569b30ce5160967e8c1a2db7a774978631f2f27686b867e33542fc",
+        "cue_s": "105.1",
+        "speaker_database": "INFERRED_SELF_INTRO",
+        "voice_decoded": true,
+        "stream_uid": "story000:02EC874000:1649C767",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 100.146,
+          "duration": 7.018,
+          "correlation": 0.5229,
+          "cue": "105.1"
+        },
+        "display_tag": "Local",
+        "metadata_actor": "Eddie Acosta"
+      },
+      "reason": "Local nhấn mạnh lời khen chứ không chửi cái phòng. Chuyển tiếng đệm sang tự nhiên, giữ ngôi và không suy tên người chỉ từ HUD.",
+      "before": "~sl:0:2.62~Không. Tôi biết chính xác anh là ai.~sl:0.19:2.72~Anh là người thông minh nhất trong cái phòng chết tiệt này.~sl:0~Chỉ là anh chưa biết thôi.",
+      "status": "corrected"
+    },
+    {
+      "patch": "871",
+      "row": 485,
+      "key_hash": "0x08A5EE5A",
+      "record_id": "story000:567:3678",
+      "english": "Hey, did you manage to get that meeting with that lawyer?",
+      "speaker": "Lucia",
+      "listener": "Valentina qua điện thoại",
+      "after": "Này, thu xếp gặp luật sư đó được chưa?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00187.mp4",
+        "clip_sha256": "24844360bc95dc5b99645123f86471420b77b02c4b7b639521623d0e394b2391",
+        "cue_s": "91.3",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02C40FE000:07ECA8AB",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 90.935,
+          "duration": 2.997,
+          "correlation": 0.8277,
+          "cue": "91.3"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Lucia hỏi về hẹn luật sư; Valentina mới trả lời có thể gặp và đọc tên. Câu hỏi không xác nhận hẹn đã diễn ra, bản Việt giữ nguyên.",
+      "before": "Này, thu xếp gặp luật sư đó được chưa?",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
