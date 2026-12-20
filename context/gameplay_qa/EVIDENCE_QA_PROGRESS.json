@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T22:52:12.031Z",
+  "updated_at": "2026-12-20T22:52:42.554Z",
   "counts": {
-    "multisource_rows_examined": 1740,
+    "multisource_rows_examined": 1741,
     "corrected": 1000,
-    "keep": 730,
+    "keep": 731,
     "pending_after_review": 10,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 1737,
+    "voice_assets_decoded": 1738,
     "past_pending_rechecked": 30,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -279,7 +279,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0521_v3_210_fitness_reactions.json",
     "context/gameplay_qa/evidence_qa/20261221_0551_v3_213_214_social_phone_greetings.json",
     "context/gameplay_qa/evidence_qa/20261221_0551_v3_215_phone_smalltalk.json",
-    "context/gameplay_qa/evidence_qa/20261221_0551_v3_216_phone_joke.json"
+    "context/gameplay_qa/evidence_qa/20261221_0551_v3_216_phone_joke.json",
+    "context/gameplay_qa/evidence_qa/20261221_0551_v3_219_polite_excuse_me.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -2032,23 +2033,24 @@
     "story000:567:2885",
     "story000:567:2615",
     "story000:567:381",
-    "story000:567:1750"
+    "story000:567:1750",
+    "story000:878:845"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T22:51:20Z",
-    "scope": "V3 216: cuộc gọi bạn bè đùa khẩn cấp vì chán, direct cảnh và lời nối xác nhận câu đùa; kiểm OGG exact và giữ biệt danh",
+    "scope": "V3 219: lời xin phép nhường đường độc lập, tag Jason và exact voice; giữ câu hiện hành",
     "delta": {
-      "multisource_rows_examined": 2,
-      "corrected": 2,
-      "keep": 0,
+      "multisource_rows_examined": 1,
+      "corrected": 0,
+      "keep": 1,
       "pending_after_review": 0,
-      "voice_assets_decoded": 2,
+      "voice_assets_decoded": 1,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "9f33c0e1d8f75e6f04a0d8712338b49c36245269"
+    "parent": "d3f248a69b39a3ab1378e60e30f5b5252ec3954d"
   },
   "ui_source_conflicts": [
     {
@@ -3806,7 +3808,8 @@
     "story000:567:2885",
     "story000:567:2615",
     "story000:567:381",
-    "story000:567:1750"
+    "story000:567:1750",
+    "story000:878:845"
   ],
   "unresolved_records": [
     {
