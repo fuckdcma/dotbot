@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T22:34:48.098Z",
+  "updated_at": "2026-12-20T22:35:21.324Z",
   "counts": {
-    "multisource_rows_examined": 1675,
-    "corrected": 964,
+    "multisource_rows_examined": 1676,
+    "corrected": 965,
     "keep": 701,
     "pending_after_review": 10,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 1672,
+    "voice_assets_decoded": 1673,
     "past_pending_rechecked": 30,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -261,7 +261,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0521_v3_186_187_drinks_beach_sports.json",
     "context/gameplay_qa/evidence_qa/20261221_0521_v3_188_valet_customer_service.json",
     "context/gameplay_qa/evidence_qa/20261221_0521_v3_187_189_hotel_pillows_and_staff.json",
-    "context/gameplay_qa/evidence_qa/20261221_0521_v3_191_gym_intro_and_member_registration.json"
+    "context/gameplay_qa/evidence_qa/20261221_0521_v3_191_gym_intro_and_member_registration.json",
+    "context/gameplay_qa/evidence_qa/20261221_0521_v3_188_reception_greeting.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -1949,23 +1950,24 @@
     "story000:82:503",
     "story000:82:596",
     "story000:82:811",
-    "story000:82:933"
+    "story000:82:933",
+    "story000:371:114"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T22:21:20Z",
-    "scope": "V3 191: lời chào, giới thiệu J-Wang và giao tiếp đăng ký tập gym, direct tag và production khác trường được ghi đúng, audio từng biến thể",
+    "scope": "V3 188: câu chào hỏi lịch hẹn thông thường của lễ tân; tag Receptionist, actor script không đặt tên, exact key/voice",
     "delta": {
-      "multisource_rows_examined": 5,
-      "corrected": 4,
-      "keep": 1,
+      "multisource_rows_examined": 1,
+      "corrected": 1,
+      "keep": 0,
       "pending_after_review": 0,
-      "voice_assets_decoded": 5,
+      "voice_assets_decoded": 1,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "6038fbe15a8cc5c84813cf0ad68ef91df9f8d622"
+    "parent": "989d8e2ab42da23a49d00dc74bfe7a90639ab9a3"
   },
   "ui_source_conflicts": [
     {
@@ -3658,7 +3660,8 @@
     "story000:82:503",
     "story000:82:596",
     "story000:82:811",
-    "story000:82:933"
+    "story000:82:933",
+    "story000:371:114"
   ],
   "unresolved_records": [
     {
