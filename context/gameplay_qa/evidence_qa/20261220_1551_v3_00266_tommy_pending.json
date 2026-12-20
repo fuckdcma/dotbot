@@ -1,0 +1,51 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "9cdba4db5bfce0698d914ceb705625cfec8638d1",
+  "rows": [
+    {
+      "patch": "699",
+      "row": 201,
+      "key_hash": "0xAAE3A146",
+      "record_id": "story000:117:18",
+      "english": "Yeah. Let's just, uh... leave him out of this.",
+      "speaker": "Lucia",
+      "listener": "Giorgio (nhãn ở câu trước và sau; metadata ghi Dardan)",
+      "after": "Ừ. Thì, ờ... đừng lôi thằng bé vào chuyện này.",
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_699_1_500.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00266.mp4",
+        "clip_sha256": "86e674a6ac1c0804d167037e822de5d695c71b704b4cfb3e68f9b2d470eace20",
+        "cue_s": "444–453; câu mục tiêu hiện 448.1/449.3",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0246B06000:1E1F2994",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 446.227,
+          "duration": 3.333,
+          "correlation": 0.8232,
+          "cue": "448.68"
+        },
+        "display_tag": "Lucia",
+        "metadata_listener": "Dardan",
+        "prior_en_exact": "And you have a son, no? I have seen his picture. So cute."
+      },
+      "reason": "Giorgio hỏi về con trai và nói đã xem ảnh; Lucia lập tức yêu cầu đừng lôi thằng bé vào. V3 và voice khớp nên đóng mục chờ người được nhắc. Bản dịch hiện tại đúng; không khẳng định mã/tên Dardan là Giorgio hay tự đổi dữ liệu gốc.",
+      "before": "Ừ. Thì, ờ... đừng lôi thằng bé vào chuyện này.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 1,
+    "corrected": 0,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 1,
+    "past_pending_rechecked": 1,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
