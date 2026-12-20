@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T21:36:03.930Z",
+  "updated_at": "2026-12-20T21:36:49.725Z",
   "counts": {
-    "multisource_rows_examined": 1325,
+    "multisource_rows_examined": 1328,
     "corrected": 763,
-    "keep": 552,
+    "keep": 555,
     "pending_after_review": 10,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 1322,
+    "voice_assets_decoded": 1325,
     "past_pending_rechecked": 30,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -210,7 +210,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0421_v3_99_100_sport_and_sleep_banter.json",
     "context/gameplay_qa/evidence_qa/20261221_0421_v3_101_103_personal_conversation.json",
     "context/gameplay_qa/evidence_qa/20261221_0421_v3_105_106_108_home_and_banter.json",
-    "context/gameplay_qa/evidence_qa/20261221_0421_v3_105_friends_reunion.json"
+    "context/gameplay_qa/evidence_qa/20261221_0421_v3_105_friends_reunion.json",
+    "context/gameplay_qa/evidence_qa/20261221_0421_v3_105_110_greetings_actual_branch.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -1548,23 +1549,26 @@
     "story000:272:185",
     "story000:272:279",
     "story000:272:140",
-    "story000:272:141"
+    "story000:272:141",
+    "story000:272:62",
+    "story000:266:243",
+    "story000:266:521"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T21:21:20Z",
-    "scope": "V3 105 friend call and reunion greeting/catchup, witnessed speaker and addressee, exact record and individual voice with strong filters/segments. No task-related or adult contextual content.",
+    "scope": "V3 105 direct separately tagged reply and V3 110 personal phone introduction (actual CONV_115_0049 branch, alternate 0114 excluded), exact individual original OGG and direct frame.",
     "delta": {
-      "multisource_rows_examined": 7,
-      "corrected": 6,
-      "keep": 1,
+      "multisource_rows_examined": 3,
+      "corrected": 0,
+      "keep": 3,
       "pending_after_review": 0,
-      "voice_assets_decoded": 7,
+      "voice_assets_decoded": 3,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "5b4c49945fb06030896677c2805b0de94be75ede"
+    "parent": "d97a95fa51365b6c8347d72a6e8715eb3cd91f1b"
   },
   "ui_source_conflicts": [
     {
@@ -2907,7 +2911,10 @@
     "story000:272:185",
     "story000:272:279",
     "story000:272:140",
-    "story000:272:141"
+    "story000:272:141",
+    "story000:272:62",
+    "story000:266:243",
+    "story000:266:521"
   ],
   "unresolved_records": [
     {
