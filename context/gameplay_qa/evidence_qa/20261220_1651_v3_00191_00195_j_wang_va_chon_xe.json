@@ -1,0 +1,81 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "f3d8359ccee860a5181b8ed51a7a1545fd4c7691",
+  "rows": [
+    {
+      "patch": "669",
+      "row": 465,
+      "key_hash": "0xCE9203E7",
+      "record_id": "story000:82:57",
+      "english": "~sl:0:1.81~Over here we got the tanning room.~sl:0.73:2.52~I got the best guy with the spray, he comes over to the house,~sl:0.45~but, you know, some of the guys like to keep up that glow.",
+      "speaker": "Jalen",
+      "listener": "Jason",
+      "after": "~sl:0:1.81~Bên này là phòng làm da nâu.~sl:0.73:2.52~Tôi có một anh làm dịch vụ phun nâu da rất giỏi, đến tận nhà luôn,~sl:0.45~cơ mà mấy anh ở đây cũng thích giữ màu da nâu bóng thế này.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00191.mp4",
+        "clip_sha256": "72b557aac78f8859bd31e97f3240e5aa338279f0ef87626ad7fa981d5c58f09b",
+        "cue_s": "320.8/324/327",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0236F95000:0174D9DC",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 320.33,
+          "duration": 8.013,
+          "correlation": 0.2846,
+          "cue": "320.8/325"
+        },
+        "display_tag": "J-Wang",
+        "metadata_actor": "Jalen"
+      },
+      "reason": "Phân biệt phòng làm da nâu với dịch vụ phun nâu tại nhà. Bỏ chữ ‘ở đây’ gắn nhầm với việc phải giữ màu da trong phòng.",
+      "before": "~sl:0:1.81~Đằng này là phòng làm rám da.~sl:0.73:2.52~Tôi quen một tay phun rám da rất giỏi, anh ấy tới tận nhà,~sl:0.45~nhưng vài người vẫn thích giữ làn da rám nắng ở đây.",
+      "status": "corrected"
+    },
+    {
+      "patch": "1051",
+      "row": 407,
+      "key_hash": "0x084CDAF3",
+      "record_id": "story000:877:681",
+      "english": "Okay, I want this one.",
+      "speaker": "Lucia",
+      "listener": "Rob",
+      "after": "Được, lấy chiếc này.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00195.mp4",
+        "clip_sha256": "dd6757b7c69701798dfb24ad973eee41bb4a0aeba3fbeb76071a5df42f006c2a",
+        "cue_s": "12.8/15/17",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031BA89000:0E13370C",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 10.968,
+          "duration": 2.14,
+          "correlation": 0.8407,
+          "cue": "12.8"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Giữ ‘chiếc này’: HUD xác nhận Lucia chọn một chiếc xe cho Jason, Rob lên tiếng đáp.",
+      "before": "Được, lấy chiếc này.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
