@@ -1,0 +1,140 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "8fac47d58e27f23fc6e80ab05d15da2603f6a9c9",
+  "rows": [
+    {
+      "patch": "871",
+      "row": 395,
+      "key_hash": "0x0A0FE85F",
+      "record_id": "story000:567:3588",
+      "english": "Uh, hello?",
+      "speaker": "Lucia",
+      "listener": "Linda",
+      "after": "Ờ, a lô?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00095.mp4",
+        "clip_sha256": "b3e73d084492d3cd33181d441838a120ad1a628584060062d2eb7bc08c9087b7",
+        "cue_s": "177.3",
+        "observed_at_s": [
+          177.3,
+          177.5,
+          177.7,
+          177.9
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_314_0339",
+        "voice_decoded": true,
+        "voice_sha256": "d16ddf4b2e075fc3f89ed79819ff6577842f9ffe5819edb8913b0a36a04dd37d",
+        "stream_uid": "story000:02C35F5000:16373B80",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 177.1652,
+          "correlation": 0.8822,
+          "support": 36,
+          "gap": 0.6213
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": ""
+      },
+      "reason": "Stand-alone phone greeting, exact Lucia tag and voice; natural current.",
+      "before": "Ờ, a lô?",
+      "status": "keep"
+    },
+    {
+      "patch": "866",
+      "row": 349,
+      "key_hash": "0xBCEA414D",
+      "record_id": "story000:567:1042",
+      "english": "Okay, then. See you on rent day.",
+      "speaker": "Linda",
+      "listener": "Lucia",
+      "after": "Được rồi. Hẹn gặp hôm đóng tiền phòng nhé.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00095.mp4",
+        "clip_sha256": "b3e73d084492d3cd33181d441838a120ad1a628584060062d2eb7bc08c9087b7",
+        "cue_s": "218.6",
+        "observed_at_s": [
+          218.6,
+          219,
+          219.6,
+          220.4,
+          221.2
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_314_0339",
+        "voice_decoded": true,
+        "voice_sha256": "2092d2a7d4cc0719b173d1aca1f6ff8574869ece8e17dea858d9fde4c387e8d7",
+        "stream_uid": "story000:02C35F5000:190DF88A",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 218.3124,
+          "correlation": 0.7063,
+          "support": 110,
+          "gap": 0.5579,
+          "secondary": 0.6735
+        },
+        "display_tag": "Linda",
+        "metadata_actor": "Linda",
+        "listener_metadata": ""
+      },
+      "reason": "Motel rent-day sign-off; conversational and context specific without inferring kinship.",
+      "before": "Được rồi. Gặp vào ngày đóng tiền thuê.",
+      "status": "corrected"
+    },
+    {
+      "patch": "868",
+      "row": 86,
+      "key_hash": "0xD3B47393",
+      "record_id": "story000:567:1779",
+      "english": "Only time they clean those rooms is if someone dies in them.",
+      "speaker": "Jason",
+      "listener": "Lucia",
+      "after": "Mấy phòng đó phải có người chết trong đó thì họ mới chịu dọn.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00095.mp4",
+        "clip_sha256": "b3e73d084492d3cd33181d441838a120ad1a628584060062d2eb7bc08c9087b7",
+        "cue_s": "232",
+        "observed_at_s": [
+          232,
+          232.5
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_314_0397",
+        "voice_decoded": true,
+        "voice_sha256": "c460559372069dee12c80ea1b905699833058b1f1054c261fa98a92eccb843c6",
+        "stream_uid": "story000:02C3666000:19A9CAC2",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 230.9121,
+          "correlation": 0.9557,
+          "support": 110,
+          "gap": 0.8348
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": ""
+      },
+      "reason": "Standalone dark joke about motel cleanliness, preserves only-if emphasis, no methods or action.",
+      "before": "Họ chỉ dọn mấy phòng đó khi có người chết trong phòng.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 2,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
