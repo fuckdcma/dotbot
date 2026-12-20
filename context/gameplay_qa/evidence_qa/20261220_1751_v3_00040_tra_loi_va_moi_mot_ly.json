@@ -1,0 +1,145 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "e74f93692d175622f8005e47a7728603c246e126",
+  "rows": [
+    {
+      "patch": "972",
+      "row": 462,
+      "key_hash": "0x8BFCE32D",
+      "record_id": "story000:842:2290",
+      "english": "~sl:0:1.65~That's just... how I make my money.",
+      "speaker": "Jason",
+      "listener": "Andy",
+      "after": "~sl:0:1.65~Tôi chỉ... kiếm sống bằng cách đó thôi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00040.mp4",
+        "clip_sha256": "49d4a16bbcabbcb4bfefbce92212e9201c7990d82d6fb1eaedbb10978b98ae41",
+        "cue_s": "21/21.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:03185B1000:178E6675",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 20.15,
+          "duration": 1.7,
+          "correlation": 0.5686,
+          "cue": "21.5"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason"
+      },
+      "reason": "Giữ lời Jason giải thích, không cụ thể hóa cách kiếm tiền ngoài câu nguồn.",
+      "before": "~sl:0:1.65~Chỉ là... cách tôi kiếm tiền.",
+      "status": "corrected"
+    },
+    {
+      "patch": "970",
+      "row": 22,
+      "key_hash": "0x969CA456",
+      "record_id": "story000:842:850",
+      "english": "Can I buy you a drink?",
+      "speaker": "Jason",
+      "listener": "Andy",
+      "after": "Tôi mời một ly được không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00040.mp4",
+        "clip_sha256": "49d4a16bbcabbcb4bfefbce92212e9201c7990d82d6fb1eaedbb10978b98ae41",
+        "cue_s": "25.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:03185C5000:19F7F2E5",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 25.185,
+          "duration": 0.833,
+          "correlation": 0.8459,
+          "cue": "25.5"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason"
+      },
+      "reason": "Jason chủ động mời đồ uống; lược ‘cậu’ trong câu lịch sự, vì chưa có lời Jason xác nhận cách gọi đó.",
+      "before": "Mời cậu một ly được không?",
+      "status": "corrected"
+    },
+    {
+      "patch": "968",
+      "row": 396,
+      "key_hash": "0x895789CC",
+      "record_id": "story000:842:224",
+      "english": "Yeah. That would be nice.",
+      "speaker": "Andy",
+      "listener": "Jason",
+      "after": "Ừ, được chứ.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00040.mp4",
+        "clip_sha256": "49d4a16bbcabbcb4bfefbce92212e9201c7990d82d6fb1eaedbb10978b98ae41",
+        "cue_s": "28",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:03185C5000:0F9467AD",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 26.261,
+          "duration": 1.845,
+          "correlation": 0.4668,
+          "cue": "28.0"
+        },
+        "display_tag": "Andy",
+        "metadata_actor": "Andy"
+      },
+      "reason": "Andy chấp nhận lời mời; tự nhiên hơn ‘thế thì hay’.",
+      "before": "Ừ. Thế thì hay.",
+      "status": "corrected"
+    },
+    {
+      "patch": "973",
+      "row": 203,
+      "key_hash": "0x7B226D62",
+      "record_id": "story000:842:2531",
+      "english": "Just a beer.",
+      "speaker": "Andy",
+      "listener": "Jason",
+      "after": "Bia thôi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00040.mp4",
+        "clip_sha256": "49d4a16bbcabbcb4bfefbce92212e9201c7990d82d6fb1eaedbb10978b98ae41",
+        "cue_s": "29.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:03185C5000:0315D5A7",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 29.056,
+          "duration": 0.662,
+          "correlation": 0.6235,
+          "cue": "29.5"
+        },
+        "display_tag": "Andy",
+        "metadata_actor": "Andy"
+      },
+      "reason": "A beer không xác định chai hay ly; Andy chỉ nói chọn bia.",
+      "before": "Một chai bia thôi.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 4,
+    "keep": 0,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
