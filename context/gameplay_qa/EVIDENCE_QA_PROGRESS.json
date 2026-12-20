@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T10:07:46.122Z",
+  "updated_at": "2026-12-20T10:08:35.268Z",
   "counts": {
-    "multisource_rows_examined": 314,
-    "corrected": 170,
-    "keep": 133,
+    "multisource_rows_examined": 321,
+    "corrected": 175,
+    "keep": 135,
     "pending_after_review": 11,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 314,
+    "voice_assets_decoded": 321,
     "past_pending_rechecked": 24,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -101,7 +101,8 @@
     "context/gameplay_qa/evidence_qa/20261220_1651_v3_00191_00195_j_wang_va_chon_xe.json",
     "context/gameplay_qa/evidence_qa/20261220_1651_v3_00117_lorena_lucia_va_tommy.json",
     "context/gameplay_qa/evidence_qa/20261220_1651_v3_00149_00151_di_bo_va_dien_thoai_jason.json",
-    "context/gameplay_qa/evidence_qa/20261220_1651_v3_00054_00062_00149_00151_phan_biet_luot_noi.json"
+    "context/gameplay_qa/evidence_qa/20261220_1651_v3_00054_00062_00149_00151_phan_biet_luot_noi.json",
+    "context/gameplay_qa/evidence_qa/20261220_1651_v3_00191_00195_luot_noi_lien_ke.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -428,24 +429,31 @@
     "story000:88:514",
     "story000:88:505",
     "story000:1080:4",
-    "story000:838:481"
+    "story000:838:481",
+    "story000:82:246",
+    "story000:82:289",
+    "story000:82:645",
+    "story000:82:770",
+    "story000:82:616",
+    "story000:877:193",
+    "story000:877:635"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T09:51:20Z",
     "began_utc": "2026-12-20T09:51:30.676Z",
-    "scope": "Kiểm từng file voice với caption V3, ngữ cảnh di chuyển và xưng hô. Không nhận nhầm người nói chỉ vì dùng lại cùng câu hoặc cùng cảnh.",
+    "scope": "Các câu liên tiếp J-Wang/Jason tại phòng tập và Rob/Lucia khi nhận xe. Chỉ chọn bản introdu​ce và câu Jay đúng stream, không gộp bản reintroduce hoặc voice cùng chữ.",
     "delta": {
-      "multisource_rows_examined": 10,
+      "multisource_rows_examined": 7,
       "corrected": 5,
-      "keep": 5,
+      "keep": 2,
       "pending_after_review": 0,
-      "voice_assets_decoded": 10,
+      "voice_assets_decoded": 7,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "6c54474d8dc49ba656e55da28b002a31c42dce63"
+    "parent": "387c844ca7c2e7f52877e7b97d97f9fea9274d73"
   },
   "ui_source_conflicts": [
     {
@@ -776,7 +784,14 @@
     "story000:88:514",
     "story000:88:505",
     "story000:1080:4",
-    "story000:838:481"
+    "story000:838:481",
+    "story000:82:246",
+    "story000:82:289",
+    "story000:82:645",
+    "story000:82:770",
+    "story000:82:616",
+    "story000:877:193",
+    "story000:877:635"
   ],
   "unresolved_records": [
     {
