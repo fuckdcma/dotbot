@@ -1,0 +1,225 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "42a4d25b6788d3d14aaa4715f4f0e20e32e45304",
+  "rows": [
+    {
+      "patch": "713",
+      "row": 65,
+      "key_hash": "0x8D501B04",
+      "record_id": "story000:127:444",
+      "english": "So what now? They bring him back here?",
+      "speaker": "Lucia",
+      "listener": "Jason",
+      "after": "Thế giờ sao? Họ đưa đứa bé về đây à?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00267.mp4",
+        "clip_sha256": "f85204ce6cee1d4f4a03f1f17cdda717a8930b61bbae8956780eeebdebad7ff3",
+        "cue_s": "410.8",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:024EE15000:0D58AE13",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 408.402,
+          "duration": 2.467,
+          "correlation": 0.4857,
+          "cue": "410.8"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Jason vừa nói cô ấy sinh con, Mattia vui, rồi nói họ định rời thành phố. Lucia hỏi về em bé, không gọi một đàn ông trưởng thành là ‘anh ta’, không suy danh tính riêng của bé.",
+      "before": "Thế giờ sao? Họ đưa anh ta về đây à?",
+      "status": "corrected"
+    },
+    {
+      "patch": "766",
+      "row": 235,
+      "key_hash": "0x4FD12216",
+      "record_id": "story000:310:647",
+      "english": "~sl:0:1.79~Stop fucking around, Giorgio.~sl:0.04~You need to bring me that hard drive. Now.",
+      "speaker": "Camila",
+      "listener": "Giorgio",
+      "after": "~sl:0:1.79~Đừng có giỡn mặt, Giorgio.~sl:0.04~Đem cái ổ cứng đến cho tôi. Ngay.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00274.mp4",
+        "clip_sha256": "3c2beb41e11fdbfe51e6617288cbf74a46ac4babc73c950bc17e65515f485fcc",
+        "cue_s": "467.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02772C9000:0658C109",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 466.637,
+          "duration": 4.18,
+          "correlation": 0.6149,
+          "cue": "467.5"
+        },
+        "display_tag": "Camila",
+        "metadata_actor": "Camila Fuentes"
+      },
+      "reason": "Trong cuộc hẹn Camila cắt lời và gọi đích danh Giorgio. Giữ giọng ra lệnh gắt mà không tự gán mày–tao giữa hai người hay cho Contact.",
+      "before": "~sl:0:1.79~Đừng giỡn nữa, Giorgio.~sl:0.04~Mày phải đem cái ổ cứng tới. Ngay.",
+      "status": "corrected"
+    },
+    {
+      "patch": "664",
+      "row": 180,
+      "key_hash": "0x3CCA1787",
+      "record_id": "story000:77:616",
+      "english": "Bags. Now use it.",
+      "speaker": "Andrea",
+      "listener": "người trong nhóm; không chỉ định riêng khi chưa có tag",
+      "after": "Túi kìa. Giờ dùng đi.",
+      "hold": false,
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_664_1_500.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00250.mp4",
+        "clip_sha256": "b46c800d176658c961bbf8e06c5af76fde77a89d0446f7f94f182a78aaa51c7b",
+        "cue_s": "4.6",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02315FC000:1CBFFC42",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 4.461,
+          "correlation": 0.7538,
+          "peak_separation": 0.5784,
+          "active": null
+        },
+        "display_tag": "Andrea"
+      },
+      "reason": "V3 thấy lời Andrea rồi mới đến hai lượt báo túi đang tới. Metadata cùng cuộc thoại cho thấy ‘it’ nối việc cả nhóm vừa thử; không phải số ít của ‘bags’. Đưa lời gọi sự chú ý về tiếng Việt tự nhiên, không tự thêm thao tác.",
+      "before": "Mấy cái túi. Giờ dùng nó đi.",
+      "status": "corrected"
+    },
+    {
+      "patch": "663",
+      "row": 444,
+      "key_hash": "0x28578EAD",
+      "record_id": "story000:77:380",
+      "english": "Almost.",
+      "speaker": "Jason",
+      "listener": null,
+      "after": "Suýt nữa.",
+      "hold": true,
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_663_1_500.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00250.mp4",
+        "clip_sha256": "b46c800d176658c961bbf8e06c5af76fde77a89d0446f7f94f182a78aaa51c7b",
+        "cue_s": "11.255 audio, khung 9–13.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:023267B000:18484D96",
+        "voice_variation": "6",
+        "waveform_comparison": {
+          "start": 11.255,
+          "correlation": 0.3982,
+          "peak_separation": 0.1472,
+          "active": {
+            "peak": 0.4787,
+            "support": 26,
+            "offset": 11.2545,
+            "evidence": [
+              [
+                11.2545,
+                0.4787,
+                0.362,
+                0.35,
+                0.2384,
+                1
+              ],
+              [
+                11.2545,
+                0.4094,
+                0.412,
+                0.3,
+                0.1794,
+                1
+              ],
+              [
+                11.2545,
+                0.4067,
+                0.42,
+                0.25,
+                0.1704,
+                1
+              ],
+              [
+                11.2545,
+                0.4064,
+                0.462,
+                0.25,
+                0.178,
+                1
+              ],
+              [
+                11.2545,
+                0.4058,
+                0.42,
+                0.2,
+                0.1336,
+                1
+              ],
+              [
+                11.2545,
+                0.405,
+                0.512,
+                0.2,
+                0.1773,
+                1
+              ],
+              [
+                11.2545,
+                0.4049,
+                0.42,
+                0.1,
+                0.0543,
+                1
+              ],
+              [
+                11.2545,
+                0.4022,
+                0.42,
+                0.15,
+                0.0662,
+                1
+              ],
+              [
+                11.2545,
+                0.4006,
+                0.562,
+                0.15,
+                0.1749,
+                1
+              ]
+            ]
+          }
+        },
+        "display_tag": null
+      },
+      "reason": "Voice Jason khớp trong cảnh có nhiều lượt chồng nhau, nhưng không có phụ đề riêng hay động tác rõ tại đúng mốc. Cụm câu dự phòng trong master không chốt nghĩa ‘sắp xong’ hay ‘suýt nữa’; giữ chờ.",
+      "before": "Suýt nữa.",
+      "status": "pending_after_review"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 3,
+    "keep": 0,
+    "pending_after_review": 1,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 2,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
