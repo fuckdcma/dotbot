@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T22:04:44.426Z",
+  "updated_at": "2026-12-20T22:05:38.056Z",
   "counts": {
-    "multisource_rows_examined": 1540,
-    "corrected": 881,
-    "keep": 649,
+    "multisource_rows_examined": 1542,
+    "corrected": 882,
+    "keep": 650,
     "pending_after_review": 10,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 1537,
+    "voice_assets_decoded": 1539,
     "past_pending_rechecked": 30,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -234,7 +234,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0451_v3_131_133_music_backstage_and_friends.json",
     "context/gameplay_qa/evidence_qa/20261221_0451_v3_126_exact_group_call_introductions.json",
     "context/gameplay_qa/evidence_qa/20261221_0451_v3_132_135_food_family_and_restaurant.json",
-    "context/gameplay_qa/evidence_qa/20261221_0451_v3_132_fast_food_order.json"
+    "context/gameplay_qa/evidence_qa/20261221_0451_v3_132_fast_food_order.json",
+    "context/gameplay_qa/evidence_qa/20261221_0451_v3_132_restaurant_handover.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -1787,23 +1788,25 @@
     "story000:275:121",
     "story000:275:690",
     "story000:275:736",
-    "story000:275:735"
+    "story000:275:735",
+    "story000:275:96",
+    "story000:275:469"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T21:51:20Z",
-    "scope": "V3 132 exact ordinary fast-food order; direct table cups distinction, actual Junior and Daddy Rooster context, clerk display tag and source actor kept distinct; original voice matched.",
+    "scope": "V3 132 exact ordinary clerk handoff, direct food delivery context and original OGG; append independently verified Story Memory relationship/context anchors only.",
     "delta": {
-      "multisource_rows_examined": 8,
-      "corrected": 6,
-      "keep": 2,
+      "multisource_rows_examined": 2,
+      "corrected": 1,
+      "keep": 1,
       "pending_after_review": 0,
-      "voice_assets_decoded": 8,
+      "voice_assets_decoded": 2,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "142794b6230256117034baac111cf0acf3bc148e"
+    "parent": "60abfab89119448d03ec758a32488d2bb2d18e4d"
   },
   "ui_source_conflicts": [
     {
@@ -3361,7 +3364,9 @@
     "story000:275:121",
     "story000:275:690",
     "story000:275:736",
-    "story000:275:735"
+    "story000:275:735",
+    "story000:275:96",
+    "story000:275:469"
   ],
   "unresolved_records": [
     {
