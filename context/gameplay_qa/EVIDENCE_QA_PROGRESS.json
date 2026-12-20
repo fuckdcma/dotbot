@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T18:13:07.950Z",
+  "updated_at": "2026-12-20T18:15:10.878Z",
   "counts": {
-    "multisource_rows_examined": 632,
-    "corrected": 365,
-    "keep": 259,
+    "multisource_rows_examined": 636,
+    "corrected": 368,
+    "keep": 260,
     "pending_after_review": 8,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 632,
+    "voice_assets_decoded": 636,
     "past_pending_rechecked": 29,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -142,7 +142,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0051_v3_47_51_58_172.json",
     "context/gameplay_qa/evidence_qa/20261221_0051_v3_47_49_60_77_119_123_128_177.json",
     "context/gameplay_qa/evidence_qa/20261221_0051_v3_49_77_123_128.json",
-    "context/gameplay_qa/evidence_qa/20261221_0051_v3_30_cal_jason_tommy.json"
+    "context/gameplay_qa/evidence_qa/20261221_0051_v3_30_cal_jason_tommy.json",
+    "context/gameplay_qa/evidence_qa/20261221_0051_v3_123_restaurant_seating.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -787,23 +788,27 @@
     "story000:347:231",
     "story000:347:265",
     "story000:347:276",
-    "story000:347:70"
+    "story000:347:70",
+    "story000:1044:75",
+    "story000:1044:341",
+    "story000:1044:342",
+    "story000:1044:687"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T17:51:20Z",
-    "scope": "Cảnh Cal và Jason bố trí căn nhà, nói phong thủy, Tommy và máy chơi game. Xác nhận Cal gọi nhầm Timmy, Jason sửa Tommy và Cal nhắc đúng; hoa là trang trí căn phòng. 15 câu khớp hình, record, English, stream/variant, waveform. Bỏ câu nôi/multi-turn nếu chưa thấy đủ caption.",
+    "scope": "Bốn cue nhà hàng, Brian/Lori và nhân viên phục vụ đi đến bàn; tag riêng cho hai dòng hiển thị đồng thời; đúng stream và đối chiếu frame. Chốt nhóm nhỏ trước mốc cuối lượt.",
     "delta": {
-      "multisource_rows_examined": 15,
-      "corrected": 7,
-      "keep": 8,
+      "multisource_rows_examined": 4,
+      "corrected": 3,
+      "keep": 1,
       "pending_after_review": 0,
-      "voice_assets_decoded": 15,
+      "voice_assets_decoded": 4,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "199cbea43cfc10af282c53248dfecf639205336a"
+    "parent": "9650717bc83a23ba443cc06fef11d7bd86f21795"
   },
   "ui_source_conflicts": [
     {
@@ -1455,7 +1460,11 @@
     "story000:347:231",
     "story000:347:265",
     "story000:347:276",
-    "story000:347:70"
+    "story000:347:70",
+    "story000:1044:75",
+    "story000:1044:341",
+    "story000:1044:342",
+    "story000:1044:687"
   ],
   "unresolved_records": [
     {

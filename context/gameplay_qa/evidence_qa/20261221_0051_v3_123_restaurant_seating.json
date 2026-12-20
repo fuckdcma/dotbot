@@ -1,0 +1,162 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "9650717bc83a23ba443cc06fef11d7bd86f21795",
+  "rows": [
+    {
+      "patch": "1107",
+      "row": 489,
+      "key_hash": "0x9EA8C3B6",
+      "record_id": "story000:1044:75",
+      "english": "Follow me.",
+      "speaker": "Server",
+      "listener": "Nhóm bốn người",
+      "after": "Mời quý khách theo tôi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00123.mp4",
+        "clip_sha256": "aa7017c446e4b1eabc8a479afdde63ce18e6737090fc133303be7cf55a5309c5",
+        "cue_s": "120.5",
+        "observed_at_s": [
+          120.5,
+          121
+        ],
+        "speaker_database": "VERIFIED_VH2_SCRIPT_ROLE",
+        "voice_decoded": true,
+        "stream_uid": "story000:0337A77000:0235CA70",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 120.236,
+          "duration": 1.133,
+          "correlation": 0.9141,
+          "cue": "121.0"
+        },
+        "display_tag": "Server",
+        "metadata_actor": "VEH_HOST1"
+      },
+      "reason": "Nhân viên dẫn khách đến bàn, câu Follow me lịch sự; tag Server riêng với Brian đang hội thoại.",
+      "before": "Theo tôi.",
+      "status": "corrected"
+    },
+    {
+      "patch": "1108",
+      "row": 255,
+      "key_hash": "0x84640F2D",
+      "record_id": "story000:1044:341",
+      "english": "Yes, ma'am!",
+      "speaker": "Brian",
+      "listener": "Lori",
+      "after": "Vâng, thưa bà!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00123.mp4",
+        "clip_sha256": "aa7017c446e4b1eabc8a479afdde63ce18e6737090fc133303be7cf55a5309c5",
+        "cue_s": "129.5",
+        "observed_at_s": [
+          129.5,
+          130
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0337A77000:0EDC631D",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 128.816,
+          "duration": 1.867,
+          "correlation": 0.8854,
+          "cue": "130.0"
+        },
+        "display_tag": "Brian",
+        "metadata_actor": "Brian"
+      },
+      "reason": "Brian nói Yes, ma'am! với Lori giọng đùa, giữ thưa bà.",
+      "before": "Vâng, thưa bà!",
+      "status": "keep"
+    },
+    {
+      "patch": "1108",
+      "row": 256,
+      "key_hash": "0x945EAF22",
+      "record_id": "story000:1044:342",
+      "english": "Alright, let's get a move on.",
+      "speaker": "Brian",
+      "listener": "Nhóm bốn người",
+      "after": "Rồi, đi thôi nào.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00123.mp4",
+        "clip_sha256": "aa7017c446e4b1eabc8a479afdde63ce18e6737090fc133303be7cf55a5309c5",
+        "cue_s": "120.5",
+        "observed_at_s": [
+          120.5,
+          121.7
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0337A77000:172F1285",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 118.742,
+          "duration": 3.4,
+          "correlation": 0.8947,
+          "cue": "121.0"
+        },
+        "display_tag": "Brian",
+        "metadata_actor": "Brian"
+      },
+      "reason": "Brian giục cả nhóm đi tới bàn ngay sau nhân viên thông báo; không phải chuyến đi xa.",
+      "before": "Rồi, lên đường nào.",
+      "status": "corrected"
+    },
+    {
+      "patch": "1109",
+      "row": 101,
+      "key_hash": "0xDBA83DB4",
+      "record_id": "story000:1044:687",
+      "english": "~sl:0:2.62~Wait, what view are you looking at?~sl:0.48~Brian, you sit here.",
+      "speaker": "Lori",
+      "listener": "Brian",
+      "after": "~sl:0:2.62~Khoan, anh đang ngắm cảnh gì đấy?~sl:0.48~Brian, anh ngồi đây.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00123.mp4",
+        "clip_sha256": "aa7017c446e4b1eabc8a479afdde63ce18e6737090fc133303be7cf55a5309c5",
+        "cue_s": "131",
+        "observed_at_s": [
+          131,
+          133,
+          134.7
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0337A77000:13CA0C04",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 130.587,
+          "duration": 4.3,
+          "correlation": 0.9527,
+          "cue": "133.0"
+        },
+        "display_tag": "Lori",
+        "metadata_actor": "Lori"
+      },
+      "reason": "Lori trêu rồi chỉ chỗ cho Brian, 2 lượt tag Lori, thêm anh phù hợp quan hệ vợ chồng từ mạch nghỉ dưỡng, giữ marker.",
+      "before": "~sl:0:2.62~Khoan, đang ngắm cảnh gì đấy?~sl:0.48~Brian, ngồi đây.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 3,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
