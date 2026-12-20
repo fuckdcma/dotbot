@@ -1965,3 +1965,7 @@ Các cue dưới đây đã đối chiếu phụ đề/khung hình, bản ghi pr
 - V3 45, 97–138s (patch 964): Jason giao dịch với nhân viên Teller và Manager tại Fleeca; chọn tôi–anh/lời lịch sự, không trộn với quan hệ gia đình. 0xAB547DEB là Jason kể thời xuất ngũ, không khái quát nghề hiện tại.
 - V3 45, 297.8–321.65s: Jason nói gọi hỏi thăm dì, đề nghị để dành tiền cho con (0xB7F6B92F) và tài khoản tiết kiệm chung trong ứng dụng game (0xBE23C589). Lucia nhắc Tia Lorena (0x2C6F889C). Không có căn cứ thay `she` bằng `mẹ`; để chủ thể phụ lược như lời Việt tự nhiên, không suy rộng nhân thân hay tình trạng pháp lý. 336–338s, hai người nói về khởi đầu (0x4A135A3D, 0x7D1FC055).
 - V3 46, 229–249s CONV_183_0065: Jason đang rửa thuyền, Lucia hỏi thăm và trêu; Jason hỏi em có đói chưa, Lucia đáp `I'm good` (0x73EB2B3C) = em chưa đói, không phải tôi ổn về sức khỏe. 0x2014C73E là trêu đánh bóng đến soi mặt, 0x11C2AA9A và 0xAC8AE028 là lời đáp đùa tiếp nối; Cal mời bia riêng (0xCA01D768), không nhập vào thoại Lucia. Xưng anh–em theo cảnh, không áp toàn cục.
+
+### Bổ sung cùng lượt – V3 53, 330–378s (đối chiếu voice riêng)
+
+- Jason và Lucia lắp bàn trà ở nhà. 0x02BF92E1 xác nhận coffee table thấy trên Snapmatic; 0x190DBF7D là Lucia đùa với Jason về cái bàn cũ của anh, đã kể với Andy, không phải nhận xét ngoại hình. 0xBEAC0AF7 Jason nói đây cũng là nhà của Lucia, không tự suy diễn quyền sở hữu pháp lý. Các câu 0x4E21A9A4/0xFFDD4060 sử dụng anh–em theo đoạn này, 0x9721E1C2 là dụng cụ lục giác, 0x83A03ABF/0x556C5E58 là trêu nhau về cách lắp và ai nhanh hơn.
