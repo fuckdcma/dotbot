@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T10:55:57.524Z",
+  "updated_at": "2026-12-20T10:57:23.431Z",
   "counts": {
-    "multisource_rows_examined": 442,
-    "corrected": 257,
-    "keep": 177,
+    "multisource_rows_examined": 448,
+    "corrected": 259,
+    "keep": 181,
     "pending_after_review": 8,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 442,
+    "voice_assets_decoded": 448,
     "past_pending_rechecked": 27,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -127,7 +127,8 @@
     "context/gameplay_qa/evidence_qa/20261220_1751_v3_00174_loi_ru_dua_jason_lucia.json",
     "context/gameplay_qa/evidence_qa/20261220_1751_v3_00174_00220_nhan_dung_luot_va_khong_trung_variant.json",
     "context/gameplay_qa/evidence_qa/20261220_1751_v3_00132_bae_luxe_goi_roxy.json",
-    "context/gameplay_qa/evidence_qa/20261220_1751_v3_00220_00242_roi_thoai_alicia_va_royce.json"
+    "context/gameplay_qa/evidence_qa/20261220_1751_v3_00220_00242_roi_thoai_alicia_va_royce.json",
+    "context/gameplay_qa/evidence_qa/20261220_1751_v3_00161_canh_quay_phim_va_deja_vu.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -582,24 +583,30 @@
     "story000:878:1013",
     "story000:275:476",
     "story000:273:1589",
-    "story000:878:1211"
+    "story000:878:1211",
+    "story000:108:49",
+    "story000:108:1270",
+    "story000:108:1304",
+    "story000:108:712",
+    "story000:108:123",
+    "story000:108:249"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T10:51:20Z",
     "began_utc": "2026-12-20T10:50:43.175Z",
-    "scope": "Khoanh đúng lượt Local gọi Alicia trong 220 và lượt Dre’Quan đáp Royce ở 242. Không gộp lời hai giọng hiện chung khung.",
+    "scope": "Tách sáu lượt chính Jason/Lucia khỏi các dòng Gil chồng lên. Không lấy câu bị che hoặc lời nhân vật khác để điền vào dòng chính.",
     "delta": {
-      "multisource_rows_examined": 2,
-      "corrected": 1,
-      "keep": 1,
+      "multisource_rows_examined": 6,
+      "corrected": 2,
+      "keep": 4,
       "pending_after_review": 0,
-      "voice_assets_decoded": 2,
+      "voice_assets_decoded": 6,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "bd870a2399970bb5a9362cdf6ef24789d08b3b24"
+    "parent": "bfb0e45fc58148e99bfb467eb3290ecb8e89ba0d"
   },
   "ui_source_conflicts": [
     {
@@ -1061,7 +1068,13 @@
     "story000:878:1013",
     "story000:275:476",
     "story000:273:1589",
-    "story000:878:1211"
+    "story000:878:1211",
+    "story000:108:49",
+    "story000:108:1270",
+    "story000:108:1304",
+    "story000:108:712",
+    "story000:108:123",
+    "story000:108:249"
   ],
   "unresolved_records": [
     {
