@@ -1,0 +1,33 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "status": "in_progress",
+  "base_text_pass": {
+    "commit": "e903e3c0e731296aa586b0eea5487561fc4efeeb",
+    "historical_pending": 30003
+  },
+  "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
+  "updated_at": "2026-12-20T07:46:43.638Z",
+  "counts": {
+    "multisource_rows_examined": 7,
+    "corrected": 5,
+    "keep": 1,
+    "pending_after_review": 1,
+    "priority_pending_closed": 1,
+    "voice_assets_decoded": 7
+  },
+  "inputs": {
+    "speaker_data": "speaker_identity_db/dialogue_speakers_resolved.tsv",
+    "voice_manifest": "extracted_voices/voices_manifest_v2.tsv",
+    "v3": "context/gameplay_qa/V3_PROGRESS.json"
+  },
+  "ledgers": [
+    "context/gameplay_qa/evidence_qa/v3_00184_lucia_mia_001.json"
+  ],
+  "next": {
+    "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
+    "priority_pending_remaining": [
+      "499:0xD7BDCFFA",
+      "Đối soát chênh lệch English và xung đột speaker theo nguồn; không sửa nhánh bằng suy luận."
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
+  "clip_sha256": "c62a9ac42b64b9a3382fb2a94f2f5f7d908dac0b850d484200b6184dc253ed58",
+  "rows": [
+    {
+      "patch": "1123",
+      "row": 98,
+      "key_hash": "0x673E0044",
+      "record_id": "story000:1087:4",
+      "english": "Whatever. I've got to get to work, okay?",
+      "speaker": "Lucia",
+      "listener": "Mia",
+      "before": "Sao cũng được. Tôi phải đi làm, được chưa?",
+      "after": "Thôi kệ. Con phải đi làm rồi, được chưa mẹ?",
+      "status": "corrected",
+      "evidence": {
+        "v3": {
+          "file": "part_00184.mp4",
+          "start_s": 382,
+          "end_s": 385,
+          "observation": "Đọc khung hình, phụ đề và HUD trong đoạn cuộc gọi; mốc xấp xỉ."
+        },
+        "speaker_database": "VERIFIED_CHARDIR exact record+key+EN; listener unresolved there.",
+        "voice": {
+          "stream_uid": "story000:03427AC000:0747CAA6",
+          "variation": "1",
+          "method": "Khớp manifest (key+EN+mission+variant), tải Ogg, giải mã FFmpeg, ASR cục bộ làm gợi ý; không coi ASR là nghe xác nhận."
+        }
+      },
+      "reason": "V3 xác nhận Lucia đáp mẹ trong cùng cuộc gọi; thay tôi bằng con."
+    },
+    {
+      "patch": "1123",
+      "row": 113,
+      "key_hash": "0x378820D5",
+      "record_id": "story000:1087:19",
+      "english": "Lucia, you said you were gonna help with bills, okay? Power's your thing.",
+      "speaker": "Mia",
+      "listener": "Lucia",
+      "before": "Lucia, con đã bảo sẽ phụ trả hóa đơn mà. Tiền điện là phần con lo đấy.",
+      "after": "Lucia, con đã bảo sẽ phụ trả hóa đơn mà. Tiền điện là phần con lo đấy.",
+      "status": "keep",
+      "evidence": {
+        "v3": {
+          "file": "part_00184.mp4",
+          "start_s": 388,
+          "end_s": 391,
+          "observation": "Đọc khung hình, phụ đề và HUD trong đoạn cuộc gọi; mốc xấp xỉ."
+        },
+        "speaker_database": "VERIFIED_CHARDIR exact record+key+EN; listener unresolved there.",
+        "voice": {
+          "stream_uid": "story000:03427AC000:1EF70989",
+          "variation": "1",
+          "method": "Khớp manifest (key+EN+mission+variant), tải Ogg, giải mã FFmpeg, ASR cục bộ làm gợi ý; không coi ASR là nghe xác nhận."
+        }
+      },
+      "reason": "Giữ. Tag và lời đáp xác nhận Mia nhắc Lucia phần tiền điện. ASR voice nhận nhầm một phần; dùng câu tiếng Anh và subtitle làm nguồn chữ."
+    },
+    {
+      "patch": "1123",
+      "row": 139,
+      "key_hash": "0x4BE3498B",
+      "record_id": "story000:1087:45",
+      "english": "Well, it sounds like you're in a bar.",
+      "speaker": "Lucia",
+      "listener": "Mia",
+      "before": "Chà, nghe như đang ở quán bar ấy.",
+      "after": "Nghe cứ như mẹ đang ở quán bar ấy.",
+      "status": "corrected",
+      "evidence": {
+        "v3": {
+          "file": "part_00184.mp4",
+          "start_s": 380,
+          "end_s": 383,
+          "observation": "Đọc khung hình, phụ đề và HUD trong đoạn cuộc gọi; mốc xấp xỉ."
+        },
+        "speaker_database": "VERIFIED_CHARDIR exact record+key+EN; listener unresolved there.",
+        "voice": {
+          "stream_uid": "story000:03427AC000:1915AD07",
+          "variation": "1",
+          "method": "Khớp manifest (key+EN+mission+variant), tải Ogg, giải mã FFmpeg, ASR cục bộ làm gợi ý; không coi ASR là nghe xác nhận."
+        }
+      },
+      "reason": "Cùng cảnh và tag Lucia, HUD Mia; không biến phỏng đoán sounds like thành khẳng định."
+    },
+    {
+      "patch": "1123",
+      "row": 154,
+      "key_hash": "0x105B527C",
+      "record_id": "story000:1087:60",
+      "english": "I just got off the phone with the power company and they're going to cut us off if we don't pay the fucking bills soon.",
+      "speaker": "Lucia",
+      "listener": "Mia",
+      "before": "Con vừa nói chuyện với bên điện lực. Không trả mấy cái hóa đơn chết tiệt đó sớm là họ cắt điện nhà mình mất.",
+      "after": "Con vừa nói chuyện với bên điện lực. Không trả sớm mấy cái hóa đơn chết tiệt này là họ cắt điện nhà mình đấy.",
+      "status": "corrected",
+      "evidence": {
+        "v3": {
+          "file": "part_00184.mp4",
+          "start_s": 385,
+          "end_s": 389,
+          "observation": "Đọc khung hình, phụ đề và HUD trong đoạn cuộc gọi; mốc xấp xỉ."
+        },
+        "speaker_database": "VERIFIED_CHARDIR exact record+key+EN; listener unresolved there.",
+        "voice": {
+          "stream_uid": "story000:03427AC000:1A54AAA8",
+          "variation": "1",
+          "method": "Khớp manifest (key+EN+mission+variant), tải Ogg, giải mã FFmpeg, ASR cục bộ làm gợi ý; không coi ASR là nghe xác nhận."
+        }
+      },
+      "reason": "Giữ con, điều kiện và giọng bực; chỉnh trật tự từ. Đã đóng mục ưu tiên theo V3 và voice, không thay bộ đếm lượt cũ."
+    },
+    {
+      "patch": "1123",
+      "row": 186,
+      "key_hash": "0xE4F4FBAC",
+      "record_id": "story000:1087:92",
+      "english": "I know, I know. I gotta go, baby.",
+      "speaker": "Mia",
+      "listener": "Lucia",
+      "before": "Biết rồi, biết rồi. Mẹ phải đi, bé yêu.",
+      "after": "Mẹ biết rồi, biết rồi. Mẹ phải đi đây, con.",
+      "status": "corrected",
+      "evidence": {
+        "v3": {
+          "file": "part_00184.mp4",
+          "start_s": 391,
+          "end_s": 394,
+          "observation": "Đọc khung hình, phụ đề và HUD trong đoạn cuộc gọi; mốc xấp xỉ."
+        },
+        "speaker_database": "VERIFIED_CHARDIR exact record+key+EN; listener unresolved there.",
+        "voice": {
+          "stream_uid": "story000:03427AC000:13A0D273",
+          "variation": "1",
+          "method": "Khớp manifest (key+EN+mission+variant), tải Ogg, giải mã FFmpeg, ASR cục bộ làm gợi ý; không coi ASR là nghe xác nhận."
+        }
+      },
+      "reason": "V3 tách hai lượt nói trên cùng khung. Baby là cách mẹ gọi con trong cảnh, không phải xưng hô tình nhân."
+    },
+    {
+      "patch": "1123",
+      "row": 203,
+      "key_hash": "0x29418448",
+      "record_id": "story000:1087:109",
+      "english": "Look, I gotta get out there... where are you...?",
+      "speaker": "Lucia",
+      "listener": "Mia",
+      "before": "Nghe này, tôi phải ra đó... đang ở đâu...?",
+      "after": "Mẹ nghe này, con phải ra ngoài rồi... Mẹ đang ở đâu vậy...?",
+      "status": "corrected",
+      "evidence": {
+        "v3": {
+          "file": "part_00184.mp4",
+          "start_s": 390,
+          "end_s": 393,
+          "observation": "Đọc khung hình, phụ đề và HUD trong đoạn cuộc gọi; mốc xấp xỉ."
+        },
+        "speaker_database": "VERIFIED_CHARDIR exact record+key+EN; listener unresolved there.",
+        "voice": {
+          "stream_uid": "story000:03427AC000:09BE74A5",
+          "variation": "1",
+          "method": "Khớp manifest (key+EN+mission+variant), tải Ogg, giải mã FFmpeg, ASR cục bộ làm gợi ý; không coi ASR là nghe xác nhận."
+        }
+      },
+      "reason": "V3 cho thấy Mia vẫn ở đầu bên kia; giữ câu hỏi, bỏ tôi. ASR có tiếng Ma nhưng không đổi nguồn English."
+    },
+    {
+      "patch": "1123",
+      "row": 300,
+      "key_hash": "0x96FF5FC6",
+      "record_id": "story000:1087:206",
+      "english": "You're so fuckin' bad.",
+      "speaker": "Mia",
+      "listener": "Lucia",
+      "before": "Hư vãi.",
+      "after": "Hư vãi.",
+      "status": "pending_tone",
+      "evidence": {
+        "v3": {
+          "file": "part_00184.mp4",
+          "start_s": 381,
+          "end_s": 385,
+          "observation": "Đọc khung hình, phụ đề và HUD trong đoạn cuộc gọi; mốc xấp xỉ."
+        },
+        "speaker_database": "VERIFIED_CHARDIR exact record+key+EN; listener unresolved there.",
+        "voice": {
+          "stream_uid": "story000:03427AC000:091C946F",
+          "variation": "1",
+          "method": "Khớp manifest (key+EN+mission+variant), tải Ogg, giải mã FFmpeg, ASR cục bộ làm gợi ý; không coi ASR là nghe xác nhận."
+        }
+      },
+      "reason": "Xác nhận lượt lời của Mia; chưa chốt cách Việt hoá giọng trêu hay trách. Không sửa dựa vào ASR."
+    }
+  ]
+}
