@@ -1,0 +1,417 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "9e7c6e024bb5412d8aae2bc2b43b918e4940239c",
+  "rows": [
+    {
+      "patch": "1051",
+      "row": 446,
+      "key_hash": "0x70EF1C58",
+      "record_id": "story000:877:720",
+      "english": "~sl:0:3.72~And last, but not least... ~tone~ [trilling] ~tone~the Carbonizzare!~sl:0.57~Really great design, plus the handling is just outta this fuckin' world.",
+      "speaker": "Rob",
+      "listener": "Jason and Lucia (visible showroom group, listener metadata empty)",
+      "after": "~sl:0:3.72~Và cuối cùng, không thể bỏ qua... ~tone~ [rung lưỡi] ~tone~chiếc Carbonizzare!~sl:0.57~Thiết kế đẹp mê ly, cảm giác lái thì đỉnh vãi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00194.mp4",
+        "clip_sha256": "e6c681a5f698fa9a62ec651c81821f100a035294399abaeec22d38043ead2615",
+        "cue_s": "434",
+        "observed_at_s": [
+          434,
+          435,
+          436,
+          437,
+          439,
+          440,
+          441
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_494_0154",
+        "voice_decoded": true,
+        "voice_sha256": "bf0582aeea1fda4b4a454a316e966509f7e281f0473fdb551f29cc85ad5d5e72",
+        "stream_uid": "story000:031CCF7000:0E0BCCD5",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "active_peak": 0.9903,
+          "support": 110,
+          "offset": 433.9225,
+          "full_waveform": {
+            "start": 433.923,
+            "duration": 7.814,
+            "correlation": 0.6422,
+            "cue": "435"
+          }
+        },
+        "display_tag": "Rob",
+        "metadata_actor": "Script_Actor_0xC162AF32",
+        "listener_metadata": ""
+      },
+      "reason": "Rob gives ordinary enthusiastic showroom sales pitch. Full bright sequential caption; handling is driving feel/control, not vague lái ngon. Preserve car name, trilling marker, timing and colorful intensity.",
+      "before": "~sl:0:3.72~Và cuối cùng, nhưng không kém phần quan trọng... ~tone~ [rung lưỡi] ~tone~chiếc Carbonizzare!~sl:0.57~Thiết kế tuyệt đẹp, còn lái thì ngon vãi chưởng.",
+      "status": "corrected"
+    },
+    {
+      "patch": "1059",
+      "row": 31,
+      "key_hash": "0x229EC0C4",
+      "record_id": "story000:881:14",
+      "english": "Hey.",
+      "speaker": "Jason",
+      "listener": "Valentina",
+      "after": "Chào.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00195.mp4",
+        "clip_sha256": "dd6757b7c69701798dfb24ad973eee41bb4a0aeba3fbeb76071a5df42f006c2a",
+        "cue_s": "435",
+        "observed_at_s": [
+          435
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_498_0083",
+        "voice_decoded": true,
+        "voice_sha256": "a7ccd20397568c7298aedc1751e12b0eaaf9a7b3b8b3499706344b083d546a30",
+        "stream_uid": "story000:032422B000:12FD2C0D",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 434.787,
+          "duration": 0.433,
+          "correlation": 0.9609,
+          "cue": "435.0"
+        },
+        "alternate_comparison": {
+          "key": "0xD92C910F",
+          "conversation": "CONV_498_0059",
+          "sha": "953c1d4130b733d2405a3623aa6bd4e78cce53ac81721e675568dad64c70174d",
+          "full": {
+            "start": 434.787,
+            "duration": 0.433,
+            "correlation": 0.9609,
+            "cue": "435.0"
+          }
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": "Valentina"
+      },
+      "reason": "Ordinary greeting, direct exact caption. Both branch voices match same raw waveform; observed player Lucia and actual Valentina comma phrasing and stronger Lucia voice uniquely select 0083 branch, alternate not counted.",
+      "before": "Chào.",
+      "status": "keep"
+    },
+    {
+      "patch": "1059",
+      "row": 464,
+      "key_hash": "0xCFE61B54",
+      "record_id": "story000:881:447",
+      "english": "Hey.",
+      "speaker": "Lucia",
+      "listener": "Valentina",
+      "after": "Chào.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00195.mp4",
+        "clip_sha256": "dd6757b7c69701798dfb24ad973eee41bb4a0aeba3fbeb76071a5df42f006c2a",
+        "cue_s": "436",
+        "observed_at_s": [
+          436
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_498_0083",
+        "voice_decoded": true,
+        "voice_sha256": "8d148cc877f91970130f60828114b1ce27c45b523b2435bf0489b4eaad20eac5",
+        "stream_uid": "story000:032422B000:1DE4F65E",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 435.52906,
+          "correlation": 0.9537,
+          "bandpass": {
+            "correlation": 0.9537,
+            "start": 435.52906,
+            "offset": 435.52906,
+            "ogg": [
+              0,
+              0.633
+            ],
+            "band": [
+              200,
+              1000
+            ],
+            "gap": 0.879
+          },
+          "full_preemphasis": {
+            "start": 435.529,
+            "duration": 0.633,
+            "correlation": 0.6766,
+            "cue": "436.0"
+          },
+          "segments": [
+            {
+              "correlation": 0.9537,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                200,
+                1000
+              ],
+              "gap": 0.879
+            },
+            {
+              "correlation": 0.9537,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                200,
+                1000
+              ],
+              "gap": 0.879
+            },
+            {
+              "correlation": 0.8796,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                200,
+                3200
+              ],
+              "gap": 0.8282
+            },
+            {
+              "correlation": 0.8796,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                200,
+                3200
+              ],
+              "gap": 0.8282
+            },
+            {
+              "correlation": 0.8652,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                400,
+                2800
+              ],
+              "gap": 0.7716
+            },
+            {
+              "correlation": 0.8652,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                400,
+                2800
+              ],
+              "gap": 0.7716
+            },
+            {
+              "correlation": 0.8609,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                500,
+                2100
+              ],
+              "gap": 0.7519
+            },
+            {
+              "correlation": 0.8609,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                500,
+                2100
+              ],
+              "gap": 0.7519
+            },
+            {
+              "correlation": 0.7765,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                650,
+                2900
+              ],
+              "gap": 0.6825
+            },
+            {
+              "correlation": 0.7765,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                650,
+                2900
+              ],
+              "gap": 0.6825
+            },
+            {
+              "correlation": 0.7454,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                1500,
+                3200
+              ],
+              "gap": 0.6096
+            },
+            {
+              "correlation": 0.7454,
+              "start": 435.52906,
+              "offset": 435.52906,
+              "ogg": [
+                0,
+                0.633
+              ],
+              "band": [
+                1500,
+                3200
+              ],
+              "gap": 0.6096
+            }
+          ]
+        },
+        "alternate_comparison": {
+          "key": "0xEF7EBDB3",
+          "conversation": "CONV_498_0059",
+          "sha": "c2cf64d72187fdd2baddcbe2a26d7a7c4381319f4679e4292024d718e4fc73b7",
+          "full": {
+            "start": 435.529,
+            "duration": 0.633,
+            "correlation": 0.5016,
+            "cue": "436.0"
+          },
+          "bandpass": {
+            "correlation": 0.7594,
+            "start": 435.529,
+            "offset": 435.529,
+            "ogg": [
+              0,
+              0.633
+            ],
+            "band": [
+              500,
+              2100
+            ],
+            "gap": 0.6448
+          }
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Valentina"
+      },
+      "reason": "Lucia reciprocates greeting, actual 0083 branch supported by stronger original voice BP .9537 vs .7594 plus direct Valentina wording and player Lucia.",
+      "before": "Chào.",
+      "status": "keep"
+    },
+    {
+      "patch": "1061",
+      "row": 49,
+      "key_hash": "0x021CFFC1",
+      "record_id": "story000:881:1032",
+      "english": "Lucia, Jason, come take a seat.",
+      "speaker": "Valentina",
+      "listener": "Lucia",
+      "after": "Lucia, Jason, lại ngồi đi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00195.mp4",
+        "clip_sha256": "dd6757b7c69701798dfb24ad973eee41bb4a0aeba3fbeb76071a5df42f006c2a",
+        "cue_s": "437",
+        "observed_at_s": [
+          437,
+          438,
+          439
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_498_0083",
+        "voice_decoded": true,
+        "voice_sha256": "4ca46a72633a944477fdcab63fb58b6b181286785b2624b59e69a48d58adefab",
+        "stream_uid": "story000:032422B000:16D6FAD2",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 436.089,
+          "duration": 2.9,
+          "correlation": 0.9714,
+          "cue": "437.0"
+        },
+        "alternate_comparison": {
+          "key": "0x90727F70",
+          "conversation": "CONV_498_0059",
+          "sha": "b7af22ac2a2eff87a5dfc7b9510e70d9049d69690a5167cc5ed964b7f2d140cd",
+          "full": {
+            "start": 436.089,
+            "duration": 2.9,
+            "correlation": 0.9627,
+            "cue": "437.0"
+          }
+        },
+        "display_tag": "Valentina",
+        "metadata_actor": "Valentina",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Valentina ordinary invitation to sit, actual caption exact comma after Jason instead of alternate period. Current translation natural. Branch 0083 also confirmed physically player Lucia and stronger distinct Lucia greeting voice.",
+      "before": "Lucia, Jason, lại ngồi đi.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 1,
+    "keep": 3,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
