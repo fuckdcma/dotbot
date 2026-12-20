@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T20:37:19.844Z",
+  "updated_at": "2026-12-20T20:41:06.030Z",
   "counts": {
-    "multisource_rows_examined": 1183,
-    "corrected": 674,
+    "multisource_rows_examined": 1187,
+    "corrected": 678,
     "keep": 498,
     "pending_after_review": 11,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 1180,
+    "voice_assets_decoded": 1184,
     "past_pending_rechecked": 29,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -186,7 +186,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0321_v3_67_69_conversation_shop_cooking.json",
     "context/gameplay_qa/evidence_qa/20261221_0321_v3_67_69_71_social_support_fishing.json",
     "context/gameplay_qa/evidence_qa/20261221_0321_v3_71_relationship_work_selfworth.json",
-    "context/gameplay_qa/evidence_qa/20261221_0321_v3_70_71_72_cooking_relationship.json"
+    "context/gameplay_qa/evidence_qa/20261221_0321_v3_70_71_72_cooking_relationship.json",
+    "context/gameplay_qa/evidence_qa/20261221_0321_v3_71_74_personal_concern.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -1382,23 +1383,27 @@
     "story000:606:462",
     "story000:606:765",
     "story000:606:784",
-    "story000:606:778"
+    "story000:606:778",
+    "story000:125:19",
+    "story000:125:238",
+    "story000:125:746",
+    "story000:606:217"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T20:21:20Z",
-    "scope": "V3 70–72 safe relationship, cooking and personal reassurance, exact lines. Append scene-bound Story Memory covering this wake.",
+    "scope": "Three independent personal concern/relief records in V3 74, branch uniquely identified by neighboring subtitles. Rechecked V3 71 final pending candidate via bandpass corroboration.",
     "delta": {
-      "multisource_rows_examined": 15,
-      "corrected": 13,
-      "keep": 2,
+      "multisource_rows_examined": 4,
+      "corrected": 4,
+      "keep": 0,
       "pending_after_review": 0,
-      "voice_assets_decoded": 15,
+      "voice_assets_decoded": 4,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "65c8c61a4e62af93471c4de2911c60d3eaff5a55"
+    "parent": "39c8bfb2e1835cd0df546de905f436e98d60d07e"
   },
   "ui_source_conflicts": [
     {
@@ -2598,7 +2603,11 @@
     "story000:606:462",
     "story000:606:765",
     "story000:606:784",
-    "story000:606:778"
+    "story000:606:778",
+    "story000:125:19",
+    "story000:125:238",
+    "story000:125:746",
+    "story000:606:217"
   ],
   "unresolved_records": [
     {
