@@ -1,0 +1,113 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "0e22c25846e372f30bba2c1fea483b3cadb97e15",
+  "rows": [
+    {
+      "patch": "1108",
+      "row": 480,
+      "key_hash": "0x1202D8B1",
+      "record_id": "story000:1044:566",
+      "english": "I'll have the fish tacos.",
+      "speaker": "Lucia",
+      "listener": "nhân viên phục vụ",
+      "after": "Cho tôi taco cá.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00123.mp4",
+        "clip_sha256": "aa7017c446e4b1eabc8a479afdde63ce18e6737090fc133303be7cf55a5309c5",
+        "cue_s": "174.6/175.3",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0337AD1000:17E10DDB",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 173.997,
+          "duration": 1.341,
+          "correlation": 0.9701,
+          "cue": "174.6"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Lucia trực tiếp gọi taco cá cho mình, sau khi được hỏi. Không nhầm với lời khen món khi hai người mới tới.",
+      "before": "Cho tôi taco cá.",
+      "status": "keep"
+    },
+    {
+      "patch": "1108",
+      "row": 284,
+      "key_hash": "0xE4DE5020",
+      "record_id": "story000:1044:370",
+      "english": "~sl:0:1.45~I will leave you with the menus.~sl:0~Take your time, I will be back in just a few minutes.",
+      "speaker": "Server",
+      "listener": "cả bàn",
+      "after": "~sl:0:1.45~Tôi xin gửi thực đơn.~sl:0~Quý khách cứ thong thả, vài phút nữa tôi quay lại.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00123.mp4",
+        "clip_sha256": "aa7017c446e4b1eabc8a479afdde63ce18e6737090fc133303be7cf55a5309c5",
+        "cue_s": "139.4/140.4/141.4/142.3",
+        "speaker_database": "VERIFIED_VH2_SCRIPT_ROLE",
+        "voice_decoded": true,
+        "stream_uid": "story000:0337A77000:0821F820",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 139.367,
+          "duration": 4.733,
+          "correlation": 0.9068,
+          "cue": "141.25"
+        },
+        "display_tag": "Server",
+        "metadata_actor": "VEH_HOST1"
+      },
+      "reason": "Hai khung xác nhận nhân viên để thực đơn rồi nói sẽ quay lại vài phút nữa; giữ bản đã đúng.",
+      "before": "~sl:0:1.45~Tôi xin gửi thực đơn.~sl:0~Quý khách cứ thong thả, vài phút nữa tôi quay lại.",
+      "status": "keep"
+    },
+    {
+      "patch": "1108",
+      "row": 216,
+      "key_hash": "0x67F52D5A",
+      "record_id": "story000:1044:302",
+      "english": "Here you go. Thank you.",
+      "speaker": "Brian",
+      "listener": "nhân viên phục vụ",
+      "after": "Đây, cảm ơn nhé.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00123.mp4",
+        "clip_sha256": "aa7017c446e4b1eabc8a479afdde63ce18e6737090fc133303be7cf55a5309c5",
+        "cue_s": "190.6/191.4",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0337B95000:0DFB6CA5",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 190.146,
+          "duration": 1.859,
+          "correlation": 0.4209,
+          "cue": "190.4"
+        },
+        "display_tag": "Brian",
+        "metadata_actor": "Brian"
+      },
+      "reason": "Tag trực tiếp là Brian, production xác nhận nói với nhân viên. Bỏ ‘quý khách’ vì Brian là khách, không khẳng định vật đưa là gì.",
+      "before": "Của quý khách đây. Cảm ơn.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 1,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
