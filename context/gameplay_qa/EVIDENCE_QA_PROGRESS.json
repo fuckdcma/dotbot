@@ -6,15 +6,15 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T08:37:04.239Z",
+  "updated_at": "2026-12-20T08:39:27.019Z",
   "counts": {
-    "multisource_rows_examined": 119,
-    "corrected": 52,
-    "keep": 55,
+    "multisource_rows_examined": 125,
+    "corrected": 53,
+    "keep": 60,
     "pending_after_review": 12,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 119,
-    "past_pending_rechecked": 13,
+    "voice_assets_decoded": 125,
+    "past_pending_rechecked": 14,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1
   },
@@ -45,7 +45,8 @@
     "context/gameplay_qa/evidence_qa/v3_00078_00079_00085_00086_00088_vicki_dunk.json",
     "context/gameplay_qa/evidence_qa/v3_00093_00095_00100_00101_delights_va_cho_xac_minh_bozo.json",
     "context/gameplay_qa/evidence_qa/v3_00105_00106_00113_00114_00115_00116.json",
-    "context/gameplay_qa/evidence_qa/v3_00121_00122_00124_00132_00133_00134_tag_ke_tiep.json"
+    "context/gameplay_qa/evidence_qa/v3_00121_00122_00124_00132_00133_00134_tag_ke_tiep.json",
+    "context/gameplay_qa/evidence_qa/v3_00124_00140_00142_00143_00144_00184_voice_va_nhan_hien.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -177,28 +178,38 @@
     "story000:275:302",
     "story000:275:171",
     "story000:275:231",
-    "story000:275:228"
+    "story000:275:228",
+    "story000:1040:476",
+    "story000:1040:199",
+    "story000:128:125",
+    "story000:276:437",
+    "story000:1087:15",
+    "story000:1044:23"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T08:21:20Z",
-    "new_direct_master_links": {
-      "candidates": 45,
-      "old_pending_matches": 0,
-      "checked": 1,
-      "note": "Script actor có thể là alias của nhãn vai trên màn hình; không gộp thành một người."
+    "asr_mission_locators": {
+      "verified_pending": [
+        "0x3834413C"
+      ],
+      "false_or_unresolved": [
+        "0xE0023D6C",
+        "0xD4F38AC1"
+      ],
+      "source": "ASR thô chỉ dùng định vị; chốt từ V3 và waveform."
     },
     "delta": {
-      "multisource_rows_examined": 7,
-      "corrected": 2,
+      "multisource_rows_examined": 6,
+      "corrected": 1,
       "keep": 5,
       "pending_after_review": 0,
-      "voice_assets_decoded": 7,
-      "past_pending_rechecked": 0,
+      "voice_assets_decoded": 6,
+      "past_pending_rechecked": 1,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "2178c78f3935552f42d45a1fa1f7c3f73296a31f"
+    "parent": "696804247f60ab2caa93073f211ebec38541b4ac"
   },
   "ui_source_conflicts": [
     {
@@ -333,7 +344,13 @@
     "story000:275:302",
     "story000:275:171",
     "story000:275:231",
-    "story000:275:228"
+    "story000:275:228",
+    "story000:1040:476",
+    "story000:1040:199",
+    "story000:128:125",
+    "story000:276:437",
+    "story000:1087:15",
+    "story000:1044:23"
   ],
   "unresolved_records": [
     {
