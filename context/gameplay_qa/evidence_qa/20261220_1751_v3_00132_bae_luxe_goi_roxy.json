@@ -1,0 +1,58 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "7a00392ac1218de30a4c81f5f2c3410cbb1f3cc2",
+  "rows": [
+    {
+      "patch": "753",
+      "row": 338,
+      "key_hash": "0xF6A0D2F1",
+      "record_id": "story000:275:476",
+      "english": "Roxy Bitch? That's it. She gone, she outta there.",
+      "speaker": "Bae-Luxe",
+      "listener": "chưa xác nhận người nghe trực tiếp",
+      "after": "Roxy đâu? Thôi xong. Con nhỏ đi mất rồi, chuồn mất rồi.",
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_753_1_500.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00132.mp4",
+        "clip_sha256": "a42c693447f81fe12ad4ff400a97bee6001bc38a37bd24256c6ab8aa26c2eb21",
+        "cue_s": "287.1 Follow Roxy; 288.1 mất chỉ dấu; 292.1 Dre'Quan CONV_124_0132 lượt 2; 297.4/301 Bae-Luxe",
+        "display_tag": null,
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:026C46A000:07B10390",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 287.0191,
+          "correlation": 0.9287,
+          "active_window_s": 0.42,
+          "source_start_s": 3.35,
+          "peak_gap": 0.8175,
+          "same_offset_windows": 110
+        },
+        "production_branch": "CONV_124_0132, order 1",
+        "other_named_refs": [
+          "standalone story000:593:483 Roxy",
+          "same speaker 0xD8D4A193 Roxy, where you at, bitch?",
+          "same speaker 0xF0999B2D Roxy, girl."
+        ],
+        "scope": "Khung xác nhận chỉ dấu Roxy, mốc mất dấu và thoại tiếp, không thấy tag hiện hình của câu trùng đúng voice."
+      },
+      "reason": "Nguồn cùng nhiệm vụ gọi Roxy, HUD cũng là Roxy. Không giữ tựa ‘Roxy Bitch’ hoặc gán ‘con đĩ’ thành lời gọi chắc chắn vào mặt Roxy. Giữ sắc thái bực bằng ‘con nhỏ’ mà không tự quyết dấu câu.",
+      "before": "Roxy đâu, con đĩ? Xong rồi. Cô ấy đi mất rồi.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 1,
+    "corrected": 1,
+    "keep": 0,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 1,
+    "past_pending_rechecked": 1,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
