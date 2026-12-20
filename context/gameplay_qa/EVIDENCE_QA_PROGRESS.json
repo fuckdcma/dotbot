@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T22:37:41.302Z",
+  "updated_at": "2026-12-20T22:38:02.224Z",
   "counts": {
-    "multisource_rows_examined": 1692,
-    "corrected": 973,
-    "keep": 709,
+    "multisource_rows_examined": 1696,
+    "corrected": 974,
+    "keep": 712,
     "pending_after_review": 10,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 1689,
+    "voice_assets_decoded": 1693,
     "past_pending_rechecked": 30,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -265,7 +265,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0521_v3_188_reception_greeting.json",
     "context/gameplay_qa/evidence_qa/20261221_0521_v3_191_gym_social_intro.json",
     "context/gameplay_qa/evidence_qa/20261221_0521_v3_194_195_showroom_and_greetings.json",
-    "context/gameplay_qa/evidence_qa/20261221_0521_v3_194_196_198_social_event_and_hotel.json"
+    "context/gameplay_qa/evidence_qa/20261221_0521_v3_194_196_198_social_event_and_hotel.json",
+    "context/gameplay_qa/evidence_qa/20261221_0521_v3_194_197_valet_sequence_and_spanish_greeting.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -1970,23 +1971,27 @@
     "story000:881:268",
     "story000:881:762",
     "story000:877:638",
-    "story000:877:522"
+    "story000:877:522",
+    "story000:877:428",
+    "story000:877:718",
+    "story000:877:69",
+    "story000:881:845"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T22:21:20Z",
-    "scope": "V3 194/196/198: lời lễ tân thông thường, giao tiếp xã hội tại sự kiện và lời hỏi thăm/trang phục; exact voice/caption và phân biệt display/metadata",
+    "scope": "V3 194: nhánh Santino exact được khóa bởi chuỗi caption liền và Lucia No?, audio near-tie được ghi rõ. V3 197: chào buổi tối tiếng Tây Ban Nha độc lập, exact audio",
     "delta": {
-      "multisource_rows_examined": 7,
-      "corrected": 5,
-      "keep": 2,
+      "multisource_rows_examined": 4,
+      "corrected": 1,
+      "keep": 3,
       "pending_after_review": 0,
-      "voice_assets_decoded": 7,
+      "voice_assets_decoded": 4,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "d4a51f61ca2f9a44024c0f3e5b51562ec3dddf91"
+    "parent": "dc85d90cc641515576ecbe4fe16bb7844acc0cc7"
   },
   "ui_source_conflicts": [
     {
@@ -3696,7 +3701,11 @@
     "story000:881:268",
     "story000:881:762",
     "story000:877:638",
-    "story000:877:522"
+    "story000:877:522",
+    "story000:877:428",
+    "story000:877:718",
+    "story000:877:69",
+    "story000:881:845"
   ],
   "unresolved_records": [
     {

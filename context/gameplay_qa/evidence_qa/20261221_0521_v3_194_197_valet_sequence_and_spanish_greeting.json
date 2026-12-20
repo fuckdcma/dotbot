@@ -1,0 +1,436 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "dc85d90cc641515576ecbe4fe16bb7844acc0cc7",
+  "rows": [
+    {
+      "patch": "1051",
+      "row": 154,
+      "key_hash": "0x4DAEB108",
+      "record_id": "story000:877:428",
+      "english": "We also have in-house drivers that can take you wherever you need to go.",
+      "speaker": "Santino",
+      "listener": "Jason and Lucia (visible group; production listener blank)",
+      "after": "Bên tôi cũng có tài xế riêng đưa anh chị tới bất cứ đâu cần đến.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00194.mp4",
+        "clip_sha256": "e6c681a5f698fa9a62ec651c81821f100a035294399abaeec22d38043ead2615",
+        "cue_s": "225",
+        "observed_at_s": [
+          225,
+          226,
+          227,
+          228
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CONV_494_0084",
+        "voice_decoded": true,
+        "voice_sha256": "ed269080e5b2ad53a75cd51d361ffa4284fe50bae6a4e2c11cca5f764e4ed116",
+        "stream_uid": "story000:031BECF000:0F491DDA",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "active_peak": 0.941,
+          "support": 110,
+          "offset": 224.6946,
+          "full_waveform": {
+            "start": 224.695,
+            "duration": 3.532,
+            "correlation": 0.6105,
+            "cue": "225"
+          },
+          "active_vs_alternate": {
+            "chosen_peak": 0.941,
+            "alternate_key": "0x06859691",
+            "alternate_peak": 0.9383,
+            "chosen_offset_s": 224.6946,
+            "alternate_offset_s": 224.7054,
+            "chosen_full": 0.6105,
+            "alternate_full": null,
+            "support": 110,
+            "alternate_voice_sha256": "0c0ab75e97aaa30c5225eed8ed17301dfd3a27d9df6749baf832d44d21aae7f3"
+          },
+          "branch_discriminator": "Uninterrupted direct ordered captions 220–224 valet, 225–228 drivers, 229–230.6 Valentina question, 231 unique Lucia No? 0x71E2796F full .8525, 232 Santino Whoops; actual CONV_494_0084 order; alternate 0281 ends Jason Nope, not observed. Audio near-ties are not by themselves branch evidence."
+        },
+        "display_tag": "Santino",
+        "metadata_actor": "Santino",
+        "listener_metadata": ""
+      },
+      "reason": "Hotel driver service ordinary independent line. Duplicate alternate 0x06859691 near-identical active .9383 vs .941; direct unique following Lucia No? at 231 and original response OGG .8525 anchors CONV_494_0084, unlike alternate 0281 Jason Nope. Current polite wording fits. Actual uninterrupted caption + unique response confirms the exact conversation rather than picking a near-tied acoustic variant.",
+      "before": "Bên tôi cũng có tài xế riêng đưa anh chị tới bất cứ đâu cần đến.",
+      "status": "keep"
+    },
+    {
+      "patch": "1051",
+      "row": 444,
+      "key_hash": "0x43659C76",
+      "record_id": "story000:877:718",
+      "english": "~sl:0:2.58~There's 24/7 valet, so whenever you need your car,~sl:0.1~just give me a shout, I'll have them bring it around.",
+      "speaker": "Santino",
+      "listener": "Jason and Lucia (visible group; production listener blank)",
+      "after": "~sl:0:2.58~Có dịch vụ đỗ xe hộ 24/7, nên lúc nào cần lấy xe,~sl:0.1~cứ báo tôi, tôi bảo họ đưa xe tới.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00194.mp4",
+        "clip_sha256": "e6c681a5f698fa9a62ec651c81821f100a035294399abaeec22d38043ead2615",
+        "cue_s": "220",
+        "observed_at_s": [
+          220,
+          221,
+          222,
+          223,
+          224
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CONV_494_0084",
+        "voice_decoded": true,
+        "voice_sha256": "3fd9411330cddc23f5f2e6b9825f26eb2baa792bc3d8918bea0bd91f1ab018aa",
+        "stream_uid": "story000:031BECF000:043537C5",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 219.435,
+          "duration": 4.615,
+          "correlation": 0.6146,
+          "cue": "221",
+          "active_vs_alternate": {
+            "chosen_peak": 0.9749,
+            "alternate_key": "0x74D7F334",
+            "alternate_peak": 0.9734,
+            "chosen_offset_s": 219.4352,
+            "alternate_offset_s": 219.4352,
+            "chosen_full": 0.6146,
+            "alternate_full": 0.6091,
+            "support": 110,
+            "alternate_voice_sha256": "34ac1c94bbe008047fc82ab23e86822272ac595351f10be4b8938e8d9064a28b"
+          },
+          "branch_discriminator": "Uninterrupted direct ordered captions 220–224 valet, 225–228 drivers, 229–230.6 Valentina question, 231 unique Lucia No? 0x71E2796F full .8525, 232 Santino Whoops; actual CONV_494_0084 order; alternate 0281 ends Jason Nope, not observed. Audio near-ties are not by themselves branch evidence."
+        },
+        "display_tag": "Santino",
+        "metadata_actor": "Santino",
+        "listener_metadata": ""
+      },
+      "reason": "Hotel 24/7 valet service, ordinary independent. Competing audio variant 0x74D7F334 full .6091 vs .6146, unique subsequent Lucia No? establishes CONV_494_0084 instead of 0281 Jason Nope; writer may hold if acoustically ambiguous. Actual uninterrupted caption + unique response confirms the exact conversation rather than picking a near-tied acoustic variant.",
+      "before": "~sl:0:2.58~Có dịch vụ đỗ xe hộ 24/7, nên lúc nào cần lấy xe,~sl:0.1~cứ báo tôi, tôi bảo họ đưa xe tới.",
+      "status": "keep"
+    },
+    {
+      "patch": "1050",
+      "row": 295,
+      "key_hash": "0x0683A2B3",
+      "record_id": "story000:877:69",
+      "english": "Valentina told you about the cars she arranged, right?",
+      "speaker": "Santino",
+      "listener": "Jason and Lucia (visible group; production listener blank)",
+      "after": "Valentina đã kể với anh chị về mấy chiếc xe cô ấy thu xếp rồi, đúng không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00194.mp4",
+        "clip_sha256": "e6c681a5f698fa9a62ec651c81821f100a035294399abaeec22d38043ead2615",
+        "cue_s": "229",
+        "observed_at_s": [
+          229,
+          230,
+          230.3,
+          230.6
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CONV_494_0084",
+        "voice_decoded": true,
+        "voice_sha256": "f69633e04dba5ea72caeb41ad73390263f1b3af38bee912395ff68c0d60603cd",
+        "stream_uid": "story000:031BECF000:1D4724C6",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 228.679,
+          "duration": 2.178,
+          "correlation": 0.8763,
+          "cue": "229",
+          "active_vs_alternate": {
+            "chosen_peak": 0.9596,
+            "alternate_key": "0x583F3A03",
+            "alternate_peak": 0.957,
+            "chosen_offset_s": 228.6788,
+            "alternate_offset_s": 228.6788,
+            "chosen_full": 0.8763,
+            "alternate_full": 0.8709,
+            "support": 110,
+            "alternate_voice_sha256": "9584d0816ad7adfcefa9a4a07186687aad11446ce9f4b86e852c590ee968b4dd"
+          },
+          "branch_discriminator": "Uninterrupted direct ordered captions 220–224 valet, 225–228 drivers, 229–230.6 Valentina question, 231 unique Lucia No? 0x71E2796F full .8525, 232 Santino Whoops; actual CONV_494_0084 order; alternate 0281 ends Jason Nope, not observed. Audio near-ties are not by themselves branch evidence."
+        },
+        "display_tag": "Santino",
+        "metadata_actor": "Santino",
+        "listener_metadata": ""
+      },
+      "reason": "Santino asks guests about arranged vehicles, polite plural. Unique following response Lucia No? direct and OGG .8525 confirms same production conversation 0084; competing same-text stream 0x583F3A03 full .8709 vs .8763, alternate paired Jason Nope. Actual uninterrupted caption + unique response confirms the exact conversation rather than picking a near-tied acoustic variant.",
+      "before": "Valentina kể về mấy chiếc xe cô ấy sắp xếp rồi, đúng không?",
+      "status": "corrected"
+    },
+    {
+      "patch": "1060",
+      "row": 362,
+      "record_id": "story000:881:845",
+      "key_hash": "0x5729B4F0",
+      "english": "Buenas noches, señoras.",
+      "speaker": "Gustavo",
+      "listener": "Petra and other women (plural greeting)",
+      "after": "Chào buổi tối, các quý bà.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00197.mp4",
+        "clip_sha256": "e0eeb15667be8cc939154d82a907bcd36dd74d0aeb787f13c7f27177e11077f0",
+        "cue_s": "60",
+        "observed_at_s": [
+          60
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_498_0118",
+        "voice_decoded": true,
+        "voice_sha256": "233578fa6fab7833bcf03294d79d38abce668eb306238de03380835c6fe0af7c",
+        "stream_uid": "story000:0323E45000:119BBCD4",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "full": [
+            {
+              "band": [
+                1000,
+                5000
+              ],
+              "corr": 0.9815,
+              "offset": 59.92575,
+              "segment": [
+                0,
+                1.5
+              ]
+            },
+            {
+              "band": [
+                650,
+                2900
+              ],
+              "corr": 0.9759,
+              "offset": 59.92575,
+              "segment": [
+                0,
+                1.5
+              ]
+            },
+            {
+              "band": [
+                400,
+                2800
+              ],
+              "corr": 0.935,
+              "offset": 59.92575,
+              "segment": [
+                0,
+                1.5
+              ]
+            }
+          ],
+          "segments": [
+            {
+              "band": [
+                1000,
+                5000
+              ],
+              "corr": 0.9856,
+              "offset": 59.92575,
+              "segment": [
+                0.9,
+                1.5
+              ]
+            },
+            {
+              "band": [
+                650,
+                2900
+              ],
+              "corr": 0.9852,
+              "offset": 59.92575,
+              "segment": [
+                0.45,
+                1.2
+              ]
+            },
+            {
+              "band": [
+                1000,
+                5000
+              ],
+              "corr": 0.9845,
+              "offset": 59.92575,
+              "segment": [
+                0,
+                0.75
+              ]
+            },
+            {
+              "band": [
+                650,
+                2900
+              ],
+              "corr": 0.9843,
+              "offset": 59.92575,
+              "segment": [
+                0.9,
+                1.5
+              ]
+            },
+            {
+              "band": [
+                1000,
+                5000
+              ],
+              "corr": 0.9825,
+              "offset": 59.92575,
+              "segment": [
+                0.45,
+                1.2
+              ]
+            },
+            {
+              "band": [
+                1000,
+                5000
+              ],
+              "corr": 0.9815,
+              "offset": 59.92575,
+              "segment": [
+                0,
+                1.5
+              ]
+            },
+            {
+              "band": [
+                650,
+                2900
+              ],
+              "corr": 0.9759,
+              "offset": 59.92575,
+              "segment": [
+                0,
+                1.5
+              ]
+            },
+            {
+              "band": [
+                650,
+                2900
+              ],
+              "corr": 0.9667,
+              "offset": 59.92575,
+              "segment": [
+                0,
+                0.75
+              ]
+            },
+            {
+              "band": [
+                400,
+                2800
+              ],
+              "corr": 0.9558,
+              "offset": 59.92575,
+              "segment": [
+                0.9,
+                1.5
+              ]
+            },
+            {
+              "band": [
+                400,
+                2800
+              ],
+              "corr": 0.9501,
+              "offset": 59.92575,
+              "segment": [
+                0.45,
+                1.2
+              ]
+            },
+            {
+              "band": [
+                400,
+                2800
+              ],
+              "corr": 0.935,
+              "offset": 59.92575,
+              "segment": [
+                0,
+                1.5
+              ]
+            },
+            {
+              "band": [
+                200,
+                1000
+              ],
+              "corr": 0.9282,
+              "offset": 59.92556,
+              "segment": [
+                0.45,
+                1.2
+              ]
+            },
+            {
+              "band": [
+                200,
+                1000
+              ],
+              "corr": 0.9281,
+              "offset": 59.92556,
+              "segment": [
+                0,
+                0.75
+              ]
+            },
+            {
+              "band": [
+                200,
+                1000
+              ],
+              "corr": 0.9198,
+              "offset": 59.92556,
+              "segment": [
+                0,
+                1.5
+              ]
+            },
+            {
+              "band": [
+                400,
+                2800
+              ],
+              "corr": 0.9142,
+              "offset": 59.92575,
+              "segment": [
+                0,
+                0.75
+              ]
+            }
+          ]
+        },
+        "display_tag": "Gustavo",
+        "metadata_actor": "Gustavo",
+        "listener_metadata": "Petra"
+      },
+      "reason": "Independent Spanish polite greeting; direct tag and plural señoras, exact unique stream, full wave .9815. Current Vietnamese semantically appropriate; no new language cue invented.",
+      "before": "Chào buổi tối, các quý bà.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 1,
+    "keep": 3,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
