@@ -1,0 +1,79 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "fd2d1bcd61eb28cc403a718b621421811d1350b1",
+  "rows": [
+    {
+      "patch": "1057",
+      "row": 157,
+      "key_hash": "0xD2DB5207",
+      "record_id": "story000:880:366",
+      "english": "~sl:0:2.1~Hey, I- I'm sorry, I'm just... I'm second-guessing myself.~sl:0.22~Wh- w-what's Rafa's birthday again?",
+      "speaker": "Andrés",
+      "listener": "người ở đầu dây, chưa định danh",
+      "after": "~sl:0:2.1~Này, x-xin lỗi, chỉ là... tự dưng lại thấy không chắc nữa.~sl:0.22~S-sinh nhật Rafa là ngày nào nhỉ?",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00227.mp4",
+        "clip_sha256": "e5b8ea70e2da32a64baac5d16968c36d18db0c4180fe377c305381a7243c9e29",
+        "cue_s": "12.8/13.6",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:032212E000:1AF8ED58",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 11.464,
+          "duration": 4.233,
+          "correlation": 0.5921,
+          "cue": "12.8/13.6"
+        },
+        "display_tag": "Andrés",
+        "metadata_actor": "Script_Actor_0x8F0DF28C"
+      },
+      "reason": "Ngay trước cue Andrés gọi 'honey' rồi trả lời câu hỏi từ đầu dây. Không gán cho Jason chỉ vì anh có mặt trong cảnh. Bỏ đại từ xa cách, giữ hai lần vấp và nỗi phân vân.",
+      "before": "~sl:0:2.1~Này, t-tôi xin lỗi, chỉ là... tôi bắt đầu thấy mình không chắc nữa.~sl:0.22~N-ngày sinh Rafa là ngày nào nhỉ?",
+      "status": "corrected"
+    },
+    {
+      "patch": "668",
+      "row": 428,
+      "key_hash": "0x86CE8C80",
+      "record_id": "story000:80:252",
+      "english": "~sl:0:3.21~Hey, man, you know I got you. I'll be in touch.~sl:0.34:2.15~Meanwhile, I got ass to go kick.",
+      "speaker": "Arlo",
+      "listener": "Kordell",
+      "after": "~sl:0:3.21~Ê, ông bạn, có tôi lo. Tôi sẽ liên lạc.~sl:0.34:2.15~Giờ tôi còn phải đi cho vài đứa ăn đòn.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00238.mp4",
+        "clip_sha256": "0e2d799de2731902246d697df713735ec382da27e7d72b79d3161e39321d850c",
+        "cue_s": "360.1",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0234F20000:1DDF3D90",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 357.355,
+          "duration": 5.4,
+          "correlation": 0.3285,
+          "cue": "360.1"
+        },
+        "display_tag": "Arlo",
+        "metadata_actor": "Script_Actor_0x1414DAEC"
+      },
+      "reason": "Arlo trấn an và đáp Kordell ngay sau lời cảnh cáo. 'Có tôi lo' hợp ngữ cảnh và lời khoe giữ mức thân mật; không hiểu 'I got you' là bắt được ai.",
+      "before": "~sl:0:3.21~Ê, ông bạn, có tôi lo. Tôi sẽ liên lạc.~sl:0.34:2.15~Giờ tôi còn phải đi cho vài đứa ăn đòn.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
