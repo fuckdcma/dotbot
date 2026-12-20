@@ -1,0 +1,79 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "6680c523ff99d3fc2986cedca7524a0a345820aa",
+  "rows": [
+    {
+      "patch": "836",
+      "row": 99,
+      "key_hash": "0xA02BDA50",
+      "record_id": "story000:451:38",
+      "english": "~sl:0:4.3~Okay. Now, next time I get in a plane and try reading a map,~sl:0~smashed outta my fuckin' mind from one of your jailbird's little parties,",
+      "speaker": "Donnie",
+      "listener": "Jason",
+      "after": "~sl:0:4.3~Rồi. Lần sau mà tôi lại lên máy bay, mò đọc bản đồ,~sl:0~say đéo biết trời đất sau cái tiệc cỏn con cô bạn từng bóc lịch của cậu bày ra,",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00044.mp4",
+        "clip_sha256": "bed5680e94f2a1de0ba017b7c3c3231eb4ad5cffb859b73a039f64c847891bc7",
+        "cue_s": "6/10",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02B2E1A000:1332350A",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 4.527,
+          "duration": 8.009,
+          "correlation": 0.5215,
+          "cue": "6/10"
+        },
+        "display_tag": "Donnie",
+        "metadata_actor": "Donnie"
+      },
+      "reason": "Jason gọi điện; hai vế đáp cùng Donnie. 'Your jailbird' là biệt danh chọc một người từng ở tù, không mang nghĩa ở tù 'nhà cậu'; giữ nhịp câu nối tiếp.",
+      "before": "~sl:0:4.3~Rồi. Lần sau tôi lên máy bay rồi cố đọc bản đồ,~sl:0~say đéo biết trời đất sau một bữa tiệc nho nhỏ của cô nàng từng ngồi tù nhà cậu,",
+      "status": "corrected"
+    },
+    {
+      "patch": "967",
+      "row": 91,
+      "key_hash": "0x5DD761B8",
+      "record_id": "story000:841:28",
+      "english": "I'll take a look for ya.",
+      "speaker": "Devil's Dozen Contact",
+      "listener": "Final Chapter (lượt trước)",
+      "after": "Để tôi xem giúp.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00052.mp4",
+        "clip_sha256": "0125930bad719c42f2383f2a1dd868eaf3cfc99187c666e50eb6b7a78444e465",
+        "cue_s": "53.2",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0314911000:15B230B1",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 52.209,
+          "duration": 1.015,
+          "correlation": 0.8847,
+          "cue": "53.2"
+        },
+        "display_tag": "Devil's Dozen Contact",
+        "metadata_actor": "Script_Actor_0xC9193146"
+      },
+      "reason": "Final Chapter hỏi sửa phanh sau và một người khác đáp. Khuôn chữ và voice xác nhận lời nhã vừa đủ; không gán lời cho Donnie mới tự giới thiệu ở cue sau.",
+      "before": "Để tôi xem giúp.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
