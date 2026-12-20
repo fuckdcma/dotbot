@@ -1,0 +1,145 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "d884d3c3041ff370fb0a0e1eab0976f7bb6cd82c",
+  "rows": [
+    {
+      "patch": "964",
+      "row": 477,
+      "key_hash": "0xC8CF432E",
+      "record_id": "story000:840:52",
+      "english": "~sl:0:1.03~Let's keep moving.~sl:0.81~Don't get too excited.",
+      "speaker": "Jason",
+      "listener": "Donnie ở lượt đối đáp sau",
+      "after": "~sl:0:1.03~Đi tiếp thôi.~sl:0.81~Đừng có mừng quá sớm.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00005.mp4",
+        "clip_sha256": "54c43b0c858f6b0fff5323d25c89415f70c26c46b45eb75dbdf455598818b907",
+        "cue_s": "33.0/34.8",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0312DC5000:0C1DA6DE",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 32.059,
+          "duration": 2.812,
+          "correlation": 0.463,
+          "cue": "33.0/34.8"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason"
+      },
+      "reason": "Ở khung 33 tag Kingfishers vẫn hiện riêng phía trên, câu Jason là dòng độc lập tiếp sang 34.8; không gộp lời khác.",
+      "before": "~sl:0:1.03~Đi tiếp thôi.~sl:0.81~Đừng có mừng quá sớm.",
+      "status": "keep"
+    },
+    {
+      "patch": "775",
+      "row": 353,
+      "key_hash": "0xA5C5D7C8",
+      "record_id": "story000:337:125",
+      "english": "~sl:0:2.45~How's it going in there? Really bad, right?",
+      "speaker": "Mandy",
+      "listener": "Jason",
+      "after": "~sl:0:2.45~Trong đó sao rồi? Tệ lắm, đúng không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00017.mp4",
+        "clip_sha256": "358521b3e6240c21fbf78a749042b2eba54e27b12a62cd545051491f1d8c04ab",
+        "cue_s": "5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:027E202000:0F09D78F",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 4.471,
+          "duration": 2.467,
+          "correlation": 0.8669,
+          "cue": "5"
+        },
+        "display_tag": "Mandy",
+        "metadata_actor": "Mandy"
+      },
+      "reason": "Mandy hỏi tình hình trong đó, Jason đáp tình hình tệ rồi hỏi mượn cờ lê. Không phải chỉ hỏi tiến độ.",
+      "before": "~sl:0:2.45~Trong đó tới đâu rồi? Tệ lắm, đúng không?",
+      "status": "corrected"
+    },
+    {
+      "patch": "876",
+      "row": 169,
+      "key_hash": "0x72DD9729",
+      "record_id": "story000:581:23",
+      "english": "The Salty Squid, right? Kept it back here for her, tell her to pay her fucking tab.",
+      "speaker": "Clerk",
+      "listener": "Jason, nhận đồ thay Shirley",
+      "after": "The Salty Squid, đúng không? Tôi giữ sau quầy cho bà ấy rồi. Nhắn bà ấy trả tiền mua chịu đi, mẹ kiếp.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00017.mp4",
+        "clip_sha256": "358521b3e6240c21fbf78a749042b2eba54e27b12a62cd545051491f1d8c04ab",
+        "cue_s": "305",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02C8303000:15257608",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 303.403,
+          "duration": 5.553,
+          "correlation": 0.393,
+          "cue": "305"
+        },
+        "display_tag": "Clerk",
+        "metadata_actor": "Script_Actor_0x5BD6C8B2"
+      },
+      "reason": "Jason nói mình đến lấy đồ cho Shirley rồi Clerk dặn thanh toán. ‘Tab’ là tiền mua chịu chưa trả, không phải tên món hàng hay chi phí cho Jason; giữ tên The Salty Squid.",
+      "before": "Salty Squid, đúng không? Tôi để dành cho bà ấy sau quầy rồi. Nhắn bà ấy trả mẹ cái khoản ghi sổ đi.",
+      "status": "corrected"
+    },
+    {
+      "patch": "965",
+      "row": 363,
+      "key_hash": "0x97ECD91D",
+      "record_id": "story000:840:438",
+      "english": "God almighty, you don't know nothing! Not a goddamn thing!",
+      "speaker": "Kingfishers",
+      "listener": "người Kingfishers khác trong cảnh",
+      "after": "Lạy Chúa, cậu chẳng biết gì! Chẳng biết cái mẹ gì hết!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00005.mp4",
+        "clip_sha256": "54c43b0c858f6b0fff5323d25c89415f70c26c46b45eb75dbdf455598818b907",
+        "cue_s": "15.0",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031225D000:00398BC7",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 12.591,
+          "duration": 3.525,
+          "correlation": 0.3955,
+          "cue": "15.0"
+        },
+        "display_tag": "Kingfishers",
+        "metadata_actor": "Script_Actor_0xD5BC2688"
+      },
+      "reason": "Nhãn nhóm hiện trên câu riêng; không thêm tên người nói và giữ bực bội, không chỉnh lời khác.",
+      "before": "Lạy Chúa, cậu chẳng biết gì! Chẳng biết cái mẹ gì hết!",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 2,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
