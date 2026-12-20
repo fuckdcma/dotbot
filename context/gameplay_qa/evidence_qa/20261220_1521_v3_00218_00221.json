@@ -1,0 +1,172 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "7b71f4cb163b8342f4b26c364679ccfb3798afd6",
+  "rows": [
+    {
+      "patch": "1052",
+      "row": 417,
+      "key_hash": "0x9AC88DC4",
+      "record_id": "story000:878:363",
+      "english": "It's reserved.",
+      "speaker": "Bouncer",
+      "listener": "Andrés",
+      "after": "Chỗ này có người đặt rồi.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00218.mp4",
+        "clip_sha256": "e78833c3cb65cb4119164e4746e95c52b4a0a170ed145dcc290fa3d27b6585bb",
+        "cue_s": "164.7",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031E674000:1BD813C1",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 164.342,
+          "duration": 1.367,
+          "correlation": 0.3801,
+          "cue": "164.7"
+        },
+        "display_tag": "Bouncer",
+        "metadata_actor": "Script_Actor_0xDD3F127E"
+      },
+      "reason": "Bouncer nói bàn quen của Andrés đã được đặt. Bản hiện tại đúng và tự nhiên.",
+      "before": "Chỗ này có người đặt rồi.",
+      "status": "keep"
+    },
+    {
+      "patch": "1054",
+      "row": 130,
+      "key_hash": "0x088FE951",
+      "record_id": "story000:878:1076",
+      "english": "~sl:0.42~That's bullshit. You know... okay, what else you got for me?",
+      "speaker": "Andrés",
+      "listener": "Bouncer",
+      "after": "~sl:0.42~Vớ vẩn thật. Này... thôi được, còn bàn nào không?",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00218.mp4",
+        "clip_sha256": "e78833c3cb65cb4119164e4746e95c52b4a0a170ed145dcc290fa3d27b6585bb",
+        "cue_s": "166.9",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031E674000:06E953F7",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 165.238,
+          "duration": 3.2,
+          "correlation": 0.5491,
+          "cue": "166.9"
+        },
+        "display_tag": "Andrés",
+        "metadata_actor": "Script_Actor_0x8F0DF28C"
+      },
+      "reason": "Ngữ cảnh Bouncer hỏi chỗ và đưa bàn số bảy; 'what else you got for me' là hỏi bàn thay thế. Bỏ cách dịch cứng của 'You know…'; giọng gọi chuyển sang nhượng bộ.",
+      "before": "~sl:0.42~Nhảm cứt. Biết đấy... rồi, còn gì cho tôi?",
+      "status": "corrected"
+    },
+    {
+      "patch": "1054",
+      "row": 310,
+      "key_hash": "0x91E13077",
+      "record_id": "story000:878:1256",
+      "english": "~sl:0:1.36~We were on lockdown.~sl:0.12~What the hell were you doing at a club?",
+      "speaker": "Paulo",
+      "listener": "Jason",
+      "after": "~sl:0:1.36~Lúc đó đang phong tỏa mà.~sl:0.12~Anh làm cái quái gì ở hộp đêm?",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00221.mp4",
+        "clip_sha256": "72eeea2bb07f14705895c192dd3127dddd2b8e5f2a27b7d340628e682442a9c3",
+        "cue_s": "24.3/25.5",
+        "speaker_database": "VERIFIED_VH2_SCRIPT_ROLE",
+        "voice_decoded": true,
+        "stream_uid": "story000:03200A3000:11B89701",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 23.826,
+          "duration": 3.094,
+          "correlation": 0.2932,
+          "cue": "24.3/25.5"
+        },
+        "display_tag": "Paulo",
+        "metadata_actor": "ESCRT_SECURITY1"
+      },
+      "reason": "Paulo đáp lời Jason về mức đe dọa rồi hỏi chuyện hộp đêm. 'On lockdown' là trạng thái phong tỏa, không tự gán nơi bị phong tỏa hoặc ai ra lệnh.",
+      "before": "~sl:0:1.36~Mình đang phải ở yên một chỗ mà.~sl:0.12~Anh làm cái quái gì ở hộp đêm?",
+      "status": "corrected"
+    },
+    {
+      "patch": "1053",
+      "row": 76,
+      "key_hash": "0x3071D3BA",
+      "record_id": "story000:878:522",
+      "english": "~sl:0:2.7~Woo! Yo, Pretzel's slaying this set, bro.~sl:0.4:2.05~You hot? It's getting kinda hot in here, man.~sl:0.21~I need a fan, bro.",
+      "speaker": "Andrés",
+      "listener": null,
+      "after": "~sl:0:2.7~Hú! Ê, Pretzel đánh set này cháy quá, ông bạn.~sl:0.4:2.05~Anh thấy nóng không? Trong này bắt đầu nóng rồi đấy.~sl:0.21~Phải kiếm cái quạt tay mới được.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00219.mp4",
+        "clip_sha256": "1f42d00ac105139a9272ffcf7ff94bf0860932719cc19a6fe80551a24c0d5c28",
+        "cue_s": "12.8/15.5/17.4",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031D168000:1098FFD4",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 11.603,
+          "duration": 6.597,
+          "correlation": 0.3204,
+          "cue": "12.8/15.5/17.4"
+        },
+        "display_tag": "Andrés",
+        "metadata_actor": "Script_Actor_0x8F0DF28C"
+      },
+      "reason": "Câu sau trong V3 hỏi thẳng một cái để phe phẩy; fan ở đây là quạt tay, không phải người hâm mộ. Không nhân đôi 'ông bạn' khi tiếng Việt đã có câu mở.",
+      "before": "~sl:0:2.7~Hú! Ê, Pretzel chơi set này cháy quá, ông bạn.~sl:0.4:2.05~Thấy nóng không? Trong này bắt đầu nóng rồi đấy.~sl:0.21~Tôi cần cái quạt, ông bạn.",
+      "status": "corrected"
+    },
+    {
+      "patch": "1053",
+      "row": 35,
+      "key_hash": "0x4B6D921D",
+      "record_id": "story000:878:481",
+      "english": "Yo, that was just a clubber, bro.",
+      "speaker": "Andrés",
+      "listener": "Jason",
+      "after": "Ê, chỉ là khách đi quẩy thôi, ông bạn.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00220.mp4",
+        "clip_sha256": "56a9a73c9cc7dd444e3829be93f5564b8373507a3498d1b815fb8acbb0139d74",
+        "cue_s": "192.7",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031D79E000:1F3B1C7D",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 192.005,
+          "duration": 1.646,
+          "correlation": 0.7472,
+          "cue": "192.7"
+        },
+        "display_tag": "Andrés",
+        "metadata_actor": "Script_Actor_0x8F0DF28C"
+      },
+      "reason": "Andrés nói về một khách hộp đêm, không phải nhân viên hay địch. 'Khách đi quẩy' đúng cảnh.",
+      "before": "Ê, chỉ là khách đi quẩy thôi, ông bạn.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 5,
+    "corrected": 3,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 5,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
