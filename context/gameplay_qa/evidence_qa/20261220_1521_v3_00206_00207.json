@@ -1,0 +1,79 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "4e108b473486ed246975af5fb9d9ff17ccbf6a4b",
+  "rows": [
+    {
+      "patch": "752",
+      "row": 239,
+      "key_hash": "0x6F8B5735",
+      "record_id": "story000:274:341",
+      "english": "~sl:0.14~It's a fake.",
+      "speaker": "Clerk",
+      "listener": "Dre'Quan",
+      "after": "~sl:0.14~Hàng giả.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00206.mp4",
+        "clip_sha256": "50a73b43e33d2d385d00df7597849994919e21d3d72c81ce7bce5346bd8f06fa",
+        "cue_s": "218.2",
+        "speaker_database": "VERIFIED_VH2_SCRIPT_ROLE",
+        "voice_decoded": true,
+        "stream_uid": "story000:026AE75000:0EE9BEC2",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 217.834,
+          "duration": 1.12,
+          "correlation": 0.8444,
+          "cue": "218.2"
+        },
+        "display_tag": "Clerk",
+        "metadata_actor": "PROMO_MANAGER1"
+      },
+      "reason": "Clerk nói về đồng hồ, đáp lại Dre'Quan. 'Hàng giả' đúng giọng trả lời cụt, tên vai script không phải nhãn phụ đề.",
+      "before": "~sl:0.14~Hàng giả.",
+      "status": "keep"
+    },
+    {
+      "patch": "752",
+      "row": 290,
+      "key_hash": "0x378D9A34",
+      "record_id": "story000:274:392",
+      "english": "~sl:0:3.6~Nah! C'mon, DQ, we already been through this.~sl:0.19:2.76~Jason, I'mma break it down for you like I did for D, a'ight?~sl:0.35~It's a lot of shady dudes in the nightlife business,",
+      "speaker": "KD",
+      "listener": "DQ rồi Jason",
+      "after": "~sl:0:3.6~Không! Thôi nào, DQ, mình nói vụ này rồi.~sl:0.19:2.76~Jason, tao nói rõ như đã nói với D nhé?~sl:0.35~Ngành giải trí về đêm có khối thằng mờ ám,",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00207.mp4",
+        "clip_sha256": "fc75b14ed0aa1ac64f497d5395bb17456b42d98e656693878b8aa512a70b68f7",
+        "cue_s": "260.5/263/265",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:026AA55000:0798FC52",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 257.775,
+          "duration": 9.133,
+          "correlation": 0.4197,
+          "cue": "260.5/263/265"
+        },
+        "display_tag": "KD",
+        "metadata_actor": "Script_Actor_0x6EF48224"
+      },
+      "reason": "KD chuyển từ DQ sang Jason giữa cue; bản hiện tại giữ nguyên DQ, Jason, D và câu tiếp nối, không đồng nhất người nghe chỉ vì master ghi Jason.",
+      "before": "~sl:0:3.6~Không! Thôi nào, DQ, mình nói vụ này rồi.~sl:0.19:2.76~Jason, tao nói rõ như đã nói với D nhé?~sl:0.35~Ngành giải trí về đêm có khối thằng mờ ám,",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 0,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
