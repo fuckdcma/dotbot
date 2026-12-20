@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T20:52:39.186Z",
+  "updated_at": "2026-12-20T20:57:40.137Z",
   "counts": {
-    "multisource_rows_examined": 1191,
-    "corrected": 680,
+    "multisource_rows_examined": 1196,
+    "corrected": 685,
     "keep": 500,
     "pending_after_review": 11,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 1188,
+    "voice_assets_decoded": 1193,
     "past_pending_rechecked": 30,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -189,7 +189,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0321_v3_70_71_72_cooking_relationship.json",
     "context/gameplay_qa/evidence_qa/20261221_0321_v3_71_74_personal_concern.json",
     "context/gameplay_qa/evidence_qa/20261221_0321_v3_77_priority_motel_reception.json",
-    "context/gameplay_qa/evidence_qa/20261221_0351_v3_77_linda_greeting.json"
+    "context/gameplay_qa/evidence_qa/20261221_0351_v3_77_linda_greeting.json",
+    "context/gameplay_qa/evidence_qa/20261221_0351_v3_77_motel_payment.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -1393,23 +1394,28 @@
     "story000:1178:107",
     "story000:1178:44",
     "story000:1178:59",
-    "story000:1178:76"
+    "story000:1178:76",
+    "story000:1178:43",
+    "story000:1178:105",
+    "story000:1178:83",
+    "story000:1178:11",
+    "story000:1178:84"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T20:51:20Z",
-    "scope": "V3 77 exact greeting, branch confirmed from prior three-record verified neighboring sequence; alternative same take excluded.",
+    "scope": "V3 77 ordinary motel reception negotiation, exact branch 0001 vs 0017 by previously verified neighboring lines; five direct individual OGGs.",
     "delta": {
-      "multisource_rows_examined": 1,
-      "corrected": 1,
+      "multisource_rows_examined": 5,
+      "corrected": 5,
       "keep": 0,
       "pending_after_review": 0,
-      "voice_assets_decoded": 1,
+      "voice_assets_decoded": 5,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "1e5554ac1ac520d8d14d50399e197517d36e3618"
+    "parent": "3459406c616c178edb2cde961273c7029ee6a0e2"
   },
   "ui_source_conflicts": [
     {
@@ -2617,7 +2623,12 @@
     "story000:1178:107",
     "story000:1178:44",
     "story000:1178:59",
-    "story000:1178:76"
+    "story000:1178:76",
+    "story000:1178:43",
+    "story000:1178:105",
+    "story000:1178:83",
+    "story000:1178:11",
+    "story000:1178:84"
   ],
   "unresolved_records": [
     {
