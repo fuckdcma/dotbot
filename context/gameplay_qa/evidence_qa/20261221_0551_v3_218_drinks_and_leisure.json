@@ -1,0 +1,205 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "14fd38d11cae380d1728e789a57d100137c947ae",
+  "rows": [
+    {
+      "patch": "1054",
+      "row": 71,
+      "key_hash": "0xDEA42727",
+      "record_id": "story000:878:1017",
+      "english": "They said a server was coming.",
+      "speaker": "Jason",
+      "listener": "Script_Actor_0x8F0DF28C",
+      "after": "Họ bảo sẽ có người phục vụ tới.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00218.mp4",
+        "clip_sha256": "e78833c3cb65cb4119164e4746e95c52b4a0a170ed145dcc290fa3d27b6585bb",
+        "cue_s": "230.0",
+        "observed_at_s": [
+          230
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_495_0273",
+        "voice_decoded": true,
+        "voice_sha256": "e05980d988198e5100de59e5a6a4162566ac7e6a14d0f126ec18d3e605feb10c",
+        "stream_uid": "story000:031E6CA000:0594B7DB",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "raw": {
+            "start": 229.609,
+            "duration": 1.2,
+            "correlation": 0.9238,
+            "cue": "230.0"
+          },
+          "bandpass_full": {
+            "correlation": 0.9416,
+            "start": 229.60925,
+            "band": [
+              200,
+              1000
+            ]
+          },
+          "alternate_key": "0x90109242",
+          "alternate_raw": 0.8482,
+          "same_conversation_preceding_key": "0xD26E8EB4",
+          "same_conversation_preceding_full_bandpass": 0.9396
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": "Script_Actor_0x8F0DF28C",
+        "listener_observed": "Andrés"
+      },
+      "reason": "Variant selected by higher raw correlation .9238 vs .8482, same CONV_495_0273/IG15_TAKEN stream bank as independently matched immediately preceding Andrés 0xD26E8EB4 at 226–229s, elapsed aligned. Bright Jason line only; dim Local separate. Ordinary waiter service.",
+      "before": "Họ bảo sẽ có người phục vụ tới.",
+      "status": "keep"
+    },
+    {
+      "patch": "1052",
+      "row": 446,
+      "key_hash": "0xD26E8EB4",
+      "record_id": "story000:878:392",
+      "english": "~sl:0:1.71~Yeah, yeah... Yo, yeah, drinks, drinks!~sl:0.12~Jason, go find someone to get us some drinks.",
+      "speaker": "Script_Actor_0x8F0DF28C",
+      "listener": "Jason",
+      "after": "~sl:0:1.71~Ừ, ừ... Ê, phải, đồ uống, đồ uống!~sl:0.12~Jason, kiếm ai lấy đồ uống cho mình đi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00218.mp4",
+        "clip_sha256": "e78833c3cb65cb4119164e4746e95c52b4a0a170ed145dcc290fa3d27b6585bb",
+        "cue_s": "228.0",
+        "observed_at_s": [
+          226,
+          227,
+          228,
+          229
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_495_0273",
+        "voice_decoded": true,
+        "voice_sha256": "0232740421717b7a56a71d9f6cd6f0d7b00659a782a9ae844287049a79b45742",
+        "stream_uid": "story000:031E6CA000:09C004D1",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "raw": {
+            "start": 225.336,
+            "duration": 4.167,
+            "correlation": 0.681,
+            "cue": "228.0"
+          },
+          "bandpass_full": {
+            "correlation": 0.9396,
+            "start": 225.33619,
+            "band": [
+              1000,
+              3100
+            ],
+            "gap": 0.8726
+          }
+        },
+        "display_tag": "Andrés",
+        "metadata_actor": "Script_Actor_0x8F0DF28C",
+        "listener_metadata": "Jason",
+        "listener_observed": "Jason"
+      },
+      "reason": "Full two bright captions match ordinary request to find someone to serve beverages; current Vietnamese casual address and plural sense are good.",
+      "before": "~sl:0:1.71~Ừ, ừ... Ê, phải, đồ uống, đồ uống!~sl:0.12~Jason, kiếm ai lấy đồ uống cho mình đi.",
+      "status": "keep"
+    },
+    {
+      "patch": "1052",
+      "row": 115,
+      "key_hash": "0x3BF5822C",
+      "record_id": "story000:878:61",
+      "english": "~sl:0:2.32~Okay, if he mailed it, we got it.~sl:0~Sit tight and we'll be there soon.",
+      "speaker": "Script_Actor_0x204A48C3",
+      "listener": "Jason",
+      "after": "~sl:0:2.32~Vâng, nếu anh ấy đã gửi email thì bên em nhận được rồi.~sl:0~Anh chờ chút nhé, bên em sẽ tới ngay.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00218.mp4",
+        "clip_sha256": "e78833c3cb65cb4119164e4746e95c52b4a0a170ed145dcc290fa3d27b6585bb",
+        "cue_s": "259.0",
+        "observed_at_s": [
+          257,
+          258,
+          259,
+          260
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_495_0249",
+        "voice_decoded": true,
+        "voice_sha256": "89a4cf878ce0544eb2851c97e9e6b5f46ff05c519bf5b33643532a387ab2e3d3",
+        "stream_uid": "story000:031DD4D000:14FE25AC",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 256.561,
+          "duration": 4.099,
+          "correlation": 0.8694,
+          "cue": "259.0"
+        },
+        "display_tag": "Bartender",
+        "metadata_actor": "Script_Actor_0x204A48C3",
+        "listener_metadata": "Jason",
+        "listener_observed": "Jason"
+      },
+      "reason": "Both full bright captions match. Jason at 255s explicitly says emailing order, so email and wait for service are correct.",
+      "before": "~sl:0:2.32~Vâng, nếu anh ấy đã gửi email thì bên em nhận được rồi.~sl:0~Anh chờ chút nhé, bên em sẽ tới ngay.",
+      "status": "keep"
+    },
+    {
+      "patch": "1055",
+      "row": 220,
+      "key_hash": "0xE63D7F71",
+      "record_id": "story000:878:1666",
+      "english": "C'mon, it's gonna be fun! It's my first time out in, like, forever.",
+      "speaker": "Script_Actor_0x8F0DF28C",
+      "listener": "",
+      "after": "Thôi nào, sẽ vui lắm! Lâu lắm rồi tôi mới đi chơi một bữa.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00218.mp4",
+        "clip_sha256": "e78833c3cb65cb4119164e4746e95c52b4a0a170ed145dcc290fa3d27b6585bb",
+        "cue_s": "102.0",
+        "observed_at_s": [
+          101,
+          102
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_495_0044",
+        "voice_decoded": true,
+        "voice_sha256": "27dfd32684814a56f260cbd7f57983dc9c11afa7b96af8f0596542879bd95c64",
+        "stream_uid": "story000:031E4B8000:15F809CE",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 99.797,
+          "duration": 3.127,
+          "correlation": 0.8881,
+          "cue": "102.0"
+        },
+        "display_tag": "Andrés",
+        "metadata_actor": "Script_Actor_0x8F0DF28C",
+        "listener_metadata": "",
+        "listener_observed": "Group"
+      },
+      "reason": "Ordinary social reassurance; first time out in forever is hyperbole for a long time since going out, not a lifetime literally.",
+      "before": "Thôi nào, vui mà! Cả đời rồi mới ra ngoài một lần ấy.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 1,
+    "keep": 3,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}

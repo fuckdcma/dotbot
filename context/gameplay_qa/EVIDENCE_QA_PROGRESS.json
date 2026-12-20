@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T22:53:06.708Z",
+  "updated_at": "2026-12-20T22:53:31.905Z",
   "counts": {
-    "multisource_rows_examined": 1746,
-    "corrected": 1002,
-    "keep": 734,
+    "multisource_rows_examined": 1750,
+    "corrected": 1003,
+    "keep": 737,
     "pending_after_review": 10,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 1743,
+    "voice_assets_decoded": 1747,
     "past_pending_rechecked": 30,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -281,7 +281,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0551_v3_215_phone_smalltalk.json",
     "context/gameplay_qa/evidence_qa/20261221_0551_v3_216_phone_joke.json",
     "context/gameplay_qa/evidence_qa/20261221_0551_v3_219_polite_excuse_me.json",
-    "context/gameplay_qa/evidence_qa/20261221_0551_v3_217_218_club_social_and_service.json"
+    "context/gameplay_qa/evidence_qa/20261221_0551_v3_217_218_club_social_and_service.json",
+    "context/gameplay_qa/evidence_qa/20261221_0551_v3_218_drinks_and_leisure.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -2040,23 +2041,27 @@
     "story000:878:632",
     "story000:878:659",
     "story000:878:1028",
-    "story000:878:19"
+    "story000:878:19",
+    "story000:878:1017",
+    "story000:878:392",
+    "story000:878:61",
+    "story000:878:1666"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T22:51:20Z",
-    "scope": "V3 217/218: giao tiếp xã hội, valet, đồ uống và nhận ra DJ; tag/caption direct, metadata và voice riêng; không suy quan hệ huyết thống",
+    "scope": "V3 218: lời gọi đồ uống, xác nhận đơn email, đi chơi lâu ngày; phân biệt branch dựa lời trước cùng conversation và exact voice",
     "delta": {
-      "multisource_rows_examined": 5,
-      "corrected": 2,
+      "multisource_rows_examined": 4,
+      "corrected": 1,
       "keep": 3,
       "pending_after_review": 0,
-      "voice_assets_decoded": 5,
+      "voice_assets_decoded": 4,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "0eb478a5545742d26250e111f6cb5854f4e4c1be"
+    "parent": "14fd38d11cae380d1728e789a57d100137c947ae"
   },
   "ui_source_conflicts": [
     {
@@ -3820,7 +3825,11 @@
     "story000:878:632",
     "story000:878:659",
     "story000:878:1028",
-    "story000:878:19"
+    "story000:878:19",
+    "story000:878:1017",
+    "story000:878:392",
+    "story000:878:61",
+    "story000:878:1666"
   ],
   "unresolved_records": [
     {
