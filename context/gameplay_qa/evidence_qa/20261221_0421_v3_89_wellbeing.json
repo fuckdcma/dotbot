@@ -1,0 +1,94 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "a3cddb609fc859a1103666f555637ef370866354",
+  "rows": [
+    {
+      "patch": "820",
+      "row": 375,
+      "key_hash": "0x66467B6E",
+      "record_id": "story000:408:194",
+      "english": "Hey, uh... you alright?",
+      "speaker": "Lucia",
+      "listener": "Kyle",
+      "after": "Này, ờ... ổn không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00089.mp4",
+        "clip_sha256": "81af702bf11e285cac7dfe51d3ffd36b5ca00b18fe7b22412bd414c7d53d2354",
+        "cue_s": "15.3",
+        "observed_at_s": [
+          15.3,
+          16
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_240_0084",
+        "voice_decoded": true,
+        "voice_sha256": "4ac0936f1627fececaf5a629ea94515e7e0930a67b04396248ce2e998a0f7ea2",
+        "stream_uid": "story000:02A63DF000:0D8E2F2D",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 14.6675,
+          "correlation": 0.9579,
+          "support": 110
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Kyle"
+      },
+      "reason": "Concerned wellbeing question; direct Lucia tag, HUD Stranger then named later, production Kyle. Existing neutral phrasing avoids unsupported relationship.",
+      "before": "Này, ờ... ổn không?",
+      "status": "keep"
+    },
+    {
+      "patch": "820",
+      "row": 346,
+      "key_hash": "0x45335A0C",
+      "record_id": "story000:408:165",
+      "english": "You, er... you all good there?",
+      "speaker": "Lucia",
+      "listener": "Kyle",
+      "after": "Ờ... anh vẫn ổn chứ?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00089.mp4",
+        "clip_sha256": "81af702bf11e285cac7dfe51d3ffd36b5ca00b18fe7b22412bd414c7d53d2354",
+        "cue_s": "219.25",
+        "observed_at_s": [
+          219.25,
+          220.5,
+          221
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_240_0056",
+        "voice_decoded": true,
+        "voice_sha256": "2bd8d4166e3791efdc60a04172759874492112a7843196158536fc97450779c7",
+        "stream_uid": "story000:02A66E4000:13A6C5F3",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 218.2695,
+          "correlation": 0.9778,
+          "support": 110
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Kyle"
+      },
+      "reason": "Direct separately tagged Lucia cue overlaps Kyle; preserve hesitation and concern without unnatural subject repetition.",
+      "before": "Anh, ờ... anh vẫn ổn chứ?",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
