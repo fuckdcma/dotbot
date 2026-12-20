@@ -1,0 +1,94 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "0603d2154eef0b81e3fac78823f4865498e90340",
+  "rows": [
+    {
+      "patch": "886",
+      "row": 316,
+      "key_hash": "0x8B14A0E2",
+      "record_id": "story000:605:16",
+      "english": "Walk with me to the beach?",
+      "speaker": "Lucia",
+      "listener": "Jason (metadata + direct scene context)",
+      "after": "Anh đi dạo ra bãi biển với em không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00186.mp4",
+        "clip_sha256": "b6e52ead0a569b30ce5160967e8c1a2db7a774978631f2f27686b867e33542fc",
+        "cue_s": "405",
+        "observed_at_s": [
+          405
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_333_0113",
+        "voice_decoded": true,
+        "voice_sha256": "a524abb1f5c2c54bd1f20b161bfbd5da5062a0de5314741660d5cacba905cc4a",
+        "stream_uid": "story000:02CAF9F000:1921CD0C",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 404.892,
+          "duration": 1.204,
+          "correlation": 0.8381,
+          "cue": "405"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Jason"
+      },
+      "reason": "Lucia asks Jason to accompany her directly while rising by pool. Existing mình ambiguous.",
+      "before": "Đi dạo ra bãi biển với mình không?",
+      "status": "corrected"
+    },
+    {
+      "patch": "886",
+      "row": 488,
+      "key_hash": "0xDFC8A764",
+      "record_id": "story000:605:188",
+      "english": "Yo! Flamingo man!",
+      "speaker": "Lucia",
+      "listener": "Script_Actor_0x40FA83B0 (metadata + direct scene context)",
+      "after": "Ê! Ông hồng hạc!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00186.mp4",
+        "clip_sha256": "b6e52ead0a569b30ce5160967e8c1a2db7a774978631f2f27686b867e33542fc",
+        "cue_s": "284",
+        "observed_at_s": [
+          284,
+          285
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_333_0024",
+        "voice_decoded": true,
+        "voice_sha256": "7208ca619cd79fdcb75311518971973ddbbc50e30f51a0e4ea2f67097e4ebcb1",
+        "stream_uid": "story000:02CAA37000:11F2EC4E",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 284.008,
+          "duration": 1.57,
+          "correlation": 0.778,
+          "cue": "285"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Script_Actor_0x40FA83B0"
+      },
+      "reason": "Lucia calls a man floating on pink flamingo inflatable. Existing Ông hồng hạc fits playful nickname.",
+      "before": "Ê! Ông hồng hạc!",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
