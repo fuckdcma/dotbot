@@ -1,0 +1,82 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "f211b8c7f713e1ea5f7af1804048f565e0436562",
+  "rows": [
+    {
+      "patch": "866",
+      "row": 365,
+      "key_hash": "0x609E42E8",
+      "record_id": "story000:567:1058",
+      "english": "~sl:0:1~Okay...~sl:0.46:3.22~But if I do find any cash laying around, I'm gonna buck you.",
+      "speaker": "Lucia",
+      "listener": "Lorena qua điện thoại",
+      "after": "~sl:0:1~Vâng...~sl:0.46:3.22~Nhưng nếu có tiền dư thì con chuyển cho dì nhé.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00117.mp4",
+        "clip_sha256": "82d70faab6150c19b037a4c931c0023528863eebbac9f300af20caa71bdaf17a",
+        "cue_s": "251.5/255.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02BE5FF000:1C11114B",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 251.098,
+          "duration": 4.619,
+          "correlation": 0.9491,
+          "cue": "251.5/255.5"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Lorena đáp ‘gracias mi niña’ sau khi Lucia ngỏ ý giúp tiền. Câu Việt gửi tiền cho dì đúng mạch; không hiểu buck là lời đe dọa.",
+      "before": "~sl:0:1~Vâng...~sl:0.46:3.22~Nhưng nếu có tiền dư thì con chuyển cho dì nhé.",
+      "status": "keep"
+    },
+    {
+      "patch": "798",
+      "row": 289,
+      "key_hash": "0xA6FEE214",
+      "record_id": "story000:372:26",
+      "english": "'Cause I'm still kinda fucked up from last night.",
+      "speaker": "Billy",
+      "listener": "Lucia",
+      "after": "Vì từ tối qua đến giờ tôi vẫn chưa tỉnh hẳn.",
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_798_1_500.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00099.mp4",
+        "clip_sha256": "367555db7252772e7615395bf7cba8e6ded734cfdca4a47a414a9f7407335034",
+        "cue_s": "400 / 401.5; Lucia đối đáp 389/392",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0292B12000:107C786A",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 399.619,
+          "correlation": 0.5074,
+          "peak_separation": 0.4045,
+          "same_audio_elsewhere": "0x8C15BFAD"
+        },
+        "display_tag": "Billy",
+        "production_conversation": "CONV_204_0065"
+      },
+      "reason": "Billy đáp lời Lucia, chọn record nghe Lucia thay vì bản cùng audio đối thoại với Jason. 'Fucked up from last night' chỉ trạng thái chưa tỉnh hẳn; không xác định say rượu hay phê chất khác.",
+      "before": "Vì tôi vẫn hơi phê từ tối qua.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 1,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
