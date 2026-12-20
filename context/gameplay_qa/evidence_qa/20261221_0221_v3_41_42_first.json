@@ -1,0 +1,95 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "2a113d4f855181398e50140752750a98bbf39ea3",
+  "rows": [
+    {
+      "patch": "970",
+      "row": 67,
+      "key_hash": "0x143F25F5",
+      "record_id": "story000:842:895",
+      "english": "Thanks a lot. You guys were awesome. We'll see you later.",
+      "speaker": "Band",
+      "listener": "Khán giả",
+      "after": "Cảm ơn nhiều. Mọi người tuyệt lắm. Gặp lại sau.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00041.mp4",
+        "clip_sha256": "834fe5ef966a77caa3ebb50b46d15487ed9c083fac45973113bdf815d5ee7d69",
+        "cue_s": "70",
+        "observed_at_s": [
+          70,
+          71
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_492_0581",
+        "voice_decoded": true,
+        "voice_sha256": "ebee30669627837e959fea00de80ba7b7edcf2e94cc21adbe4e66615c8db9d2d",
+        "stream_uid": "story000:0317264000:044E205F",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 69.1,
+          "correlation": 0.1747,
+          "active_window": {
+            "offset": 69.1034,
+            "peak": 0.6472,
+            "support": 110
+          }
+        },
+        "display_tag": "Band",
+        "metadata_actor": "Script_Actor_0x4E9177F1",
+        "listener_metadata": ""
+      },
+      "reason": "Tag Band, lời chào khán giả; metadata script actor không xác định, không dùng nhãn Prison_Guard suy đoán.",
+      "before": "Cảm ơn nhiều. Mọi người tuyệt lắm. Gặp lại sau.",
+      "status": "keep"
+    },
+    {
+      "patch": "872",
+      "row": 54,
+      "key_hash": "0x5E15F2CE",
+      "record_id": "story000:567:3747",
+      "english": "Hey, you got Lucia's phone. I'm not picking up, so, you know, deal with it. Bye!",
+      "speaker": "Lucia",
+      "listener": "Người gọi đến",
+      "after": "Chào, đây là máy của Lucia. Tôi không nghe máy đâu, nên... tự lo đi nhé. Tạm biệt!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00042.mp4",
+        "clip_sha256": "52ba8998f07776109d194b72f9c75f79b79755475542e214c1a4195aede92b2b",
+        "cue_s": "63",
+        "observed_at_s": [
+          63
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_314_0037",
+        "voice_decoded": true,
+        "voice_sha256": "79ddb1e30cc28191eae7ca77b9e2436e1995e308dd68e00619c1406f7765dd26",
+        "stream_uid": "story000:02C3583000:01AF4EE1",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 60.489,
+          "correlation": 0.6121
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": ""
+      },
+      "reason": "Lời nhắn hộp thư thoại, tag và HUD cuộc gọi xác nhận, giọng bông đùa, bỏ dịch cứng 'biết đấy'.",
+      "before": "Chào, đây là máy Lucia. Tôi không nhấc máy, nên, biết đấy, tự lo đi. Tạm biệt!",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
