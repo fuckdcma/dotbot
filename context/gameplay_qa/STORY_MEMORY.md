@@ -1941,3 +1941,18 @@ Rà mẫu audio và khung hình, kiểm tag ở cue đã khớp; chưa QA từng
 | 00286 · 00:33 | 0x908C230E | Lucia hỏi về tình trạng của một người khác, chưa khóa biến thể lời Jason về sân bay nhỏ ở cuối clip. |
 | 00287 · 01:11 | 0xD95D27BF;0x365A6044 | Jason nhắc bãi cát nổi. Cuộc nói chuyện của Abe là đoạn khác. Danh đề và đoạn sau danh đề phân tách. |
 | 00288 · 00:01 | — | Đoạn cuối là outro của kênh đăng video, không có thoại game và không cần Tagname. |
+
+
+## QA đa nguồn V3 · 21/12/2026 (01:51 VN)
+
+Các cue dưới đây đã đối chiếu phụ đề/khung hình, bản ghi production và đúng OGG riêng; không quy đổi thành rà toàn cảnh hay quy tắc xưng hô toàn game.
+
+| Clip · mốc | Key | Căn cứ ngữ cảnh |
+|---|---|---|
+| 00032 · 01:04–01:42 | 0xFC3FF821; 0x47D58F6B; 0xC1FA5995; 0xE85CA65D; 0xD70E03C0 | Lucia báo sắp ra tù, nói Andy có thể cho mượn quần áo; Jason hỏi cần gì và xác nhận đón em. Dùng anh–em riêng cuộc gọi CONV_190_0014; chưa phải cảnh đã ra tù. |
+| 00032 · 07:27–07:46 | 0x0BE911EA; 0x65F7C606; 0x51069C24 | Andy tự giới thiệu dù HUD hiện Unknown, mang quần áo cho Lucia tới chỗ làm và Jason hỏi chỗ lấy. Không gán Unknown thành tag thoại. |
+| 00035 · 01:44 | 0x1FA66020 | Jason đặt dây chuyền có chữ Tomás cho người yêu và gọi Tomás là “our little boy”. Đây là quan hệ được Jason nói trong cảnh, không suy diễn pháp lý hoặc cách chế tác món trang sức. |
+| 00035 · 05:29–06:02 | 0x83DBB992; 0xAAD006F6; 0xFD4D47AC | Jason lần đầu gặp Andy để lấy đồ Lucia; Andy nhắn anh đón Lucia tử tế, welcome wagon là thành ngữ. |
+| 00036 · 00:05–00:10 | 0x3158CEA6; 0xFEE2E9BB | Tag Peggy hỏi Shirley về Arugula; Shirley gọi Arugula. OGG của câu Peggy khớp chính xác nhưng metadata INFERRED và thư mục voice gán Arugula; ghi SOURCE_CONFLICT, không đổi nguồn/tag. Các record story000:187:146 và story000:121:309 xác nhận referent là chó Arugula. |
+| 00036 · 01:26–01:39 | 0x91A7B852; 0x806595CE; 0x586B45DA; 0x05B7206F | Cuộc gọi Jason–Lucia đang làm thủ tục ra tù, Jason xác nhận đến đón; anh–em đúng với thoại tiếp nối, nhánh CONV_314_0281. |
+| 00038 · 05:02–05:47 | 0xCE1EE396; 0x8A61D8AC; 0xB991371A; 0x9CCD7D8F | Lori tự gọi mình là dì không chính thức của Jason, không xác nhận quan hệ huyết thống. Lucia vừa ra tù vài giờ. Lori hỏi mẹ Lucia; đại từ she ở câu về sở thích là mẹ cô, không phải người phụ nữ khác. |
