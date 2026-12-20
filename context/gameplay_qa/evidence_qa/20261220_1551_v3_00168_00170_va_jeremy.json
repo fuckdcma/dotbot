@@ -1,0 +1,129 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "cbdd7a1e80fc5fd39e46ac06757a5172c0456915",
+  "rows": [
+    {
+      "patch": "810",
+      "row": 461,
+      "key_hash": "0x6F09F335",
+      "record_id": "story000:391:438",
+      "english": "~sl:0:1.66~You cannot go back to that house.~sl:0~I told you, you can't go back to that house.",
+      "speaker": "Lucia",
+      "listener": "Mia",
+      "after": "~sl:0:1.66~Mẹ không được quay lại căn nhà đó.~sl:0~Con đã bảo rồi, mẹ không được quay lại căn nhà đó.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00168.mp4",
+        "clip_sha256": "0ca0b2c7feb158da49ff0e9543f28b9e0bdd39d6c9699d998519e06723acf36c",
+        "cue_s": "385.5/388.3",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:029D34A000:1C7DB5B2",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 384.49,
+          "duration": 4.648,
+          "correlation": 0.4831,
+          "cue": "385.5/388.3"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Trong cuộc gọi hiển thị Mia, Lucia gọi ‘ma’ ở câu ngay sau. Hai vế của Lucia giữ con–mẹ; lời Mia hiện đồng thời là lượt khác, không gộp.",
+      "before": "~sl:0:1.66~Mẹ không được quay lại căn nhà đó.~sl:0~Con đã bảo rồi, mẹ không được quay lại căn nhà đó.",
+      "status": "keep"
+    },
+    {
+      "patch": "811",
+      "row": 246,
+      "key_hash": "0x6B9C9FB6",
+      "record_id": "story000:391:723",
+      "english": "~t~In Spanish: Thank you for hearing me out. As I was saying, your associate was not as receptive...",
+      "speaker": "Mia",
+      "listener": "Bones; người đi cùng không mặc định là người được xưng hô",
+      "after": "~t~In Spanish: Cảm ơn ông đã chịu nghe tôi nói hết. Như tôi đang nói dở, người bên ông không mấy sẵn lòng nghe tôi trình bày...",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00170.mp4",
+        "clip_sha256": "807f2cf43130105fb2248e0c36cf6d8bda5c55894229bc8e95601feed15ce381",
+        "cue_s": "35.9",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:029D1F9000:1491A378",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 34.389,
+          "duration": 7.631,
+          "correlation": 0.7351,
+          "cue": "35.9"
+        },
+        "display_tag": "Mia",
+        "metadata_actor": "Mia"
+      },
+      "reason": "Mia chuyển từ dỗ Lucia sang nói tiếng Tây Ban Nha với Bones, rồi Bones cắt lời. ‘Receptive’ nói sự sẵn lòng tiếp lời/đề nghị. Giữ chỉ dẫn chuyển ngữ và câu dở, không thêm quan hệ đối tác.",
+      "before": "~t~In Spanish: Cảm ơn ông đã nghe tôi trình bày. Như tôi vừa nói, người bên ông lúc nãy không được cởi mở cho lắm...",
+      "status": "corrected"
+    },
+    {
+      "patch": "818",
+      "row": 274,
+      "key_hash": "0xA978E9AA",
+      "record_id": "story000:404:193",
+      "english": "~sl:4.74~Kyle. Shut up.",
+      "speaker": "Jeremy",
+      "listener": "Kyle",
+      "after": "~sl:4.74~Kyle. Câm mồm.",
+      "revisit": "context/gameplay_qa/evidence_qa/20261220_1551_v3_00027_00028_va_deputy.json",
+      "evidence": {
+        "fresh_evidence": "So riêng hai lát có tiếng sau khoảng nghỉ ~4 giây trong OGG, không đồng nhất với tín hiệu yếu của cả cue.",
+        "frame_observed": true,
+        "clip": "part_00028.mp4",
+        "clip_sha256": "c29c7e0d6343b079046e3032378be0bf44f6b66484a2f53066ffb9bc069676d5",
+        "cue_s": "254.7/255/255.5",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02A452C000:111A51D8",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "whole": {
+            "start": 249.677,
+            "duration": 5.872,
+            "correlation": 0.1275,
+            "cue": "255"
+          },
+          "trimmed": [
+            {
+              "from": 4.72,
+              "to": 5.55,
+              "start": 254.397,
+              "correlation": 0.3047
+            },
+            {
+              "from": 5,
+              "to": 5.85,
+              "start": 254.677,
+              "correlation": 0.2907
+            }
+          ]
+        },
+        "local_asr": "OGG: Kyle, shut up; ASR video không rõ dưới nước, không dùng để xác nhận.",
+        "display_tag": "Jeremy"
+      },
+      "reason": "Hai phép thử cắt khác nhau cho cùng offset 249.677 giây; pha phát tiếng đúng mốc V3 chuyển từ lời Kyle sang Jeremy. Clip hiện rõ tag và câu. Chốt giữ bản dịch, không đếm thêm một câu đã rà.",
+      "before": "~sl:4.74~Kyle. Câm mồm.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 2,
+    "pending_after_review": -1,
+    "voice_assets_decoded": 2,
+    "previous_evidence_holds_closed": 1,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
