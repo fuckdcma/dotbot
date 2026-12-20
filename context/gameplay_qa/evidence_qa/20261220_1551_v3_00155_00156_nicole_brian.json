@@ -1,0 +1,79 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "7567e1d416776539c2e2832df1ed8bd222461a3b",
+  "rows": [
+    {
+      "patch": "693",
+      "row": 120,
+      "key_hash": "0xDCB1B704",
+      "record_id": "story000:107:630",
+      "english": "So what happened in there? You scare her?",
+      "speaker": "Jason",
+      "listener": "Lucia",
+      "after": "Thế trong đó có chuyện gì? Em làm cô ấy sợ à?",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00155.mp4",
+        "clip_sha256": "4532b38079ab89ab5b8f2a22941a51dc41c248618fa6f72fde1115bf841dae47",
+        "cue_s": "100.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0243318000:03A38412",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 99.832,
+          "duration": 1.947,
+          "correlation": 0.4903,
+          "cue": "100.5"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason"
+      },
+      "reason": "Jason hỏi Lucia về Nicole, Lucia đáp ngay rằng cô ấy không muốn được cứu. 'Scare' không tự động là Lucia cố ý đe dọa.",
+      "before": "Thế trong đó có chuyện gì? Dọa cô ấy à?",
+      "status": "corrected"
+    },
+    {
+      "patch": "685",
+      "row": 88,
+      "key_hash": "0xDC2E239E",
+      "record_id": "story000:104:88",
+      "english": "~sl:0:2.4~and what you're seeing here, what you're witnessing~sl:0.8:3.61~right now, is a, is a good deed coming back to~sl:0.2~sink its teeth into my pink ass.",
+      "speaker": "Brian",
+      "listener": "Jason và Lucia, theo cảnh và lượt trước",
+      "after": "~sl:0:2.4~và cái hai người đang thấy, đang chứng kiến~sl:0.8:3.61~ngay lúc này, là... là việc tốt tôi từng làm quay lại~sl:0.2~táp thẳng vào cái mông hồng của tôi đây.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00156.mp4",
+        "clip_sha256": "9880b1e5043249f5e08d0209b84a71f24112ee7ad8a0b783a0933d5b146519f5",
+        "cue_s": "279.5/284",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:023DD58000:0D494F0F",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 275.46,
+          "duration": 9.467,
+          "correlation": 0.6099,
+          "cue": "279.5/284"
+        },
+        "display_tag": "Brian",
+        "metadata_actor": "Brian"
+      },
+      "reason": "Brian nói về cái ơn cũ Raul đang đòi ngay sau câu này. Giữ cách tự giễu, hình ảnh 'táp vào mông' và nhịp nói vấp; không dịch thành có ai thật sự cắn.",
+      "before": "~sl:0:2.4~và cái hai người đang thấy, đang chứng kiến~sl:0.8:3.61~ngay lúc này, là tôi làm ơn mà~sl:0.2~rước họa vào thân đấy.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 2,
+    "keep": 0,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
