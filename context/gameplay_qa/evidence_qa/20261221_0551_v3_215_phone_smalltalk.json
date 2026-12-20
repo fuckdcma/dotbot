@@ -1,0 +1,56 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "d0aecaa75654158224caa8953c790dc758b9a60d",
+  "rows": [
+    {
+      "patch": "869",
+      "row": 422,
+      "key_hash": "0x4021A7CC",
+      "record_id": "story000:567:2615",
+      "english": "How're you doing?",
+      "speaker": "Lucia",
+      "listener": "",
+      "after": "Sao rồi?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00215.mp4",
+        "clip_sha256": "d351219b71a1d207f662b4826962b9ef1f3b518a24930587100a4da44d489c7f",
+        "cue_s": "10.0",
+        "observed_at_s": [
+          10
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_314_0101",
+        "voice_decoded": true,
+        "voice_sha256": "fe941f9ac1f2650c8a8403a13e3c4c37f72b1ffbf3d47ca76202c2eca4c2a35a",
+        "stream_uid": "story000:02C36D5000:04E7A5A7",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 9.504,
+          "duration": 1.377,
+          "correlation": 0.7953,
+          "cue": "10.0"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "",
+        "listener_observed": "Nate, phone HUD"
+      },
+      "reason": "Ordinary conversational check-in, phone HUD shows Nate; current short natural question correctly conveys casual check on well-being without adding unsupported relationship pronouns.",
+      "before": "Sao rồi?",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 1,
+    "corrected": 0,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 1,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
