@@ -1,0 +1,104 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "937c7eb37a1d63d76c27b1dd8e7175e6e756c399",
+  "rows": [
+    {
+      "patch": "1059",
+      "row": 314,
+      "key_hash": "0x78039232",
+      "record_id": "story000:881:297",
+      "english": "Just... relax. Take a breath.",
+      "speaker": "Jason",
+      "listener": "Andrés",
+      "after": "Cứ... bình tĩnh. Hít thở đi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00199.mp4",
+        "clip_sha256": "9e98a064531ac3d791eeebc2249a087cfe5b025a87682cf3b0ad81da92780711",
+        "cue_s": "130.5",
+        "observed_at_s": [
+          130.5
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_498_0037",
+        "voice_decoded": true,
+        "voice_sha256": "683852e8210834eb9938e8835a1f5ec86e1dc9f1773ff2b5648e09d369900513",
+        "stream_uid": "story000:032360E000:0A3E3A06",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 129.142,
+          "correlation": 0.1322,
+          "active_window": {
+            "offset": 129.1415,
+            "peak": 0.571,
+            "support": 4
+          },
+          "method": "bandpass segment correlation stable onset against clip 120–176s"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": "Script_Actor_0x8F0DF28C"
+      },
+      "reason": "Jason trấn an Andrés đang hoảng/khó chịu; giữ lời khuyên hít thở trong game.",
+      "before": "Cứ... bình tĩnh. Hít thở đi.",
+      "status": "keep"
+    },
+    {
+      "patch": "1060",
+      "row": 35,
+      "key_hash": "0x5F1BE063",
+      "record_id": "story000:881:518",
+      "english": "~sl:0:3.59~No more picking up randos. I swear, I-I'm gonna like.~sl:0.08:2.09~I'm gonna, like, live like a monk.~sl:0~None of that external gratification, you know? Just deep fuckin' substance.",
+      "speaker": "Andrés",
+      "listener": "Jason",
+      "after": "~sl:0:3.59~Không rước người lạ về nữa. Thề, tôi... tôi sẽ kiểu như...~sl:0.08:2.09~Tôi sẽ sống như thầy tu ấy.~sl:0~Không chạy theo khoái lạc bên ngoài nữa, hiểu không? Chỉ lo bồi đắp nội tâm thôi, mẹ nó.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00199.mp4",
+        "clip_sha256": "9e98a064531ac3d791eeebc2249a087cfe5b025a87682cf3b0ad81da92780711",
+        "cue_s": "149",
+        "observed_at_s": [
+          149,
+          151,
+          153,
+          155
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_498_0037",
+        "voice_decoded": true,
+        "voice_sha256": "9c70b6084a7116f64c2b32d5698e837b241f47f06de36dab8d59bf0001607a76",
+        "stream_uid": "story000:032360E000:14A0D6E3",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 145.696,
+          "correlation": 0.2063,
+          "active_window": {
+            "offset": 145.6965,
+            "peak": 0.7165,
+            "support": 20
+          },
+          "method": "bandpass segment correlation stable onset against clip 120–176s"
+        },
+        "display_tag": "Andrés",
+        "metadata_actor": "Script_Actor_0x8F0DF28C",
+        "listener_metadata": "Jason"
+      },
+      "reason": "Andrés tự nói về bỏ những mối quan hệ qua đường và sống sâu sắc hơn; đủ ba vế hiện tag, bản Việt giữ giọng bối rối.",
+      "before": "~sl:0:3.59~Không rước người lạ về nữa. Thề, tôi... tôi sẽ kiểu như...~sl:0.08:2.09~Tôi sẽ sống như thầy tu ấy.~sl:0~Không chạy theo khoái lạc bên ngoài nữa, hiểu không? Chỉ lo bồi đắp nội tâm thôi, mẹ nó.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 0,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
