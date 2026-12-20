@@ -6,18 +6,18 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T08:59:49.440Z",
+  "updated_at": "2026-12-20T09:00:38.159Z",
   "counts": {
     "multisource_rows_examined": 156,
-    "corrected": 72,
-    "keep": 73,
-    "pending_after_review": 11,
+    "corrected": 73,
+    "keep": 74,
+    "pending_after_review": 9,
     "priority_pending_closed": 2,
     "voice_assets_decoded": 156,
     "past_pending_rechecked": 16,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
-    "previous_evidence_holds_closed": 3
+    "previous_evidence_holds_closed": 5
   },
   "inputs": {
     "speaker_data": "speaker_identity_db/dialogue_speakers_resolved.tsv",
@@ -59,7 +59,8 @@
     "context/gameplay_qa/evidence_qa/20261220_1551_v3_00027_00028_va_deputy.json",
     "context/gameplay_qa/evidence_qa/20261220_1551_v3_00168_00170_va_jeremy.json",
     "context/gameplay_qa/evidence_qa/20261220_1551_v3_00171_00185.json",
-    "context/gameplay_qa/evidence_qa/20261220_1551_v3_00000_00004_khop_voice_cuoi_clip.json"
+    "context/gameplay_qa/evidence_qa/20261220_1551_v3_00000_00004_khop_voice_cuoi_clip.json",
+    "context/gameplay_qa/evidence_qa/20261220_1551_v3_00012_00180_khop_voice_doan_rieng.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -232,11 +233,11 @@
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T08:51:20Z",
-    "scope": "Đóng hai hold đã đếm: cửa sổ cuối clip khớp voice CO Wilson và Donnie.",
+    "scope": "Đóng hai hold đã đếm: lời Cal biên clip và Stranger có phần riêng trước lời Lucia.",
     "delta": {
       "multisource_rows_examined": 0,
-      "corrected": 2,
-      "keep": 0,
+      "corrected": 1,
+      "keep": 1,
       "pending_after_review": -2,
       "voice_assets_decoded": 0,
       "previous_evidence_holds_closed": 2,
@@ -245,7 +246,7 @@
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "33b36bf6f2bd1fb2e0c341f52a256f589c5a8919"
+    "parent": "014863eb415ed723b9d2211f612c746fe3b584bc"
   },
   "ui_source_conflicts": [
     {
@@ -418,16 +419,11 @@
     "story000:391:704",
     "story000:1087:59",
     "story000:843:179",
-    "story000:840:996"
+    "story000:840:996",
+    "story000:334:6",
+    "story000:105:232"
   ],
   "unresolved_records": [
-    {
-      "id": "story000:334:6",
-      "key": "0x4B62C47B",
-      "status": "pending_after_review",
-      "kind": "dialogue",
-      "ledger": "context/gameplay_qa/evidence_qa/v3_00012_cal_jason.json"
-    },
     {
       "id": "story000:1087:206",
       "key": "0x96FF5FC6",
@@ -497,13 +493,6 @@
       "status": "pending_after_review",
       "kind": "dialogue",
       "ledger": "context/gameplay_qa/evidence_qa/v3_00093_00095_00100_00101_delights_va_cho_xac_minh_bozo.json"
-    },
-    {
-      "id": "story000:105:232",
-      "key": "0xB65E8BD6",
-      "status": "pending_after_review",
-      "kind": "dialogue",
-      "ledger": "context/gameplay_qa/evidence_qa/20261220_1521_v3_00172_00194.json"
     }
   ],
   "roster_reconciled": {

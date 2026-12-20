@@ -1,0 +1,248 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "014863eb415ed723b9d2211f612c746fe3b584bc",
+  "rows": [
+    {
+      "patch": "774",
+      "row": 354,
+      "key_hash": "0x4B62C47B",
+      "record_id": "story000:334:6",
+      "english": "~sl:0:3.74~Whoa. You are all about that money, bro.~sl:0.24~Guess it figures, with you being like a literal fucking mercenary and all.",
+      "speaker": "Cal",
+      "listener": "Jason",
+      "after": "~sl:0:3.74~Chà, với cậu tiền là nhất nhỉ.~sl:0.24~Cũng phải, cậu là lính đánh thuê thứ thiệt cơ mà.",
+      "revisit": "context/gameplay_qa/evidence_qa/v3_00012_cal_jason.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00012.mp4",
+        "clip_sha256": "f950b1c2e780f8039e447a6766d7e7d73a8953bf63110c55467fcaeaffe79f68",
+        "cue_s": "0/1/3/5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:027D6D7000:116ECEC2",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "prior_whole": {
+            "start": 1.872,
+            "duration": 7.416,
+            "correlation": 0.0269,
+            "cue": "1/5"
+          },
+          "active_clusters": [
+            {
+              "peak": 0.9655,
+              "support": 110,
+              "offset": -1.799,
+              "evidence": [
+                [
+                  -1.799,
+                  0.9655,
+                  0.42,
+                  2.65,
+                  0.7731,
+                  0
+                ],
+                [
+                  -1.799,
+                  0.9647,
+                  0.42,
+                  2.6,
+                  0.7216,
+                  0
+                ],
+                [
+                  -1.799,
+                  0.9608,
+                  0.42,
+                  2.7,
+                  0.7534,
+                  0
+                ],
+                [
+                  -1.7882,
+                  0.9603,
+                  0.42,
+                  4.9,
+                  0.7256,
+                  0
+                ],
+                [
+                  -1.7882,
+                  0.9601,
+                  0.42,
+                  4.8,
+                  0.7345,
+                  0
+                ],
+                [
+                  -1.799,
+                  0.9589,
+                  0.42,
+                  2.55,
+                  0.6708,
+                  0
+                ],
+                [
+                  -1.7882,
+                  0.9571,
+                  0.42,
+                  4.75,
+                  0.7199,
+                  0
+                ],
+                [
+                  -1.7882,
+                  0.9567,
+                  0.42,
+                  4.85,
+                  0.7089,
+                  0
+                ],
+                [
+                  -1.7882,
+                  0.9566,
+                  0.42,
+                  4.95,
+                  0.7451,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "fresh_evidence": "Cửa sổ khu trú tiếng xuất hiện trước khi clip bắt đầu hoặc trước khi thoại thứ hai chồng vào."
+      },
+      "reason": "Clip bắt đầu khi Cal đang nói; hai phần bên trong voice cho cùng offset âm xấp xỉ -1.8 giây và tương quan trên 0.96. Bỏ tiếng đệm dịch rời, giữ Cal châm chọc Jason, không biến lời Cal thành xác nhận Jason từng ở Merryweather.",
+      "before": "~sl:0:3.74~Chà, ông bạn chỉ nghĩ đến tiền thôi nhỉ.~sl:0.24~Mà cũng phải, cậu là dân lính đánh thuê chính hiệu cơ mà, đệt.",
+      "status": "corrected"
+    },
+    {
+      "patch": "687",
+      "row": 42,
+      "key_hash": "0xB65E8BD6",
+      "record_id": "story000:105:232",
+      "english": "You're idiots.",
+      "speaker": "Stranger",
+      "listener": null,
+      "after": "Lũ ngu.",
+      "revisit": "context/gameplay_qa/evidence_qa/20261220_1521_v3_00172_00194.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00180.mp4",
+        "clip_sha256": "f399c6150cf64d673068ad62b5a6ecea70aceac1b7eccc6ea96d66bf534a0117",
+        "cue_s": "47.5 (Stranger riêng), rồi 48.3/49 chồng Lucia",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0240633000:16840FCE",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "prior_whole": {
+            "start": 47.045,
+            "duration": 2.867,
+            "correlation": 0.0887,
+            "cue": "49"
+          },
+          "active_clusters": [
+            {
+              "peak": 0.2141,
+              "support": 17,
+              "offset": 47.0451,
+              "evidence": [
+                [
+                  47.0451,
+                  0.2141,
+                  0.7,
+                  0.2,
+                  0.1256,
+                  1
+                ],
+                [
+                  47.0451,
+                  0.2049,
+                  0.7,
+                  0.25,
+                  0.1044,
+                  1
+                ],
+                [
+                  47.0451,
+                  0.1997,
+                  0.42,
+                  0.6,
+                  0.107,
+                  1
+                ],
+                [
+                  47.0451,
+                  0.1993,
+                  0.42,
+                  0.25,
+                  0.0468,
+                  1
+                ],
+                [
+                  47.0451,
+                  0.1923,
+                  0.42,
+                  0.2,
+                  0.0603,
+                  1
+                ],
+                [
+                  47.0451,
+                  0.1887,
+                  0.42,
+                  0.3,
+                  0.0609,
+                  1
+                ],
+                [
+                  47.0451,
+                  0.1873,
+                  0.85,
+                  0.15,
+                  0.1067,
+                  1
+                ],
+                [
+                  47.0451,
+                  0.1846,
+                  0.7,
+                  0.3,
+                  0.0959,
+                  1
+                ],
+                [
+                  47.0451,
+                  0.184,
+                  1,
+                  0.2,
+                  0.1056,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "display_tag": "Stranger",
+        "metadata_actor": "Script_Actor_0xB7179C25",
+        "fresh_evidence": "Cửa sổ khu trú tiếng xuất hiện trước khi clip bắt đầu hoặc trước khi thoại thứ hai chồng vào."
+      },
+      "reason": "Ở khung mới lúc 47.5 chỉ có Stranger. Các lát đầu voice độc lập với phần Lucia chồng nhau đồng quy tại 47.0451; peak còn yếu nhưng cách biệt đối chứng và đúng mốc riêng. Giữ câu Việt đã đúng; không dùng mã vai nội bộ gán cho mọi nhãn Stranger.",
+      "before": "Lũ ngu.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 0,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": -2,
+    "voice_assets_decoded": 0,
+    "previous_evidence_holds_closed": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
