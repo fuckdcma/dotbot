@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T18:32:45.343Z",
+  "updated_at": "2026-12-20T18:35:47.487Z",
   "counts": {
-    "multisource_rows_examined": 695,
-    "corrected": 405,
-    "keep": 282,
-    "pending_after_review": 8,
+    "multisource_rows_examined": 718,
+    "corrected": 415,
+    "keep": 292,
+    "pending_after_review": 11,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 695,
+    "voice_assets_decoded": 715,
     "past_pending_rechecked": 29,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -146,7 +146,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0051_v3_123_restaurant_seating.json",
     "context/gameplay_qa/evidence_qa/20261221_0121_v3_48_90_first_cues.json",
     "context/gameplay_qa/evidence_qa/20261221_0121_v3_30_48_227_247.json",
-    "context/gameplay_qa/evidence_qa/20261221_0121_v3_30_31_162.json"
+    "context/gameplay_qa/evidence_qa/20261221_0121_v3_30_31_162.json",
+    "context/gameplay_qa/evidence_qa/20261221_0121_v3_15_31_39_social.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -854,23 +855,46 @@
     "minigame000:1:361",
     "minigame000:1:388",
     "minigame000:1:403",
-    "story000:108:1146"
+    "story000:108:1146",
+    "story000:842:580",
+    "story000:842:828",
+    "story000:842:397",
+    "story000:842:644",
+    "story000:842:843",
+    "story000:842:920",
+    "story000:842:1105",
+    "story000:842:162",
+    "story000:842:130",
+    "story000:842:2138",
+    "story000:842:2211",
+    "story000:842:1841",
+    "story000:842:2114",
+    "minigame000:2:447",
+    "minigame000:2:468",
+    "story000:842:1515",
+    "story000:842:2385",
+    "story000:187:44",
+    "story000:187:43",
+    "story000:842:2978",
+    "story000:1184:238",
+    "story000:1184:182",
+    "story000:1184:138"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T18:21:20Z",
-    "scope": "V3 30, 31 minigame and 162 ordinary interaction; 10 exact records, audiovisual frames+production+individual OGG. No procedural guidance.",
+    "scope": "V3 15,31,39: 20 three-source dialogue records and 3 explicitly unresolved missing OGG records; dialogue only, no Release changes.",
     "delta": {
-      "multisource_rows_examined": 10,
-      "corrected": 8,
-      "keep": 2,
-      "pending_after_review": 0,
-      "voice_assets_decoded": 10,
+      "multisource_rows_examined": 23,
+      "corrected": 10,
+      "keep": 10,
+      "pending_after_review": 3,
+      "voice_assets_decoded": 20,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "fb223a2b6f7f90c7673d8c8a38b5ca5ac3892c43"
+    "parent": "b3643a747b434b2c353f8cfab179fbb5f320ff3c"
   },
   "ui_source_conflicts": [
     {
@@ -1585,7 +1609,27 @@
     "minigame000:1:361",
     "minigame000:1:388",
     "minigame000:1:403",
-    "story000:108:1146"
+    "story000:108:1146",
+    "story000:842:580",
+    "story000:842:644",
+    "story000:842:843",
+    "story000:842:920",
+    "story000:842:1105",
+    "story000:842:162",
+    "story000:842:130",
+    "story000:842:2211",
+    "story000:842:1841",
+    "story000:842:2114",
+    "minigame000:2:447",
+    "minigame000:2:468",
+    "story000:842:1515",
+    "story000:842:2385",
+    "story000:187:44",
+    "story000:187:43",
+    "story000:842:2978",
+    "story000:1184:238",
+    "story000:1184:182",
+    "story000:1184:138"
   ],
   "unresolved_records": [
     {
@@ -1650,6 +1694,27 @@
       "status": "pending_after_review",
       "kind": "dialogue",
       "ledger": "context/gameplay_qa/evidence_qa/20261220_1621_v3_00250_00267_00274_nguoi_duoc_nhac.json"
+    },
+    {
+      "id": "story000:842:828",
+      "key": "0x7C82A344",
+      "status": "pending_after_review",
+      "kind": "dialogue",
+      "ledger": "context/gameplay_qa/evidence_qa/20261221_0121_v3_15_31_39_social.json"
+    },
+    {
+      "id": "story000:842:397",
+      "key": "0xCCE710FB",
+      "status": "pending_after_review",
+      "kind": "dialogue",
+      "ledger": "context/gameplay_qa/evidence_qa/20261221_0121_v3_15_31_39_social.json"
+    },
+    {
+      "id": "story000:842:2138",
+      "key": "0xD925DC89",
+      "status": "pending_after_review",
+      "kind": "dialogue",
+      "ledger": "context/gameplay_qa/evidence_qa/20261221_0121_v3_15_31_39_social.json"
     }
   ],
   "roster_reconciled": {
