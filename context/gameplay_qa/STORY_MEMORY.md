@@ -1956,3 +1956,12 @@ Các cue dưới đây đã đối chiếu phụ đề/khung hình, bản ghi pr
 | 00036 · 00:05–00:10 | 0x3158CEA6; 0xFEE2E9BB | Tag Peggy hỏi Shirley về Arugula; Shirley gọi Arugula. OGG của câu Peggy khớp chính xác nhưng metadata INFERRED và thư mục voice gán Arugula; ghi SOURCE_CONFLICT, không đổi nguồn/tag. Các record story000:187:146 và story000:121:309 xác nhận referent là chó Arugula. |
 | 00036 · 01:26–01:39 | 0x91A7B852; 0x806595CE; 0x586B45DA; 0x05B7206F | Cuộc gọi Jason–Lucia đang làm thủ tục ra tù, Jason xác nhận đến đón; anh–em đúng với thoại tiếp nối, nhánh CONV_314_0281. |
 | 00038 · 05:02–05:47 | 0xCE1EE396; 0x8A61D8AC; 0xB991371A; 0x9CCD7D8F | Lori tự gọi mình là dì không chính thức của Jason, không xác nhận quan hệ huyết thống. Lucia vừa ra tù vài giờ. Lori hỏi mẹ Lucia; đại từ she ở câu về sở thích là mẹ cô, không phải người phụ nữ khác. |
+
+
+## QA đa nguồn V3 · 21/12/2026 (02:21 VN)
+
+- V3 39, 170.3–171.5s, 0x8FD10104: Kat gọi Mattia `amore` và rủ nhảy sát hơn; tag + voice Kat xác nhận, giữ từ gọi Ý trong cảnh này.
+- V3 44, 222–259s, CONV_314_0508: HUD Lucia và các tag Jason/Lucia luân phiên xác nhận cuộc gọi về mở tài khoản ngân hàng. Xưng anh–em trong chính cuộc gọi; đừng gán phần mờ câu Jason cho Lucia. 0xA5F32E34 là Lucia bảo Jason nhắn khi đến để cô nghỉ tay xuống gặp, không dùng tôi–cậu.
+- V3 45, 97–138s (patch 964): Jason giao dịch với nhân viên Teller và Manager tại Fleeca; chọn tôi–anh/lời lịch sự, không trộn với quan hệ gia đình. 0xAB547DEB là Jason kể thời xuất ngũ, không khái quát nghề hiện tại.
+- V3 45, 297.8–321.65s: Jason nói gọi hỏi thăm dì, đề nghị để dành tiền cho con (0xB7F6B92F) và tài khoản tiết kiệm chung trong ứng dụng game (0xBE23C589). Lucia nhắc Tia Lorena (0x2C6F889C). Không có căn cứ thay `she` bằng `mẹ`; để chủ thể phụ lược như lời Việt tự nhiên, không suy rộng nhân thân hay tình trạng pháp lý. 336–338s, hai người nói về khởi đầu (0x4A135A3D, 0x7D1FC055).
+- V3 46, 229–249s CONV_183_0065: Jason đang rửa thuyền, Lucia hỏi thăm và trêu; Jason hỏi em có đói chưa, Lucia đáp `I'm good` (0x73EB2B3C) = em chưa đói, không phải tôi ổn về sức khỏe. 0x2014C73E là trêu đánh bóng đến soi mặt, 0x11C2AA9A và 0xAC8AE028 là lời đáp đùa tiếp nối; Cal mời bia riêng (0xCA01D768), không nhập vào thoại Lucia. Xưng anh–em theo cảnh, không áp toàn cục.
