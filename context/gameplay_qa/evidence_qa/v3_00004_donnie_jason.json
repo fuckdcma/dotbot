@@ -1,0 +1,104 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "eefe7464d611595eecfd4b75c2d1cb7ea507a505",
+  "rows": [
+    {
+      "patch": "966",
+      "row": 217,
+      "key_hash": "0x1DA16D69",
+      "record_id": "story000:840:792",
+      "english": "~sl:0:2.73~Thinkin' 'bout it, I could probably get it tuned up for ya while I'm here.~sl:0:1.36~No charge, of course.~sl:0.49~Hey, you still got those tigers?",
+      "speaker": "Donnie",
+      "listener": "Chưa rõ",
+      "after": "~sl:0:2.73~Nghĩ lại thì chắc tôi chỉnh máy giúp được, sẵn đang ở đây.~sl:0:1.36~Tất nhiên là miễn phí.~sl:0.49~Này, mấy con hổ vẫn còn chứ?",
+      "hold": "Đoạn trước có nhắc tháp radio nhưng chen lời khác về thiết bị. Chưa chốt vật cần chỉnh, người nghe hoặc nghĩa của tigers.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00004.mp4",
+        "clip_sha256": "f6a9f60f28a5a3a942a7642bffb183cc7fc0482f8cfedef3a9c04db51a07c6ff",
+        "cue_s": "10",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0313FB5000:17F11CBA",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 8.818,
+          "duration": 6.786,
+          "correlation": 0.5134,
+          "cue": "10"
+        }
+      },
+      "reason": "Giữ nếu chưa đủ căn cứ chi tiết.",
+      "before": "~sl:0:2.73~Nghĩ lại thì chắc tôi chỉnh máy giúp được, sẵn đang ở đây.~sl:0:1.36~Tất nhiên là miễn phí.~sl:0.49~Này, mấy con hổ vẫn còn chứ?",
+      "status": "pending_after_review"
+    },
+    {
+      "patch": "966",
+      "row": 421,
+      "key_hash": "0x4F60782F",
+      "record_id": "story000:840:996",
+      "english": "Jason? Jason, come on, man. Don't fuck around.",
+      "speaker": "Donnie",
+      "listener": "Jason",
+      "after": "Jason? Jason, nào, ông bạn. Đừng giỡn.",
+      "hold": "Khung phụ đề thấy Donnie gọi Jason, nhưng chưa khớp waveform đủ rõ để chỉnh giọng.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00004.mp4",
+        "clip_sha256": "f6a9f60f28a5a3a942a7642bffb183cc7fc0482f8cfedef3a9c04db51a07c6ff",
+        "cue_s": "368",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0313EC0000:08A85B9D",
+        "voice_variation": "3",
+        "waveform_comparison": {
+          "start": 361.5,
+          "duration": 5.517,
+          "correlation": 0.038,
+          "cue": "368"
+        }
+      },
+      "reason": "Giữ nếu chưa đủ căn cứ chi tiết.",
+      "before": "Jason? Jason, nào, ông bạn. Đừng giỡn.",
+      "status": "pending_after_review"
+    },
+    {
+      "patch": "965",
+      "row": 357,
+      "key_hash": "0x12DD18C5",
+      "record_id": "story000:840:432",
+      "english": "I got it. Let's keep going.",
+      "speaker": "Donnie",
+      "listener": "Jason",
+      "after": "Biết rồi. Đi tiếp thôi.",
+      "hold": null,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00004.mp4",
+        "clip_sha256": "f6a9f60f28a5a3a942a7642bffb183cc7fc0482f8cfedef3a9c04db51a07c6ff",
+        "cue_s": "249.4",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0312D51000:10A7064C",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 248.003,
+          "duration": 1.778,
+          "correlation": 0.2967,
+          "cue": "249.4"
+        }
+      },
+      "reason": "Câu trước ở 246s là Jason dặn Donnie bám sát, không phải giao việc hoặc lấy vật. I got it là đáp đã hiểu.",
+      "before": "Tôi lo được. Đi tiếp thôi.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 1,
+    "keep": 0,
+    "pending_after_review": 2,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0
+  }
+}
