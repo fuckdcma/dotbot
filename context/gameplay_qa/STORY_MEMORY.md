@@ -1969,3 +1969,11 @@ Các cue dưới đây đã đối chiếu phụ đề/khung hình, bản ghi pr
 ### Bổ sung cùng lượt – V3 53, 330–378s (đối chiếu voice riêng)
 
 - Jason và Lucia lắp bàn trà ở nhà. 0x02BF92E1 xác nhận coffee table thấy trên Snapmatic; 0x190DBF7D là Lucia đùa với Jason về cái bàn cũ của anh, đã kể với Andy, không phải nhận xét ngoại hình. 0xBEAC0AF7 Jason nói đây cũng là nhà của Lucia, không tự suy diễn quyền sở hữu pháp lý. Các câu 0x4E21A9A4/0xFFDD4060 sử dụng anh–em theo đoạn này, 0x9721E1C2 là dụng cụ lục giác, 0x83A03ABF/0x556C5E58 là trêu nhau về cách lắp và ai nhanh hơn.
+
+
+## QA đa nguồn V3 · 21/12/2026 (02:51 VN)
+
+- V3 54, 0–51s: tiếp nối cảnh lắp bàn trà V3 53. 0xF1DDF06E là lời Lucia đùa nếu lắp không xong thì đốt bàn, hai người vẫn bên nhau; không phải ý định bạo lực với nhau. 0x39794CC4/0xE34EA070 nói về linh kiện còn trong hộp và lời Jason trêu; 0xD59E050F đặt bàn vào chỗ. Xưng anh–em trong cảnh này.
+- V3 54, 228–335s: Jason hỏi cuộc nói chuyện với cán bộ quản chế, Lucia nói người đó thích nghe mình nói (0x514CF320). 0x2D986DDA/0x17534150: Lucia chuẩn bị đi làm, Jason trêu về trang phục; hỏi ca sáng, xe đưa đón hay trễ và Lucia không vội (0xCAABC2F6/0xB53A9814); đề nghị chở (0x831CD2B8). 0x988756E3 Lucia đùa giấc mơ về Jason, 0xCFDC6C2A than ghét công việc. Xưng anh–em, không suy mức thân mật qua các cảnh khác.
+- V3 55–56, 314s đến 44s clip kế: Mattia mừng Lucia được tự do sau thời gian bị giam (0xED854505; giữ cue tiếng Ý), rủ mọi người xuống xuồng ra du thuyền; drive trong cảnh này là đi xuồng (0x19AFEB30). Câu Jason cooped up (0x47445EC7) nói chuyện bị gò bó lâu, không phải khẳng định vừa bị nhốt ở mốc hiện tại. 0xF86D99D6: Kat sẽ có mặt, Mattia rủ quay video gửi Kat. Không nhầm Kat với Lucia.
+- V3 57, 20–118s: Mattia hỏi việc làm Jason, kể mình sống ở Pegassi Tower (lời nhân vật 0x613AD9BF), ngạc nhiên về quá khứ đi lính của Jason (Lucia nói về anh ấy, 0x0268F471). 0xEA1643BC: Mattia nhắc một người từng ở tù (Lucia) và một người từng đi lính (Jason), không nhập hai quá khứ. Lời kể mẹ ở Ý 0xDBA7A6DF chơi chữ nước Mỹ ‘lạc lối’ và Mattia ‘tìm thấy mình’. Không coi lời đùa là sự thật ngoài game.
