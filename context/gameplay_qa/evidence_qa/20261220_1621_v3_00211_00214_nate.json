@@ -1,0 +1,160 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "f25a2712216b189fa9092dfa747576c8831793aa",
+  "rows": [
+    {
+      "patch": "660",
+      "row": 396,
+      "key_hash": "0xE32B1FE8",
+      "record_id": "story000:73:449",
+      "english": "~sl:0:2.66~I got us into this mess, Juice, and you're gonna get us out.~sl:0.03:1.76~Why? 'Cause we're a team...~sl:0~and you've already been to prison for abandoning your child.",
+      "speaker": "Nate",
+      "listener": "Lucia (Juice)",
+      "after": "~sl:0:2.66~Tôi kéo hai đứa vào vố này, Juice. Giờ đến lượt cô gỡ.~sl:0.03:1.76~Sao á? Vì mình là một đội...~sl:0~với lại cô từng đi tù vì bỏ con rồi.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00211.mp4",
+        "clip_sha256": "27c8d46ca884463279ebcbe1faaad7ed8d88109e741ff7199c55a5fba3f4fcaf",
+        "cue_s": "66/68.2/69.8",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:022D3C2000:0055995D",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "whole": {
+            "start": 58.73,
+            "duration": 7.403,
+            "correlation": 0.0196,
+            "cue": "66/68.2/69.8"
+          },
+          "active": {
+            "peak": 0.9779,
+            "support": 110,
+            "offset": 64.7114,
+            "evidence": [
+              [
+                64.7114,
+                0.9779,
+                0.42,
+                4.9,
+                0.8693,
+                1
+              ],
+              [
+                64.7114,
+                0.977,
+                0.42,
+                4.85,
+                0.8685,
+                1
+              ],
+              [
+                64.7114,
+                0.9754,
+                0.42,
+                4.95,
+                0.864,
+                1
+              ],
+              [
+                64.7114,
+                0.9729,
+                0.42,
+                4.75,
+                0.8238,
+                1
+              ],
+              [
+                64.7114,
+                0.9728,
+                0.42,
+                5,
+                0.8535,
+                1
+              ],
+              [
+                64.7114,
+                0.9724,
+                0.7,
+                4.85,
+                0.8747,
+                1
+              ],
+              [
+                64.7114,
+                0.9714,
+                0.42,
+                5.05,
+                0.8422,
+                1
+              ],
+              [
+                64.7114,
+                0.9699,
+                0.7,
+                4.9,
+                0.8837,
+                1
+              ],
+              [
+                64.7114,
+                0.9688,
+                0.7,
+                4.75,
+                0.8736,
+                1
+              ]
+            ]
+          }
+        },
+        "display_tag": "Nate",
+        "metadata_actor": "Nate"
+      },
+      "reason": "Nate trêu Lucia và đẩy trách nhiệm trong lời đối đáp; không xác nhận lời chọc là sự kiện. Toàn mẫu vướng đuôi tệp nhưng các đoạn trong cue khớp offset 64.7114, peak .9779.",
+      "before": "~sl:0:2.66~Tôi lôi hai đứa vào mớ này, Juice, giờ cô sẽ kéo cả hai ra.~sl:0.03:1.76~Tại sao? Vì mình là một đội...~sl:0~vả lại cô từng đi tù vì bỏ con rồi.",
+      "status": "corrected"
+    },
+    {
+      "patch": "872",
+      "row": 95,
+      "key_hash": "0x6434F564",
+      "record_id": "story000:567:3788",
+      "english": "Heh, I love that. Honestly, I haven't heard from KG in while, he's gone all absent father on me.",
+      "speaker": "Nate",
+      "listener": "người gọi cùng Nate; KG chỉ là người được nhắc tới",
+      "after": "Hê, thích câu đó đấy. Nói thật, lâu rồi tôi chẳng nghe tin KG. Lặn mất tăm, y như ông bố chẳng thèm ngó ngàng tới con vậy.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00214.mp4",
+        "clip_sha256": "ed5fcde9c837bbaad4b6222f7cd50f8e7b425c32544367066778e0f4b7ea6b5b",
+        "cue_s": "72.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02C36D5000:1AE687A5",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 69.214,
+          "duration": 7.263,
+          "correlation": 0.4205,
+          "cue": "72.5"
+        },
+        "display_tag": "Nate",
+        "metadata_actor": "Nate"
+      },
+      "reason": "'Absent father' là Nate ví KG mất liên lạc, không khẳng định KG có con hay là bố của Nate. Giữ tên và chất đùa bông.",
+      "before": "Hê, thích thế. Thật ra lâu rồi tôi không nghe tin KG, cứ mất hút như ông bố bỏ bê con.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 2,
+    "keep": 0,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
