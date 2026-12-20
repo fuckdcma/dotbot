@@ -1,0 +1,177 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "84cd1e9f6966138477f3cc752e361e103537f54c",
+  "rows": [
+    {
+      "patch": "1053",
+      "row": 92,
+      "key_hash": "0x1018D4EB",
+      "record_id": "story000:878:538",
+      "english": "Hey, you seen Andrés?",
+      "speaker": "Jason",
+      "listener": "Stranger",
+      "after": "Ê, thấy Andrés không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00219.mp4",
+        "clip_sha256": "1f42d00ac105139a9272ffcf7ff94bf0860932719cc19a6fe80551a24c0d5c28",
+        "cue_s": "320.8",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031EFA9000:03CE95D8",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 320.122,
+          "duration": 1.7,
+          "correlation": 0.9269,
+          "cue": "320.8"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason"
+      },
+      "reason": "Ngữ cảnh Jason gọi để hỏi tin Andrés; bản hiện có gọn, không cần thêm quan hệ thân sơ.",
+      "before": "Ê, thấy Andrés không?",
+      "status": "keep"
+    },
+    {
+      "patch": "751",
+      "row": 424,
+      "key_hash": "0xA52EC27B",
+      "record_id": "story000:274:26",
+      "english": "~sl:0.34~You know what this is, right?",
+      "speaker": "Clerk",
+      "listener": "người đối diện quầy",
+      "after": "~sl:0.34~Biết cái này là gì, đúng không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00206.mp4",
+        "clip_sha256": "50a73b43e33d2d385d00df7597849994919e21d3d72c81ce7bce5346bd8f06fa",
+        "cue_s": "210.4",
+        "speaker_database": "VERIFIED_VH2_SCRIPT_ROLE",
+        "voice_decoded": true,
+        "stream_uid": "story000:026AE75000:0C3754B1",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 209.829,
+          "duration": 1.411,
+          "correlation": 0.8286,
+          "cue": "209.75"
+        },
+        "display_tag": "Clerk",
+        "metadata_actor": "PROMO_MANAGER1"
+      },
+      "reason": "V3 hiện Clerk; giữ câu hỏi xác nhận, không đưa lời kết luận hàng giả ở câu sau vào đây.",
+      "before": "~sl:0.34~Biết cái này là gì, đúng không?",
+      "status": "keep"
+    },
+    {
+      "patch": "752",
+      "row": 182,
+      "key_hash": "0x71183235",
+      "record_id": "story000:274:284",
+      "english": "Yeah, what's the deal with this meeting later on? With what's his name, Royce?",
+      "speaker": "Jason",
+      "listener": "Dre'Quan",
+      "after": "Ừ, mà lát nữa mình gặp để làm gì vậy? Gặp cái ông tên gì ấy, Royce hả?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00206.mp4",
+        "clip_sha256": "50a73b43e33d2d385d00df7597849994919e21d3d72c81ce7bce5346bd8f06fa",
+        "cue_s": "273.8/274.8",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:026A7F7000:1C278B0F",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 271.894,
+          "duration": 3.78,
+          "correlation": 0.5706,
+          "cue": "270.5"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason"
+      },
+      "reason": "Jason hỏi mục đích của hẹn gặp, đang cố nhớ tên riêng.",
+      "before": "Ừ, cuộc gặp lát nữa là sao? Với ông tên gì ấy, Royce?",
+      "status": "corrected"
+    },
+    {
+      "patch": "1054",
+      "row": 356,
+      "key_hash": "0xBEFBB27E",
+      "record_id": "story000:878:1302",
+      "english": "~sl:0:1~Who's Andrés?~sl:0.73~Some guy left Cazafortunas. You want some?",
+      "speaker": "Stranger",
+      "listener": "Jason",
+      "after": "~sl:0:1~Andrés là ai?~sl:0.73~Có người để lại Cazafortunas. Uống không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00219.mp4",
+        "clip_sha256": "1f42d00ac105139a9272ffcf7ff94bf0860932719cc19a6fe80551a24c0d5c28",
+        "cue_s": "322.6/324",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031EFA9000:0F1DD964",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 322.341,
+          "duration": 4,
+          "correlation": 0.4783,
+          "cue": "323.25"
+        },
+        "display_tag": "Stranger",
+        "metadata_actor": "Script_Actor_0xEFF3F296"
+      },
+      "reason": "Người lạ chưa biết tên, ‘some guy’ trung tính; không tự khẳng định tên đồ uống là lời gọi ai.",
+      "before": "~sl:0:1~Andrés là ai?~sl:0.73~Có gã để lại Cazafortunas. Muốn uống không?",
+      "status": "corrected"
+    },
+    {
+      "patch": "1052",
+      "row": 487,
+      "key_hash": "0x5F8C1027",
+      "record_id": "story000:878:433",
+      "english": "We can still drink it though, right?",
+      "speaker": "Stranger",
+      "listener": "Stranger đi cùng",
+      "after": "Nhưng mình vẫn uống được, đúng không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00219.mp4",
+        "clip_sha256": "1f42d00ac105139a9272ffcf7ff94bf0860932719cc19a6fe80551a24c0d5c28",
+        "cue_s": "314.95/315.4",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031DC68000:1187F4D3",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 314.924,
+          "duration": 1.345,
+          "correlation": 0.5645,
+          "cue": "314.5"
+        },
+        "display_tag": "Stranger",
+        "metadata_actor": "Script_Actor_0xEFF3F296"
+      },
+      "reason": "Giữ thì hỏi; người nói khác màu với người đáp ‘of course we can drink it’.",
+      "before": "Nhưng mình vẫn uống được, đúng không?",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 5,
+    "corrected": 2,
+    "keep": 3,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 5,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
