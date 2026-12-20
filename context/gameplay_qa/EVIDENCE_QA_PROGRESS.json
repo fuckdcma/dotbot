@@ -6,15 +6,16 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T08:04:59.830Z",
+  "updated_at": "2026-12-20T08:05:24.254Z",
   "counts": {
     "multisource_rows_examined": 56,
     "corrected": 27,
     "keep": 22,
     "pending_after_review": 7,
-    "priority_pending_closed": 1,
+    "priority_pending_closed": 2,
     "voice_assets_decoded": 56,
-    "past_pending_rechecked": 3
+    "past_pending_rechecked": 3,
+    "ui_source_conflict_corrections": 1
   },
   "inputs": {
     "speaker_data": "speaker_identity_db/dialogue_speakers_resolved.tsv",
@@ -30,12 +31,12 @@
     "context/gameplay_qa/evidence_qa/v3_00004_donnie_jason.json",
     "context/gameplay_qa/evidence_qa/v3_00018_00019_00038_brian_cal_arnold.json",
     "context/gameplay_qa/evidence_qa/v3_00061_00067_00123_00128_xung_ho_va_chuyen_ngu.json",
-    "context/gameplay_qa/evidence_qa/v3_00006_00011_00035_ben_tau_va_thoai_goi.json"
+    "context/gameplay_qa/evidence_qa/v3_00006_00011_00035_ben_tau_va_thoai_goi.json",
+    "context/gameplay_qa/evidence_qa/patch_499_khoi_phuc_nhan_chia_khoa_tang_ham.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
     "priority_pending_remaining": [
-      "499:0xD7BDCFFA",
       "Đối soát chênh lệch English và xung đột speaker theo nguồn; không sửa nhánh bằng suy luận."
     ]
   },
@@ -88,19 +89,32 @@
     "story000:840:629",
     "story000:567:701",
     "story000:334:43",
-    "story000:343:2"
+    "story000:343:2",
+    "final:752:26"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T07:51:20Z",
-    "delta": {
-      "multisource_rows_examined": 5,
-      "corrected": 2,
-      "keep": 2,
-      "pending_after_review": 1,
-      "voice_assets_decoded": 5,
-      "past_pending_rechecked": 0
+    "ui_source_conflict": {
+      "patch": "499",
+      "key_hash": "0xD7BDCFFA",
+      "record_id": "final:752:26",
+      "canonical": "#NAME?",
+      "old_sqlite": "+ Basement Key",
+      "new_speaker_table": "+ Basement Key",
+      "suggested_vi": "+ Chìa khóa tầng hầm",
+      "status": "Đã sửa Vietnamese; English/source và Release chưa đổi; mục ưu tiên đã chốt riêng, không tính vào đếm audio/V3."
     },
-    "parent": "5930205c9b1036b5bcd30edf6867924c8558d6ad"
+    "delta": {
+      "multisource_rows_examined": 0,
+      "corrected": 0,
+      "keep": 0,
+      "pending_after_review": 0,
+      "voice_assets_decoded": 0,
+      "past_pending_rechecked": 0,
+      "ui_source_conflict_corrections": 1,
+      "priority_pending_closed": 1
+    },
+    "parent": "81ff222aad39d249f02f328db0ba79298da51622"
   },
   "ui_source_conflicts": [
     {
@@ -111,7 +125,7 @@
       "old_sqlite": "+ Basement Key",
       "new_speaker_table": "+ Basement Key",
       "suggested_vi": "+ Chìa khóa tầng hầm",
-      "status": "SOURCE_CONFLICT, không tự đổi English hay Release."
+      "status": "Đã sửa Vietnamese; English/source và Release chưa đổi; mục ưu tiên đã chốt riêng, không tính vào đếm audio/V3."
     }
   ]
 }
