@@ -1,0 +1,116 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "0bd266ac0dc1d5212d20309327ac32c3b06b87b1",
+  "rows": [
+    {
+      "patch": "702",
+      "row": 408,
+      "key_hash": "0x782C1951",
+      "record_id": "story000:120:554",
+      "english": "How are you feeling, Lucia? Enjoying your freedom?",
+      "speaker": "Mattia",
+      "listener": "Lucia",
+      "after": "Thấy sao, Lucia? Thích được tự do chứ?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00056.mp4",
+        "clip_sha256": "029f1371da2b092905b442c76e50d59f14334383a0a94982ff56c304c17eb290",
+        "cue_s": "20.5 / 21.3",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0248324000:0FAEAD96",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 20.428,
+          "duration": 2.826,
+          "correlation": 0.8575,
+          "cue": "20.25"
+        },
+        "display_tag": "Mattia",
+        "metadata_actor": "Mattia",
+        "ocr_scope": "OCR chỉ để tìm; đã đối chiếu khung và stream đúng câu."
+      },
+      "reason": "Mattia hỏi Lucia thấy thế nào khi được tự do. Bản Việt tự nhiên và không biến thành xác nhận điều gì về quan hệ.",
+      "before": "Thấy sao, Lucia? Thích được tự do chứ?",
+      "status": "keep"
+    },
+    {
+      "patch": "702",
+      "row": 82,
+      "key_hash": "0x48394AA6",
+      "record_id": "story000:120:228",
+      "english": "This... this place has too many doors, man.",
+      "speaker": "Lucia",
+      "listener": "Mattia",
+      "after": "Chỗ... chỗ này lắm cửa quá đi mất.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00060.mp4",
+        "clip_sha256": "48f6265bf1de8173e5c6b5bdc72345b52099cf4ebaf3360d762ac738fa802904",
+        "cue_s": "97.8 / 99",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0249C47000:0F0108B0",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 95.548,
+          "duration": 3.5,
+          "correlation": 0.6165,
+          "cue": "98.25"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "ocr_scope": "OCR chỉ để tìm; đã đối chiếu khung và stream đúng câu."
+      },
+      "reason": "Lucia giải thích đã ở đâu sau khi Mattia tưởng cô biến mất; 'man' là tiếng đệm, không phải đang gọi một người khác.",
+      "before": "Chỗ... chỗ này lắm cửa quá, ông bạn.",
+      "status": "corrected"
+    },
+    {
+      "patch": "701",
+      "row": 433,
+      "key_hash": "0x24C283B9",
+      "record_id": "story000:120:79",
+      "english": "I know. Oh man, look who I found. Your girl!",
+      "speaker": "Mattia",
+      "listener": "đáp Lucia rồi chuyển sang Jason",
+      "after": "Tôi biết. Ô, nhìn tôi tìm được ai này. Bồ cậu đây!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00060.mp4",
+        "clip_sha256": "48f6265bf1de8173e5c6b5bdc72345b52099cf4ebaf3360d762ac738fa802904",
+        "cue_s": "97.8 / 99 / 100",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0249C47000:09913254",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 97.729,
+          "duration": 3.133,
+          "correlation": 0.7261,
+          "cue": "98.25"
+        },
+        "display_tag": "Mattia",
+        "metadata_actor": "Mattia",
+        "ocr_scope": "OCR chỉ để tìm; đã đối chiếu khung và stream đúng câu."
+      },
+      "reason": "Ở khung 97.8 câu Lucia vẫn là lượt riêng; Mattia đáp rồi giới thiệu Lucia với Jason, Jason nói tiếp. 'Your girl' nói về Lucia, không phải một phụ nữ khác.",
+      "before": "Tôi biết. Ôi, nhìn xem gặp ai này. Bồ cậu đấy!",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 2,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
