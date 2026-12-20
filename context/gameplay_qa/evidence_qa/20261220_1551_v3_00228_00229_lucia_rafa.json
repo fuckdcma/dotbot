@@ -1,0 +1,110 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "9cc67d3dade511c738eb37796dc6f5dc35a6d180",
+  "rows": [
+    {
+      "patch": "1056",
+      "row": 438,
+      "key_hash": "0x65B6C762",
+      "record_id": "story000:880:147",
+      "english": "Screw you, lady. I'm gonna get you fired!",
+      "speaker": "Rafa",
+      "listener": "Lucia",
+      "after": "Bà cút mẹ đi. Tôi sẽ cho bà mất việc!",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00228.mp4",
+        "clip_sha256": "ee16ecd24dceb6ef6927bf8e2017e5616f15cb3aab9133c0a8dc69dc39d5859c",
+        "cue_s": "333.5",
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "voice_decoded": true,
+        "stream_uid": "story000:032258C000:05A5589E",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 332.214,
+          "duration": 2.86,
+          "correlation": 0.7702,
+          "cue": "333.5"
+        },
+        "display_tag": "Rafa",
+        "metadata_actor": "Rafa"
+      },
+      "reason": "Rafa gạt lời Lucia hỏi thăm và dọa làm cô mất việc. Xưng 'tôi–bà' là thái độ bực trong riêng cue này, không thành quy tắc giữa hai người.",
+      "before": "Bà cút mẹ đi. Tôi sẽ cho bà mất việc!",
+      "status": "keep"
+    },
+    {
+      "patch": "1057",
+      "row": 326,
+      "key_hash": "0xDD1CDC76",
+      "record_id": "story000:880:535",
+      "english": "Okay, just do what you can.",
+      "speaker": "Lucia",
+      "listener": "không xác nhận được người nghe từ mốc hiển thị",
+      "after": "Được rồi, làm được đến đâu thì làm.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00228.mp4",
+        "clip_sha256": "ee16ecd24dceb6ef6927bf8e2017e5616f15cb3aab9133c0a8dc69dc39d5859c",
+        "cue_s": "57.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:03212E5000:0ADA802B",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 57.486,
+          "duration": 1.954,
+          "correlation": 0.2727,
+          "cue": "57.5"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Lucia nói trấn an, không yêu cầu cố hết sức. Giữ không đại từ vì mục tiêu trên HUD không chứng minh người nghe.",
+      "before": "Rồi, cứ làm hết sức.",
+      "status": "corrected"
+    },
+    {
+      "patch": "1057",
+      "row": 247,
+      "key_hash": "0xD62A5743",
+      "record_id": "story000:880:456",
+      "english": "Got 'em. Thanks, kid!",
+      "speaker": "Lucia",
+      "listener": "Rafa",
+      "after": "Xử được chúng rồi. Cảm ơn, nhóc!",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00229.mp4",
+        "clip_sha256": "c1f7601dbe5f98ff4220d4d0496844b9266e97dba86c3b8acb5cf2ee72fba1f3",
+        "cue_s": "44",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0321CED000:0E31B26B",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 43.559,
+          "duration": 1.5,
+          "correlation": 0.5505,
+          "cue": "44"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Rafa chỉ người ở cạnh xe rồi Lucia đáp và cảm ơn nhóc. “'em” là nhóm người vừa nhắc, không phải đồ vật; 'xử được chúng' hợp mạch.",
+      "before": "Xử được chúng rồi. Cảm ơn, nhóc!",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 1,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
