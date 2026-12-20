@@ -1,0 +1,134 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "fb7f5515362cdfc80e5810a185a097e544f31c0e",
+  "rows": [
+    {
+      "patch": "974",
+      "row": 295,
+      "key_hash": "0x0B68C554",
+      "record_id": "story000:843:128",
+      "english": "~sl:0:1.89~You can look out there all day, girl.~sl:0.28~Ain't nothin' gonna change.",
+      "speaker": "Yolanda",
+      "listener": "Lucia",
+      "after": "~sl:0:1.89~Cô em cứ nhìn ra đó cả ngày đi.~sl:0.28~Cũng chẳng thay đổi được gì đâu.",
+      "hold": null,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00000.mp4",
+        "clip_sha256": "048fb402bb7a105b5a4e88dc0d57046e0d6f8b6e475fb7fc4c6691ebe6b58ae9",
+        "cue_s": "381",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031B2DF000:0E927F69",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 379.86,
+          "duration": 3.55,
+          "correlation": 0.4682,
+          "cue": "381"
+        }
+      },
+      "reason": "Yolanda gọi Lucia trong phòng giam, tổ chức lại câu hô gọi để không lặp 'cô'; giữ nghĩa chẳng thay đổi và không gán sang cảnh khác.",
+      "before": "~sl:0:1.89~Cô có nhìn ra đó cả ngày, cô em,~sl:0.28~cũng chẳng có gì thay đổi.",
+      "status": "corrected"
+    },
+    {
+      "patch": "974",
+      "row": 241,
+      "key_hash": "0x09B8A34A",
+      "record_id": "story000:843:74",
+      "english": "Maybe you should've started law school before you went down, huh?",
+      "speaker": "Lucia",
+      "listener": "Zoey",
+      "after": "Có khi lẽ ra nên học luật trước khi vào tù nhỉ?",
+      "hold": null,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00000.mp4",
+        "clip_sha256": "048fb402bb7a105b5a4e88dc0d57046e0d6f8b6e475fb7fc4c6691ebe6b58ae9",
+        "cue_s": "429",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031AE23000:1B4F6B26",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 426.939,
+          "duration": 3.7,
+          "correlation": 0.7834,
+          "cue": "429"
+        }
+      },
+      "reason": "Giữ bản dịch sau khi đối chiếu bằng chứng của riêng cảnh.",
+      "before": "Có khi lẽ ra nên học luật trước khi vào tù nhỉ?",
+      "status": "keep"
+    },
+    {
+      "patch": "974",
+      "row": 346,
+      "key_hash": "0x47E5869B",
+      "record_id": "story000:843:179",
+      "english": "Shit, you haven't heard? Counselor Reigns got canned.",
+      "speaker": "CO Wilson",
+      "listener": "Lucia",
+      "after": "Đệt, chưa nghe à? Cố vấn Reigns bị sa thải rồi.",
+      "hold": "Phụ đề/cảnh xác nhận lời CO Wilson, nhưng đối chiếu dạng sóng vùng này không xác nhận đúng bản voice; chưa chỉnh sắc thái.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00000.mp4",
+        "clip_sha256": "048fb402bb7a105b5a4e88dc0d57046e0d6f8b6e475fb7fc4c6691ebe6b58ae9",
+        "cue_s": "466.4",
+        "speaker_database": "USER_VERIFIED_GAMEPLAY",
+        "voice_decoded": true,
+        "stream_uid": "story000:031B5BA000:0993B53C",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 460.897,
+          "duration": 3.103,
+          "correlation": 0.0369,
+          "cue": "466.4"
+        }
+      },
+      "reason": "Giữ bản dịch sau khi đối chiếu bằng chứng của riêng cảnh.",
+      "before": "Đệt, chưa nghe à? Cố vấn Reigns bị sa thải rồi.",
+      "status": "pending_after_review"
+    },
+    {
+      "patch": "975",
+      "row": 85,
+      "key_hash": "0x0CCA9062",
+      "record_id": "story000:843:418",
+      "english": "Yo, why's everything running so late?",
+      "speaker": "Lucia",
+      "listener": "CO Wilson",
+      "after": "Ê, sao cái gì cũng trễ thế?",
+      "hold": null,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00000.mp4",
+        "clip_sha256": "048fb402bb7a105b5a4e88dc0d57046e0d6f8b6e475fb7fc4c6691ebe6b58ae9",
+        "cue_s": "464.6",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031B5BA000:169ED7EF",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 462.915,
+          "duration": 2.1,
+          "correlation": 0.9096,
+          "cue": "464.6"
+        }
+      },
+      "reason": "Giữ bản dịch sau khi đối chiếu bằng chứng của riêng cảnh.",
+      "before": "Ê, sao cái gì cũng trễ thế?",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 1,
+    "keep": 2,
+    "pending_after_review": 1,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 0
+  }
+}
