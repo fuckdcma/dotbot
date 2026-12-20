@@ -1,0 +1,110 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "f230e0264268ed074cef235d7195c5161aeef3f4",
+  "rows": [
+    {
+      "patch": "1067",
+      "row": 365,
+      "key_hash": "0x410C47E2",
+      "record_id": "story000:891:136",
+      "english": "I love it when you're all serious.",
+      "speaker": "Lucia",
+      "listener": "Jason",
+      "after": "Em thích cái vẻ nghiêm túc của anh ghê.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00091.mp4",
+        "clip_sha256": "422b46fca8e254ece80c1d5996f321447cccc7bc9b082d549bf6ba1e4f08d923",
+        "cue_s": "45.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:03278C7000:0C805400",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 43.602,
+          "duration": 2.243,
+          "correlation": 0.8239,
+          "cue": "45.5"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Jason nói khi về nhà sẽ khá hơn; Lucia trêu nhẹ lúc anh nghiêm túc. Em–anh và sắc thái hiện tại đúng, không đổi.",
+      "before": "Em thích cái vẻ nghiêm túc của anh ghê.",
+      "status": "keep"
+    },
+    {
+      "patch": "820",
+      "row": 201,
+      "key_hash": "0xDCC80151",
+      "record_id": "story000:408:20",
+      "english": "Goddamn it! How the fuck am I supposed to do this?",
+      "speaker": "Stranger",
+      "listener": null,
+      "after": "Chết tiệt! Giờ làm cái quái này kiểu gì?",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00089.mp4",
+        "clip_sha256": "81af702bf11e285cac7dfe51d3ffd36b5ca00b18fe7b22412bd414c7d53d2354",
+        "cue_s": "13",
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "voice_decoded": true,
+        "stream_uid": "story000:02A641D000:0F03B545",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 11.429,
+          "duration": 3.02,
+          "correlation": 0.8386,
+          "cue": "13"
+        },
+        "display_tag": "Stranger",
+        "metadata_actor": "Kyle"
+      },
+      "reason": "Stranger bực mình trước khi Lucia bắt chuyện. Giữ nhãn hiện Stranger ở chính cue này và giữ giọng cộc, không gán cho Lucia vì cô đứng trong tầm nhìn.",
+      "before": "Chết tiệt! Giờ làm cái quái này kiểu gì?",
+      "status": "keep"
+    },
+    {
+      "patch": "820",
+      "row": 272,
+      "key_hash": "0x5B1185C8",
+      "record_id": "story000:408:91",
+      "english": "Thank you my friend! That was perfect!",
+      "speaker": "Kyle",
+      "listener": "Lucia",
+      "after": "Cảm ơn nhé, bạn hiền! Quá chuẩn!",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00089.mp4",
+        "clip_sha256": "81af702bf11e285cac7dfe51d3ffd36b5ca00b18fe7b22412bd414c7d53d2354",
+        "cue_s": "221",
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "voice_decoded": true,
+        "stream_uid": "story000:02A66E4000:1861D479",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 213.693,
+          "duration": 7.737,
+          "correlation": 0.3355,
+          "cue": "221"
+        },
+        "display_tag": "Kyle",
+        "metadata_actor": "Kyle"
+      },
+      "reason": "Kyle cảm ơn Lucia; cô đáp với nhãn riêng trong cùng khung. 'Bạn hiền' giữ lối thân mật bộc phát mà không ngầm gán quan hệ thân từ trước.",
+      "before": "Cảm ơn bạn nhé! Hoàn hảo luôn!",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 1,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
