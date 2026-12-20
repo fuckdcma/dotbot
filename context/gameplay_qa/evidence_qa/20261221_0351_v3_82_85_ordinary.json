@@ -1,0 +1,154 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "97e0edb56e3ce621b2d31100a77b2da6f2ef2b63",
+  "rows": [
+    {
+      "patch": "778",
+      "row": 406,
+      "key_hash": "0x0A31A91E",
+      "record_id": "story000:341:32",
+      "english": "~sl:0:2.1~And that means leavin' the neighbors alone, too.~sl:0.33~Best behavior around here. I don't want any complaints.",
+      "speaker": "Moses",
+      "listener": "Lucia",
+      "after": "~sl:0:2.1~Nghĩa là cũng đừng làm phiền hàng xóm.~sl:0.33~Ở đây cư xử cho đàng hoàng. Tôi không muốn ai phàn nàn.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00082.mp4",
+        "clip_sha256": "4e2b54b969b6fc7b6e0501e6ccc7fe05d540b1200229b1aaa29c5c0567a30542",
+        "cue_s": "347",
+        "observed_at_s": [
+          347,
+          349,
+          350.2
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_186_0048",
+        "voice_decoded": true,
+        "voice_sha256": "a23efbb8a658cbe75e867f0f949430f5bd42f67c3394c49c5ac1d58baa52142b",
+        "stream_uid": "story000:028147C000:19122621",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 346.15208,
+          "correlation": 0.4212,
+          "segments": [
+            {
+              "ogg": [
+                0,
+                1.6
+              ],
+              "start": 346.13075,
+              "correlation": 0.8961
+            },
+            {
+              "ogg": [
+                2.5,
+                4
+              ],
+              "start": 348.64142,
+              "correlation": 0.8816
+            },
+            {
+              "ogg": [
+                4.15,
+                5.79
+              ],
+              "start": 350.30208,
+              "correlation": 0.9188
+            }
+          ]
+        },
+        "display_tag": "Moses",
+        "metadata_actor": "Script_Actor_0xB51D9906",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Moses directly speaks to Lucia in neighborhood etiquette dialogue; Vietnamese preserves warning without inferred age.",
+      "before": "~sl:0:2.1~Nghĩa là cũng đừng làm phiền hàng xóm.~sl:0.33~Ở đây cư xử cho đàng hoàng. Tôi không muốn ai phàn nàn.",
+      "status": "keep"
+    },
+    {
+      "patch": "778",
+      "row": 452,
+      "key_hash": "0x28156B16",
+      "record_id": "story000:341:78",
+      "english": "Cool. Thanks.",
+      "speaker": "Lucia",
+      "listener": "Moses",
+      "after": "Ừ, cảm ơn.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00082.mp4",
+        "clip_sha256": "4e2b54b969b6fc7b6e0501e6ccc7fe05d540b1200229b1aaa29c5c0567a30542",
+        "cue_s": "421.35",
+        "observed_at_s": [
+          421.35,
+          421.75
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_186_0028",
+        "voice_decoded": true,
+        "voice_sha256": "f812f02bcae40b2be16cd9319872091a6c40d0507195790971e22f20db90adb1",
+        "stream_uid": "story000:02810E8000:058DDD54",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 420.84225,
+          "correlation": 0.7805
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Script_Actor_0xB51D9906"
+      },
+      "reason": "Direct acknowledgement to Moses, not praise; natural and no unsupported hierarchy.",
+      "before": "Hay đấy. Cảm ơn.",
+      "status": "corrected"
+    },
+    {
+      "patch": "864",
+      "row": 457,
+      "key_hash": "0x4BA7085C",
+      "record_id": "story000:567:150",
+      "english": "Hello?",
+      "speaker": "Dunk",
+      "listener": "Lucia",
+      "after": "A lô?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00085.mp4",
+        "clip_sha256": "e10517dc82751534b05f72521905e732931d4ea0a95f223a1098336ff71baaed",
+        "cue_s": "20.3",
+        "observed_at_s": [
+          20.3
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_314_0038",
+        "voice_decoded": true,
+        "voice_sha256": "c367807f045069e8401b7b780078154500e14024df31bb88ecf6a3f6e358468e",
+        "stream_uid": "story000:02C1636000:09D7D367",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 20.0158,
+          "correlation": 0.703
+        },
+        "display_tag": "Dunk",
+        "metadata_actor": "Dunk",
+        "listener_metadata": ""
+      },
+      "reason": "Standalone telephone greeting; direct Dunk tag and phone HUD, matching conversation and distinct recording.",
+      "before": "A lô?",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 1,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
