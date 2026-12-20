@@ -6,15 +6,15 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T08:21:50.568Z",
+  "updated_at": "2026-12-20T08:24:18.955Z",
   "counts": {
-    "multisource_rows_examined": 87,
-    "corrected": 40,
-    "keep": 39,
-    "pending_after_review": 8,
+    "multisource_rows_examined": 92,
+    "corrected": 42,
+    "keep": 41,
+    "pending_after_review": 9,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 87,
-    "past_pending_rechecked": 3,
+    "voice_assets_decoded": 92,
+    "past_pending_rechecked": 8,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1
   },
@@ -39,7 +39,8 @@
     "context/gameplay_qa/evidence_qa/v3_00200_00215_loi_reo_va_hoi_thoai_roi_canh.json",
     "context/gameplay_qa/evidence_qa/ui_name_scan_502_504_520_529.json",
     "context/gameplay_qa/evidence_qa/v3_00256_00268_00270_xung_ho_va_tieng_tay_ban_nha.json",
-    "context/gameplay_qa/evidence_qa/v3_00048_00055_vong_theo_doi_va_chi_duong.json"
+    "context/gameplay_qa/evidence_qa/v3_00048_00055_vong_theo_doi_va_chi_duong.json",
+    "context/gameplay_qa/evidence_qa/v3_00054_00061_00067_00192_pending_khop_khung_va_voice.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -132,22 +133,33 @@
     "story000:338:705",
     "story000:338:444",
     "story000:603:15",
-    "story000:603:53"
+    "story000:603:53",
+    "story000:838:807",
+    "story000:606:474",
+    "story000:606:260",
+    "story000:82:967",
+    "story000:1080:106"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T08:21:20Z",
+    "time_alignment_trial": {
+      "proposed": 5,
+      "validated": 5,
+      "max_abs_delta_s": 0.267,
+      "status": "Mốc tìm kiếm tương đối; mọi dòng trên đã đọc cue V3 và đối chiếu voice."
+    },
     "delta": {
-      "multisource_rows_examined": 4,
-      "corrected": 1,
-      "keep": 3,
-      "pending_after_review": 0,
-      "voice_assets_decoded": 4,
-      "past_pending_rechecked": 0,
+      "multisource_rows_examined": 5,
+      "corrected": 2,
+      "keep": 2,
+      "pending_after_review": 1,
+      "voice_assets_decoded": 5,
+      "past_pending_rechecked": 5,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "d4734d99390d3b21275c8245eb3caaddfdb4abbb"
+    "parent": "38c93abe5f2388da75114948538ec892d6e76c58"
   },
   "ui_source_conflicts": [
     {
