@@ -1,0 +1,79 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "a54fa3e40c08a3bb4997af2cb2241888881e4f4b",
+  "rows": [
+    {
+      "patch": "749",
+      "row": 79,
+      "key_hash": "0x20A4CFCB",
+      "record_id": "story000:273:441",
+      "english": "~sl:0:2.37~A'ight, I'm for real though we finna make them hoes mad,~sl:0.1:1.58~'cause y'all be playing with people too much,~sl:0~you know that fame shit be turning people crazy.",
+      "speaker": "Sexyy Red",
+      "listener": "Dre'Quan",
+      "after": "~sl:0:2.37~Rồi, tao nói thật, phen này tụi mình làm mấy con đó cay lắm cho coi,~sl:0.1:1.58~vì tụi mày cứ thích đem người ta ra làm trò,~sl:0~tụi mày thừa biết cái thứ danh tiếng đó làm người ta phát khùng mà.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00244.mp4",
+        "clip_sha256": "1894e0ca094673221856920aef7ff5558f70736c5297d9b99ef11c20e3e1eee8",
+        "cue_s": "50/53/55",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:026A277000:1BC932C6",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 49.903,
+          "duration": 6.259,
+          "correlation": 0.456,
+          "cue": "50/53/55"
+        },
+        "display_tag": "Sexyy Red",
+        "metadata_actor": "Script_Actor_0xA990280E"
+      },
+      "reason": "Ba vế đều hiển thị Sexyy Red. Giữ riêng nhóm mình và tụi mày; các cue liền sau phê phán mặt trái nổi tiếng. Giữ chất khẩu ngữ, tránh dịch sát cụm 'fame shit' thành câu cứng.",
+      "before": "~sl:0:2.37~Rồi, tao nói thật, mình sắp làm mấy con đó cay lắm,~sl:0.1:1.58~vì tụi mày hay đùa giỡn người khác quá,~sl:0~tụi mày biết cái danh tiếng chết tiệt ấy làm người ta phát điên mà.",
+      "status": "corrected"
+    },
+    {
+      "patch": "665",
+      "row": 157,
+      "key_hash": "0xCAB1AA44",
+      "record_id": "story000:77:1093",
+      "english": "Now, give me one second.",
+      "speaker": "Vault Manager",
+      "listener": "Lucia",
+      "after": "Xin chờ tôi một chút.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00249.mp4",
+        "clip_sha256": "217120d0b86096c7f32c715ecfcc8b04a3c5f3385fcc4fa904438888bc5f0cf3",
+        "cue_s": "123",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0232ADE000:0F41780F",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 122.009,
+          "duration": 1.184,
+          "correlation": 0.788,
+          "cue": "123"
+        },
+        "display_tag": "Vault Manager",
+        "metadata_actor": "Script_Actor_0xCD726218"
+      },
+      "reason": "Tag Vault Manager và dạng sóng khớp đúng cue. Lịch sự xin chờ, không cần dịch literally 'một giây'.",
+      "before": "Xin chờ tôi một chút.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
