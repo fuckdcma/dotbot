@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T09:28:25.321Z",
+  "updated_at": "2026-12-20T09:29:15.851Z",
   "counts": {
-    "multisource_rows_examined": 202,
-    "corrected": 99,
-    "keep": 94,
+    "multisource_rows_examined": 206,
+    "corrected": 101,
+    "keep": 96,
     "pending_after_review": 9,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 202,
+    "voice_assets_decoded": 206,
     "past_pending_rechecked": 16,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -76,7 +76,8 @@
     "context/gameplay_qa/evidence_qa/20261220_1621_v3_00211_00214_nate.json",
     "context/gameplay_qa/evidence_qa/20261220_1621_v3_00224_00233_tiep_loi.json",
     "context/gameplay_qa/evidence_qa/20261220_1621_v3_00241_00243_cha_con_va_ten_rieng.json",
-    "context/gameplay_qa/evidence_qa/20261220_1621_v3_00224_ocr_voice_dre_quan_hang_dia.json"
+    "context/gameplay_qa/evidence_qa/20261220_1621_v3_00224_ocr_voice_dre_quan_hang_dia.json",
+    "context/gameplay_qa/evidence_qa/20261220_1621_v3_00233_ocr_nate_kordell.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -291,24 +292,28 @@
     "story000:270:323",
     "story000:270:423",
     "story000:270:306",
-    "story000:270:857"
+    "story000:270:857",
+    "story000:84:71",
+    "story000:84:267",
+    "story000:84:569",
+    "story000:84:179"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T09:21:20Z",
     "began_utc": "2026-12-20T09:22:28.938Z",
-    "scope": "10 câu tìm bằng OCR cục bộ, đọc lại khung hình và khớp từng voice; dùng seri lời thoại để phân biệt các lượt Jason và Dre’Quan.",
+    "scope": "Bốn câu xác minh khung/tag và bốn voice riêng, tách Nate/Kordell.",
     "delta": {
-      "multisource_rows_examined": 10,
-      "corrected": 5,
-      "keep": 5,
+      "multisource_rows_examined": 4,
+      "corrected": 2,
+      "keep": 2,
       "pending_after_review": 0,
-      "voice_assets_decoded": 10,
+      "voice_assets_decoded": 4,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "9126cfe554ff507795e7254f69f131b1c8292030"
+    "parent": "22ce6be136f5e8b209074643db8f5c915ca1965b"
   },
   "ui_source_conflicts": [
     {
@@ -529,7 +534,11 @@
     "story000:270:323",
     "story000:270:423",
     "story000:270:306",
-    "story000:270:857"
+    "story000:270:857",
+    "story000:84:71",
+    "story000:84:267",
+    "story000:84:569",
+    "story000:84:179"
   ],
   "unresolved_records": [
     {
