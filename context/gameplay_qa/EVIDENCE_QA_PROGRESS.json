@@ -6,18 +6,18 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T10:25:09.388Z",
+  "updated_at": "2026-12-20T10:26:03.143Z",
   "counts": {
     "multisource_rows_examined": 369,
     "corrected": 207,
-    "keep": 151,
-    "pending_after_review": 11,
+    "keep": 152,
+    "pending_after_review": 10,
     "priority_pending_closed": 2,
     "voice_assets_decoded": 369,
     "past_pending_rechecked": 25,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
-    "previous_evidence_holds_closed": 5
+    "previous_evidence_holds_closed": 6
   },
   "inputs": {
     "speaker_data": "speaker_identity_db/dialogue_speakers_resolved.tsv",
@@ -110,7 +110,8 @@
     "context/gameplay_qa/evidence_qa/20261220_1651_v3_00184_lucia_sau_cuoc_goi.json",
     "context/gameplay_qa/evidence_qa/20261220_1721_v3_00147_00176_speedshop_va_san4san.json",
     "context/gameplay_qa/evidence_qa/20261220_1721_v3_00147_dre_quan_va_dwnply.json",
-    "context/gameplay_qa/evidence_qa/20261220_1721_v3_00176_san4san_va_raymond.json"
+    "context/gameplay_qa/evidence_qa/20261220_1721_v3_00176_san4san_va_raymond.json",
+    "context/gameplay_qa/evidence_qa/20261220_1721_v3_00215_xac_minh_anh_sang_jason.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -497,19 +498,20 @@
   "last_run": {
     "scheduled_utc": "2026-12-20T10:21:20Z",
     "began_utc": "2026-12-20T10:21:32.146Z",
-    "scope": "V3 176 cảnh Jason và Lucia hỏi San4San; nhận đúng dòng San4San nói với người ở xa trước khi quay sang hai người. Chưa chốt ‘ship out’ khi chưa rõ đang nói chuyển hàng hay đi xa.",
+    "scope": "Đóng một hold bằng khung mới trước/sau cửa sổ đổi sáng và original voice đã đối chiếu lại. Không cộng hai lần vào số đã rà.",
     "delta": {
-      "multisource_rows_examined": 9,
-      "corrected": 5,
-      "keep": 4,
-      "pending_after_review": 0,
-      "voice_assets_decoded": 9,
+      "multisource_rows_examined": 0,
+      "corrected": 0,
+      "keep": 1,
+      "pending_after_review": -1,
+      "voice_assets_decoded": 0,
+      "previous_evidence_holds_closed": 1,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "3fcbbcc70cc633b62da403bd909606ab684f4c34"
+    "parent": "f6a8931c7cf15a39a144a4d12791524537949466"
   },
   "ui_source_conflicts": [
     {
@@ -895,7 +897,8 @@
     "story000:277:912",
     "story000:277:613",
     "story000:277:765",
-    "story000:277:630"
+    "story000:277:630",
+    "story000:78:6"
   ],
   "unresolved_records": [
     {
@@ -932,13 +935,6 @@
       "status": "pending_after_review",
       "kind": "ui_source_conflict",
       "ledger": "context/gameplay_qa/evidence_qa/ui_name_scan_502_504_520_529.json"
-    },
-    {
-      "id": "story000:78:6",
-      "key": "0xB8FBC06F",
-      "status": "pending_after_review",
-      "kind": "dialogue",
-      "ledger": "context/gameplay_qa/evidence_qa/v3_00200_00215_loi_reo_va_hoi_thoai_roi_canh.json"
     },
     {
       "id": "story000:891:286",
