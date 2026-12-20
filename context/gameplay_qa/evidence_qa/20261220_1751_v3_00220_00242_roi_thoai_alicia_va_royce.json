@@ -1,0 +1,81 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "bd870a2399970bb5a9362cdf6ef24789d08b3b24",
+  "rows": [
+    {
+      "patch": "751",
+      "row": 227,
+      "key_hash": "0xA75E799D",
+      "record_id": "story000:273:1589",
+      "english": "Oh yeah, if I get rich, you get rich.",
+      "speaker": "Dre'Quan",
+      "listener": "Royce",
+      "after": "Ừ chứ. Tôi mà giàu thì anh cũng giàu.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00242.mp4",
+        "clip_sha256": "d415eea3f8ab0bcbbf60426938db45bc0e03c9ccf98a8709e1e22dd5a217230c",
+        "cue_s": "172/174/176.2/178.6",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0268F53000:0262157E",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 176.673,
+          "duration": 2.067,
+          "correlation": 0.8094,
+          "cue": "178.6"
+        },
+        "display_tag": "Dre'Quan",
+        "metadata_actor": "Dre'Quan"
+      },
+      "reason": "Dre’Quan đang đáp Royce bàn về buổi diễn; giữ câu nhấn lợi ích chung ở dạng điều kiện, không tự gán quan hệ tao–mày.",
+      "before": "Ồ, ừ, tao giàu thì mày cũng giàu.",
+      "status": "corrected"
+    },
+    {
+      "patch": "1054",
+      "row": 265,
+      "key_hash": "0x25232EF6",
+      "record_id": "story000:878:1211",
+      "english": "~sl:1.13:2.69~Oh my God... oh my God... Watch it...~sl:1.06:1~Alicia!",
+      "speaker": "Local",
+      "listener": "không xác nhận trước lúc gọi Alicia",
+      "after": "~sl:1.13:2.69~Trời ơi... trời ơi... Coi chừng...~sl:1.06:1~Alicia!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00220.mp4",
+        "clip_sha256": "56a9a73c9cc7dd444e3829be93f5564b8373507a3498d1b815fb8acbb0139d74",
+        "cue_s": "204.8/206/208.25/208.8",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031F4F4000:0F82AE8F",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 203.566,
+          "duration": 6.467,
+          "correlation": 0.5936,
+          "cue": "205.75"
+        },
+        "display_tag": "Local",
+        "metadata_actor": "Script_Actor_0x818B7086"
+      },
+      "reason": "Lượt Local bắt đầu 204.8/206, gọi Alicia riêng ở 208.25; Andrés chen một câu khác, không phải toàn bộ lời Local. Giữ tên Alicia và cả hai marker.",
+      "before": "~sl:1.13:2.69~Trời ơi... trời ơi... Coi chừng...~sl:1.06:1~Alicia!",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
