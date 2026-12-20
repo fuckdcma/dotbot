@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T07:58:13.195Z",
+  "updated_at": "2026-12-20T08:00:55.721Z",
   "counts": {
-    "multisource_rows_examined": 38,
-    "corrected": 19,
-    "keep": 13,
+    "multisource_rows_examined": 43,
+    "corrected": 22,
+    "keep": 15,
     "pending_after_review": 6,
     "priority_pending_closed": 1,
-    "voice_assets_decoded": 38,
+    "voice_assets_decoded": 43,
     "past_pending_rechecked": 3
   },
   "inputs": {
@@ -27,7 +27,8 @@
     "context/gameplay_qa/evidence_qa/v3_00015_shirley_jason_va_mandy_bert.json",
     "context/gameplay_qa/evidence_qa/v3_00000_yolanda_lucia_zoey_wilson.json",
     "context/gameplay_qa/evidence_qa/v3_00016_00032_00037_00047_00070_pending.json",
-    "context/gameplay_qa/evidence_qa/v3_00004_donnie_jason.json"
+    "context/gameplay_qa/evidence_qa/v3_00004_donnie_jason.json",
+    "context/gameplay_qa/evidence_qa/v3_00018_00019_00038_brian_cal_arnold.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -67,29 +68,25 @@
     "story000:606:320",
     "story000:840:792",
     "story000:840:996",
-    "story000:840:432"
+    "story000:840:432",
+    "story000:339:66",
+    "story000:339:4",
+    "story000:339:166",
+    "story000:842:1829",
+    "story000:842:948"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T07:51:20Z",
-    "ui_source_conflict": {
-      "patch": "499",
-      "key_hash": "0xD7BDCFFA",
-      "record_id": "final:752:26",
-      "canonical": "#NAME?",
-      "old_sqlite": "+ Basement Key",
-      "new_speaker_table": "+ Basement Key",
-      "suggested_vi": "+ Chìa khóa tầng hầm",
-      "status": "SOURCE_CONFLICT, không tự đổi English hay Release."
-    },
+    "new_finding": "Brian đi tìm Arnold nhưng nhờ Jason lái xe để đi đón Cal trước. V3 tách bằng hình, tag và HUD.",
     "delta": {
-      "multisource_rows_examined": 3,
-      "corrected": 1,
-      "keep": 0,
-      "pending_after_review": 2,
-      "voice_assets_decoded": 3,
+      "multisource_rows_examined": 5,
+      "corrected": 3,
+      "keep": 2,
+      "pending_after_review": 0,
+      "voice_assets_decoded": 5,
       "past_pending_rechecked": 0
     },
-    "parent": "eefe7464d611595eecfd4b75c2d1cb7ea507a505"
+    "parent": "39f1fd38ab6d1402f6fa7ac671378630df3042a6"
   },
   "ui_source_conflicts": [
     {
