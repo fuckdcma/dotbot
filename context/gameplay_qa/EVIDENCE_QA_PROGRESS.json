@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T10:51:53.649Z",
+  "updated_at": "2026-12-20T10:53:36.879Z",
   "counts": {
-    "multisource_rows_examined": 437,
-    "corrected": 254,
-    "keep": 175,
+    "multisource_rows_examined": 439,
+    "corrected": 255,
+    "keep": 176,
     "pending_after_review": 8,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 437,
+    "voice_assets_decoded": 439,
     "past_pending_rechecked": 26,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -124,7 +124,8 @@
     "context/gameplay_qa/evidence_qa/20261220_1721_v3_00137_00177_tin_moi_va_loi_phan_ung.json",
     "context/gameplay_qa/evidence_qa/20261220_1721_v3_00123_00177_phuc_vu_va_xung_ho_trong_canh.json",
     "context/gameplay_qa/evidence_qa/20261220_1721_v3_00123_giu_dung_vai_nhan_vien_va_khach.json",
-    "context/gameplay_qa/evidence_qa/20261220_1751_v3_00174_loi_ru_dua_jason_lucia.json"
+    "context/gameplay_qa/evidence_qa/20261220_1751_v3_00174_loi_ru_dua_jason_lucia.json",
+    "context/gameplay_qa/evidence_qa/20261220_1751_v3_00174_00220_nhan_dung_luot_va_khong_trung_variant.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -574,24 +575,26 @@
     "story000:1044:566",
     "story000:1044:370",
     "story000:1044:302",
-    "story000:579:13"
+    "story000:579:13",
+    "story000:579:194",
+    "story000:878:1013"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T10:51:20Z",
     "began_utc": "2026-12-20T10:50:43.175Z",
-    "scope": "V3 174 đúng lời Jason trêu Lucia qua điện thoại, ưu tiên dòng chưa có trong roster. 220 đã xác minh lại câu Andrés nhưng không đếm lại.",
+    "scope": "Câu Lucia đáp lời rủ đua và câu nhận xét Jason; không gộp những biến thể trùng voice ở 220 khi câu kề chưa tách được nhánh.",
     "delta": {
-      "multisource_rows_examined": 1,
+      "multisource_rows_examined": 2,
       "corrected": 1,
-      "keep": 0,
+      "keep": 1,
       "pending_after_review": 0,
-      "voice_assets_decoded": 1,
+      "voice_assets_decoded": 2,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "4eec25fe82f956973abd328f80c9a50ccf80966d"
+    "parent": "948041c93f46c1e359753c2f191729a34a7d2b9b"
   },
   "ui_source_conflicts": [
     {
@@ -1048,7 +1051,9 @@
     "story000:1044:566",
     "story000:1044:370",
     "story000:1044:302",
-    "story000:579:13"
+    "story000:579:13",
+    "story000:579:194",
+    "story000:878:1013"
   ],
   "unresolved_records": [
     {

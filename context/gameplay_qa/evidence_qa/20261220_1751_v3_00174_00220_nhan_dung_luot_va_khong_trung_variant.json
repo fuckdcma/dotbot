@@ -1,0 +1,81 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "948041c93f46c1e359753c2f191729a34a7d2b9b",
+  "rows": [
+    {
+      "patch": "876",
+      "row": 101,
+      "key_hash": "0x2D5FCD50",
+      "record_id": "story000:579:194",
+      "english": "Race? Yeah, okay, ready set, go!",
+      "speaker": "Lucia",
+      "listener": "Jason",
+      "after": "Đua à? Ừ, được! Chuẩn bị, sẵn sàng, chạy!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00174.mp4",
+        "clip_sha256": "23552fb26ee86844267bfd76413f20bd65c1440b2d053036bdf2216567b7afc9",
+        "cue_s": "337.5/340",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02C802F000:008AB304",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 337.314,
+          "duration": 4.541,
+          "correlation": 0.5213,
+          "cue": "338.5"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Khung HUD và Lucia hô xuất phát sau câu rủ đua, dùng ‘chạy’ cho tự nhiên.",
+      "before": "Đua à? Ừ, được, chuẩn bị, sẵn sàng, đi!",
+      "status": "corrected"
+    },
+    {
+      "patch": "1054",
+      "row": 67,
+      "key_hash": "0xAB2C6739",
+      "record_id": "story000:878:1013",
+      "english": "I can't see shit...",
+      "speaker": "Jason",
+      "listener": "Andrés",
+      "after": "Tôi đéo thấy gì cả...",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00220.mp4",
+        "clip_sha256": "56a9a73c9cc7dd444e3829be93f5564b8373507a3498d1b815fb8acbb0139d74",
+        "cue_s": "210.7",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:031F54B000:1CF5C0B3",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 210.172,
+          "duration": 1.2,
+          "correlation": 0.5537,
+          "cue": "209.5"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason"
+      },
+      "reason": "230s clip không suy diễn; tại mốc 210.7 Jason và Andrés hiện hai dòng khác nhau. Giữ câu Jason đúng lực lời, không gắn lời đáp phía dưới cho Jason.",
+      "before": "Tôi đéo thấy gì cả...",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
