@@ -1,0 +1,53 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "2149cd9c7aa6eb523fab84211cf05f44f3d8fb69",
+  "rows": [
+    {
+      "patch": "772",
+      "row": 117,
+      "key_hash": "0x3AB8C368",
+      "record_id": "story000:329:91",
+      "english": "~sl:0:2.57~Man, Raymond don't know what the fuck he talking about.~sl:0.55:1.54~Hey, I'm here, you see me.~sl:0.84~Shit, he got my word, and I got his four.",
+      "speaker": "Boobie",
+      "listener": "Dealer tại chỗ",
+      "after": "~sl:0:2.57~Raymond có biết cái đéo gì mình đang nói đâu.~sl:0.55:1.54~Ê, tao có mặt đây, mày thấy rồi đấy.~sl:0.84~Mẹ, tao đã hứa với nó, và tao có đủ bốn cái cho nó rồi.",
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_772_1_500.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00118.mp4",
+        "clip_sha256": "81163736073c96a17bb1b7c9d84db7ef880aab4363a951219432a768892dad16",
+        "cue_s": "128.2 Dealer, 130.8/132.2/134/138 Boobie, 140.5 nhắc gọi Raymond",
+        "display_tag": "Boobie",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:027B746000:0772BE23",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 130.443,
+          "correlation": 0.9874,
+          "active_window_s": 0.42,
+          "source_start_s": 5.75,
+          "peak_gap": 0.8512,
+          "same_offset_windows": 110
+        },
+        "metadata_conversation": "CONV_174_0133",
+        "related_not_observed": "0xFB8E6BC6 uses ‘fo’ of them’ in a separate production phone branch; not counted as played or as identification of the items."
+      },
+      "reason": "Bản trước đảo hướng thành Raymond có bốn cái cho Boobie. Chủ ngữ I và his trong khung/voice xác nhận Boobie có đủ bốn cái cho Raymond. Không dịch thành đô la, xe hay loại đồ cụ thể.",
+      "before": "~sl:0:2.57~Raymond có biết cái đéo gì mình đang nói đâu.~sl:0.55:1.54~Ê, tao có mặt đây, mày thấy rồi đấy.~sl:0.84~Mẹ, tao hứa với nó rồi, còn nó có bốn cái cho tao.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 1,
+    "corrected": 1,
+    "keep": 0,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 1,
+    "past_pending_rechecked": 1,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
