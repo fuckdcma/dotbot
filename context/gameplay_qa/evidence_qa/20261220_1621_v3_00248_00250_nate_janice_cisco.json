@@ -1,0 +1,81 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "0961f8b8e2befeab2f5c75f06b6294d8eabf07b6",
+  "rows": [
+    {
+      "patch": "666",
+      "row": 163,
+      "key_hash": "0xFE95BDE4",
+      "record_id": "story000:77:1599",
+      "english": "~sl:0:1.19~Oh, my God!~sl:0.27:2.25~Oh, I am so sorry! I-",
+      "speaker": "Nate",
+      "listener": "Janice",
+      "after": "~sl:0:1.19~Trời ơi!~sl:0.27:2.25~Ôi, tôi xin lỗi cô! Tôi...",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00248.mp4",
+        "clip_sha256": "59b85a2e49bca4ffe802028cf735ce0063890241c276baf14c7346676d44da95",
+        "cue_s": "175.5/177.7",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02317B2000:11E08407",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 174.442,
+          "duration": 3.833,
+          "correlation": 0.2846,
+          "cue": "175.5/177.7"
+        },
+        "display_tag": "Nate",
+        "metadata_actor": "Nate"
+      },
+      "reason": "Nate giật mình và nói vấp trước khi Janice đáp. ‘Thành thật xin lỗi’ trang trọng quá trong nhịp hoảng; hai vế 175.5 và 177.7 cùng Nate.",
+      "before": "~sl:0:1.19~Trời ơi!~sl:0.27:2.25~Ôi, tôi thành thật xin lỗi! Tôi...",
+      "status": "corrected"
+    },
+    {
+      "patch": "665",
+      "row": 345,
+      "key_hash": "0xEF97F1B3",
+      "record_id": "story000:77:1281",
+      "english": "~sl:0:1.16~Yo, Cisco, what's up?",
+      "speaker": "Nate",
+      "listener": "Cisco (Francisco ở lời đáp ngay sau)",
+      "after": "~sl:0:1.16~Ê, Cisco, sao rồi?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00250.mp4",
+        "clip_sha256": "b46c800d176658c961bbf8e06c5af76fde77a89d0446f7f94f182a78aaa51c7b",
+        "cue_s": "232.3",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:02313D3000:12536614",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 231.713,
+          "duration": 1.204,
+          "correlation": 0.7972,
+          "cue": "232.3"
+        },
+        "display_tag": "Nate",
+        "metadata_actor": "Nate"
+      },
+      "reason": "Nate đổi từ hối Raul sang đón lời Cisco, ngay sau đó hiện tag Francisco. Không đổi tên trong lời gọi; ‘sao rồi’ hợp câu hỏi tình hình.",
+      "before": "~sl:0:1.16~Ê, Cisco, sao rồi?",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
