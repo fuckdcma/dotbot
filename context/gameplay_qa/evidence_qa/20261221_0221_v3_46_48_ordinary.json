@@ -1,0 +1,172 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "c3006b6b48d024c1e45e379cc137d44e8407bd9a",
+  "rows": [
+    {
+      "patch": "731",
+      "row": 146,
+      "key_hash": "0x76EF5D21",
+      "record_id": "story000:187:342",
+      "english": "Jason, it's me. You gotta hear this.",
+      "speaker": "Shirley",
+      "listener": "Jason",
+      "after": "Jason, tôi đây. Cháu phải nghe chuyện này.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00046.mp4",
+        "clip_sha256": "8cc03ae79f62c6be648e8aa7600b0eaade25fb3fccdaf26891394bd64f7d2764",
+        "cue_s": "46.88",
+        "observed_at_s": [
+          46.88,
+          48.12
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CONV_074_0295",
+        "voice_decoded": true,
+        "voice_sha256": "d111daa0bd3e209d0794d879657c6a631624b2c890f1080ada646069cc6ce4cc",
+        "stream_uid": "story000:02545FA000:049929A5",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 45.632,
+          "correlation": 0.3926,
+          "active_window": {
+            "offset": 45.632,
+            "peak": 0.9264,
+            "support": 110
+          }
+        },
+        "display_tag": "Shirley",
+        "metadata_actor": "Shirley",
+        "listener_metadata": "Jason"
+      },
+      "reason": "Giữ cách gọi cháu đã được xác lập trong những cảnh Shirley–Jason; tag giọng điện thoại và OGG riêng.",
+      "before": "Jason, tôi đây. Cháu phải nghe chuyện này.",
+      "status": "keep"
+    },
+    {
+      "patch": "776",
+      "row": 17,
+      "key_hash": "0x579CC22C",
+      "record_id": "story000:338:51",
+      "english": "~sl:0:2.77~Huh? Oh... yeah.~sl:4.49~B- Yeah.",
+      "speaker": "Cal",
+      "listener": "Brian",
+      "after": "~sl:0:2.77~Hả? Ồ... ừ.~sl:4.49~B- Ừ.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00046.mp4",
+        "clip_sha256": "8cc03ae79f62c6be648e8aa7600b0eaade25fb3fccdaf26891394bd64f7d2764",
+        "cue_s": "166.88",
+        "observed_at_s": [
+          166.88,
+          168.12,
+          173.12
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_183_0013",
+        "voice_decoded": true,
+        "voice_sha256": "6535759f523c8944c300870b3a0c1e3cbdf3a6468ca229b398e659c26d1ab2dd",
+        "stream_uid": "story000:027F68B000:1A777BC7",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 165.685,
+          "correlation": 0.3709,
+          "active_window": {
+            "offset": 165.6851,
+            "peak": 0.9802,
+            "support": 102,
+            "final": {
+              "offset": 165.7173,
+              "peak": 0.9355,
+              "support": 8
+            }
+          }
+        },
+        "display_tag": "Cal",
+        "metadata_actor": "Cal",
+        "listener_metadata": "Brian"
+      },
+      "reason": "Hai vế ngập ngừng của cùng Cal, giữ marker và B-; listener Brian theo production, chưa thấy trực tiếp riêng trong cả hai khung.",
+      "before": "~sl:0:2.77~Hả? Ồ... ừ.~sl:4.49~B- Ừ.",
+      "status": "keep"
+    },
+    {
+      "patch": "777",
+      "row": 29,
+      "key_hash": "0xC4D8769D",
+      "record_id": "story000:338:563",
+      "english": "~sl:0:3.04~Nah, I got this... stupid leg.~sl:0.59:2.21~It plays up in the weather, you know?~sl:1.13~How 'bout, you come down and, we'll have a little chat.",
+      "speaker": "Parole Officer",
+      "listener": "Lucia",
+      "after": "~sl:0:3.04~Không, cái chân chết tiệt này của tôi...~sl:0.59:2.21~Trái gió trở trời là nó lại đau, cô biết đấy.~sl:1.13~Hay cô xuống đây, mình nói chuyện chút.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00048.mp4",
+        "clip_sha256": "7e46c4d9f91703ecbefa28c2524c6517f904aac1786124de4edd4a6e3d2fdd69",
+        "cue_s": "244.6",
+        "observed_at_s": [
+          244.6,
+          247.9,
+          251.2
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_183_0221",
+        "voice_decoded": true,
+        "voice_sha256": "16e384805a733e70c7dccc13d1e0e1bb5fbd9f57ff2f19bafb750630290b98e4",
+        "stream_uid": "story000:027F49A000:10F4A4B8",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 243.219,
+          "correlation": 0.1757,
+          "segmented": [
+            {
+              "source": [
+                0,
+                2.8
+              ],
+              "clip_start": 243.176375,
+              "correlation": 0.3562
+            },
+            {
+              "source": [
+                3.6,
+                5.7
+              ],
+              "clip_start": 246.797875,
+              "correlation": 0.6512
+            },
+            {
+              "source": [
+                6.8,
+                10.5
+              ],
+              "clip_start": 250.01925,
+              "correlation": 0.5755
+            }
+          ],
+          "method": "three independently matched consecutive segments, coherent origin drift"
+        },
+        "display_tag": "Parole Officer",
+        "metadata_actor": "Script_Actor_0xE066B419",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Cụm I got this... stupid leg là than phiền về chân, không phải tự khẳng định lo được; vế sau thời tiết làm đau. Ba phần có tag và bản voice khớp từng đoạn.",
+      "before": "~sl:0:3.04~Không, tôi lo được... cái chân chết tiệt.~sl:0.59:2.21~Trái gió trở trời là nó lại đau, hiểu không?~sl:1.13~Hay là xuống đây, mình nói chuyện chút.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 1,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
