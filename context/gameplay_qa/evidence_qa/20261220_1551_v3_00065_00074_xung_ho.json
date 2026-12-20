@@ -1,0 +1,222 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "17c6baf0c7def987e522074da1400ad034d59ff6",
+  "rows": [
+    {
+      "patch": "1115",
+      "row": 401,
+      "key_hash": "0x49B4327F",
+      "record_id": "story000:1080:465",
+      "english": "Alright, well, I gotta go to work.",
+      "speaker": "Lucia",
+      "listener": "Jason",
+      "after": "Thôi, em phải đi làm đây.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00065.mp4",
+        "clip_sha256": "552f402c4dbe6a8affef10e3d0129cdb56676832192aec9629751e224de685f7",
+        "cue_s": "94.2",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:033C7E9000:1261815B",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 94.031,
+          "duration": 3.755,
+          "correlation": 0.3651,
+          "cue": "94.2"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Lucia chào Jason ở hiên và đi làm. Nút tương tác ghi Lucia cũng xuất hiện nhưng không thay vai nói. Giữ em–anh khi có căn cứ cảnh.",
+      "before": "Thôi, em phải đi làm đây.",
+      "status": "keep"
+    },
+    {
+      "patch": "774",
+      "row": 467,
+      "key_hash": "0xC93A99AC",
+      "record_id": "story000:335:27",
+      "english": "I disagree. Now's the perfect time!",
+      "speaker": "Aviator",
+      "listener": "Jason",
+      "after": "Tao thì thấy bây giờ là lúc đẹp nhất đấy!",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00065.mp4",
+        "clip_sha256": "552f402c4dbe6a8affef10e3d0129cdb56676832192aec9629751e224de685f7",
+        "cue_s": "219.8",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:027DC56000:16318C52",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 217.595,
+          "duration": 3.098,
+          "correlation": 0.5161,
+          "cue": "219.8"
+        },
+        "display_tag": "Aviator",
+        "metadata_actor": "Script_Actor_0x531F5EBC"
+      },
+      "reason": "Aviator chặn lời Jason vừa nói ‘Now’s not the time’; đây là câu bật lại có tính khiêu khích, không phải tranh luận lịch sự. Không suy tên/nghề từ nhãn.",
+      "before": "Tao không đồng ý. Giờ là lúc đẹp nhất!",
+      "status": "corrected"
+    },
+    {
+      "patch": "704",
+      "row": 443,
+      "key_hash": "0x9D139A19",
+      "record_id": "story000:121:238",
+      "english": "But he had a girlfriend, or maybe a roommate?",
+      "speaker": "Cop",
+      "listener": "đồng nghiệp cảnh sát (nhãn Police ở hai lượt kề)",
+      "after": "Nhưng anh ta có bạn gái, hay là có người ở cùng nhỉ?",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00074.mp4",
+        "clip_sha256": "d8ff1ed80a8be6faf454b9233b851ad9d8bb13483eb6dc79c4ba8f09f9860ae9",
+        "cue_s": "325",
+        "speaker_database": "VERIFIED_VH2_SCRIPT_ROLE",
+        "voice_decoded": true,
+        "stream_uid": "story000:024AA8E000:11F4666A",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 322.951,
+          "duration": 2.891,
+          "correlation": 0.3802,
+          "cue": "325"
+        },
+        "display_tag": "Cop",
+        "metadata_actor": "HOUSE_COP2"
+      },
+      "reason": "V3 cho thấy hai cảnh sát trao đổi điều hàng xóm kể. ‘Girlfriend or maybe a roommate’ là phỏng đoán; không khẳng định quan hệ hay gán người bị nhắc là người nghe.",
+      "before": "Nhưng cậu ấy có bạn gái, hay bạn cùng nhà gì đó?",
+      "status": "corrected"
+    },
+    {
+      "patch": "704",
+      "row": 346,
+      "key_hash": "0x778BD5E0",
+      "record_id": "story000:121:141",
+      "english": "Right, but you don't know if I know anything, correct?",
+      "speaker": "Local",
+      "listener": "cảnh sát đối thoại",
+      "after": "Phải, nhưng anh đâu biết tôi có biết gì không, đúng chứ?",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00074.mp4",
+        "clip_sha256": "d8ff1ed80a8be6faf454b9233b851ad9d8bb13483eb6dc79c4ba8f09f9860ae9",
+        "cue_s": "374.9–377.1",
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "voice_decoded": true,
+        "stream_uid": "story000:024ABFA000:0D5D4A09",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "whole": {
+            "start": 374.398,
+            "duration": 2.917,
+            "correlation": 0.1088,
+            "cue": "377"
+          },
+          "active": {
+            "peak": 0.3009,
+            "support": 74,
+            "offset": 374.3983,
+            "evidence": [
+              [
+                374.3983,
+                0.3009,
+                0.42,
+                0.9,
+                0.1315,
+                0
+              ],
+              [
+                374.3983,
+                0.2905,
+                0.42,
+                0.95,
+                0.1145,
+                0
+              ],
+              [
+                374.3983,
+                0.2851,
+                0.42,
+                1,
+                0.1087,
+                0
+              ],
+              [
+                374.3983,
+                0.2753,
+                0.42,
+                0.85,
+                0.1052,
+                0
+              ],
+              [
+                374.3981,
+                0.2625,
+                0.42,
+                0.75,
+                0.0877,
+                0
+              ],
+              [
+                374.3983,
+                0.2605,
+                0.42,
+                0.8,
+                0.0862,
+                0
+              ],
+              [
+                374.3983,
+                0.2469,
+                0.7,
+                0.6,
+                0.1054,
+                0
+              ],
+              [
+                374.3983,
+                0.2437,
+                0.42,
+                1.05,
+                0.0447,
+                0
+              ],
+              [
+                374.3983,
+                0.2432,
+                0.7,
+                0.75,
+                0.1049,
+                0
+              ]
+            ]
+          }
+        },
+        "display_tag": "Local",
+        "metadata_actor": "Script_Actor_0x962CC44B"
+      },
+      "reason": "Mốc mới 374.9–377.1 thấy Local nói; thông báo Andy đến muộn hơn, không thuộc thoại. Cửa sổ thoại khớp 374.3983 và phân biệt đỉnh lạc trước cảnh. Câu Việt giữ câu hỏi vặn vẹo.",
+      "before": "Phải, nhưng anh đâu biết tôi có biết gì không, đúng chứ?",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 2,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
