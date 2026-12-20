@@ -1,0 +1,113 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "40d9b39e8f5299eddd37b5655f4e38d869b8545c",
+  "rows": [
+    {
+      "patch": "731",
+      "row": 59,
+      "key_hash": "0xFEE2E9BB",
+      "record_id": "story000:187:255",
+      "english": "Arugula, hush!",
+      "speaker": "Shirley",
+      "listener": "Arugula",
+      "after": "Arugula, im!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00036.mp4",
+        "clip_sha256": "6b7292b7da74435af0d806ad898e218bde9c80704c2a6b66812bd1930cd5e41d",
+        "cue_s": "10",
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "voice_decoded": true,
+        "stream_uid": "story000:0254ED8000:1A8190E3",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 8.231,
+          "duration": 2.456,
+          "correlation": 0.5765,
+          "cue": "10"
+        },
+        "display_tag": "Shirley",
+        "metadata_actor": "Shirley"
+      },
+      "reason": "Shirley gọi Arugula ở câu sau lời Peggy. SMS của Andy hiện trên hình nhưng không phải lời Shirley, và không có lý do Việt hóa tên.",
+      "before": "Arugula, im!",
+      "status": "keep"
+    },
+    {
+      "patch": "971",
+      "row": 77,
+      "key_hash": "0x43FEBC21",
+      "record_id": "story000:842:1405",
+      "english": "Yeah... Uh, I'm here for Lucia Caminos. She's supposed to be getting out?",
+      "speaker": "Jason",
+      "listener": "nhân viên tại quầy thăm gặp",
+      "after": "Vâng... Ờ, tôi tới đón Lucia Caminos. Cô ấy sắp được thả đúng không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00036.mp4",
+        "clip_sha256": "6b7292b7da74435af0d806ad898e218bde9c80704c2a6b66812bd1930cd5e41d",
+        "cue_s": "450",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0319073000:056C9797",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 445.438,
+          "duration": 5.1,
+          "correlation": 0.409,
+          "cue": "450"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason"
+      },
+      "reason": "Jason nói tên Lucia Caminos và hỏi xác nhận sắp được thả. Bản hiện tại không biến thành xác nhận thả xong.",
+      "before": "Vâng... Ờ, tôi tới đón Lucia Caminos. Cô ấy sắp được thả đúng không?",
+      "status": "keep"
+    },
+    {
+      "patch": "1116",
+      "row": 108,
+      "key_hash": "0x7349DA89",
+      "record_id": "story000:1080:672",
+      "english": "You think I'm making excuses?",
+      "speaker": "Lucia",
+      "listener": "Jason",
+      "after": "Anh tưởng em đang kiếm cớ à?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00049.mp4",
+        "clip_sha256": "0687f55e7a2f43881f91609794bea83e1d6d0c356cb0ff937ae01c3d1e01cab9",
+        "cue_s": "137.6",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:033C1F7000:168A5B96",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 137.245,
+          "duration": 1.508,
+          "correlation": 0.8606,
+          "cue": "137.6"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Lucia khó chịu khi Jason nhắc lại chưa đến lúc; ‘kiếm cớ’ đúng câu hỏi và em–anh đúng cảnh.",
+      "before": "Anh tưởng em đang kiếm cớ à?",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 0,
+    "keep": 3,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
