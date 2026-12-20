@@ -1,0 +1,81 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "c5ab7ffdad20ab843d69e478ee1a5f37ed7c63e7",
+  "rows": [
+    {
+      "patch": "679",
+      "row": 104,
+      "key_hash": "0xA8D5F0BB",
+      "record_id": "story000:92:335",
+      "english": "Uh, you know we can walk, right? It's right there.",
+      "speaker": "Lucia",
+      "listener": "Jason",
+      "after": "Ơ, mình đi bộ được mà. Ngay kia thôi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00149.mp4",
+        "clip_sha256": "65927b14de16ea04de07d0e951e0f7485582753e650daa835e271ae248f87ca3",
+        "cue_s": "139.5/145.4/146.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:023AACD000:1A4952DE",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 144.72,
+          "duration": 3.089,
+          "correlation": 0.5788,
+          "cue": "145.4"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "Giữ lời Lucia chỉ nhà nghỉ gần tới, tránh thêm nghĩa bắt buộc đi bộ hoặc dịch ‘right’ thành ‘bên phải’.",
+      "before": "Ơ, mình đi bộ được mà. Ngay kia thôi.",
+      "status": "keep"
+    },
+    {
+      "patch": "677",
+      "row": 234,
+      "key_hash": "0x0E0B1472",
+      "record_id": "story000:88:356",
+      "english": "Good. Hurry, 'cause he's one slippery motherfucker.",
+      "speaker": "Lucia",
+      "listener": "Jason",
+      "after": "Tốt. Anh nhanh lên, thằng khốn đó trơn như lươn ấy.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00151.mp4",
+        "clip_sha256": "8470a54a705a6c7996d365bc422fa5a2208a9853c4151e689144094f8eacb926",
+        "cue_s": "6.5/8.2/10.6",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:023A1D2000:1F2CC1BD",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 8.557,
+          "duration": 3.346,
+          "correlation": 0.8655,
+          "cue": "10.6"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia"
+      },
+      "reason": "HUD và hai lượt thoại trước xác nhận Lucia đang giục Jason; thành ngữ và mức chửi hiện tại phù hợp.",
+      "before": "Tốt. Nhanh lên, thằng khốn đó trơn như lươn.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
