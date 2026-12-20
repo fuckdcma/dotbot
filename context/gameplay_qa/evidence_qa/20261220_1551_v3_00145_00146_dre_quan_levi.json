@@ -1,0 +1,79 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "5bf47ac809a71b4b8d1dbde4c9cbec860d791384",
+  "rows": [
+    {
+      "patch": "754",
+      "row": 401,
+      "key_hash": "0x06BC69C7",
+      "record_id": "story000:276:252",
+      "english": "I can hang back! It's just him. Swear to God.",
+      "speaker": "Dre'Quan",
+      "listener": "Bouncer",
+      "after": "Tôi đứng ngoài đợi cũng được! Chỉ cậu ấy vào thôi. Thề với Chúa.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00145.mp4",
+        "clip_sha256": "3203e2964b62ecc9459fcbbc6f7ce144523fc45f8c0dc2ffe5c50a8bb74e0528",
+        "cue_s": "49",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:026D5E1000:18758EDD",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 48.544,
+          "duration": 2.267,
+          "correlation": 0.7506,
+          "cue": "49"
+        },
+        "display_tag": "Dre'Quan",
+        "metadata_actor": "Dre'Quan"
+      },
+      "reason": "Dre'Quan nhận ở lại để Jason vào xin chữ ký. Bouncer đáp 'just him'; giữ đại từ và nghĩa chờ ngoài, không gán giọng Jason.",
+      "before": "Tôi đứng ngoài đợi cũng được! Chỉ cậu ấy vào thôi. Thề với Chúa.",
+      "status": "keep"
+    },
+    {
+      "patch": "754",
+      "row": 496,
+      "key_hash": "0x252C6CC7",
+      "record_id": "story000:276:347",
+      "english": "Dude's just a corny-ass little bottom feeder in all of this. A fuckin' keyboard warrior, bro.",
+      "speaker": "Levi",
+      "listener": "không suy người nghe theo đối tượng trong HUD",
+      "after": "Thằng đó chỉ là hạng tép riu ăn hôi trong vụ này. Một thằng anh hùng bàn phím vớ vẩn ấy mà.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00146.mp4",
+        "clip_sha256": "c0ce8d5109c3e532c4b2ad1452d83780b2d57fda0953f8fe710879d25b06bb18",
+        "cue_s": "9.4",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:026D2B5000:0D2E3EE5",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 8.874,
+          "duration": 5.202,
+          "correlation": 0.5151,
+          "cue": "9.4"
+        },
+        "display_tag": "Levi",
+        "metadata_actor": "Levi"
+      },
+      "reason": "Hai câu đều hiện Levi. 'Corny-ass' và 'fuckin’ keyboard warrior' là chê bai, tránh bê ‘chết tiệt’ theo kiểu cảm thán. Mục tiêu gặp DWNPLY không tự xác lập người nghe.",
+      "before": "Thằng đó chỉ là loại tép riu ăn hôi trong vụ này. Anh hùng bàn phím chết tiệt ấy mà.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
