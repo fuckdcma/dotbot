@@ -6,15 +6,15 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T07:54:43.572Z",
+  "updated_at": "2026-12-20T07:56:59.374Z",
   "counts": {
-    "multisource_rows_examined": 24,
-    "corrected": 14,
-    "keep": 7,
-    "pending_after_review": 3,
+    "multisource_rows_examined": 35,
+    "corrected": 18,
+    "keep": 13,
+    "pending_after_review": 4,
     "priority_pending_closed": 1,
-    "voice_assets_decoded": 24,
-    "past_pending_rechecked": 0
+    "voice_assets_decoded": 35,
+    "past_pending_rechecked": 3
   },
   "inputs": {
     "speaker_data": "speaker_identity_db/dialogue_speakers_resolved.tsv",
@@ -25,7 +25,8 @@
     "context/gameplay_qa/evidence_qa/v3_00184_lucia_mia_001.json",
     "context/gameplay_qa/evidence_qa/v3_00012_cal_jason.json",
     "context/gameplay_qa/evidence_qa/v3_00015_shirley_jason_va_mandy_bert.json",
-    "context/gameplay_qa/evidence_qa/v3_00000_yolanda_lucia_zoey_wilson.json"
+    "context/gameplay_qa/evidence_qa/v3_00000_yolanda_lucia_zoey_wilson.json",
+    "context/gameplay_qa/evidence_qa/v3_00016_00032_00037_00047_00070_pending.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -51,29 +52,46 @@
     "story000:843:128",
     "story000:843:74",
     "story000:843:179",
-    "story000:843:418"
+    "story000:843:418",
+    "story000:187:170",
+    "story000:337:217",
+    "story000:567:709",
+    "story000:567:910",
+    "story000:347:16",
+    "story000:347:200",
+    "story000:842:2579",
+    "story000:842:2270",
+    "story000:842:979",
+    "story000:338:278",
+    "story000:606:320"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T07:51:20Z",
+    "prior_pending_intersection": {
+      "cues_matched_to_ledger": 195,
+      "ledger_files": 120,
+      "pending_candidates": 3,
+      "closed": 2,
+      "remaining": 1
+    },
     "ui_source_conflict": {
       "patch": "499",
-      "row": 1,
       "key_hash": "0xD7BDCFFA",
       "record_id": "final:752:26",
       "canonical": "#NAME?",
       "old_sqlite": "+ Basement Key",
       "new_speaker_table": "+ Basement Key",
       "suggested_vi": "+ Chìa khóa tầng hầm",
-      "status": "SOURCE_CONFLICT: không có voice cho dòng UI; chưa thay nguồn chuẩn, không tính vào đối chiếu ba nguồn."
+      "status": "SOURCE_CONFLICT, không tự đổi English hay Release."
     },
     "delta": {
-      "multisource_rows_examined": 4,
-      "corrected": 1,
-      "keep": 2,
+      "multisource_rows_examined": 11,
+      "corrected": 4,
+      "keep": 6,
       "pending_after_review": 1,
-      "voice_assets_decoded": 4,
-      "past_pending_rechecked": 0
+      "voice_assets_decoded": 11,
+      "past_pending_rechecked": 3
     },
-    "parent": "fb7f5515362cdfc80e5810a185a097e544f31c0e"
+    "parent": "c82b8589621acf730902f7130715d9513af3a4b2"
   }
 }
