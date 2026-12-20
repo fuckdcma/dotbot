@@ -1,0 +1,267 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "7359468bff9628fd16317d0531fae4c8352619ff",
+  "rows": [
+    {
+      "patch": "683",
+      "row": 156,
+      "key_hash": "0xF7B1917E",
+      "record_id": "story000:103:288",
+      "english": "Yeah, I'm with her. She's fine.",
+      "speaker": "Andrea",
+      "listener": "Jason, qua điện thoại",
+      "after": "Ừ, tôi đi cùng cô ấy. Cô ấy ổn.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00167.mp4",
+        "clip_sha256": "742603ceb7f8c82bdb7086ae54539a11f3a3023ae1ab2252dfb2beea700539b2",
+        "cue_s": "338.8",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:023CE43000:15D8D449",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 337.544,
+          "duration": 1.993,
+          "correlation": 0.9243,
+          "cue": "338.8"
+        },
+        "display_tag": "Andrea",
+        "metadata_actor": "Andrea"
+      },
+      "reason": "Andrea tự gọi Jason rồi trấn an người phụ nữ đang đi cùng vẫn ổn. Raul là người nhờ chuyển lời, không phải người nghe cuộc gọi.",
+      "before": "Ừ, tôi đi cùng cô ấy. Cô ấy ổn.",
+      "status": "keep"
+    },
+    {
+      "patch": "691",
+      "row": 309,
+      "key_hash": "0xF60EB6D9",
+      "record_id": "story000:106:130",
+      "english": "You know, I gotta say, you two have lasted, though. Most don't.",
+      "speaker": "Karim",
+      "listener": "Jason và Lucia",
+      "after": "Mà phải công nhận, hai người đi với nhau được lâu thật. Chẳng mấy ai được thế.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00173.mp4",
+        "clip_sha256": "289130b88ffd80182a8975c5dc22278093b6608227cc599426a25661d94503c3",
+        "cue_s": "386.1",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0242342000:0E85F9BF",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "whole": {
+            "start": 386.053,
+            "duration": 4.88,
+            "correlation": 0.1609,
+            "cue": "386.1"
+          },
+          "active": {
+            "peak": 0.8142,
+            "support": 110,
+            "offset": 386.0424,
+            "evidence": [
+              [
+                386.0424,
+                0.8142,
+                0.42,
+                0.9,
+                0.5646,
+                0
+              ],
+              [
+                386.0424,
+                0.8128,
+                0.42,
+                0.95,
+                0.5592,
+                0
+              ],
+              [
+                386.053,
+                0.8128,
+                0.42,
+                2.15,
+                0.4287,
+                0
+              ],
+              [
+                386.0424,
+                0.8114,
+                0.42,
+                0.85,
+                0.5561,
+                0
+              ],
+              [
+                386.053,
+                0.8101,
+                0.42,
+                2.3,
+                0.4202,
+                0
+              ],
+              [
+                386.053,
+                0.8089,
+                0.42,
+                2.25,
+                0.4311,
+                0
+              ],
+              [
+                386.053,
+                0.8064,
+                0.42,
+                2.2,
+                0.4109,
+                0
+              ],
+              [
+                386.0424,
+                0.8037,
+                0.42,
+                1.05,
+                0.5623,
+                0
+              ],
+              [
+                386.0424,
+                0.7984,
+                0.7,
+                0.95,
+                0.6024,
+                0
+              ]
+            ]
+          }
+        },
+        "display_tag": "Karim",
+        "metadata_actor": "Karim"
+      },
+      "reason": "Karim nhận xét hai người vẫn đi với nhau lâu hơn hầu hết. Lucia đùa nhận công, Jason đáp đã nghe nhiều lần. Hai lát voice khớp cùng điểm, tránh hiểu ‘lasted’ là sống sót trong cảnh này.",
+      "before": "Biết không, phải nói là hai người trụ lâu thật. Đa số thì không.",
+      "status": "corrected"
+    },
+    {
+      "patch": "691",
+      "row": 300,
+      "key_hash": "0x2F673627",
+      "record_id": "story000:106:121",
+      "english": "Oh, that's on me.",
+      "speaker": "Lucia",
+      "listener": "Karim và Jason cùng xe; không tự quyết nói riêng với ai",
+      "after": "Ồ, nhờ tôi đấy.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00173.mp4",
+        "clip_sha256": "289130b88ffd80182a8975c5dc22278093b6608227cc599426a25661d94503c3",
+        "cue_s": "391",
+        "speaker_database": "production master named Lucia + V3 exact displayed cue",
+        "voice_decoded": true,
+        "stream_uid": "story000:0242607000:0692B42A",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "peak": 0.925,
+          "support": 54,
+          "offset": 390.4968,
+          "evidence": [
+            [
+              390.4968,
+              0.925,
+              0.42,
+              0.4,
+              0.7549,
+              1
+            ],
+            [
+              390.4968,
+              0.9066,
+              0.42,
+              0.45,
+              0.7323,
+              1
+            ],
+            [
+              390.4968,
+              0.8907,
+              0.42,
+              0.5,
+              0.7083,
+              1
+            ],
+            [
+              390.4968,
+              0.8707,
+              0.7,
+              0.4,
+              0.7319,
+              1
+            ],
+            [
+              390.4968,
+              0.8687,
+              0.42,
+              0.6,
+              0.6978,
+              1
+            ],
+            [
+              390.4968,
+              0.868,
+              0.719,
+              0.4,
+              0.7294,
+              1
+            ],
+            [
+              390.4968,
+              0.8565,
+              0.669,
+              0.45,
+              0.708,
+              1
+            ],
+            [
+              390.4968,
+              0.8523,
+              0.7,
+              0.1,
+              0.6915,
+              1
+            ],
+            [
+              390.4968,
+              0.8499,
+              0.42,
+              0.65,
+              0.6679,
+              1
+            ]
+          ]
+        },
+        "display_tag": "Lucia",
+        "surrounding_keys": [
+          "0xF60EB6D9",
+          "0x0F4FE95B"
+        ]
+      },
+      "reason": "Karim khen hai người đi với nhau lâu; Lucia nhận công đùa chứ không xin lỗi. Câu nối nằm khác conversation_id trong master nhưng xuất hiện liền ở cùng chuyến xe; voice khớp .925 tại 390.497, không suy thứ tự từ SQLite.",
+      "before": "Ồ, lỗi tôi.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 2,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
