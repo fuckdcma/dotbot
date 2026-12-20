@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T08:39:27.019Z",
+  "updated_at": "2026-12-20T08:42:42.647Z",
   "counts": {
-    "multisource_rows_examined": 125,
-    "corrected": 53,
-    "keep": 60,
-    "pending_after_review": 12,
+    "multisource_rows_examined": 129,
+    "corrected": 55,
+    "keep": 61,
+    "pending_after_review": 13,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 125,
+    "voice_assets_decoded": 129,
     "past_pending_rechecked": 14,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1
@@ -46,7 +46,8 @@
     "context/gameplay_qa/evidence_qa/v3_00093_00095_00100_00101_delights_va_cho_xac_minh_bozo.json",
     "context/gameplay_qa/evidence_qa/v3_00105_00106_00113_00114_00115_00116.json",
     "context/gameplay_qa/evidence_qa/v3_00121_00122_00124_00132_00133_00134_tag_ke_tiep.json",
-    "context/gameplay_qa/evidence_qa/v3_00124_00140_00142_00143_00144_00184_voice_va_nhan_hien.json"
+    "context/gameplay_qa/evidence_qa/v3_00124_00140_00142_00143_00144_00184_voice_va_nhan_hien.json",
+    "context/gameplay_qa/evidence_qa/20261220_1521_v3_00172_00194.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -184,32 +185,27 @@
     "story000:128:125",
     "story000:276:437",
     "story000:1087:15",
-    "story000:1044:23"
+    "story000:1044:23",
+    "story000:105:232",
+    "story000:877:678",
+    "story000:391:164",
+    "story000:277:696"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T08:21:20Z",
-    "asr_mission_locators": {
-      "verified_pending": [
-        "0x3834413C"
-      ],
-      "false_or_unresolved": [
-        "0xE0023D6C",
-        "0xD4F38AC1"
-      ],
-      "source": "ASR thô chỉ dùng định vị; chốt từ V3 và waveform."
-    },
+    "scope": "Bốn cue trực tiếp; thẻ vai V3 và tên nội bộ được phân biệt; một cue trộn giọng chưa đóng.",
     "delta": {
-      "multisource_rows_examined": 6,
-      "corrected": 1,
-      "keep": 5,
-      "pending_after_review": 0,
-      "voice_assets_decoded": 6,
-      "past_pending_rechecked": 1,
+      "multisource_rows_examined": 4,
+      "corrected": 2,
+      "keep": 1,
+      "pending_after_review": 1,
+      "voice_assets_decoded": 4,
+      "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "696804247f60ab2caa93073f211ebec38541b4ac"
+    "parent": "59840905381fae10fd5228ad6b0d536396365133"
   },
   "ui_source_conflicts": [
     {
@@ -350,7 +346,10 @@
     "story000:128:125",
     "story000:276:437",
     "story000:1087:15",
-    "story000:1044:23"
+    "story000:1044:23",
+    "story000:877:678",
+    "story000:391:164",
+    "story000:277:696"
   ],
   "unresolved_records": [
     {
@@ -443,6 +442,13 @@
       "status": "pending_after_review",
       "kind": "dialogue",
       "ledger": "context/gameplay_qa/evidence_qa/v3_00093_00095_00100_00101_delights_va_cho_xac_minh_bozo.json"
+    },
+    {
+      "id": "story000:105:232",
+      "key": "0xB65E8BD6",
+      "status": "pending_after_review",
+      "kind": "dialogue",
+      "ledger": "context/gameplay_qa/evidence_qa/20261220_1521_v3_00172_00194.json"
     }
   ],
   "roster_reconciled": {
