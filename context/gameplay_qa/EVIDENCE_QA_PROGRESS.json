@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T08:15:06.137Z",
+  "updated_at": "2026-12-20T08:21:50.568Z",
   "counts": {
-    "multisource_rows_examined": 83,
-    "corrected": 39,
-    "keep": 36,
+    "multisource_rows_examined": 87,
+    "corrected": 40,
+    "keep": 39,
     "pending_after_review": 8,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 83,
+    "voice_assets_decoded": 87,
     "past_pending_rechecked": 3,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1
@@ -38,7 +38,8 @@
     "context/gameplay_qa/evidence_qa/v3_00192_00194_00231_00239_canh_khach_san_va_dien_thoai.json",
     "context/gameplay_qa/evidence_qa/v3_00200_00215_loi_reo_va_hoi_thoai_roi_canh.json",
     "context/gameplay_qa/evidence_qa/ui_name_scan_502_504_520_529.json",
-    "context/gameplay_qa/evidence_qa/v3_00256_00268_00270_xung_ho_va_tieng_tay_ban_nha.json"
+    "context/gameplay_qa/evidence_qa/v3_00256_00268_00270_xung_ho_va_tieng_tay_ban_nha.json",
+    "context/gameplay_qa/evidence_qa/v3_00048_00055_vong_theo_doi_va_chi_duong.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -127,38 +128,26 @@
     "story000:1042:4",
     "story000:308:55",
     "story000:311:644",
-    "story000:311:397"
+    "story000:311:397",
+    "story000:338:705",
+    "story000:338:444",
+    "story000:603:15",
+    "story000:603:53"
   ],
   "last_run": {
-    "scheduled_utc": "2026-12-20T07:51:20Z",
-    "pending_index": {
-      "prior_pass_summary_pending": 30003,
-      "ledgers_read": 3065,
-      "ledger_index_records_with_anchors": 29771,
-      "resolved_speaker_table_matches": 29727,
-      "unique_exact_voice_and_master_matches": 22189,
-      "archived_v3_cue_matches": 3,
-      "exact_candidates_unverified": 22189,
-      "scope": "Chỉ lập chỉ mục, không tính là QA. 232 mục chênh với bộ đếm lịch sử chưa được quy đổi; không cộng trùng."
-    },
-    "release_scan": {
-      "placeholder_matches": 5,
-      "vi_restored_on_main": 4,
-      "hold": "0x0D6ADCE1",
-      "release_untouched": true
-    },
+    "scheduled_utc": "2026-12-20T08:21:20Z",
     "delta": {
-      "multisource_rows_examined": 5,
-      "corrected": 2,
+      "multisource_rows_examined": 4,
+      "corrected": 1,
       "keep": 3,
       "pending_after_review": 0,
-      "voice_assets_decoded": 5,
+      "voice_assets_decoded": 4,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "3e824a3cf3d3944efb6396585c710737f21af738"
+    "parent": "d4734d99390d3b21275c8245eb3caaddfdb4abbb"
   },
   "ui_source_conflicts": [
     {
