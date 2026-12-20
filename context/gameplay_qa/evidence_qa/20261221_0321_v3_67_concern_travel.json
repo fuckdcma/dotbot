@@ -1,0 +1,176 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "f08d17bbbcb37357c5f65b2bb6a549dcc5330d70",
+  "rows": [
+    {
+      "patch": "888",
+      "row": 184,
+      "key_hash": "0xDBA13185",
+      "record_id": "story000:606:460",
+      "english": "~sl:0:1.82~Yeah...~tone~[sucks through teeth] ~tone~~sl:0~algorithm kinda got him a little bit.",
+      "speaker": "Jason",
+      "listener": "Lucia (visual scene)",
+      "after": "~sl:0:1.82~Ừ...~tone~[chậc lưỡi] ~tone~~sl:0~ông ấy hơi bị cuốn theo thuật toán rồi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00067.mp4",
+        "clip_sha256": "2d09c2283ef8168986789ed98c374332c9012163f85c07470b69b57e03aaa6fe",
+        "cue_s": "39",
+        "observed_at_s": [
+          39,
+          41
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_334_0051",
+        "voice_decoded": true,
+        "voice_sha256": "5d82bc4f84ff483983f8548965ba55faa5aa47a59e796693a2f74338b59edbfd",
+        "stream_uid": "story000:02CB558000:0DE080B0",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 37.939,
+          "correlation": 0.4778,
+          "segments": [
+            {
+              "range": [
+                0,
+                1.25
+              ],
+              "start": 37.91775,
+              "correlation": 0.6248
+            },
+            {
+              "range": [
+                1.25,
+                2.5
+              ],
+              "start": 37.939125,
+              "correlation": 0.62
+            },
+            {
+              "range": [
+                2.5,
+                3.75
+              ],
+              "start": 37.939125,
+              "correlation": 0.848
+            }
+          ]
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": ""
+      },
+      "reason": "Exact Jason dialogue discussing Cal’s online rabbit hole, natural word order, preserve hesitation and tone; three matching subsegments.",
+      "before": "~sl:0:1.82~Ừ...~tone~[chậc lưỡi] ~tone~~sl:0~thuật toán làm ông ấy cuốn vào hơi sâu.",
+      "status": "corrected"
+    },
+    {
+      "patch": "889",
+      "row": 26,
+      "key_hash": "0x3CFADF44",
+      "record_id": "story000:606:802",
+      "english": "~sl:0:1.82~And don't you tell him, either.~sl:0.18:1.61~I'll- I'll handle it.~sl:0.13~Look, a couple beers, some fresh air and he'll straighten right out. Trust me.",
+      "speaker": "Jason",
+      "listener": "Lucia (visual scene)",
+      "after": "~sl:0:1.82~Mà cũng đừng nói với ông ấy.~sl:0.18:1.61~Mình... mình sẽ lo.~sl:0.13~Này, làm vài ly bia, ra ngoài hít thở chút không khí là ông ấy sẽ ổn ngay. Tin mình đi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00067.mp4",
+        "clip_sha256": "2d09c2283ef8168986789ed98c374332c9012163f85c07470b69b57e03aaa6fe",
+        "cue_s": "47",
+        "observed_at_s": [
+          47,
+          50,
+          51
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_334_0051",
+        "voice_decoded": true,
+        "voice_sha256": "e5a2a6976dd44959b65321777b4094ecc8407e01154a4ec0b5b5ce1358be54ee",
+        "stream_uid": "story000:02CB558000:197931E2",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 46.13,
+          "correlation": 0.2701,
+          "segments": [
+            {
+              "range": [
+                0,
+                1.25
+              ],
+              "start": 46.097625,
+              "correlation": 0.977
+            },
+            {
+              "range": [
+                1.25,
+                2.5
+              ],
+              "start": 46.10825,
+              "correlation": 0.8344
+            },
+            {
+              "range": [
+                2.5,
+                3.75
+              ],
+              "start": 46.119,
+              "correlation": 0.848
+            },
+            {
+              "range": [
+                3.75,
+                5
+              ],
+              "start": 46.129625,
+              "correlation": 0.735
+            },
+            {
+              "range": [
+                5,
+                6.25
+              ],
+              "start": 46.12975,
+              "correlation": 0.7956
+            },
+            {
+              "range": [
+                6.25,
+                7.5
+              ],
+              "start": 46.140375,
+              "correlation": 0.9832
+            },
+            {
+              "range": [
+                7.5,
+                8.691
+              ],
+              "start": 46.151125,
+              "correlation": 0.8832
+            }
+          ]
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": ""
+      },
+      "reason": "Riding with Lucia, assuring her about Cal’s emotional state. Avoid unsupported beer container; seven contiguous waveform pieces strongly aligned with minor drift; retain existing relationship register.",
+      "before": "~sl:0:1.82~Mà cũng đừng nói với ông ấy.~sl:0.18:1.61~Mình... mình sẽ lo.~sl:0.13~Nghe này, vài lon bia, chút không khí trong lành là ông ấy sẽ ổn lại. Tin mình đi.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 2,
+    "keep": 0,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
