@@ -6,18 +6,18 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T10:28:52.356Z",
+  "updated_at": "2026-12-20T10:31:15.089Z",
   "counts": {
     "multisource_rows_examined": 375,
-    "corrected": 212,
+    "corrected": 213,
     "keep": 154,
-    "pending_after_review": 9,
+    "pending_after_review": 8,
     "priority_pending_closed": 2,
     "voice_assets_decoded": 375,
     "past_pending_rechecked": 25,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
-    "previous_evidence_holds_closed": 7
+    "previous_evidence_holds_closed": 8
   },
   "inputs": {
     "speaker_data": "speaker_identity_db/dialogue_speakers_resolved.tsv",
@@ -113,7 +113,8 @@
     "context/gameplay_qa/evidence_qa/20261220_1721_v3_00176_san4san_va_raymond.json",
     "context/gameplay_qa/evidence_qa/20261220_1721_v3_00215_xac_minh_anh_sang_jason.json",
     "context/gameplay_qa/evidence_qa/20261220_1721_v3_00004_ghep_luot_donnie_va_thap_phat_song.json",
-    "context/gameplay_qa/evidence_qa/20261220_1721_v3_00083_00103_lucia_va_jason_dung_nhanh_tien_thue.json"
+    "context/gameplay_qa/evidence_qa/20261220_1721_v3_00083_00103_lucia_va_jason_dung_nhanh_tien_thue.json",
+    "context/gameplay_qa/evidence_qa/20261220_1721_v3_00070_cal_xac_nhan_chiec_loa.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -506,19 +507,20 @@
   "last_run": {
     "scheduled_utc": "2026-12-20T10:21:20Z",
     "began_utc": "2026-12-20T10:21:32.146Z",
-    "scope": "V3 83 làm rõ đúng nhánh Lucia đã trả tiền thuê, ghép voice cùng nhánh thay vì bản còn nợ. V3 103 giữ cách xưng hô qua hai câu thoại, không thêm phương thức hay danh tính.",
+    "scope": "Gỡ hold Cal bằng full frame V3 70 và clip Drive cùng SHA. Không gán tuổi người thân hoặc nối qua cảnh khác.",
     "delta": {
-      "multisource_rows_examined": 6,
-      "corrected": 4,
-      "keep": 2,
-      "pending_after_review": 0,
-      "voice_assets_decoded": 6,
+      "multisource_rows_examined": 0,
+      "corrected": 1,
+      "keep": 0,
+      "pending_after_review": -1,
+      "voice_assets_decoded": 0,
+      "previous_evidence_holds_closed": 1,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "fdffb6ec91d8c1f34e56b35dc2062a163c9e191d"
+    "parent": "b77b6d9ef55b70952e16ea732b9ff9912a2a9d79"
   },
   "ui_source_conflicts": [
     {
@@ -912,7 +914,8 @@
     "story000:123:91",
     "story000:123:126",
     "story000:123:333",
-    "story000:567:1315"
+    "story000:567:1315",
+    "story000:606:320"
   ],
   "unresolved_records": [
     {
@@ -921,13 +924,6 @@
       "status": "pending_tone",
       "kind": "dialogue",
       "ledger": "context/gameplay_qa/evidence_qa/v3_00184_lucia_mia_001.json"
-    },
-    {
-      "id": "story000:606:320",
-      "key": "0xCFB0ED7B",
-      "status": "pending_after_review",
-      "kind": "dialogue",
-      "ledger": "context/gameplay_qa/evidence_qa/v3_00016_00032_00037_00047_00070_pending.json"
     },
     {
       "id": "story000:840:629",
