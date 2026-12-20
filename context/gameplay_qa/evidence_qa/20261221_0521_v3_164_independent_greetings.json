@@ -1,0 +1,190 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "1b058faf23215f3d6292b37aa81c068fbc5d6881",
+  "rows": [
+    {
+      "patch": "758",
+      "row": 89,
+      "key_hash": "0x197F8327",
+      "record_id": "story000:278:51",
+      "english": "Hey, what's up?",
+      "speaker": "Lucia",
+      "listener": "Bae-Luxe / Roxy (observed)",
+      "after": "Này, sao rồi?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00164.mp4",
+        "clip_sha256": "b9b6f14a3b6d4c9bdf97c7ceb9546a48e6dba48f66ee47ad2fe84703f85ed4af",
+        "cue_s": "330",
+        "observed_at_s": [
+          330
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_127_0037",
+        "voice_decoded": true,
+        "voice_sha256": "aa6c7e03c065bdb0b819fe44f5ca074496f82e34c880f7c533b4a343a4960c0c",
+        "stream_uid": "story000:02700B8000:0404F1A5",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 329.665,
+          "duration": 1.1,
+          "correlation": 0.9003,
+          "cue": "330.0"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": ""
+      },
+      "reason": "Ordinary friendly greeting from Lucia to Bae-Luxe and Roxy, direct caption and reciprocal reply; current natural.",
+      "before": "Này, sao rồi?",
+      "status": "keep"
+    },
+    {
+      "patch": "758",
+      "row": 426,
+      "key_hash": "0xF3EEB802",
+      "record_id": "story000:278:388",
+      "english": "Hey.",
+      "speaker": "Roxy",
+      "listener": "Lucia",
+      "after": "Chào.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00164.mp4",
+        "clip_sha256": "b9b6f14a3b6d4c9bdf97c7ceb9546a48e6dba48f66ee47ad2fe84703f85ed4af",
+        "cue_s": "331",
+        "observed_at_s": [
+          331
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_127_0037",
+        "voice_decoded": true,
+        "voice_sha256": "09bbfb610a30788f6c1efaf37467cb4c0e6febaf5977c565df632bd51d460caa",
+        "stream_uid": "story000:02700B8000:10D4C60C",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 330.924,
+          "duration": 0.567,
+          "correlation": 0.9245,
+          "cue": "331.0"
+        },
+        "display_tag": "Roxy",
+        "metadata_actor": "Roxy",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Friendly ordinary greeting from Roxy to Lucia, separately tagged direct second bright line, not dim attribution; current accurate.",
+      "before": "Chào.",
+      "status": "keep"
+    },
+    {
+      "patch": "758",
+      "row": 144,
+      "key_hash": "0x2B982758",
+      "record_id": "story000:278:106",
+      "english": "Hey, Lu.",
+      "speaker": "Bae-Luxe",
+      "listener": "Lucia",
+      "after": "Chào Lu.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00164.mp4",
+        "clip_sha256": "b9b6f14a3b6d4c9bdf97c7ceb9546a48e6dba48f66ee47ad2fe84703f85ed4af",
+        "cue_s": "331",
+        "observed_at_s": [
+          331
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_127_0037",
+        "voice_decoded": true,
+        "voice_sha256": "102f84f95db34eb5ab1ba4db4aeb5989bf663636f9a3ef319584498301456174",
+        "stream_uid": "story000:02700B8000:1A679385",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 330.630313,
+          "duration": 0.533,
+          "correlation": 0.6981,
+          "cue": "331.0",
+          "overlap_experiment": [
+            {
+              "band": [
+                200,
+                1000
+              ],
+              "raw_corr": 0.6980522120633701,
+              "residual_corr": 0.9137596805503113,
+              "onsets": [
+                329.665125,
+                330.630313,
+                330.923688
+              ],
+              "gains": [
+                0.18688102158137399,
+                0.12480702856358743,
+                0.19176127756947103
+              ],
+              "method": "aligned templates of two independently validated adjacent greetings subtracted by least squares; exploratory, no listening or QA claim"
+            },
+            {
+              "band": [
+                200,
+                3200
+              ],
+              "raw_corr": 0.6534366538481017,
+              "residual_corr": 0.8731652627004579,
+              "onsets": [
+                329.665125,
+                330.630313,
+                330.92375
+              ],
+              "gains": [
+                0.1847671485587297,
+                0.12214701815988276,
+                0.1872434125110593
+              ],
+              "method": "aligned templates of two independently validated adjacent greetings subtracted by least squares; exploratory, no listening or QA claim"
+            },
+            {
+              "band": [
+                400,
+                2800
+              ],
+              "raw_corr": 0.5746119288769408,
+              "residual_corr": 0.9217059527017848,
+              "onsets": [
+                329.665125,
+                330.630375,
+                330.92375
+              ],
+              "gains": [
+                0.1853306751805284,
+                0.1444933654687394,
+                0.19570495482470487
+              ],
+              "method": "aligned templates of two independently validated adjacent greetings subtracted by least squares; exploratory, no listening or QA claim"
+            }
+          ]
+        },
+        "display_tag": "Bae-Luxe",
+        "metadata_actor": "Bae-Luxe",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Independent greeting in response to Lucia; simultaneous Bae-Luxe and Roxy bright tags at 331 s. Direct caption, exact production record and individual voice. Raw overlap attenuates waveform, exploratory removal of independently matched adjacent voice templates yields .874–.922 residual correlations; recheck next wake.",
+      "before": "Này, Lu.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 1,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
