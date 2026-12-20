@@ -1,0 +1,177 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "bf31d199565e58bd9e264abe7598b864ff466f85",
+  "rows": [
+    {
+      "patch": "754",
+      "row": 202,
+      "key_hash": "0x6E2DC238",
+      "record_id": "story000:276:53",
+      "english": "Do you even like these sneakers?",
+      "speaker": "Script_Actor_0x95391599",
+      "listener": "Script_Actor_0xE81F4311 (production actor; not independently visually identified)",
+      "after": "Có thật sự thích đôi giày này không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00144.mp4",
+        "clip_sha256": "b78df99693f16254d9fc67426a8dc1e0c5b72fa1e5ffb64a3f5dfe8529a69631",
+        "cue_s": "190",
+        "observed_at_s": [
+          190,
+          191
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_125_0016",
+        "voice_decoded": true,
+        "voice_sha256": "f533089a29f4c31af7ac3bc0e6f6409baf1394c7461e9ff80d55e4667fa4c3d8",
+        "stream_uid": "story000:026DAC1000:0A6CF0F6",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 189.262,
+          "duration": 2.448,
+          "correlation": 0.7449,
+          "cue": "190"
+        },
+        "display_tag": "Local",
+        "metadata_actor": "Script_Actor_0x95391599",
+        "listener_metadata": "Script_Actor_0xE81F4311"
+      },
+      "reason": "Direct Local caption from female script actor within couple conversation about sneakers. Existing Vietnamese question fits without inventing pronouns.",
+      "before": "Có thật sự thích đôi giày này không?",
+      "status": "keep"
+    },
+    {
+      "patch": "754",
+      "row": 228,
+      "key_hash": "0x8537236C",
+      "record_id": "story000:276:79",
+      "english": "That's his smell! That's DWNPLY's smell!",
+      "speaker": "STEAL_FAN1",
+      "listener": "STEAL_FAN2 (production actor; not independently visually identified)",
+      "after": "Mùi của anh ấy! Chính là mùi của DWNPLY!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00144.mp4",
+        "clip_sha256": "b78df99693f16254d9fc67426a8dc1e0c5b72fa1e5ffb64a3f5dfe8529a69631",
+        "cue_s": "150",
+        "observed_at_s": [
+          150,
+          151
+        ],
+        "speaker_database": "VERIFIED_VH2_SCRIPT_ROLE",
+        "conversation_id": "CONV_125_0150",
+        "voice_decoded": true,
+        "voice_sha256": "c41b0ca5f8dbe05a157b823e55fec836b229fb380ec552bb1c6941460c96df87",
+        "stream_uid": "story000:026D9E4000:08FEA702",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 149.282,
+          "duration": 2.467,
+          "correlation": 0.8675,
+          "cue": "150"
+        },
+        "display_tag": "Local",
+        "metadata_actor": "STEAL_FAN1",
+        "listener_metadata": "STEAL_FAN2"
+      },
+      "reason": "Fan gushes about idol scent, not insulting him as nó. Direct Local tag, production fan actor and original OGG match.",
+      "before": "Mùi của nó đó! Mùi của DWNPLY!",
+      "status": "corrected"
+    },
+    {
+      "patch": "754",
+      "row": 417,
+      "key_hash": "0x38B80A6F",
+      "record_id": "story000:276:268",
+      "english": "~tone~ [sniffs] ~tone~I feel so close to him right now.",
+      "speaker": "STEAL_FAN1",
+      "listener": "STEAL_FAN2 (production actor; not independently visually identified)",
+      "after": "~tone~ [hít hà] ~tone~Giờ tôi thấy như được ở gần anh ấy vậy.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00144.mp4",
+        "clip_sha256": "b78df99693f16254d9fc67426a8dc1e0c5b72fa1e5ffb64a3f5dfe8529a69631",
+        "cue_s": "157",
+        "observed_at_s": [
+          157,
+          158,
+          159,
+          160,
+          161
+        ],
+        "speaker_database": "VERIFIED_VH2_SCRIPT_ROLE",
+        "conversation_id": "CONV_125_0150",
+        "voice_decoded": true,
+        "voice_sha256": "e6fe7fb1ca6d252026ce194aeb74227c8ef7ca23cc9fef3c13c8d94662d565b3",
+        "stream_uid": "story000:026D9E4000:1E36E500",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 155.613,
+          "duration": 5.567,
+          "correlation": 0.8589,
+          "cue": "160"
+        },
+        "display_tag": "Local",
+        "metadata_actor": "STEAL_FAN1",
+        "listener_metadata": "STEAL_FAN2"
+      },
+      "reason": "Fan scent conversation; direct Local caption omits stage direction which stays marked. Existing sense of literal spatial closeness improves to emotional feeling.",
+      "before": "~tone~ [hít mũi] ~tone~Giờ tôi thấy gần anh ấy quá.",
+      "status": "corrected"
+    },
+    {
+      "patch": "755",
+      "row": 87,
+      "key_hash": "0x24F1B005",
+      "record_id": "story000:276:438",
+      "english": "The black and white one?",
+      "speaker": "Script_Actor_0x95391599",
+      "listener": "Script_Actor_0xE81F4311 (production actor; not independently visually identified)",
+      "after": "Bộ lọc đen trắng ấy à?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00144.mp4",
+        "clip_sha256": "b78df99693f16254d9fc67426a8dc1e0c5b72fa1e5ffb64a3f5dfe8529a69631",
+        "cue_s": "179",
+        "observed_at_s": [
+          179,
+          180,
+          181
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_125_0016",
+        "voice_decoded": true,
+        "voice_sha256": "1706f0ca05829a04b9fe3125ccff08713d262ba5749d136717e06564c2f992a7",
+        "stream_uid": "story000:026DAC1000:0E43B942",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 178.692,
+          "duration": 2.369,
+          "correlation": 0.8894,
+          "cue": "180"
+        },
+        "display_tag": "Local",
+        "metadata_actor": "Script_Actor_0x95391599",
+        "listener_metadata": "Script_Actor_0xE81F4311"
+      },
+      "reason": "At 178s preceding same couple directly discusses camera filter; at 179–181s this asks about black-and-white filter, not a pair of sneakers. Local female actor exact original voice.",
+      "before": "Đôi đen trắng à?",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 3,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
