@@ -1,0 +1,1042 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "e3314fa25214e9a830c3d0d6e0f5c2b55ca8fff6",
+  "rows": [
+    {
+      "patch": "731",
+      "row": 205,
+      "key_hash": "0x3158CEA6",
+      "record_id": "story000:187:401",
+      "english": "What's up with her? She seems fussy today.",
+      "speaker": "Peggy",
+      "listener": "Shirley",
+      "after": "Nó sao vậy? Hôm nay có vẻ khó ở nhỉ.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00036.mp4",
+        "clip_sha256": "6b7292b7da74435af0d806ad898e218bde9c80704c2a6b66812bd1930cd5e41d",
+        "cue_s": "5.6",
+        "observed_at_s": [
+          5.6,
+          6.6,
+          8.4
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CONV_074_0167",
+        "voice_decoded": true,
+        "voice_sha256": "482a98197fca6e023240f997c4983510dc09aa0f69c8a9f2bf2d143b2d70a15f",
+        "stream_uid": "story000:0254ED8000:119DE005",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 5.03158,
+          "correlation": 0.7348,
+          "runner_up": 0.1063,
+          "bandpass": "300–3400 Hz",
+          "duration": 3.292
+        },
+        "display_tag": "Peggy",
+        "metadata_actor": "Arugula",
+        "listener_metadata": "Shirley",
+        "source_conflict": {
+          "field": "speaker",
+          "display": "Peggy",
+          "production": "Arugula",
+          "manifest": "Arugula",
+          "method": "INFERRED mismatch; exact EN/key/voice waveform matched. Visual tag authoritative for this cue only",
+          "referent_support": [
+            "story000:121:309",
+            "story000:187:146",
+            "story000:1089:343"
+          ]
+        }
+      },
+      "reason": "Peggy tag, sau đó Shirley gọi Arugula; dữ liệu khác xác nhận Arugula là chó. Metadata INFERRED và voice folder gán sai người nói; giữ nguồn không đổi, ghi xung đột. Đối chiếu ảnh và đúng OGG khớp, sửa chỉ đại từ referent.",
+      "before": "Bà ấy sao vậy? Hôm nay có vẻ khó chịu.",
+      "status": "corrected"
+    },
+    {
+      "patch": "870",
+      "row": 179,
+      "key_hash": "0x91A7B852",
+      "record_id": "story000:567:2872",
+      "english": "Hey! You out?",
+      "speaker": "Jason",
+      "listener": "Lucia",
+      "after": "A lô! Em ra chưa?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00036.mp4",
+        "clip_sha256": "6b7292b7da74435af0d806ad898e218bde9c80704c2a6b66812bd1930cd5e41d",
+        "cue_s": "85.7",
+        "observed_at_s": [
+          85.7,
+          86.5
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_314_0281",
+        "voice_decoded": true,
+        "voice_sha256": "a807c6264b4c2b9bc1660780df18e5c511342f115d6c6e805acce6b883c85418",
+        "stream_uid": "story000:02C48FF000:0852BBD6",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 85.54825,
+          "correlation": 0.9868,
+          "runner_up": 0.2505,
+          "bandpass": "300–3400 Hz",
+          "duration": 1.091
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Jason gọi Lucia sắp ra tù, xưng hô anh/em đúng.",
+      "before": "A lô! Em ra chưa?",
+      "status": "keep"
+    },
+    {
+      "patch": "869",
+      "row": 127,
+      "key_hash": "0x806595CE",
+      "record_id": "story000:567:2320",
+      "english": "Almost. I'm in processing. Should be done any minute. You gonna come down to get me?",
+      "speaker": "Lucia",
+      "listener": "Jason",
+      "after": "Sắp rồi. Họ đang làm thủ tục cho em, chắc lát nữa là xong. Anh tới đón em chứ?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00036.mp4",
+        "clip_sha256": "6b7292b7da74435af0d806ad898e218bde9c80704c2a6b66812bd1930cd5e41d",
+        "cue_s": "87.3",
+        "observed_at_s": [
+          87.3,
+          88.3,
+          89.1
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_314_0281",
+        "voice_decoded": true,
+        "voice_sha256": "4ee9f4f681e964049422f7c923c07ea0be5e2b20ee2e0ce57604e927e59c0ec0",
+        "stream_uid": "story000:02C48FF000:0B9680E2",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 87.06008,
+          "correlation": 0.462,
+          "runner_up": 0.0638,
+          "bandpass": "300–3400 Hz",
+          "duration": 7.033
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Jason"
+      },
+      "reason": "Lucia đang làm thủ tục ra tù, hỏi Jason đón; bản hiện tại đúng, nhánh 0281 khớp cả câu liền kề.",
+      "before": "Sắp rồi. Họ đang làm thủ tục cho em, chắc lát nữa là xong. Anh tới đón em chứ?",
+      "status": "keep"
+    },
+    {
+      "patch": "866",
+      "row": 406,
+      "key_hash": "0x586B45DA",
+      "record_id": "story000:567:1099",
+      "english": "Of course! Be there as soon as I can.",
+      "speaker": "Jason",
+      "listener": "Lucia",
+      "after": "Có chứ! Anh sẽ tới ngay khi có thể.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00036.mp4",
+        "clip_sha256": "6b7292b7da74435af0d806ad898e218bde9c80704c2a6b66812bd1930cd5e41d",
+        "cue_s": "94.9",
+        "observed_at_s": [
+          94.9
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_314_0281",
+        "voice_decoded": true,
+        "voice_sha256": "18e48e9d985d81f65dc81b8d30cf5f165cf3b114d9cceb613f36ed05dfab81fb",
+        "stream_uid": "story000:02C48FF000:0D241BF5",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 94.354,
+          "duration": 2.215,
+          "correlation": 0.9784,
+          "cue": "94.0"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Jason xác nhận tới đón, đúng xưng hô.",
+      "before": "Có chứ! Anh sẽ tới ngay khi có thể.",
+      "status": "keep"
+    },
+    {
+      "patch": "865",
+      "row": 348,
+      "key_hash": "0x05B7206F",
+      "record_id": "story000:567:541",
+      "english": "Yeah, cool. See you soon!",
+      "speaker": "Lucia",
+      "listener": "Jason",
+      "after": "Ừ, vậy lát gặp nhé!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00036.mp4",
+        "clip_sha256": "6b7292b7da74435af0d806ad898e218bde9c80704c2a6b66812bd1930cd5e41d",
+        "cue_s": "98.2",
+        "observed_at_s": [
+          98.2
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_314_0281",
+        "voice_decoded": true,
+        "voice_sha256": "8ff9e73aa6f689539ccac780870c1c823d1acc05403b8ac81589b4bd4d758c4e",
+        "stream_uid": "story000:02C48FF000:06BBA664",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 96.996,
+          "duration": 2.735,
+          "correlation": 0.4509,
+          "cue": "98",
+          "active_window": [
+            {
+              "peak": 0.8238,
+              "support": 110,
+              "offset": 96.9959,
+              "evidence": [
+                [
+                  96.9959,
+                  0.8238,
+                  0.42,
+                  1.05,
+                  0.7214,
+                  1
+                ],
+                [
+                  96.9959,
+                  0.8237,
+                  0.7,
+                  1.05,
+                  0.7214,
+                  1
+                ],
+                [
+                  96.9959,
+                  0.8234,
+                  1,
+                  1.05,
+                  0.7215,
+                  1
+                ],
+                [
+                  96.9959,
+                  0.8173,
+                  0.42,
+                  1.1,
+                  0.6798,
+                  1
+                ],
+                [
+                  96.9959,
+                  0.8172,
+                  0.7,
+                  1.1,
+                  0.6799,
+                  1
+                ],
+                [
+                  96.9959,
+                  0.8154,
+                  1,
+                  1.1,
+                  0.6919,
+                  1
+                ],
+                [
+                  96.9959,
+                  0.8047,
+                  0.42,
+                  1,
+                  0.7068,
+                  1
+                ],
+                [
+                  96.9959,
+                  0.8046,
+                  0.7,
+                  1,
+                  0.7068,
+                  1
+                ],
+                [
+                  96.9959,
+                  0.8046,
+                  1,
+                  1,
+                  0.7071,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Jason"
+      },
+      "reason": "Lucia đáp hẹn gặp sớm, đúng nhánh và xưng hô.",
+      "before": "Ừ, vậy lát gặp nhé!",
+      "status": "keep"
+    },
+    {
+      "patch": "968",
+      "row": 382,
+      "key_hash": "0xF5CB896A",
+      "record_id": "story000:842:210",
+      "english": "I seen you here before?",
+      "speaker": "Guard",
+      "listener": "Jason",
+      "after": "Tôi từng gặp cậu ở đây chưa nhỉ?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00036.mp4",
+        "clip_sha256": "6b7292b7da74435af0d806ad898e218bde9c80704c2a6b66812bd1930cd5e41d",
+        "cue_s": "454.7",
+        "observed_at_s": [
+          454.7,
+          455,
+          455.3
+        ],
+        "speaker_database": "VERIFIED_VH2_SCRIPT_ROLE",
+        "conversation_id": "CONV_492_0180",
+        "voice_decoded": true,
+        "voice_sha256": "acfae43d50d19cffae2e2e0aaa51621fb305c0c3696b0da9f0d98127e1226ede",
+        "stream_uid": "story000:0319084000:136D2EF4",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 454.52033,
+          "correlation": 0.9961,
+          "bandpass": "300–3400 Hz",
+          "duration": 0.967
+        },
+        "display_tag": "Guard",
+        "metadata_actor": "PRISO_GUARD1",
+        "listener_metadata": "Jason"
+      },
+      "reason": "Guard hỏi đã gặp Jason tại đây chưa; bản hiện tại đúng.",
+      "before": "Tôi từng gặp cậu ở đây chưa nhỉ?",
+      "status": "keep"
+    },
+    {
+      "patch": "970",
+      "row": 74,
+      "key_hash": "0x0421A616",
+      "record_id": "story000:842:902",
+      "english": "You might've.",
+      "speaker": "Jason",
+      "listener": "Guard",
+      "after": "Có thể lắm.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00036.mp4",
+        "clip_sha256": "6b7292b7da74435af0d806ad898e218bde9c80704c2a6b66812bd1930cd5e41d",
+        "cue_s": "457.05",
+        "observed_at_s": [
+          457.05,
+          457.3
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0180",
+        "voice_decoded": true,
+        "voice_sha256": "e51cff9512ed6a03358c82552e2eb50cd67726982cb6b6864ea17b2369867a12",
+        "stream_uid": "story000:0319084000:0FC3728E",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 456.95767,
+          "correlation": 0.9896,
+          "bandpass": "300–3400 Hz",
+          "duration": 0.567
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": "PRISO_GUARD1"
+      },
+      "reason": "You might've là đáp lại việc có thể từng gặp Jason, không phải 'làm rồi'.",
+      "before": "Có khi cậu làm rồi.",
+      "status": "corrected"
+    },
+    {
+      "patch": "970",
+      "row": 408,
+      "key_hash": "0x48A2B446",
+      "record_id": "story000:842:1236",
+      "english": "~sl:4.1:1.97~~tone~ [laughs]~tone~You seen this shit? I love this shit.",
+      "speaker": "Guard",
+      "listener": "không xác định",
+      "after": "~sl:4.1:1.97~~tone~ [cười]~tone~Thấy cái trò này chưa? Tôi mê lắm.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00036.mp4",
+        "clip_sha256": "6b7292b7da74435af0d806ad898e218bde9c80704c2a6b66812bd1930cd5e41d",
+        "cue_s": "442.8",
+        "observed_at_s": [
+          442.8,
+          443
+        ],
+        "speaker_database": "VERIFIED_VH2_SCRIPT_ROLE",
+        "conversation_id": "CONV_492_0119",
+        "voice_decoded": true,
+        "voice_sha256": "b7b84f3ad09853de45756db0086b3f6df778baad32543cdcfca386e1fd494400",
+        "stream_uid": "story000:031905F000:13D3FA8D",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 438.37608,
+          "correlation": 0.984,
+          "bandpass": "300–3400 Hz",
+          "duration": 6.9
+        },
+        "display_tag": "Guard",
+        "metadata_actor": "PRISO_GUARD1",
+        "listener_metadata": ""
+      },
+      "reason": "Guard cười và bình luận về đối tượng chưa xác định; giữ nội dung trung tính, không thêm chi tiết.",
+      "before": "~sl:4.1:1.97~~tone~ [cười]~tone~Thấy cái trò này chưa? Tôi mê lắm.",
+      "status": "keep"
+    },
+    {
+      "patch": "970",
+      "row": 316,
+      "key_hash": "0x07663024",
+      "record_id": "story000:842:1144",
+      "english": "~sl:0:3.91~Oh, I got all the time in the world for you, darlin'.~tone~ [laughs] ~tone~",
+      "speaker": "Donnie",
+      "listener": "Lucia",
+      "after": "~sl:0:3.91~Ồ, với em thì lúc nào anh cũng rảnh, cưng ạ.~tone~ [cười] ~tone~",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "28.5",
+        "observed_at_s": [
+          28.5
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0035",
+        "voice_decoded": true,
+        "voice_sha256": "c7c14c549a005f5090c24bfe4b426527214d72f2a7d2a1f23e0f4caa95f33fc7",
+        "stream_uid": "story000:0317357000:05CE0611",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 27.147,
+          "duration": 7.033,
+          "correlation": 0.6282,
+          "cue": "27.5"
+        },
+        "display_tag": "Donnie",
+        "metadata_actor": "Donnie",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "All the time in the world là luôn có thời gian, không phải hứa cả đời.",
+      "before": "~sl:0:3.91~Ồ, với em thì anh có cả đời, cưng ạ.~tone~ [cười] ~tone~",
+      "status": "corrected"
+    },
+    {
+      "patch": "970",
+      "row": 474,
+      "key_hash": "0xB991371A",
+      "record_id": "story000:842:1302",
+      "english": "Oh, of course... what about before incarceration?",
+      "speaker": "Lori",
+      "listener": "Lucia",
+      "after": "Ồ, tất nhiên... còn trước khi vào tù thì sao?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "330",
+        "observed_at_s": [
+          330
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0475",
+        "voice_decoded": true,
+        "voice_sha256": "6bf4b0b51d880db58f4ca4cc117b64cfd23092c0cdeb2d5b377f7b5598ac54b0",
+        "stream_uid": "story000:03177B8000:1B1F4AE7",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 328.854,
+          "duration": 3.9,
+          "correlation": 0.5117,
+          "cue": "328.75"
+        },
+        "display_tag": "Lori",
+        "metadata_actor": "Lori",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Lori hỏi trước khi vào tù, bản hiện tại rõ nghĩa.",
+      "before": "Ồ, tất nhiên... còn trước khi vào tù thì sao?",
+      "status": "keep"
+    },
+    {
+      "patch": "973",
+      "row": 482,
+      "key_hash": "0x6B29F8FE",
+      "record_id": "story000:842:2810",
+      "english": "~sl:0.19:2.64~And, oh... Who do we have here?",
+      "speaker": "Donnie",
+      "listener": "Lucia",
+      "after": "~sl:0.19:2.64~Ồ... ai đây nhỉ?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "7.8",
+        "observed_at_s": [
+          7.8
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0035",
+        "voice_decoded": true,
+        "voice_sha256": "cceca51f9b01c5b60a459f3f8acd4a82452371d059265c085e8a851824d73723",
+        "stream_uid": "story000:0317357000:1769FBCB",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 6.992,
+          "duration": 2.933,
+          "correlation": 0.473,
+          "cue": "7.5"
+        },
+        "display_tag": "Donnie",
+        "metadata_actor": "Donnie",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Lời chào tò mò, bỏ liên từ cứng mà giữ nhịp.",
+      "before": "~sl:0.19:2.64~Và, ồ... ai đây nhỉ?",
+      "status": "corrected"
+    },
+    {
+      "patch": "973",
+      "row": 232,
+      "key_hash": "0xD77A6E59",
+      "record_id": "story000:842:2560",
+      "english": "~sl:0:2.67~Sure, babe, I'll be right here when you get back.",
+      "speaker": "Lori",
+      "listener": "Lucia",
+      "after": "~sl:0:2.67~Được chứ, cưng, lúc cô quay lại tôi vẫn ở đây.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "358.3",
+        "observed_at_s": [
+          358.3
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0475",
+        "voice_decoded": true,
+        "voice_sha256": "1e2d175b0e3fd7bcd414ce5a96e3e4e6c5fab0351ec89d984566597be15c900b",
+        "stream_uid": "story000:03177B8000:07A338B2",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 357.335,
+          "duration": 2.867,
+          "correlation": 0.8759,
+          "cue": "357.5"
+        },
+        "display_tag": "Lori",
+        "metadata_actor": "Lori",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Lori đợi Lucia quay lại sau khi nghe điện thoại, không nói về nhà.",
+      "before": "~sl:0:2.67~Được, cưng, tôi vẫn ở đây lúc cậu về.",
+      "status": "corrected"
+    },
+    {
+      "patch": "972",
+      "row": 465,
+      "key_hash": "0xE046E336",
+      "record_id": "story000:842:2293",
+      "english": "Hey, baby. Me llamo a-Donnie, but you can call me papi.",
+      "speaker": "Donnie",
+      "listener": "Lucia",
+      "after": "Chào, cưng. Me llamo a-Donnie, mà em cứ gọi anh là papi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "10.8",
+        "observed_at_s": [
+          10.8,
+          12.3
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0035",
+        "voice_decoded": true,
+        "voice_sha256": "ce4fdc58562601cabfbfae53fec69c03720e65cb6270f2aa9db4f97362b4a061",
+        "stream_uid": "story000:0317357000:0EF9A1E6",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 9.755,
+          "duration": 5.867,
+          "correlation": 0.6009,
+          "cue": "10.0"
+        },
+        "display_tag": "Donnie",
+        "metadata_actor": "Donnie",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Donnie đùa tán tỉnh, giữ chuyển mã Tây Ban Nha và papi đúng sắc thái.",
+      "before": "Chào, cưng. Me llamo a-Donnie, mà em cứ gọi anh là papi.",
+      "status": "keep"
+    },
+    {
+      "patch": "972",
+      "row": 343,
+      "key_hash": "0x1E2C5DB0",
+      "record_id": "story000:842:2171",
+      "english": "~sl:0:2.89~Oh, from the sounds of it you got lots to do, so, uh...~sl:0.24~don't let me keep you.",
+      "speaker": "Lucia",
+      "listener": "Donnie",
+      "after": "~sl:0:2.89~Ồ, nghe có vẻ còn nhiều việc phải làm, vậy, ờ...~sl:0.24~tôi không giữ cậu lại nữa.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "22.7",
+        "observed_at_s": [
+          22.7,
+          26.4
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0035",
+        "voice_decoded": true,
+        "voice_sha256": "36e242fade1ae1ce1c846570def918c546c1f3ea9c9194b10105c5b22cab6cb7",
+        "stream_uid": "story000:0317357000:1252B38D",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 22.706,
+          "duration": 4.4,
+          "correlation": 0.9198,
+          "cue": "22.5"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Donnie"
+      },
+      "reason": "Lucia khéo nói không giữ chân Donnie, đúng giọng xã giao.",
+      "before": "~sl:0:2.89~Ồ, nghe có vẻ còn nhiều việc phải làm, vậy, ờ...~sl:0.24~tôi không giữ cậu lại nữa.",
+      "status": "keep"
+    },
+    {
+      "patch": "972",
+      "row": 475,
+      "key_hash": "0xCE1EE396",
+      "record_id": "story000:842:2303",
+      "english": "~sl:0:4.11~And I'm Lori, Jason's unofficial Auntie.~sl:0.27~Come here, I'm gonna show you the best drink they have in the place.",
+      "speaker": "Lori",
+      "listener": "Lucia",
+      "after": "~sl:0:4.11~Còn tôi là Lori, coi như dì của Jason.~sl:0.27~Qua đây, tôi giới thiệu cô đồ uống ngon nhất quán.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "302.2",
+        "observed_at_s": [
+          302.2,
+          306.8
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0818",
+        "voice_decoded": true,
+        "voice_sha256": "77153ce5a11a3d303ac7c695a6e1ddedc40512d318feb01be81a202c7010a051",
+        "stream_uid": "story000:0317720000:15B1D620",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 301.392,
+          "duration": 7.993,
+          "correlation": 0.8261,
+          "cue": "301.25"
+        },
+        "display_tag": "Lori",
+        "metadata_actor": "Lori",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Lori tự giới thiệu dì không chính thức và nói về đồ uống, không phải món ăn.",
+      "before": "~sl:0:4.11~Còn tôi là Lori, coi như dì của Jason.~sl:0.27~Qua đây, tôi cho cô xem món ngon nhất quán.",
+      "status": "corrected"
+    },
+    {
+      "patch": "972",
+      "row": 231,
+      "key_hash": "0x8A61D8AC",
+      "record_id": "story000:842:2059",
+      "english": "~sl:0.52:2.09~Well... I just got out a couple hours ago.",
+      "speaker": "Lucia",
+      "listener": "Lori",
+      "after": "~sl:0.52:2.09~Thì... tôi mới ra tù được vài tiếng thôi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "326.8",
+        "observed_at_s": [
+          326.8
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0475",
+        "voice_decoded": true,
+        "voice_sha256": "da9e7deb25db44ff6049a51319c220379049288ad27f6528ef3b71d2f9631f84",
+        "stream_uid": "story000:03177B8000:06EB5FA6",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 325.948,
+          "duration": 2.667,
+          "correlation": 0.8059,
+          "cue": "326.25"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Lori"
+      },
+      "reason": "Câu liền sau Lori nhắc incarceration, ra ở đây là ra tù.",
+      "before": "~sl:0.52:2.09~Thì... tôi mới ra được vài tiếng thôi.",
+      "status": "corrected"
+    },
+    {
+      "patch": "969",
+      "row": 43,
+      "key_hash": "0xB67C8FA2",
+      "record_id": "story000:842:371",
+      "english": "Oh, so you're Donnie.",
+      "speaker": "Lucia",
+      "listener": "Donnie",
+      "after": "À, ra cậu là Donnie.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "15.5",
+        "observed_at_s": [
+          15.5
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0035",
+        "voice_decoded": true,
+        "voice_sha256": "fb593c2ae2fcfc6adaea3a8a5c425b859a27b740baf9a0a8a123ba9958bfcece",
+        "stream_uid": "story000:0317357000:1AD55A6B",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 15.435,
+          "duration": 1.8,
+          "correlation": 0.9226,
+          "cue": "15.0"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Donnie"
+      },
+      "reason": "Lucia nhận ra tên Donnie đã nghe trước đó.",
+      "before": "Ồ, vậy cậu là Donnie.",
+      "status": "corrected"
+    },
+    {
+      "patch": "969",
+      "row": 172,
+      "key_hash": "0xF9A994AB",
+      "record_id": "story000:842:500",
+      "english": "I need some fresh air. Can you bring me another Pindayho?",
+      "speaker": "Lucia",
+      "listener": "Donnie",
+      "after": "Tôi cần hít thở chút không khí. Mang cho tôi thêm chai Pindayho được không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "32.2",
+        "observed_at_s": [
+          32.2
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0035",
+        "voice_decoded": true,
+        "voice_sha256": "c878e398cd05bf653a07f48ac6dc38c43567e3e31c5e0a98efc31511e2610fcf",
+        "stream_uid": "story000:0317357000:18675933",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 31.862,
+          "duration": 3.183,
+          "correlation": 0.5207,
+          "cue": "31.25"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Donnie"
+      },
+      "reason": "Lucia đang cầm/đưa chai; giữ brand, thay ly bằng chai theo hình.",
+      "before": "Tôi cần chút khí trời. Mang cho tôi thêm ly Pindayho được không?",
+      "status": "corrected"
+    },
+    {
+      "patch": "969",
+      "row": 460,
+      "key_hash": "0xEEBAA16C",
+      "record_id": "story000:842:788",
+      "english": "~sl:0:3.18~Wow, huh! You are so pretty.~sl:0.6:3.63~I can see why he got hung up on you, even with all the drama...",
+      "speaker": "Lori",
+      "listener": "Lucia",
+      "after": "~sl:0:3.18~Chà! Cô xinh quá.~sl:0.6:3.63~Tôi hiểu sao Jason mê cô đến thế, dù lắm chuyện rắc rối...",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "314.5",
+        "observed_at_s": [
+          314.5,
+          319
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0475",
+        "voice_decoded": true,
+        "voice_sha256": "6785074a08a63c6cb1aade9303c1a15d472514b24e4636cb7eacf5c264a84990",
+        "stream_uid": "story000:03177B8000:0E54BDDF",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 313.595,
+          "duration": 7.433,
+          "correlation": 0.7157,
+          "cue": "313.75"
+        },
+        "display_tag": "Lori",
+        "metadata_actor": "Lori",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Lori khen Lucia và nói về Jason, huh là cảm thán.",
+      "before": "~sl:0:3.18~Chà, hả! Cô đẹp quá.~sl:0.6:3.63~Hiểu vì sao anh ấy mê cô đến thế, dù bao nhiêu rắc rối...",
+      "status": "corrected"
+    },
+    {
+      "patch": "969",
+      "row": 76,
+      "key_hash": "0xA6479087",
+      "record_id": "story000:842:404",
+      "english": "~sl:0:3.4~I was in school, and I worked a couple of odd jobs to help out.",
+      "speaker": "Lucia",
+      "listener": "Lori",
+      "after": "~sl:0:3.4~Hồi đó tôi đi học, còn làm vài việc lặt vặt phụ thêm.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "333.5",
+        "observed_at_s": [
+          333.5
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0475",
+        "voice_decoded": true,
+        "voice_sha256": "c86c1c3d1569c6f11d2e1bcb1e7ae2976e1e2596c45dea1b7a5f57fdb138d1a6",
+        "stream_uid": "story000:03177B8000:1D288CF8",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 333.094,
+          "duration": 3.533,
+          "correlation": 0.6646,
+          "cue": "332.5"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Lori"
+      },
+      "reason": "Lucia kể đi học và làm việc lặt vặt, không thêm nghề.",
+      "before": "~sl:0:3.4~Hồi đó tôi đi học, còn làm vài việc lặt vặt phụ thêm.",
+      "status": "keep"
+    },
+    {
+      "patch": "971",
+      "row": 336,
+      "key_hash": "0x4067C74E",
+      "record_id": "story000:842:1664",
+      "english": "~sl:0.48~Hey, Dougie boy! Uh, you stripes or solids?",
+      "speaker": "Donnie",
+      "listener": "Dougie",
+      "after": "~sl:0.48~Này, Dougie! Ờ, cậu đánh bi sọc hay bi trơn?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "54.5",
+        "observed_at_s": [
+          54.5,
+          56.3
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0144",
+        "voice_decoded": true,
+        "voice_sha256": "8514dbdcd5d46eb793ba160d73d70de301debd659bd69f1b8a823c07ee48c90a",
+        "stream_uid": "story000:031749F000:09112EB9",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 53.755,
+          "duration": 4.7,
+          "correlation": 0.4713,
+          "cue": "53.75"
+        },
+        "display_tag": "Donnie",
+        "metadata_actor": "Donnie",
+        "listener_metadata": "Script_Actor_0x531F5EBC"
+      },
+      "reason": "Hỏi bi sọc hay bi trơn trong bida, không nhập dòng Cal nằm dưới.",
+      "before": "~sl:0.48~Này, Dougie! Ờ, cậu đánh bi sọc hay bi trơn?",
+      "status": "keep"
+    },
+    {
+      "patch": "971",
+      "row": 46,
+      "key_hash": "0x79B2BABF",
+      "record_id": "story000:842:1374",
+      "english": "~sl:0:2.72~Hey, hey, hey! What's this, a staff meeting?~sl:0.44:3.1~You expensing those drinks, fellas? Oh!",
+      "speaker": "Brian",
+      "listener": "Jason và Cal theo khung",
+      "after": "~sl:0:2.72~Này, này, này! Gì đây, họp nhân viên hả?~sl:0.44:3.1~Mấy ông tính tiền mấy ly này vào chi phí công ty à? Ồ!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "284.6",
+        "observed_at_s": [
+          284.6,
+          287.5
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0818",
+        "voice_decoded": true,
+        "voice_sha256": "38882f99baa1de69331469ab4cd64e1dad9d2071729f6a4a81fe3816d299e1f0",
+        "stream_uid": "story000:0317720000:18A5EB39",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 283.366,
+          "duration": 6.467,
+          "correlation": 0.6253,
+          "cue": "283.75"
+        },
+        "display_tag": "Brian",
+        "metadata_actor": "Brian",
+        "listener_metadata": ""
+      },
+      "reason": "Brian đùa về họp nhân viên và chi phí, không biến thành giao dịch thật.",
+      "before": "~sl:0:2.72~Này, này, này! Gì đây, họp nhân viên hả?~sl:0.44:3.1~Mấy ông tính tiền mấy ly này vào chi phí công ty à? Ồ!",
+      "status": "keep"
+    },
+    {
+      "patch": "974",
+      "row": 69,
+      "key_hash": "0x9C147C11",
+      "record_id": "story000:842:2897",
+      "english": "So... what do you do yourself?",
+      "speaker": "Lori",
+      "listener": "Lucia",
+      "after": "Vậy... còn cô làm nghề gì?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "324.6",
+        "observed_at_s": [
+          324.6
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0475",
+        "voice_decoded": true,
+        "voice_sha256": "556ead09e69ef820f38416ec19034b4619ec4e819052a9d01f91d8b77e187f7a",
+        "stream_uid": "story000:03177B8000:15BA8D2F",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 323.846,
+          "duration": 2.333,
+          "correlation": 0.512,
+          "cue": "323.75"
+        },
+        "display_tag": "Lori",
+        "metadata_actor": "Lori",
+        "listener_metadata": "Lucia"
+      },
+      "reason": "Lori hỏi công việc của Lucia, xưng cô nhất quán.",
+      "before": "Vậy... còn cậu làm gì?",
+      "status": "corrected"
+    },
+    {
+      "patch": "974",
+      "row": 108,
+      "key_hash": "0x9CCD7D8F",
+      "record_id": "story000:842:2936",
+      "english": "~sl:0:3.68~You know she's, uh... huh. She's interesting.~sl:0.44:1.92~She has a lot of different hobbies.",
+      "speaker": "Lucia",
+      "listener": "Lori",
+      "after": "~sl:0:3.68~Mẹ tôi thì, ờ... hừm. Bà ấy cũng thú vị lắm.~sl:0.44:1.92~Bà ấy có nhiều sở thích khác nhau.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00038.mp4",
+        "clip_sha256": "4032f4456f11ea8b731a685d0b6c97f4ca7b0a06555b8a62ddb32b6c7f1fdadc",
+        "cue_s": "339.5",
+        "observed_at_s": [
+          339.5,
+          343.1,
+          346.7
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_492_0475",
+        "voice_decoded": true,
+        "voice_sha256": "338b2c52bfefb28ef8d7d3b18077afc312d9dc7bcccdb36fcd7d35e7c4e1bcd5",
+        "stream_uid": "story000:03177B8000:04DF31B5",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 341.766,
+          "duration": 6.1,
+          "correlation": 0.4882,
+          "cue": "341.25"
+        },
+        "display_tag": "Lucia",
+        "metadata_actor": "Lucia",
+        "listener_metadata": "Lori"
+      },
+      "reason": "Lori hỏi Your mama ở frame 339.5, đại từ she của Lucia là mẹ, không phải cô ấy.",
+      "before": "~sl:0:3.68~Biết đấy, cô ấy, ờ... hừm. Cô ấy thú vị.~sl:0.44:1.92~Có nhiều sở thích khác nhau.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 24,
+    "corrected": 12,
+    "keep": 12,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 24,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
