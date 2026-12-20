@@ -1,0 +1,337 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "3dce302607f5b93b175bcde9e05ccfc550391ada",
+  "rows": [
+    {
+      "patch": "768",
+      "row": 283,
+      "key_hash": "0x1EE9551F",
+      "record_id": "story000:311:469",
+      "english": "He's upstairs.",
+      "speaker": "Erjon",
+      "listener": "người đi vào, không gán danh tính người đang ở trên",
+      "after": "Ở trên lầu.",
+      "hold": false,
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_768_201_300.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00270.mp4",
+        "clip_sha256": "c06be3926ab6dfdbec8413cf586bbde54d1f3cce712b73682cadb49f59039cde",
+        "cue_s": "20.2",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0278CF6000:0C077846",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 19.8,
+          "duration": 1.022,
+          "correlation": 0.934,
+          "peak_separation": 0.8165
+        },
+        "display_tag": "Erjon",
+        "metadata_conversation": "CONV_159_0100"
+      },
+      "reason": "Erjon chỉ hướng chen giữa Jason nói; sau đó cả nhóm lên lầu. V3 xác nhận vai và hướng, không cần gán đại từ 'nó' hay gọi đích danh người được nhắc.",
+      "before": "Nó trên lầu.",
+      "status": "corrected"
+    },
+    {
+      "patch": "768",
+      "row": 199,
+      "key_hash": "0x7477915D",
+      "record_id": "story000:311:385",
+      "english": "Send it? Dude, you're blowin' 8-balls like you're fuckin' Jose Rionegro, alright. You sound a little nervous.",
+      "speaker": "Lucia",
+      "listener": "Vinny (trong cuộc thoại đã quan sát)",
+      "after": "Làm luôn á? Ông bạn, cậu hít hết gói 8-ball này đến gói khác, cứ như Jose Rionegro. Nghe giọng hơi lo.",
+      "hold": true,
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_768_101_200.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00270.mp4",
+        "clip_sha256": "c06be3926ab6dfdbec8413cf586bbde54d1f3cce712b73682cadb49f59039cde",
+        "cue_s": "237 / 240",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0278A9B000:1EDD4E48",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 236.627,
+          "duration": 7.217,
+          "correlation": 0.4968,
+          "peak_separation": 0.4592,
+          "active": {
+            "peak": 0.969,
+            "support": 110,
+            "offset": 236.6274,
+            "evidence": [
+              [
+                236.6274,
+                0.969,
+                0.42,
+                1.75,
+                0.5655,
+                0
+              ],
+              [
+                236.6274,
+                0.9682,
+                0.42,
+                1.7,
+                0.5568,
+                0
+              ],
+              [
+                236.6274,
+                0.9672,
+                0.42,
+                1.8,
+                0.6554,
+                0
+              ],
+              [
+                236.6274,
+                0.9608,
+                0.42,
+                1.9,
+                0.7412,
+                0
+              ],
+              [
+                236.6274,
+                0.9576,
+                0.7,
+                1.7,
+                0.675,
+                0
+              ],
+              [
+                236.6274,
+                0.9569,
+                0.42,
+                1.95,
+                0.7324,
+                0
+              ],
+              [
+                236.6274,
+                0.9548,
+                0.7,
+                1.75,
+                0.6491,
+                0
+              ],
+              [
+                236.6274,
+                0.9505,
+                1,
+                1.75,
+                0.714,
+                0
+              ],
+              [
+                236.6381,
+                0.9502,
+                0.42,
+                6.15,
+                0.7239,
+                1
+              ]
+            ]
+          },
+          "other_branch_same_offset": 236.6274
+        },
+        "display_tag": "Lucia",
+        "metadata_conversation": "CONV_159_0183"
+      },
+      "reason": "Ngay đoạn lời này có hai stream khớp cùng offset vì dùng lại audio. Khung và lời liền trước/sau chỉ ra nhánh CONV_159_0074; record này thuộc 0183 nên chưa sửa, kể cả khi đã hiểu tiếng lóng.",
+      "before": "Làm luôn á? Ông bạn, cậu hít hết gói 8-ball này đến gói khác, cứ như Jose Rionegro. Nghe giọng hơi lo.",
+      "status": "pending_after_review"
+    },
+    {
+      "patch": "768",
+      "row": 50,
+      "key_hash": "0x73694AAF",
+      "record_id": "story000:311:236",
+      "english": "You get all that, Roc?",
+      "speaker": "Jason",
+      "listener": "Roc",
+      "after": "Nghe hết rồi chứ, Roc?",
+      "hold": false,
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_768_26_50.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00270.mp4",
+        "clip_sha256": "c06be3926ab6dfdbec8413cf586bbde54d1f3cce712b73682cadb49f59039cde",
+        "cue_s": "465.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0279326000:14EBA7B9",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 465.064,
+          "duration": 0.881,
+          "correlation": 0.2965,
+          "peak_separation": 0.1449
+        },
+        "display_tag": "Jason",
+        "metadata_conversation": "CONV_159_0207"
+      },
+      "reason": "Câu theo ngay lời Kevin vừa nói, không phải hỏi đã tìm đủ đồ chưa. Giữ biệt danh Roc; không thêm nội dung của lời nhắc.",
+      "before": "Tìm được hết chưa, Roc?",
+      "status": "corrected"
+    },
+    {
+      "patch": "768",
+      "row": 27,
+      "key_hash": "0x5A932993",
+      "record_id": "story000:311:213",
+      "english": "We just dog-walked those magpies at Mile Zero!",
+      "speaker": "Vinny",
+      "listener": "Lucia và nhóm",
+      "after": "Bọn mình vừa cho đám Magpies ở Mile Zero thua sấp mặt!",
+      "hold": false,
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_768_26_50.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00270.mp4",
+        "clip_sha256": "c06be3926ab6dfdbec8413cf586bbde54d1f3cce712b73682cadb49f59039cde",
+        "cue_s": "214.7 / 216.2",
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "voice_decoded": true,
+        "stream_uid": "story000:0278A08000:04A41D22",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 214.449,
+          "duration": 2.816,
+          "correlation": 0.933,
+          "peak_separation": 0.8662
+        },
+        "display_tag": "Vinny",
+        "metadata_conversation": "CONV_159_0074"
+      },
+      "reason": "‘Dog-walked’ là tiếng lóng áp đảo, không phải dắt chó. Magpies là tên gọi viết hoa trong bản tin nội bộ game về Mile Zero (final:1092:16029). Voice cũng được dùng lại ở record 0x89FE02F8; V3 có cue sau thuộc CONV_159_0074, phân biệt đúng nhánh.",
+      "before": "Mình vừa dắt lũ Magpie ở Mile Zero đi như dắt chó!",
+      "status": "corrected"
+    },
+    {
+      "patch": "767",
+      "row": 426,
+      "key_hash": "0x7F9B2480",
+      "record_id": "story000:311:112",
+      "english": "~sl:0:1.29~Send it?~sl:0.24:3.79~Dude, you're blowin' 8-balls like you're fuckin' Jose Rionegro, alright?~sl:0.45~You sound a little nervous.",
+      "speaker": "Lucia",
+      "listener": "Vinny",
+      "after": "~sl:0:1.29~Chơi tới bến á?~sl:0.24:3.79~Ông bạn, cậu hít bột tới tấp cứ như Jose Rionegro ấy, hiểu không?~sl:0.45~Nghe cậu hơi run rồi đấy.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00270.mp4",
+        "clip_sha256": "c06be3926ab6dfdbec8413cf586bbde54d1f3cce712b73682cadb49f59039cde",
+        "cue_s": "237 / 240 / sau đó",
+        "speaker_database": "VERIFIED_CHARDIR, CONV_159_0074",
+        "voice_decoded": true,
+        "stream_uid": "story000:0278A08000:16931FE4",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "peak": 0.9761,
+          "support": 110,
+          "offset": 236.6274,
+          "evidence": [
+            [
+              236.6274,
+              0.9761,
+              0.42,
+              1.75,
+              0.5717,
+              0
+            ],
+            [
+              236.6274,
+              0.9747,
+              0.42,
+              1.7,
+              0.5698,
+              0
+            ],
+            [
+              236.6274,
+              0.9734,
+              0.42,
+              1.8,
+              0.6719,
+              0
+            ],
+            [
+              236.6274,
+              0.9698,
+              0.42,
+              1.85,
+              0.7454,
+              0
+            ],
+            [
+              236.6274,
+              0.9691,
+              0.42,
+              1.9,
+              0.7566,
+              0
+            ],
+            [
+              236.6274,
+              0.9673,
+              0.7,
+              1.6,
+              0.6896,
+              0
+            ],
+            [
+              236.6274,
+              0.9666,
+              0.7,
+              1.7,
+              0.6773,
+              0
+            ],
+            [
+              236.6274,
+              0.9656,
+              0.42,
+              1.95,
+              0.747,
+              0
+            ],
+            [
+              236.6274,
+              0.9654,
+              0.42,
+              1.6,
+              0.5293,
+              0
+            ]
+          ]
+        },
+        "display_tag": "Lucia",
+        "preceding_exact_conversation_cue": "0x4C688D3E"
+      },
+      "reason": "Lucia nhắc lại tiếng lóng Vinny vừa hô và bông đùa về giọng run. Dùng tiếng Việt nói tự nhiên cho 8-balls, giữ tên riêng và không tự thêm định lượng. Cặp variant dùng cùng âm, chỉ sửa nhánh 0074 có cue riêng đi kèm.",
+      "before": "~sl:0:1.29~Làm luôn á?~sl:0.24:3.79~Ông bạn, cậu hít hết gói 8-ball này đến gói khác, cứ như Jose Rionegro, biết chưa?~sl:0.45~Giọng nghe hơi lo.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 5,
+    "corrected": 4,
+    "keep": 0,
+    "pending_after_review": 1,
+    "voice_assets_decoded": 5,
+    "past_pending_rechecked": 4,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
