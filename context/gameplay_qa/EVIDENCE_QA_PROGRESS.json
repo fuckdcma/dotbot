@@ -6,18 +6,18 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T21:27:57.009Z",
+  "updated_at": "2026-12-20T21:29:03.940Z",
   "counts": {
-    "multisource_rows_examined": 1274,
-    "corrected": 726,
-    "keep": 537,
-    "pending_after_review": 11,
+    "multisource_rows_examined": 1279,
+    "corrected": 731,
+    "keep": 538,
+    "pending_after_review": 10,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 1271,
+    "voice_assets_decoded": 1276,
     "past_pending_rechecked": 30,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
-    "previous_evidence_holds_closed": 8
+    "previous_evidence_holds_closed": 9
   },
   "inputs": {
     "speaker_data": "speaker_identity_db/dialogue_speakers_resolved.tsv",
@@ -201,7 +201,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0421_v3_91_reassurance.json",
     "context/gameplay_qa/evidence_qa/20261221_0421_v3_89_personal_call.json",
     "context/gameplay_qa/evidence_qa/20261221_0421_v3_88_wellbeing_and_social_battery.json",
-    "context/gameplay_qa/evidence_qa/20261221_0421_v3_92_wyman_motel_recreation.json"
+    "context/gameplay_qa/evidence_qa/20261221_0421_v3_92_wyman_motel_recreation.json",
+    "context/gameplay_qa/evidence_qa/20261221_0421_v3_92_coffee_and_184_pending_family.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -1488,23 +1489,29 @@
     "story000:604:108",
     "story000:604:145",
     "story000:604:141",
-    "story000:604:164"
+    "story000:604:164",
+    "story000:604:3",
+    "story000:604:51",
+    "story000:604:162",
+    "story000:604:101",
+    "story000:604:149"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T21:21:20Z",
-    "scope": "V3 92 ordinary motel neighbor introduction, coffee, welcome and recreation: exact production record and individual original OGG with full or segmented waveform, direct tag preserved (Mechanic before Wyman's introduction). No context-dependent action or adjacent criminal dialogue.",
+    "scope": "V3 92 cafe/relationship exact records plus V3 184 one previously unresolved mother-daughter call; fresh wider frame evidence + original OGG exact matching; prior hold closed without duplicate examined count.",
     "delta": {
-      "multisource_rows_examined": 17,
-      "corrected": 6,
-      "keep": 11,
-      "pending_after_review": 0,
-      "voice_assets_decoded": 17,
+      "multisource_rows_examined": 5,
+      "corrected": 5,
+      "keep": 1,
+      "pending_after_review": -1,
+      "voice_assets_decoded": 5,
+      "previous_evidence_holds_closed": 1,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "162fb14e312378f50c80e44ddcb15c966c60a10e"
+    "parent": "d7e5108ee0219f4f3663b94c0b7e6738ea5409d0"
   },
   "ui_source_conflicts": [
     {
@@ -2795,16 +2802,15 @@
     "story000:604:108",
     "story000:604:145",
     "story000:604:141",
-    "story000:604:164"
+    "story000:604:164",
+    "story000:604:3",
+    "story000:604:51",
+    "story000:604:162",
+    "story000:604:101",
+    "story000:604:149",
+    "story000:1087:206"
   ],
   "unresolved_records": [
-    {
-      "id": "story000:1087:206",
-      "key": "0x96FF5FC6",
-      "status": "pending_tone",
-      "kind": "dialogue",
-      "ledger": "context/gameplay_qa/evidence_qa/v3_00184_lucia_mia_001.json"
-    },
     {
       "id": "story000:840:629",
       "key": "0xEB6BE44F",
