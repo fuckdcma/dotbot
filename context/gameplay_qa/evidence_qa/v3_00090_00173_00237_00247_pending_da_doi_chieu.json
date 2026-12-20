@@ -1,0 +1,189 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "b23430e877ed84ba70edd277672740ac25f1dbda",
+  "rows": [
+    {
+      "patch": "1068",
+      "row": 15,
+      "key_hash": "0x0CABF171",
+      "record_id": "story000:891:286",
+      "english": "~sl:0:3.38~I told you about Dunk, right? Robbed these pill dealers once...~sl:0.34~twice wouldn't be a problem.",
+      "speaker": "Lucia",
+      "listener": "Jason",
+      "previous_status": "pending",
+      "previous_reason": "Cần xác nhận từ cảnh, người nói hoặc hàm ý.",
+      "after": "~sl:0:3.38~Em kể anh nghe về Dunk rồi, đúng không? Từng cướp của bọn bán thuốc này một lần rồi...~sl:0.34~Thêm lần nữa chắc không sao.",
+      "hold": "V3 xác nhận Lucia đang kể cho Jason nhưng phụ đề đoạn này rút mất đuôi và không viết chủ ngữ trước robbed. Giữ lược chủ thể; chưa tự khẳng định Dunk hay cả nhóm ra tay.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00090.mp4",
+        "clip_sha256": "f128a636d7c1268ae77b8c9d8c35ec56d6ad5262362dde78d9cb7fb4a8208b2f",
+        "cue_s": 35.259,
+        "speaker_database": "VERIFIED_CHARDIR",
+        "production_master": {
+          "text_type": "MAIN_STORY_DIALOGUE",
+          "text_subtype": "MTL_MONT",
+          "resolved_listener": "",
+          "relationship": "",
+          "pronoun_rule": "Theo ngôi tôi/anh-chị-cậu hoặc tao/mày dựa vào audio + mạch hội thoại",
+          "translation_note": "Follows Jason (0xC2F15DFD) | Followed by Jason (0xA1CA42DB) | PRESERVE_ALL_TAGS; MAX_SUBTITLE_SEC=5.105",
+          "stream_uid": "story000:0327A99000:0FBA1A8D",
+          "voice_dataset_rel_path": "Lucia/01640_0x0CABF171_I_told_you_about_Dunk_right_Robbed_these_pil.ogg"
+        },
+        "voice_decoded": true,
+        "stream_uid": "story000:0327A99000:0FBA1A8D",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 35.259,
+          "duration": 5.105,
+          "correlation": 0.3881,
+          "cue": "35.66"
+        },
+        "estimated_before_observation": 35.66
+      },
+      "reason": "Câu đầu giữ anh–em. Không xác định loại thuốc khi English chỉ pill dealers.",
+      "before": "~sl:0:3.38~Em kể anh nghe về Dunk rồi, đúng không? Từng cướp của bọn bán thuốc này một lần rồi...~sl:0.34~Thêm lần nữa chắc không sao.",
+      "status": "pending_after_review"
+    },
+    {
+      "patch": "691",
+      "row": 247,
+      "key_hash": "0xE94A83C5",
+      "record_id": "story000:106:68",
+      "english": "~sl:0:4.54~Just some fuckin' asshole hardballing me on satellite headsets.~sl:0.98:3.24~You know, this is all the menial crap that goes on behind the scenes~sl:0:2.26~when you guys are just running around, blowing shit up.",
+      "speaker": "Karim",
+      "listener": "Lucia",
+      "previous_status": "pending",
+      "previous_reason": "Whose headset not identified",
+      "after": "~sl:0:4.54~Có thằng chó chết đang ép giá tôi vụ tai nghe vệ tinh.~sl:0.98:3.24~Biết không, hậu trường toàn mấy việc vặt chết tiệt kiểu này,~sl:0:2.26~còn mấy người cứ chạy vòng vòng cho đồ nổ tung.",
+      "hold": null,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00173.mp4",
+        "clip_sha256": "289130b88ffd80182a8975c5dc22278093b6608227cc599426a25661d94503c3",
+        "cue_s": 358.439,
+        "speaker_database": "VERIFIED_CHARDIR",
+        "production_master": {
+          "text_type": "MAIN_STORY_DIALOGUE",
+          "text_subtype": "BAN_PKBMB",
+          "resolved_listener": "Lucia",
+          "relationship": "",
+          "pronoun_rule": "Nam (Karim) -> Nữ (Lucia): chọn tôi/cô-chị hoặc anh/em hoặc tao/mày theo độ thân/căng thẳng",
+          "translation_note": "Follows Lucia (0xF9C724BE) | Followed by Jason (0xE6A37E73) | PRESERVE_ALL_TAGS; MAX_SUBTITLE_SEC=10.954",
+          "stream_uid": "story000:0242342000:09A4A1BE",
+          "voice_dataset_rel_path": "Karim/00001_0xE94A83C5_Just_some_fuckin_asshole_hardballing_me_on_s.ogg"
+        },
+        "voice_decoded": true,
+        "stream_uid": "story000:0242342000:09A4A1BE",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 358.439,
+          "duration": 10.955,
+          "correlation": 0.5635,
+          "cue": "357.27"
+        },
+        "estimated_before_observation": 357.27
+      },
+      "reason": "Karim than bị ép giá khi lo thiết bị; bỏ sở hữu 'của tôi' vốn không có trong nguồn, giữ nguyên ba cue.",
+      "before": "~sl:0:4.54~Có thằng chó chết đang ép giá bộ tai nghe vệ tinh của tôi.~sl:0.98:3.24~Biết không, hậu trường toàn mấy việc vặt chết tiệt kiểu này,~sl:0:2.26~còn mấy người cứ chạy vòng vòng cho đồ nổ tung.",
+      "status": "corrected"
+    },
+    {
+      "patch": "668",
+      "row": 130,
+      "key_hash": "0x53A79CCD",
+      "record_id": "story000:79:493",
+      "english": "~sl:0:2.52~Okay. Security shouldn't give you any trouble.~sl:0:1.8~You got an order, you need the code.~sl:0.05~Find a computer and slot the rubber johnny in. It'll do all the work.",
+      "speaker": "Andrea",
+      "listener": "Jason",
+      "previous_status": "pending",
+      "previous_reason": "Joke object, don't infer",
+      "after": "~sl:0:2.52~Rồi. Bảo vệ chắc không làm khó đâu.~sl:0:1.8~Có đơn giao thì cần mã.~sl:0.05~Tìm máy tính rồi cắm cái bao cao su vào. Nó sẽ tự làm hết.",
+      "hold": "Cảnh xác nhận Andrea nói với Jason qua liên lạc, nhưng phụ đề chuyển lời trước khi cho thấy vật thể, không đủ căn cứ thay cách hiểu biệt danh.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00237.mp4",
+        "clip_sha256": "f523f81435b669e1f0c8db6c39e1b4928384087b44dda4fc820b6d3929e7dc97",
+        "cue_s": 140.188,
+        "speaker_database": "VERIFIED_CHARDIR",
+        "production_master": {
+          "text_type": "RADIO",
+          "text_subtype": "RADIO_OR_COMMS",
+          "resolved_listener": "",
+          "relationship": "",
+          "pronoun_rule": "Theo ngôi tôi/anh-chị-cậu hoặc tao/mày dựa vào audio + mạch hội thoại",
+          "translation_note": "Follows Jason (0x094C8814) | Followed by Jason (0x811DF7B9) | PRESERVE_ALL_TAGS; MAX_SUBTITLE_SEC=7.786",
+          "stream_uid": "story000:0234230000:1DFEF246",
+          "voice_dataset_rel_path": "Andrea/00021_0x53A79CCD_Okay_Security_shouldn_t_give_you_any_trouble.ogg"
+        },
+        "voice_decoded": true,
+        "stream_uid": "story000:0234230000:1DFEF246",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 140.188,
+          "duration": 7.786,
+          "correlation": 0.3952,
+          "cue": "140.21"
+        },
+        "estimated_before_observation": 140.21
+      },
+      "reason": "Không tự suy vật, phương thức hay tạo thêm hướng dẫn. Giữ danh sách chờ.",
+      "before": "~sl:0:2.52~Rồi. Bảo vệ chắc không làm khó đâu.~sl:0:1.8~Có đơn giao thì cần mã.~sl:0.05~Tìm máy tính rồi cắm cái bao cao su vào. Nó sẽ tự làm hết.",
+      "status": "pending_after_review"
+    },
+    {
+      "patch": "749",
+      "row": 225,
+      "key_hash": "0x817214E6",
+      "record_id": "story000:273:587",
+      "english": "~sl:0:2.26~You missed our last workout before the job!~sl:0~I wanted to get one last pump in with my girl.",
+      "speaker": "Nate",
+      "listener": "Lucia",
+      "previous_status": "pending",
+      "previous_reason": "Gym relationship cue required",
+      "after": "~sl:0:2.26~Cậu bỏ lỡ buổi tập cuối của bọn mình trước phi vụ rồi!~sl:0~Tôi còn muốn tập một hiệp chót với cô bạn tập của mình cơ mà.",
+      "hold": null,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00247.mp4",
+        "clip_sha256": "0afb48f42b9e35c0069f4f4ecfc76fb2732eb1317b7265b1a44e2d63d8cd407e",
+        "cue_s": 97.36,
+        "speaker_database": "VERIFIED_CHARDIR",
+        "production_master": {
+          "text_type": "PHONE_CALL",
+          "text_subtype": "SCRIPTED_PHONE_CONVERSATION",
+          "resolved_listener": "",
+          "relationship": "",
+          "pronoun_rule": "Theo ngôi tôi/anh-chị-cậu hoặc tao/mày dựa vào audio + mạch hội thoại",
+          "translation_note": "Follows Lucia (0xDE11CE24) | Followed by Lucia (0x8F69B0D5) | PRESERVE_ALL_TAGS; MAX_SUBTITLE_SEC=5.028",
+          "stream_uid": "story000:0269772000:06581A98",
+          "voice_dataset_rel_path": "Nate/00227_0x817214E6_You_missed_our_last_workout_before_the_job_I.ogg"
+        },
+        "voice_decoded": true,
+        "stream_uid": "story000:0269772000:06581A98",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 97.36,
+          "duration": 5.028,
+          "correlation": 0.5012,
+          "cue": "98.01"
+        },
+        "estimated_before_observation": 98.01
+      },
+      "reason": "Nate gọi Lucia là Juice trong cùng mạch nói tập gym. My girl thân mật ở đây nhưng không đủ căn cứ gọi cô là người yêu; pump là một hiệp tập.",
+      "before": "~sl:0:2.26~Cậu bỏ buổi tập cuối của bọn mình trước phi vụ!~sl:0~Tôi muốn làm thêm một hiệp cuối với cô bạn của tôi.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 4,
+    "corrected": 2,
+    "keep": 0,
+    "pending_after_review": 2,
+    "voice_assets_decoded": 4,
+    "past_pending_rechecked": 4,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}

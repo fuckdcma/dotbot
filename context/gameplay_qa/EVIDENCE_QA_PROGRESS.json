@@ -6,15 +6,15 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T08:24:18.955Z",
+  "updated_at": "2026-12-20T08:26:17.896Z",
   "counts": {
-    "multisource_rows_examined": 92,
-    "corrected": 42,
+    "multisource_rows_examined": 96,
+    "corrected": 44,
     "keep": 41,
-    "pending_after_review": 9,
+    "pending_after_review": 11,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 92,
-    "past_pending_rechecked": 8,
+    "voice_assets_decoded": 96,
+    "past_pending_rechecked": 12,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1
   },
@@ -40,7 +40,8 @@
     "context/gameplay_qa/evidence_qa/ui_name_scan_502_504_520_529.json",
     "context/gameplay_qa/evidence_qa/v3_00256_00268_00270_xung_ho_va_tieng_tay_ban_nha.json",
     "context/gameplay_qa/evidence_qa/v3_00048_00055_vong_theo_doi_va_chi_duong.json",
-    "context/gameplay_qa/evidence_qa/v3_00054_00061_00067_00192_pending_khop_khung_va_voice.json"
+    "context/gameplay_qa/evidence_qa/v3_00054_00061_00067_00192_pending_khop_khung_va_voice.json",
+    "context/gameplay_qa/evidence_qa/v3_00090_00173_00237_00247_pending_da_doi_chieu.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -138,28 +139,32 @@
     "story000:606:474",
     "story000:606:260",
     "story000:82:967",
-    "story000:1080:106"
+    "story000:1080:106",
+    "story000:891:286",
+    "story000:106:68",
+    "story000:79:493",
+    "story000:273:587"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T08:21:20Z",
     "time_alignment_trial": {
-      "proposed": 5,
-      "validated": 5,
-      "max_abs_delta_s": 0.267,
-      "status": "Mốc tìm kiếm tương đối; mọi dòng trên đã đọc cue V3 và đối chiếu voice."
+      "total": 9,
+      "matched_audio_and_cues": 9,
+      "max_delta_s": 1.169,
+      "holds_preserved": 3
     },
     "delta": {
-      "multisource_rows_examined": 5,
+      "multisource_rows_examined": 4,
       "corrected": 2,
-      "keep": 2,
-      "pending_after_review": 1,
-      "voice_assets_decoded": 5,
-      "past_pending_rechecked": 5,
+      "keep": 0,
+      "pending_after_review": 2,
+      "voice_assets_decoded": 4,
+      "past_pending_rechecked": 4,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "38c93abe5f2388da75114948538ec892d6e76c58"
+    "parent": "b23430e877ed84ba70edd277672740ac25f1dbda"
   },
   "ui_source_conflicts": [
     {
