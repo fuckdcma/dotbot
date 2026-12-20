@@ -6,14 +6,14 @@
     "historical_pending": 30003
   },
   "source_pin": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f",
-  "updated_at": "2026-12-20T22:05:38.056Z",
+  "updated_at": "2026-12-20T22:06:24.869Z",
   "counts": {
-    "multisource_rows_examined": 1542,
-    "corrected": 882,
-    "keep": 650,
+    "multisource_rows_examined": 1549,
+    "corrected": 885,
+    "keep": 654,
     "pending_after_review": 10,
     "priority_pending_closed": 2,
-    "voice_assets_decoded": 1539,
+    "voice_assets_decoded": 1546,
     "past_pending_rechecked": 30,
     "ui_source_conflict_corrections": 4,
     "ui_source_conflict_holds": 1,
@@ -235,7 +235,8 @@
     "context/gameplay_qa/evidence_qa/20261221_0451_v3_126_exact_group_call_introductions.json",
     "context/gameplay_qa/evidence_qa/20261221_0451_v3_132_135_food_family_and_restaurant.json",
     "context/gameplay_qa/evidence_qa/20261221_0451_v3_132_fast_food_order.json",
-    "context/gameplay_qa/evidence_qa/20261221_0451_v3_132_restaurant_handover.json"
+    "context/gameplay_qa/evidence_qa/20261221_0451_v3_132_restaurant_handover.json",
+    "context/gameplay_qa/evidence_qa/20261221_0451_v3_132_food_preferences_and_charity.json"
   ],
   "next": {
     "strategy": "Lập giao các mục pending/cảnh V3 với voice có key+English+variant duy nhất; rà tiếp các mục ưu tiên rồi nhóm thoại liền cảnh.",
@@ -1790,23 +1791,30 @@
     "story000:275:736",
     "story000:275:735",
     "story000:275:96",
-    "story000:275:469"
+    "story000:275:469",
+    "story000:275:105",
+    "story000:275:4",
+    "story000:275:25",
+    "story000:275:153",
+    "story000:275:141",
+    "story000:275:198",
+    "story000:275:351"
   ],
   "last_run": {
     "scheduled_utc": "2026-12-20T21:51:20Z",
-    "scope": "V3 132 exact ordinary clerk handoff, direct food delivery context and original OGG; append independently verified Story Memory relationship/context anchors only.",
+    "scope": "V3 132 ordinary food preference and sharing/charity exchange; direct table context and individual utterance waveform, exact identifiers. Preserve birthday joke and recipient ambiguity.",
     "delta": {
-      "multisource_rows_examined": 2,
-      "corrected": 1,
-      "keep": 1,
+      "multisource_rows_examined": 7,
+      "corrected": 3,
+      "keep": 4,
       "pending_after_review": 0,
-      "voice_assets_decoded": 2,
+      "voice_assets_decoded": 7,
       "past_pending_rechecked": 0,
       "ui_source_conflict_corrections": 0,
       "ui_source_conflict_holds": 0,
       "priority_pending_closed": 0
     },
-    "parent": "60abfab89119448d03ec758a32488d2bb2d18e4d"
+    "parent": "2f439f2b02cacac99be93b2c0204f43c0afc4e28"
   },
   "ui_source_conflicts": [
     {
@@ -3366,7 +3374,14 @@
     "story000:275:736",
     "story000:275:735",
     "story000:275:96",
-    "story000:275:469"
+    "story000:275:469",
+    "story000:275:105",
+    "story000:275:4",
+    "story000:275:25",
+    "story000:275:153",
+    "story000:275:141",
+    "story000:275:198",
+    "story000:275:351"
   ],
   "unresolved_records": [
     {
