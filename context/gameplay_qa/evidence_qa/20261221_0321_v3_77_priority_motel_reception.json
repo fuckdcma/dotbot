@@ -1,0 +1,131 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "6781bca8d64de17b8bb981bdef4d42c7441bd964",
+  "rows": [
+    {
+      "patch": "1136",
+      "row": 416,
+      "key_hash": "0xC732BF61",
+      "record_id": "story000:1178:107",
+      "english": "I'll leave the pineapple on the door for ya, Linda.",
+      "speaker": "Chester",
+      "listener": "Linda",
+      "after": "Tôi sẽ treo quả dứa ngoài cửa cho bà, Linda.",
+      "hold": false,
+      "previous_status": "pending",
+      "previous_ledger": "context/gameplay_qa/final_line_qa/vn-register-restart-20261217/patch_1136_1_500.json",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00077.mp4",
+        "clip_sha256": "39f4a42195f47f2f45524215d8181808d43d24a03a85f4e1f0d49fbc4be5a4e4",
+        "cue_s": "217.5",
+        "observed_at_s": [
+          217.5
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_708_0025",
+        "voice_decoded": true,
+        "voice_sha256": "4815929ce99860a50386e8238a5ba49ea1fc0dae968fcce80ce27140ec228cf9",
+        "stream_uid": "story000:0345A2E000:1B09F5AC",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 215.181,
+          "correlation": 0.9357,
+          "same_recording_alternate": "0x30C28FC1",
+          "alternate_correlation": 0.9357,
+          "disambiguation": "Observed immediate D5745BE4 before and F0FA12EF after, production same CONV_708_0025 dialogue order 2–4, alternative CONV_708_0037 not counted."
+        },
+        "display_tag": "Chester",
+        "metadata_actor": "Chester",
+        "listener_metadata": "Linda"
+      },
+      "reason": "Historical pending: Chester makes remark to motel receptionist Linda; current literal image preserved without inventing meaning. Two identical recorded takes; exact CONV_708_0025 chosen because Linda dismisses Chester immediately before and follows up at 218.5–219.5 (D5745BE4, F0FA12EF); alternate 0037 not counted.",
+      "before": "Tôi sẽ treo quả dứa ngoài cửa cho bà, Linda.",
+      "status": "keep"
+    },
+    {
+      "patch": "1136",
+      "row": 353,
+      "key_hash": "0xF0FA12EF",
+      "record_id": "story000:1178:44",
+      "english": "And I'll write you up for vandalizing the property. Again.",
+      "speaker": "Linda",
+      "listener": "Chester",
+      "after": "Còn tôi sẽ lập biên bản cậu vì phá hoại tài sản. Lại nữa.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00077.mp4",
+        "clip_sha256": "39f4a42195f47f2f45524215d8181808d43d24a03a85f4e1f0d49fbc4be5a4e4",
+        "cue_s": "218.5",
+        "observed_at_s": [
+          218.5,
+          219.5
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_708_0025",
+        "voice_decoded": true,
+        "voice_sha256": "36f8b708dc541ce85510777b5f41e7ed7dc9ea230c3683a8712822e86083a278",
+        "stream_uid": "story000:0345A2E000:1385E6AA",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 218.013,
+          "correlation": 0.7779
+        },
+        "display_tag": "Linda",
+        "metadata_actor": "Linda",
+        "listener_metadata": "Chester"
+      },
+      "reason": "Linda responds to male tenant Chester just after pineapple remark, not Lucia. Correct feminine cô to compatible cậu used in immediately preceding same branch. Preserve humorous Again.",
+      "before": "Và tôi sẽ lập biên bản cô vì phá hoại tài sản. Lại nữa.",
+      "status": "corrected"
+    },
+    {
+      "patch": "1136",
+      "row": 368,
+      "key_hash": "0xD5745BE4",
+      "record_id": "story000:1178:59",
+      "english": "Chester, you can go.",
+      "speaker": "Linda",
+      "listener": "Chester",
+      "after": "Chester, cậu đi được rồi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00077.mp4",
+        "clip_sha256": "39f4a42195f47f2f45524215d8181808d43d24a03a85f4e1f0d49fbc4be5a4e4",
+        "cue_s": "215",
+        "observed_at_s": [
+          215
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_708_0025",
+        "voice_decoded": true,
+        "voice_sha256": "0df42a89a62db9880c2e97bc90e83398bb9fce72243fc8b119969f396780ba54",
+        "stream_uid": "story000:0345A2E000:07661A49",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 214.077,
+          "correlation": 0.8596
+        },
+        "display_tag": "Linda",
+        "metadata_actor": "Linda",
+        "listener_metadata": "Chester"
+      },
+      "reason": "Linda addresses Chester, not Lucia; natural current translation; unique adjacent branch anchor.",
+      "before": "Chester, cậu đi được rồi.",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 3,
+    "corrected": 1,
+    "keep": 2,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 3,
+    "past_pending_rechecked": 1,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
