@@ -1,0 +1,121 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "9d1890aaeaf80e1f4119fade26eb30b941aface7",
+  "rows": [
+    {
+      "kind": "ui_source_conflict",
+      "patch": "502",
+      "row": 207,
+      "key_hash": "0x2C0D4DD4",
+      "record_id": "final:852:8",
+      "english": "#NAME?",
+      "after": "+ Chìa khóa Mamba GT",
+      "hold": null,
+      "evidence": {
+        "old_sqlite": "+ Mamba GT Key",
+        "speaker_tsv": "+ Mamba GT Key",
+        "production_master": {
+          "english": "+ Mamba GT Key",
+          "type": "FINAL_UI_LABEL",
+          "voice_dataset_rel_path": "",
+          "commit": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f"
+        },
+        "release": "Release LFS SHA 5d6871bb…; bản đã phát hành chưa ghi đè.",
+        "voice_decoded": false,
+        "frame_observed": false
+      },
+      "reason": "Cùng bảng nhiệm vụ có hai cue 'Find the ... key'; nhãn vật phẩm giữ nguyên dấu + và tên xe.",
+      "before": "#NAME?",
+      "status": "corrected"
+    },
+    {
+      "kind": "ui_source_conflict",
+      "patch": "504",
+      "row": 63,
+      "key_hash": "0x7930249A",
+      "record_id": "final:898:634",
+      "english": "#NAME?",
+      "after": "+ Cocaine rút bớt",
+      "hold": null,
+      "evidence": {
+        "old_sqlite": "+ Skimmed Cocaine",
+        "speaker_tsv": "+ Skimmed Cocaine",
+        "production_master": {
+          "english": "+ Skimmed Cocaine",
+          "type": "SHORT_UI_LABEL",
+          "voice_dataset_rel_path": "",
+          "commit": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f"
+        },
+        "release": "Release LFS SHA 5d6871bb…; bản đã phát hành chưa ghi đè.",
+        "voice_decoded": false,
+        "frame_observed": false
+      },
+      "reason": "Ba bảng nguồn khớp; giữ nghĩa chỉ phần bị rút khỏi số hàng, không thêm số lượng.",
+      "before": "#NAME?",
+      "status": "corrected"
+    },
+    {
+      "kind": "ui_source_conflict",
+      "patch": "520",
+      "row": 170,
+      "key_hash": "0x0EC9E71F",
+      "record_id": "final:898:8741",
+      "english": "#NAME?",
+      "after": "+ Mối quan hệ",
+      "hold": null,
+      "evidence": {
+        "old_sqlite": "+ Relationship",
+        "speaker_tsv": "+ Relationship",
+        "production_master": {
+          "english": "+ Relationship",
+          "type": "SHORT_UI_LABEL",
+          "voice_dataset_rel_path": "",
+          "commit": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f"
+        },
+        "release": "Release LFS SHA 5d6871bb…; bản đã phát hành chưa ghi đè.",
+        "voice_decoded": false,
+        "frame_observed": false
+      },
+      "reason": "Nhãn UI, không thêm cấp/trị số hoặc người.",
+      "before": "#NAME?",
+      "status": "corrected"
+    },
+    {
+      "kind": "ui_source_conflict",
+      "patch": "529",
+      "row": 31,
+      "key_hash": "0x0D6ADCE1",
+      "record_id": "final:898:13102",
+      "english": "#NAME?",
+      "after": "#NAME?",
+      "hold": "Cùng nguồn xác nhận mảnh '+lockup goods.' nhưng chưa rõ nơi ghép, vị trí khoảng trắng và whether lockup là kho hay căn cứ. Đề xuất tạm 'hàng trong kho', giữ chờ khóa/ngữ cảnh lắp chuỗi.",
+      "evidence": {
+        "old_sqlite": "+lockup goods.",
+        "speaker_tsv": "+lockup goods.",
+        "production_master": {
+          "english": "+lockup goods.",
+          "type": "MASTER_STRING_TABLE_898",
+          "voice_dataset_rel_path": "",
+          "commit": "62cd6ff3219e90c41d6de97b44d724303b9d2d1f"
+        },
+        "release": "Release LFS SHA 5d6871bb…; bản đã phát hành chưa ghi đè.",
+        "voice_decoded": false,
+        "frame_observed": false
+      },
+      "reason": "Cùng nguồn xác nhận mảnh '+lockup goods.' nhưng chưa rõ nơi ghép, vị trí khoảng trắng và whether lockup là kho hay căn cứ. Đề xuất tạm 'hàng trong kho', giữ chờ khóa/ngữ cảnh lắp chuỗi.",
+      "before": "#NAME?",
+      "status": "pending_after_review"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 0,
+    "corrected": 0,
+    "keep": 0,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 0,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 3,
+    "ui_source_conflict_holds": 1,
+    "priority_pending_closed": 0
+  }
+}
