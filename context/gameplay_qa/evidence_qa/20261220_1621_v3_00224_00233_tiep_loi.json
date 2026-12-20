@@ -1,0 +1,79 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "19b8a5f715eb9ddc22ed2740555b990fc4211c7a",
+  "rows": [
+    {
+      "patch": "746",
+      "row": 70,
+      "key_hash": "0xB5E3BE58",
+      "record_id": "story000:270:856",
+      "english": "I interned. For like, three weeks, if that.",
+      "speaker": "Dre'Quan",
+      "listener": "Jason",
+      "after": "Tao chỉ thực tập thôi. Chừng ba tuần, có khi còn chưa tới.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00224.mp4",
+        "clip_sha256": "f3da68593c3361760048559c85fa6c7d632520e65009d1ab4faf44c64976afbb",
+        "cue_s": "115.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:026403E000:0EE230FE",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 115.054,
+          "duration": 2.201,
+          "correlation": 0.7472,
+          "cue": "115.5"
+        },
+        "display_tag": "Dre'Quan",
+        "metadata_actor": "Dre'Quan"
+      },
+      "reason": "Jason hỏi từng làm ở hãng đĩa. Dre'Quan đính chính chỉ thực tập rất ngắn; 'if that' nói có thể chưa đủ ba tuần.",
+      "before": "Tao thực tập. Cỡ ba tuần, nhiều lắm là thế.",
+      "status": "corrected"
+    },
+    {
+      "patch": "673",
+      "row": 77,
+      "key_hash": "0x98C6C749",
+      "record_id": "story000:84:167",
+      "english": "I told you, it's that Sinfrontera job. They fucked it.",
+      "speaker": "Kordell",
+      "listener": "Nate và nhóm",
+      "after": "Tôi bảo rồi, cái vụ Sinfrontera ấy. Bọn nó làm hỏng bét.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00233.mp4",
+        "clip_sha256": "6a42b3a33ea3dfe325f541652f207f3bd2787c95bdfe68a1d5243cd9e8e24c0c",
+        "cue_s": "19.5",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0238A86000:056DCC05",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 18.339,
+          "duration": 3.367,
+          "correlation": 0.5419,
+          "cue": "19.5"
+        },
+        "display_tag": "Kordell",
+        "metadata_actor": "Kordell"
+      },
+      "reason": "Nate gọi KG, Kordell đáp và Nate nói tiếp. Giữ tên Sinfrontera và độ bực; không tự xác nhận ai làm hỏng hay khách quan quy lỗi trong dữ liệu.",
+      "before": "Tôi bảo rồi, là vụ Sinfrontera. Chúng làm hỏng.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 2,
+    "keep": 0,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
