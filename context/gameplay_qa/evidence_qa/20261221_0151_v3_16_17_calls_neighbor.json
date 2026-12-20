@@ -1,0 +1,862 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "e682803a6364742ba173d14cdb3a4b0a4a0596e4",
+  "rows": [
+    {
+      "patch": "730",
+      "row": 433,
+      "key_hash": "0xD81B552C",
+      "record_id": "story000:187:129",
+      "english": "~sl:0:1.64~Did you get my rum?",
+      "speaker": "Shirley",
+      "listener": "Jason",
+      "after": "~sl:0:1.64~Cháu lấy rượu rum cho tôi chưa?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00016.mp4",
+        "clip_sha256": "1e9c71dfec613615dc88af0a42269c7896506789001c9339da1c2b2c2012995c",
+        "cue_s": "246.5",
+        "observed_at_s": [
+          246.5,
+          246.8,
+          247.1
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CONV_074_0076",
+        "voice_decoded": true,
+        "voice_sha256": "ab58030101e5fa12e098bc327cfa93406b31e298f75c67a80ad025faf070e910",
+        "stream_uid": "story000:02544D9000:155CACB2",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 246.319,
+          "duration": 1.767,
+          "correlation": 0.8917,
+          "cue": "246.25"
+        },
+        "display_tag": "Shirley",
+        "metadata_actor": "Shirley",
+        "listener_metadata": "Jason"
+      },
+      "reason": "Shirley hỏi Jason về chai rượu; HUD Lucia đã tắt không phải người nói.",
+      "before": "~sl:0:1.64~Cháu lấy rum cho tôi chưa?",
+      "status": "corrected"
+    },
+    {
+      "patch": "730",
+      "row": 495,
+      "key_hash": "0xDBDA6735",
+      "record_id": "story000:187:191",
+      "english": "Next time, get it yourself. I got a lotta stuff going on.",
+      "speaker": "Jason",
+      "listener": "Shirley",
+      "after": "Lần sau tự lấy đi. Tôi còn bận nhiều việc.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00017.mp4",
+        "clip_sha256": "358521b3e6240c21fbf78a749042b2eba54e27b12a62cd545051491f1d8c04ab",
+        "cue_s": "413.8",
+        "observed_at_s": [
+          413.8,
+          415
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_074_0198",
+        "voice_decoded": true,
+        "voice_sha256": "e956c89387d2a9336c0edc3a5b7cb057eec463f549ee650b755cd72c8428b425",
+        "stream_uid": "story000:0254E41000:03B780CF",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 412.557,
+          "duration": 3.309,
+          "correlation": 0.5459,
+          "cue": "414"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": "Shirley"
+      },
+      "reason": "Jason nhắc lần sau tự lấy, đang bận; bản hiện tại đúng.",
+      "before": "Lần sau tự lấy đi. Tôi còn bận nhiều việc.",
+      "status": "keep"
+    },
+    {
+      "patch": "1099",
+      "row": 279,
+      "key_hash": "0xEEBABCE4",
+      "record_id": "story000:1031:23",
+      "english": "~sl:0:2.66~Yeah, sure thing, man. Do it for Donnie all the time.~sl:0.1:1.84~We just throw it on Brian's account.~sl:0.06~You need me to send someone out?",
+      "speaker": "Joey",
+      "listener": "Jason",
+      "after": "~sl:0:2.66~Ừ, được chứ, ông bạn. Tôi làm suốt cho Donnie mà.~sl:0.1:1.84~Cứ tính vào tài khoản của Brian.~sl:0.06~Có cần tôi cử người qua không?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00016.mp4",
+        "clip_sha256": "1e9c71dfec613615dc88af0a42269c7896506789001c9339da1c2b2c2012995c",
+        "cue_s": "205.5",
+        "observed_at_s": [
+          205.5,
+          208.75,
+          211.25
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_529_0023",
+        "voice_decoded": true,
+        "voice_sha256": "d271176ac06a4fc8d541db24ce69465704e6156c8501a9eaa9c667f6150b8dfb",
+        "stream_uid": "story000:03333DF000:084F61F9",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 205.287,
+          "duration": 5.993,
+          "correlation": 0.5786,
+          "cue": "205.0"
+        },
+        "display_tag": "Joey",
+        "metadata_actor": "Script_Actor_0x9B630407",
+        "listener_metadata": "Jason",
+        "branch_evidence": "five sequential cues and exact Jason + closing OGG; same stream block; 0022 opening/response near duplicates rejected via complete dialogue"
+      },
+      "reason": "Điện thoại hỏi hỗ trợ xe; throw it on account là tính chi phí vào tài khoản.",
+      "before": "~sl:0:2.66~Ừ, chắc rồi, ông bạn. Tôi làm suốt cho Donnie mà.~sl:0.1:1.84~Cứ ghi vào tài khoản Brian.~sl:0.06~Có cần tôi cử người qua không?",
+      "status": "corrected"
+    },
+    {
+      "patch": "1099",
+      "row": 287,
+      "key_hash": "0x0ADCF528",
+      "record_id": "story000:1031:31",
+      "english": "Y'ello, Joey's.",
+      "speaker": "Joey",
+      "listener": "Jason",
+      "after": "A lô, tiệm Joey đây.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00016.mp4",
+        "clip_sha256": "1e9c71dfec613615dc88af0a42269c7896506789001c9339da1c2b2c2012995c",
+        "cue_s": "201.25",
+        "observed_at_s": [
+          201.25
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_529_0023",
+        "voice_decoded": true,
+        "voice_sha256": "17385f45e719e9c3d68a8c4aa7b978154bee2b46ae72eeaff729c339480dcba9",
+        "stream_uid": "story000:03333DF000:057E3E9A",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 200.454,
+          "duration": 1.344,
+          "correlation": 0.3139,
+          "cue": "200.0",
+          "active_window": [
+            {
+              "peak": 0.5926,
+              "support": 90,
+              "offset": 200.454,
+              "evidence": [
+                [
+                  200.454,
+                  0.5926,
+                  0.42,
+                  0.8,
+                  0.2636,
+                  0
+                ],
+                [
+                  200.454,
+                  0.5878,
+                  0.42,
+                  0.75,
+                  0.2998,
+                  0
+                ],
+                [
+                  200.454,
+                  0.5869,
+                  0.42,
+                  0.5,
+                  0.233,
+                  0
+                ],
+                [
+                  200.454,
+                  0.5822,
+                  0.42,
+                  0.85,
+                  0.1553,
+                  0
+                ],
+                [
+                  200.454,
+                  0.5738,
+                  0.7,
+                  0.45,
+                  0.3167,
+                  0
+                ],
+                [
+                  200.454,
+                  0.5713,
+                  0.7,
+                  0.5,
+                  0.3246,
+                  0
+                ],
+                [
+                  200.454,
+                  0.5682,
+                  0.7,
+                  0.4,
+                  0.3368,
+                  0
+                ],
+                [
+                  200.454,
+                  0.5675,
+                  0.7,
+                  0.35,
+                  0.3649,
+                  0
+                ],
+                [
+                  200.454,
+                  0.5567,
+                  1,
+                  0.2,
+                  0.3575,
+                  0
+                ]
+              ]
+            },
+            {
+              "peak": 0.4862,
+              "support": 2,
+              "offset": 196.4924,
+              "evidence": [
+                [
+                  196.4924,
+                  0.4862,
+                  0.42,
+                  0.9,
+                  0.0278,
+                  0
+                ],
+                [
+                  196.4924,
+                  0.4852,
+                  0.444,
+                  0.9,
+                  0.0472,
+                  0
+                ]
+              ]
+            },
+            {
+              "peak": 0.3098,
+              "support": 1,
+              "offset": 200.9899,
+              "evidence": [
+                [
+                  200.9899,
+                  0.3098,
+                  0.394,
+                  0.95,
+                  0.056,
+                  1
+                ]
+              ]
+            },
+            {
+              "peak": 0.2758,
+              "support": 1,
+              "offset": 200.957,
+              "evidence": [
+                [
+                  200.957,
+                  0.2758,
+                  0.344,
+                  1,
+                  0.0746,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "display_tag": "Joey",
+        "metadata_actor": "Script_Actor_0x9B630407",
+        "listener_metadata": "Jason",
+        "branch_evidence": "five sequential cues and exact Jason + closing OGG; same stream block; 0022 opening/response near duplicates rejected via complete dialogue"
+      },
+      "reason": "Lời chào điện thoại của tiệm Joey; chọn đúng nhánh 0023 theo cả chuỗi thoại.",
+      "before": "A lô, tiệm Joey đây.",
+      "status": "keep"
+    },
+    {
+      "patch": "1099",
+      "row": 319,
+      "key_hash": "0x25A62ABA",
+      "record_id": "story000:1031:63",
+      "english": "Hey man, it's Jason. You said you could help out if I hit some trouble with the car?",
+      "speaker": "Jason",
+      "listener": "Joey",
+      "after": "Này ông bạn, Jason đây. Ông bảo nếu xe trục trặc thì giúp được mà?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00016.mp4",
+        "clip_sha256": "1e9c71dfec613615dc88af0a42269c7896506789001c9339da1c2b2c2012995c",
+        "cue_s": "203.75",
+        "observed_at_s": [
+          203.75
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_529_0023",
+        "voice_decoded": true,
+        "voice_sha256": "31c273a229134da38f5b7ebe789cbefec326024564e7089e3930ffc5ab2f5056",
+        "stream_uid": "story000:03333DF000:1A946A2C",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 201.604,
+          "duration": 3.533,
+          "correlation": 0.9093,
+          "cue": "201.25"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": "Script_Actor_0x9B630407",
+        "branch_evidence": "five sequential cues and exact Jason + closing OGG; same stream block; 0022 opening/response near duplicates rejected via complete dialogue"
+      },
+      "reason": "Jason gọi Joey hỏi giúp xe; bản hiện tại đúng.",
+      "before": "Này ông bạn, Jason đây. Ông bảo nếu xe trục trặc thì giúp được mà?",
+      "status": "keep"
+    },
+    {
+      "patch": "1099",
+      "row": 333,
+      "key_hash": "0xFBD0D710",
+      "record_id": "story000:1031:77",
+      "english": "Yeah... Might need a little work, too.",
+      "speaker": "Jason",
+      "listener": "Joey",
+      "after": "Ừ... Chắc cũng cần sửa chút.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00016.mp4",
+        "clip_sha256": "1e9c71dfec613615dc88af0a42269c7896506789001c9339da1c2b2c2012995c",
+        "cue_s": "212.5",
+        "observed_at_s": [
+          212.5,
+          213.75
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_529_0023",
+        "voice_decoded": true,
+        "voice_sha256": "d01b27e2ef42562b7b9b9373437ce3d1ab89e00e10bef4db4af60e2209d24d8c",
+        "stream_uid": "story000:03333DF000:1AF41D86",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 211.315,
+          "duration": 2.786,
+          "correlation": 0.964,
+          "cue": "211.25"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": "Script_Actor_0x9B630407",
+        "branch_evidence": "five sequential cues and exact Jason + closing OGG; same stream block; 0022 opening/response near duplicates rejected via complete dialogue"
+      },
+      "reason": "Jason nói xe có thể cũng cần sửa, giữ mức không chắc.",
+      "before": "Ừ... Chắc cũng cần sửa chút.",
+      "status": "keep"
+    },
+    {
+      "patch": "1099",
+      "row": 343,
+      "key_hash": "0x5E229BB2",
+      "record_id": "story000:1031:87",
+      "english": "Alright, comin' up. Later man.",
+      "speaker": "Joey",
+      "listener": "Jason",
+      "after": "Rồi, có người tới ngay. Gặp sau nhé, ông bạn.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00016.mp4",
+        "clip_sha256": "1e9c71dfec613615dc88af0a42269c7896506789001c9339da1c2b2c2012995c",
+        "cue_s": "215",
+        "observed_at_s": [
+          215,
+          217.5
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_529_0023",
+        "voice_decoded": true,
+        "voice_sha256": "f396c2ad17a9b2a1c8e61e80de9a4a935b44a130a4f109afe9d22d77ed51022b",
+        "stream_uid": "story000:03333DF000:094FB997",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 214.268,
+          "duration": 3.927,
+          "correlation": 0.4197,
+          "cue": "213.75",
+          "active_window": [
+            {
+              "peak": 0.7789,
+              "support": 110,
+              "offset": 214.2684,
+              "evidence": [
+                [
+                  214.2684,
+                  0.7789,
+                  0.42,
+                  0.65,
+                  0.5482,
+                  1
+                ],
+                [
+                  214.2689,
+                  0.7734,
+                  0.42,
+                  1.95,
+                  0.5407,
+                  1
+                ],
+                [
+                  214.2684,
+                  0.728,
+                  0.42,
+                  1.8,
+                  0.5413,
+                  1
+                ],
+                [
+                  214.2684,
+                  0.7246,
+                  0.42,
+                  1.85,
+                  0.522,
+                  1
+                ],
+                [
+                  214.2684,
+                  0.7165,
+                  0.7,
+                  0.65,
+                  0.5966,
+                  1
+                ],
+                [
+                  214.2684,
+                  0.7098,
+                  0.7,
+                  0.65,
+                  0.612,
+                  0
+                ],
+                [
+                  214.2684,
+                  0.6979,
+                  0.42,
+                  1.75,
+                  0.495,
+                  1
+                ],
+                [
+                  214.2684,
+                  0.6851,
+                  0.42,
+                  1.05,
+                  0.5345,
+                  1
+                ],
+                [
+                  214.2684,
+                  0.6823,
+                  0.42,
+                  1.7,
+                  0.5213,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "display_tag": "Joey",
+        "metadata_actor": "Script_Actor_0x9B630407",
+        "listener_metadata": "Jason",
+        "branch_evidence": "five sequential cues and exact Jason + closing OGG; same stream block; 0022 opening/response near duplicates rejected via complete dialogue"
+      },
+      "reason": "Joey nói sẽ cử người qua ở câu trước, không khẳng định tự mình đi.",
+      "before": "Được rồi, đang tới. Gặp sau, ông bạn.",
+      "status": "corrected"
+    },
+    {
+      "patch": "866",
+      "row": 469,
+      "key_hash": "0x7BD74AA5",
+      "record_id": "story000:567:1162",
+      "english": "The caller you are trying to reach is not available at this time. Please try again later. Goodbye.",
+      "speaker": "Voicemail",
+      "listener": "Jason",
+      "after": "Thuê bao quý khách muốn liên lạc hiện không thể nghe máy. Vui lòng thử lại sau. Xin chào.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00016.mp4",
+        "clip_sha256": "1e9c71dfec613615dc88af0a42269c7896506789001c9339da1c2b2c2012995c",
+        "cue_s": "241.25",
+        "observed_at_s": [
+          241.25,
+          243.75
+        ],
+        "speaker_database": "UNRESOLVED_SCRIPT_ACTOR",
+        "conversation_id": "CONV_314_0173",
+        "voice_decoded": true,
+        "voice_sha256": "c5c8644bcf27c685a95a50edf0e2269f25e43d2aaea46bf330f64cdb83dc84bf",
+        "stream_uid": "story000:02C6AF0000:188F10D0",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 240.329,
+          "duration": 5.124,
+          "correlation": 0.345,
+          "cue": "241.25",
+          "active_window": [
+            {
+              "peak": 0.7281,
+              "support": 110,
+              "offset": 240.3294,
+              "evidence": [
+                [
+                  240.3294,
+                  0.7281,
+                  0.42,
+                  4.25,
+                  0.5907,
+                  1
+                ],
+                [
+                  240.3294,
+                  0.668,
+                  0.42,
+                  4.2,
+                  0.5276,
+                  1
+                ],
+                [
+                  240.3294,
+                  0.6607,
+                  0.42,
+                  1.25,
+                  0.543,
+                  1
+                ],
+                [
+                  240.3294,
+                  0.6127,
+                  0.42,
+                  4.15,
+                  0.4872,
+                  1
+                ],
+                [
+                  240.3297,
+                  0.6091,
+                  0.42,
+                  1.1,
+                  0.4744,
+                  1
+                ],
+                [
+                  240.3297,
+                  0.6089,
+                  0.42,
+                  1.2,
+                  0.4664,
+                  1
+                ],
+                [
+                  240.3293,
+                  0.6084,
+                  0.42,
+                  4.7,
+                  0.4086,
+                  1
+                ],
+                [
+                  240.3293,
+                  0.6084,
+                  0.424,
+                  4.7,
+                  0.4095,
+                  1
+                ],
+                [
+                  240.3293,
+                  0.6067,
+                  0.42,
+                  4.65,
+                  0.4787,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "display_tag": "Voicemail",
+        "metadata_actor": "Script_Actor_0xB79FA508",
+        "listener_metadata": ""
+      },
+      "reason": "Lời báo tổng đài tự động khi gọi Lucia; không gán lời cho Lucia.",
+      "before": "Thuê bao quý khách muốn liên lạc hiện không thể nghe máy. Vui lòng thử lại sau. Xin chào.",
+      "status": "keep"
+    },
+    {
+      "patch": "876",
+      "row": 171,
+      "key_hash": "0xFB214929",
+      "record_id": "story000:581:25",
+      "english": "Hey, I'm picking something up for Shirley?",
+      "speaker": "Jason",
+      "listener": "Clerk",
+      "after": "Chào anh, tôi đến lấy đồ hộ Shirley.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00017.mp4",
+        "clip_sha256": "358521b3e6240c21fbf78a749042b2eba54e27b12a62cd545051491f1d8c04ab",
+        "cue_s": "300",
+        "observed_at_s": [
+          300
+        ],
+        "speaker_database": "VERIFIED_CHARDIR",
+        "conversation_id": "CONV_323_0015",
+        "voice_decoded": true,
+        "voice_sha256": "7d15febc020550b489bae1d392b129e45f132453f01ebd19b54eaf2777ca82bc",
+        "stream_uid": "story000:02C82C4000:0A9C6459",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 299.286,
+          "duration": 1.993,
+          "correlation": 0.975,
+          "cue": "300.0"
+        },
+        "display_tag": "Jason",
+        "metadata_actor": "Jason",
+        "listener_metadata": "Script_Actor_0x5BD6C8B2"
+      },
+      "reason": "Jason nói với nhân viên cửa hàng, lời chào và lấy hộ tự nhiên.",
+      "before": "Này, tôi tới lấy đồ cho Shirley?",
+      "status": "corrected"
+    },
+    {
+      "patch": "731",
+      "row": 21,
+      "key_hash": "0xC89B1816",
+      "record_id": "story000:187:217",
+      "english": "You really are a sweetheart, getting me this bottle.",
+      "speaker": "Shirley",
+      "listener": "Jason",
+      "after": "Cháu tốt bụng thật đấy, mang chai này về cho tôi.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00017.mp4",
+        "clip_sha256": "358521b3e6240c21fbf78a749042b2eba54e27b12a62cd545051491f1d8c04ab",
+        "cue_s": "400.8",
+        "observed_at_s": [
+          400.8,
+          402.2
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CONV_074_0055",
+        "voice_decoded": true,
+        "voice_sha256": "d5a2f471d51bc1f7e3ba4187311dd381eeff157bb2f5f7d42a9a97ec69aafe4f",
+        "stream_uid": "story000:0254E63000:1A466241",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 399.88,
+          "duration": 4.005,
+          "correlation": 0.9478,
+          "cue": "401"
+        },
+        "display_tag": "Shirley",
+        "metadata_actor": "Shirley",
+        "listener_metadata": "Jason"
+      },
+      "reason": "Lời cảm ơn hàng xóm vì mang chai, không khẳng định tình cảm lãng mạn.",
+      "before": "Cháu dễ thương thật đấy, mua chai này cho tôi.",
+      "status": "corrected"
+    },
+    {
+      "patch": "731",
+      "row": 219,
+      "key_hash": "0xDBE6BEAD",
+      "record_id": "story000:187:415",
+      "english": "I knew you had a soft spot for me, I just knew it!",
+      "speaker": "Shirley",
+      "listener": "Jason",
+      "after": "Tôi biết cháu quý tôi mà, biết ngay mà!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00017.mp4",
+        "clip_sha256": "358521b3e6240c21fbf78a749042b2eba54e27b12a62cd545051491f1d8c04ab",
+        "cue_s": "405.8",
+        "observed_at_s": [
+          405.8,
+          407.2
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CONV_074_0055",
+        "voice_decoded": true,
+        "voice_sha256": "e52e2d959786fef959212f43cab69447ef98dea6483578f296e2d1df4e30765d",
+        "stream_uid": "story000:0254E63000:1E270242",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 404.759,
+          "duration": 4.061,
+          "correlation": 0.9561,
+          "cue": "406"
+        },
+        "display_tag": "Shirley",
+        "metadata_actor": "Shirley",
+        "listener_metadata": "Jason"
+      },
+      "reason": "Soft spot là quý mến, cảnh hàng xóm không xác lập tình yêu.",
+      "before": "Tôi biết cháu có cảm tình với tôi mà, biết ngay!",
+      "status": "corrected"
+    },
+    {
+      "patch": "731",
+      "row": 86,
+      "key_hash": "0x0D9ACAB9",
+      "record_id": "story000:187:282",
+      "english": "Oh, Jason, I know you're busy, but you've always got time for me, right?",
+      "speaker": "Shirley",
+      "listener": "Jason",
+      "after": "Ôi, Jason, tôi biết cháu bận, nhưng lúc nào cũng dành được thời gian cho tôi chứ?",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00017.mp4",
+        "clip_sha256": "358521b3e6240c21fbf78a749042b2eba54e27b12a62cd545051491f1d8c04ab",
+        "cue_s": "416.8",
+        "observed_at_s": [
+          416.8,
+          419.2
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CONV_074_0198",
+        "voice_decoded": true,
+        "voice_sha256": "1f4f8037f838ef76fb51c14537f5b98dcd8755610b376e1b60a706af60bff4fa",
+        "stream_uid": "story000:0254E41000:03C0DC3D",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 415.8,
+          "duration": 5.533,
+          "correlation": 0.4645,
+          "cue": "417"
+        },
+        "display_tag": "Shirley",
+        "metadata_actor": "Shirley",
+        "listener_metadata": "Jason"
+      },
+      "reason": "Shirley gọi Jason trực tiếp, giọng hỏi thân mật; giữ bản hiện tại.",
+      "before": "Ôi, Jason, tôi biết cháu bận, nhưng lúc nào cũng dành được thời gian cho tôi chứ?",
+      "status": "keep"
+    },
+    {
+      "patch": "1125",
+      "row": 4,
+      "key_hash": "0x2BC8760A",
+      "record_id": "story000:1089:175",
+      "english": "Oh, you're such a peach! Thank you.",
+      "speaker": "Shirley",
+      "listener": "Jason",
+      "after": "Ôi, cháu tốt bụng quá! Cảm ơn nhé.",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00017.mp4",
+        "clip_sha256": "358521b3e6240c21fbf78a749042b2eba54e27b12a62cd545051491f1d8c04ab",
+        "cue_s": "426.1",
+        "observed_at_s": [
+          426.1,
+          427.2
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CTX_0x5D3AF41E",
+        "voice_decoded": true,
+        "voice_sha256": "0b07d78e71f0b6993d4317158f5b42221ed325b9227b83fd391cfcbdf22679ff",
+        "stream_uid": "story000:0219497000:05BB10BB",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 425.212,
+          "duration": 3.993,
+          "correlation": 0.5878,
+          "cue": "426"
+        },
+        "display_tag": "Shirley",
+        "metadata_actor": "Shirley",
+        "listener_metadata": ""
+      },
+      "reason": "Lời cảm ơn Jason sau khi nhận chai, peach là lời khen người tốt bụng.",
+      "before": "Ôi, cưng dễ thương quá! Cảm ơn.",
+      "status": "corrected"
+    },
+    {
+      "patch": "1125",
+      "row": 209,
+      "key_hash": "0xF2A8AE5B",
+      "record_id": "story000:1089:380",
+      "english": "I'll see you around!",
+      "speaker": "Shirley",
+      "listener": "Jason",
+      "after": "Gặp lại sau nhé!",
+      "hold": false,
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00017.mp4",
+        "clip_sha256": "358521b3e6240c21fbf78a749042b2eba54e27b12a62cd545051491f1d8c04ab",
+        "cue_s": "430.4",
+        "observed_at_s": [
+          430.4
+        ],
+        "speaker_database": "INFERRED_DIALOGUE_ADDRESS",
+        "conversation_id": "CTX_0x687B96BD",
+        "voice_decoded": true,
+        "voice_sha256": "31b5291b1f95af449f6a2f41eb02e31ecc1e7f9f283e4dac6a586469cd8c02cd",
+        "stream_uid": "story000:0218B56000:1D695337",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 429.884,
+          "duration": 1.693,
+          "correlation": 0.9795,
+          "cue": "430"
+        },
+        "display_tag": "Shirley",
+        "metadata_actor": "Shirley",
+        "listener_metadata": ""
+      },
+      "reason": "Lời chào khi Jason rời đi, speaker hiển thị đúng; listener inferred from adjacent frame.",
+      "before": "Gặp lại sau nhé!",
+      "status": "keep"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 14,
+    "corrected": 7,
+    "keep": 7,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 14,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
