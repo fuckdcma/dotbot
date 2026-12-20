@@ -1,0 +1,79 @@
+{
+  "schema": "dotbot.evidence-qa.1",
+  "base": "5ba1905e573f4264571bfd57c17bd523062c9e62",
+  "rows": [
+    {
+      "patch": "747",
+      "row": 312,
+      "key_hash": "0x1FEAFEDD",
+      "record_id": "story000:271:717",
+      "english": "I didn't know it was real!",
+      "speaker": "Bae-Luxe",
+      "listener": null,
+      "after": "Tao có biết nó là thật đâu!",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00201.mp4",
+        "clip_sha256": "fbd848184137273804405bd9f2e3666811a4ed67c4c1ecc2854fab50153be019",
+        "cue_s": "64.2",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0265E3A000:131D6ED9",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 63.269,
+          "duration": 1.5,
+          "correlation": 0.7126,
+          "cue": "64.2"
+        },
+        "display_tag": "Bae-Luxe",
+        "metadata_actor": "Bae-Luxe"
+      },
+      "reason": "Cue hiện Bae-Luxe riêng, giữa các lượt Jason và Dre'Quan. Mấy khung quanh cue không cho biết chính xác 'it'; giữ cách nói không nêu vật.",
+      "before": "Tao có biết nó là thật đâu!",
+      "status": "keep"
+    },
+    {
+      "patch": "672",
+      "row": 311,
+      "key_hash": "0xE9E31908",
+      "record_id": "story000:83:388",
+      "english": "~sl:0:3.57~When I first started, I would go four, five times my own weight~sl:0.42~and I would be shitting my pants and puking everywhere.",
+      "speaker": "Nate",
+      "listener": "Lucia",
+      "after": "~sl:0:3.57~Hồi mới tập, tôi kéo tạ nặng gấp bốn, năm lần cân nặng của mình~sl:0.42~đến mức ỉa ra quần, nôn tùm lum.",
+      "evidence": {
+        "frame_observed": true,
+        "clip": "part_00202.mp4",
+        "clip_sha256": "7b15ddef789a697853d474e21041a5c243439c9d2432e1ed74f4d962a7a4db8c",
+        "cue_s": "363/367.3",
+        "speaker_database": "VERIFIED_CHARDIR",
+        "voice_decoded": true,
+        "stream_uid": "story000:0237F5F000:09431CF9",
+        "voice_variation": "1",
+        "waveform_comparison": {
+          "start": 362.135,
+          "duration": 6.667,
+          "correlation": 0.4558,
+          "cue": "363/367.3"
+        },
+        "display_tag": "Nate",
+        "metadata_actor": "Nate"
+      },
+      "reason": "Cue trước gọi rõ deadlift; 'go' là kéo tạ trong cảnh, không thêm số kg. Lời Nate tự kể cường điệu, không phải lời hướng dẫn.",
+      "before": "~sl:0:3.57~Hồi mới tập, tôi chơi tạ nặng gấp bốn, năm lần cân nặng của mình~sl:0.42~rồi cứ ỉa ra quần, nôn tùm lum.",
+      "status": "corrected"
+    }
+  ],
+  "delta": {
+    "multisource_rows_examined": 2,
+    "corrected": 1,
+    "keep": 1,
+    "pending_after_review": 0,
+    "voice_assets_decoded": 2,
+    "past_pending_rechecked": 0,
+    "ui_source_conflict_corrections": 0,
+    "ui_source_conflict_holds": 0,
+    "priority_pending_closed": 0
+  }
+}
