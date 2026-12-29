@@ -69,7 +69,7 @@
 0xC5700105	The size of the weapon reticle displayed on screen.		final/1090/33	Kích cỡ tâm ngắm vũ khí hiển thị trên màn hình.
 0x8D15A10E	Reticle Size		final/1090/34	Kích cỡ tâm ngắm
 0xE6B22101	Deutan		final/1090/35	Rối loạn sắc giác lục
-0x62B1810D	The opacity of high contrast shaders.		final/1090/36	Độ mờ đục của hiệu ứng tương phản cao.
+0x62B1810D	The opacity of high contrast shaders.		final/1090/36	Độ đục của hiệu ứng tương phản cao.
 0xF199A137	Display Adjustments		final/1090/37	Điều chỉnh hiển thị
 0x364F6149	Drives you automatically to your set destination. Auto Drive can only be enabled when in ~b~cinematic camera~b~.~n~~n~~b~Restricted:~b~ Only available in safe scenarios.		final/1090/38	Tự lái đến điểm đã chọn. Chỉ có thể bật chế độ tự lái khi dùng ~b~camera điện ảnh~b~.~n~~n~~b~Giới hạn:~b~ Chỉ dùng được trong tình huống an toàn.
 0xD402012A	"Choose the direction of the camera when using ~INPUTGROUP_LOOK~ to look around.~n~~n~~b~Horizontal:~b~ Push left to look right, and right to look left."		final/1090/39	Chọn hướng camera khi dùng ~INPUTGROUP_LOOK~ để nhìn quanh.~n~~n~~b~Ngang:~b~ Đẩy trái để nhìn phải, đẩy phải để nhìn trái.
@@ -111,7 +111,7 @@
 0xBC1FE2F6	Displays a marker on any interior or exterior door that can be opened.~n~~n~~b~On:~b~ Door markers will always appear on approach.		final/1090/75	Hiển thị dấu chỉ trên mọi cửa trong hoặc ngoài nhà có thể mở.~n~~n~~b~Bật:~b~ Luôn hiện dấu chỉ cửa khi đến gần.
 0x3DEAE2C9	250%		final/1090/76	250%
 0x140E6375	Relationship		final/1090/77	Mối quan hệ
-0x6994E35B	Radio		final/1090/78	Bộ đàm
+0x6994E35B	Radio		final/1090/78	Radio
 0x3A516343	The camera will follow an aircraft if it rolls.		final/1090/79	Camera sẽ nghiêng theo khi máy bay xoay quanh trục dọc.
 0x3677A33E	Land & Water Vehicles		final/1090/80	Phương tiện đường bộ và đường thủy
 0xD811036A	Medium View		final/1090/81	Góc nhìn vừa
@@ -119,7 +119,7 @@
 0x87972318	Metric		final/1090/83	Hệ mét
 0x37A2C32B	Street Names		final/1090/84	Tên đường
 0x601A834F	Choose when to display closed captions.~n~~n~~b~On:~b~ Displays text detailing ~b~non-speech~b~ and ~b~environmental~b~ sounds.		final/1090/85	Chọn thời điểm hiển thị phụ đề âm thanh.~n~~n~~b~Bật:~b~ Hiện chữ mô tả ~b~âm thanh không phải lời thoại~b~ và ~b~âm thanh môi trường~b~.
-0x98EEA339	Solid		final/1090/86	Đặc
+0x98EEA339	Solid		final/1090/86	Không trong suốt
 0x7B00434F	Player Color		final/1090/87	Màu của người chơi
 0xBC404301	Controller Features		final/1090/88	Tính năng tay cầm
 0xC35CA319	Aim Assist Strength		final/1090/89	Cường độ hỗ trợ ngắm
@@ -184,7 +184,7 @@
 0x2461A5DE	Horizontal Follow Speed (Driver)		final/1090/148	Tốc độ bám ngang (tài xế)
 0x3290C5DE	Units of Measurement		final/1090/149	Đơn vị đo
 0x375825B1	The size of in-world markers and blips on the compass.		final/1090/150	Kích cỡ dấu chỉ trong thế giới game và biểu tượng trên la bàn.
-0x82F7A582	Choose what type of background subtitles will display.~n~~n~Off: Subtitles will not have a background.~n~~n~Transparent: Subtitles will have a transparent background.~n~~n~Solid: Subtitles will have an opaque background.		final/1090/151	Chọn loại nền phụ đề.~n~~n~Tắt: Phụ đề không có nền.~n~~n~Trong suốt: Phụ đề có nền trong suốt.~n~~n~Đặc: Phụ đề có nền đục.
+0x82F7A582	Choose what type of background subtitles will display.~n~~n~Off: Subtitles will not have a background.~n~~n~Transparent: Subtitles will have a transparent background.~n~~n~Solid: Subtitles will have an opaque background.		final/1090/151	Chọn loại nền phụ đề.~n~~n~Tắt: Phụ đề không có nền.~n~~n~Trong suốt: Phụ đề có nền trong suốt.~n~~n~Không trong suốt: Phụ đề có nền không trong suốt.
 0xDB5B05A5	Choose when to display subtitles.~n~~n~Off: Subtitles will never display.~n~~n~Mission Only: Subtitles will only display during speech critical to ~b~gameplay~b~ and ~b~story~b~.~n~~n~On: Subtitles will display for all speech.		final/1090/152	Chọn thời điểm hiển thị phụ đề.~n~~n~Tắt: Không hiện phụ đề.~n~~n~Chỉ nhiệm vụ: Chỉ hiện phụ đề cho lời thoại quan trọng với ~b~lối chơi~b~ và ~b~cốt truyện~b~.~n~~n~Bật: Hiện phụ đề cho mọi lời thoại.
 0x054FE59E	Linear		final/1090/153; group=final_1090_c0001	Tuyến tính
 0xA5E9C5DE	Radio Menu		final/1090/154	Menu radio
@@ -206,9 +206,9 @@
 0xE2FA4608	How far you have to move ~INPUT_26~ to register movement. A higher deadzone means you'll have to push ~INPUT_26~ further.~n~~n~This can help with controllers experiencing ~b~stick drift~b~ to not register smaller movements.~n~~n~Lowering this value can result in unexpected movement from the stick.		final/1090/170	Mức cần di chuyển ~INPUT_26~ để ghi nhận thao tác. Vùng chết càng lớn thì càng phải đẩy ~INPUT_26~ xa hơn.~n~~n~Mục này giúp bỏ qua cử động nhỏ khi tay cầm bị ~b~trôi cần analog~b~.~n~~n~Giảm giá trị có thể khiến cần ghi nhận chuyển động ngoài ý muốn.
 0x5FA84633	Hold		final/1090/171	Giữ
 0x6C458624	Tap Assist		final/1090/172	Hỗ trợ nhấn
-0x574BE699	Credits		final/1090/173	Danh đề
+0x574BE699	Credits		final/1090/173	Danh sách người thực hiện
 0xA28C86AB	The vertical speed of the camera when returning behind your character as a passenger in a land or water vehicle.		final/1090/174	Tốc độ camera quay dọc về phía sau nhân vật khi ngồi ghế hành khách trên phương tiện đường bộ hoặc đường thủy.
-0x4FE126BC	Displays a notification when scoring a basketball hoop for the first time at a new location.		final/1090/175	Hiện thông báo khi ném bóng rổ vào rổ lần đầu ở địa điểm mới.
+0x4FE126BC	Displays a notification when scoring a basketball hoop for the first time at a new location.		final/1090/175	Hiện thông báo khi ghi điểm bóng rổ lần đầu ở địa điểm mới.
 0x70AF66B7	Choose when the minimap displays.~n~~n~On: Minimap will display except during ~b~cinematic moments~b~ or ~b~cutscenes~b~.~n~~n~Dynamic: Minimap will display only when required for gameplay.~n~~n~Off: Minimap will never display.~n~~n~Turning this off will make parts of the game more difficult to play.		final/1090/176	Chọn thời điểm hiển thị bản đồ nhỏ.~n~~n~Bật: Hiện bản đồ nhỏ trừ lúc có ~b~góc quay điện ảnh~b~ hoặc ~b~đoạn cắt cảnh~b~.~n~~n~Linh hoạt: Chỉ hiện bản đồ nhỏ khi cần cho lối chơi.~n~~n~Tắt: Không hiện bản đồ nhỏ.~n~~n~Tắt mục này sẽ khiến một số phần khó chơi hơn.
 0x93AAA68F	High Contrast Shaders		final/1090/177	Hiệu ứng tương phản cao
 0xF73406FB	"Choose the direction of the camera when using ~INPUTGROUP_FRONTEND_MAP_ROTATE_ALL~ to rotate the 3D map.~n~~n~~b~Vertical:~b~ Push up to look down, and push down to look up."		final/1090/178	Chọn hướng camera khi dùng ~INPUTGROUP_FRONTEND_MAP_ROTATE_ALL~ để xoay bản đồ 3D.~n~~n~~b~Dọc:~b~ Đẩy lên để nhìn xuống, đẩy xuống để nhìn lên.
@@ -220,7 +220,7 @@
 0xA2DD276B	The overall volume of the game.		final/1090/184	Âm lượng tổng của game.
 0x96AFC736	The volume of all game audio.		final/1090/185	Âm lượng của toàn bộ âm thanh trong game.
 0xE16A276E	Displays a notification when a new vehicle is discovered.		final/1090/186	Hiện thông báo khi phát hiện phương tiện mới.
-0x6159471D	Incoming Damage Indicators		final/1090/187	Chỉ báo sát thương sắp nhận
+0x6159471D	Incoming Damage Indicators		final/1090/187	Chỉ báo sát thương nhận vào
 0xF63D0713	"Choose when the compass displays on the HUD.~n~~n~The compass can be used to support the minimap or as an alternate method of navigation.~n~~n~~b~Dynamic:~b~ Compass will display when driving, wanted, or when pressing ~INPUT_REVEAL_HUD~"		final/1090/188	Chọn thời điểm hiển thị la bàn trên HUD.~n~~n~Có thể dùng la bàn để hỗ trợ bản đồ nhỏ hoặc định hướng thay thế.~n~~n~~b~Linh hoạt:~b~ Hiện la bàn khi lái xe, khi bị truy nã hoặc khi nhấn ~INPUT_REVEAL_HUD~
 0xC37AC74A	Adjust the brightness of your game.		final/1090/189	Chỉnh độ sáng của game.
 0xC399A717	Display		final/1090/190	Hiển thị
@@ -256,7 +256,7 @@
 0xF4D9E83A	Automatic		final/1090/220	Tự động
 0xD21C6877	Prompts		final/1090/221	Lời nhắc
 0x761DC8D5	Autosave		final/1090/222	Tự động lưu
-0x7DDDE8C1	Screen Narration Speed		final/1090/223	Tốc độ đọc màn hình
+0x7DDDE8C1	Screen Narration Speed		final/1090/223	Tốc độ trình đọc màn hình
 0x27FF6888	Near view is available when cycling through camera distances.		final/1090/224	Có góc nhìn gần khi chuyển qua các khoảng cách camera.
 0xE9CE88A5	12 Hour		final/1090/225	12 giờ
 0x49B008C7	"Displays indicators for ~b~cops~b~, ~b~guards~b~, and ~b~security~b~ that fill with color if they suspect you're nearby."		final/1090/226	Hiện chỉ báo cho ~b~cảnh sát~b~, ~b~lính gác~b~ và ~b~bảo vệ~b~; chỉ báo sẽ lên màu nếu họ nghi bạn ở gần.
@@ -291,7 +291,7 @@
 0x74E009AC	Displays your equipped weapon on the HUD.		final/1090/255	Hiện vũ khí đang trang bị trên HUD.
 0x733329AE	On (Toggle Off)		final/1090/256	Bật (có thể tắt)
 0x63704A32	Underwater		final/1090/257	Dưới nước
-0xCDC3CA4E	View the credits for Grand Theft Auto VI.		final/1090/258	Xem danh đề của Grand Theft Auto VI.
+0xCDC3CA4E	View the credits for Grand Theft Auto VI.		final/1090/258	Xem danh sách người thực hiện Grand Theft Auto VI.
 0xBF020A48	Off		final/1090/259	Tắt
 0x7DB7EA23	Medium view is available when cycling through camera distances.		final/1090/260	Có góc nhìn vừa khi chuyển qua các khoảng cách camera.
 0x445E6A55	Displays onboarding and relevant information on the HUD. Help text can be viewed in the ~b~Brief~b~.~n~~n~~b~Warning:~b~ Turning this off may make parts of the game more difficult to play.		final/1090/261	Hiện hướng dẫn làm quen và thông tin liên quan trên HUD. Có thể xem văn bản trợ giúp ở mục ~b~Tóm tắt~b~.~n~~n~~b~Cảnh báo:~b~ Tắt mục này có thể khiến một số phần khó chơi hơn.
@@ -349,7 +349,7 @@
 0xA4B2AC5B	4x		final/1090/313	4x
 0xBB00ACF4	Copyright		final/1090/314	Bản quyền
 0xB9166CAC	Volume		final/1090/315	Âm lượng
-0x35FCECDD	The size of the deadzone applied to the aircraft's roll. The camera will align to the horizon inside this deadzone.		final/1090/316	Kích cỡ vùng chết của chuyển động lăn máy bay. Camera căn theo đường chân trời khi ở trong vùng này.
+0x35FCECDD	The size of the deadzone applied to the aircraft's roll. The camera will align to the horizon inside this deadzone.		final/1090/316	Kích cỡ vùng chết khi máy bay nghiêng quanh trục dọc. Camera căn theo đường chân trời khi ở trong vùng này.
 0x2C1EECAB	Vertical Follow Speed (Passenger)		final/1090/317	Tốc độ bám dọc (hành khách)
 0xE2134CFA	Land & Water Vehicles		final/1090/318	Phương tiện đường bộ và đường thủy
 0xA67D8C8C	Displays a notification when a new collectible is discovered.		final/1090/319	Hiện thông báo khi phát hiện vật phẩm sưu tầm mới.
@@ -366,11 +366,11 @@
 0xC4062D6E	Always: Minimap always displays after pressing ~INPUT_REVEAL_HUD~~n~~n~Vehicle Only: Only displays after pressing ~INPUT_REVEAL_HUD~ in vehicles.~n~~n~Never: Minimap never displays after pressing ~INPUT_REVEAL_HUD~		final/1090/330	Luôn: Luôn hiện bản đồ nhỏ khi nhấn ~INPUT_REVEAL_HUD~~n~~n~Chỉ khi ở trên xe: Chỉ hiện khi nhấn ~INPUT_REVEAL_HUD~ trên xe.~n~~n~Không bao giờ: Không hiện bản đồ nhỏ khi nhấn ~INPUT_REVEAL_HUD~
 0x7A8EED37	Automatically saves your progress after key moments.		final/1090/331	Tự lưu tiến độ sau các mốc quan trọng.
 0x62488D71	The movement speed when using ~INPUTGROUP_MOVE~ during combat.~n~~n~Your default movement speed will override this setting if it's faster.~n~~n~~b~Run:~b~ Your max speed will be a run when ~INPUTGROUP_MOVE~ is fully pushed. Ease off the stick to move at slower speeds.		final/1090/332	Tốc độ di chuyển khi dùng ~INPUTGROUP_MOVE~ trong chiến đấu.~n~~n~Nếu tốc độ di chuyển mặc định cao hơn, tốc độ đó sẽ được ưu tiên.~n~~n~~b~Chạy:~b~ Tốc độ tối đa là chạy khi đẩy hết ~INPUTGROUP_MOVE~. Đẩy cần nhẹ hơn để đi chậm lại.
-0xC1606D33	Reduces damage taken by your vehicle.~n~~n~~b~Warning:~b~ This will significantly change the balance and experience of gameplay.		final/1090/333	Giảm sát thương xe của bạn phải chịu.~n~~n~~b~Cảnh báo:~b~ Mục này sẽ thay đổi đáng kể độ cân bằng và trải nghiệm chơi.
+0xC1606D33	Reduces damage taken by your vehicle.~n~~n~~b~Warning:~b~ This will significantly change the balance and experience of gameplay.		final/1090/333	Giảm mức hư hại mà xe của bạn phải chịu.~n~~n~~b~Cảnh báo:~b~ Mục này sẽ thay đổi đáng kể sự cân bằng và trải nghiệm chơi.
 0x4E858D78	Voice		final/1090/334	Giọng nói
 0xDD100D29	GPS Voice		final/1090/335	Giọng chỉ đường GPS
 0xB4AD2D4A	Voice 2		final/1090/336; group=final_1090_c0004	Giọng 2
-0xF2B82D62	"The volume of in-world media, such as the ~b~TV~b~ and ~b~radio~b~."		final/1090/337	Âm lượng thiết bị phát trong thế giới game, như ~b~TV~b~ và ~b~radio~b~.
+0xF2B82D62	"The volume of in-world media, such as the ~b~TV~b~ and ~b~radio~b~."		final/1090/337	Âm lượng nội dung đa phương tiện trong thế giới game, như ~b~TV~b~ và ~b~radio~b~.
 0x13944D22	Kilograms		final/1090/338	Kilogram
 0x8B9CCD5B	How the weapon reticle is displayed on screen.~n~~n~~b~None:~b~ No reticle.		final/1090/339	Cách hiển thị tâm ngắm vũ khí trên màn hình.~n~~n~~b~Không có:~b~ Không hiện tâm ngắm.
 0xA24BCD1F	Threat Colors		final/1090/340	Màu chỉ báo đe dọa
@@ -401,7 +401,7 @@
 0x12A86E63	Throwable Path		final/1090/365	Đường ném vật phẩm
 0x2D530E5D	"Choose when to display closed captions.~n~~n~On: Displays text detailing ~b~tone~b~, ~b~emotion~b~, and ~b~environmental~b~ sounds.~n~~n~Emotion: Displays text detailing ~b~tone~b~ and ~b~emotion~b~ only.~n~~n~Environment: Displays text detailing environmental sounds only.~n~~n~Off: Closed captions will never display."		final/1090/366	Chọn thời điểm hiển thị phụ đề âm thanh.~n~~n~Bật: Hiện chữ mô tả ~b~giọng điệu~b~, ~b~cảm xúc~b~ và ~b~âm thanh môi trường~b~.~n~~n~Cảm xúc: Chỉ hiện chữ mô tả ~b~giọng điệu~b~ và ~b~cảm xúc~b~.~n~~n~Môi trường: Chỉ hiện chữ mô tả âm thanh môi trường.~n~~n~Tắt: Không hiện phụ đề âm thanh.
 0xAAC86E48	Applies a high contrast shader to interactable items.		final/1090/367	Áp hiệu ứng tương phản cao lên vật phẩm có thể tương tác.
-0xCDC60E3F	Fill Opacity		final/1090/368	Độ mờ đục của phần tô
+0xCDC60E3F	Fill Opacity		final/1090/368	Độ đục của phần tô
 0xB34EAE49	Focus Trail Colorblind Mode		final/1090/369	Chế độ hỗ trợ sắc giác cho vệt tập trung
 0x90450E5D	Walk		final/1090/370	Đi bộ
 0xD99D8E3A	Standard		final/1090/371; group=final_1090_c0001	Tiêu chuẩn
@@ -410,7 +410,7 @@
 0xAE19AEAB	Legal		final/1090/374	Pháp lý
 0x57EAEEB5	Any		final/1090/375	Bất kỳ
 0x5363AEC1	In-World Markers		final/1090/376	Dấu chỉ trong thế giới game
-0x04110E99	Scaling & Readability		final/1090/377	Tỉ lệ và khả năng đọc
+0x04110E99	Scaling & Readability		final/1090/377	Tỉ lệ hiển thị và khả năng đọc
 0x4E064EB7	The max movement speed when using ~INPUTGROUP_MOVE~~n~~n~~b~Jog:~b~ Your max speed will be a brisk jog when ~INPUTGROUP_MOVE~ is fully pushed. Ease off the stick to move at slower speeds.		final/1090/378	Tốc độ di chuyển tối đa khi dùng ~INPUTGROUP_MOVE~~n~~n~~b~Chạy chậm:~b~ Tốc độ tối đa là chạy chậm khi đẩy hết ~INPUTGROUP_MOVE~. Đẩy cần nhẹ hơn để đi chậm lại.
 0xB0EBAECB	Stand & Sprint		final/1090/379	Đứng dậy và chạy nước rút
 0x1E2CEEE0	Hold		final/1090/380	Giữ
